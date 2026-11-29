@@ -1,4 +1,4 @@
-import { FIELD_MARKERS, SHRINE_MARKERS, SPELUNK_MARKERS, type MapMarker } from "@/lib/map-markers";
+import { FIELD_MARKERS, SHRINE_2_MARKERS, SHRINE_3_MARKERS, SHRINE_MARKERS, SPELUNK_MARKERS, type MapMarker } from "@/lib/map-markers";
 
 export type MapLabel = { name: string; x: number; y: number };
 
@@ -23,8 +23,8 @@ export const GAME_MAPS: GameMap[] = [
   { id: "field", title: FIELD_TITLE, src: "maps/field.png", markers: FIELD_MARKERS, labels: FIELD_LABELS },
   { id: "spelunk", title: "The Spelunk", src: "maps/spelunk.png", markers: SPELUNK_MARKERS, labels: [] },
   { id: "shrine-1", title: SHRINE, src: "maps/shrine-1.png", markers: SHRINE_MARKERS, labels: [] },
-  { id: "shrine-2", title: SHRINE, src: "maps/shrine-2.png", markers: [], labels: [] },
-  { id: "shrine-3", title: SHRINE, src: "maps/shrine-3.png", markers: [], labels: [] },
+  { id: "shrine-2", title: SHRINE, src: "maps/shrine-2.png", markers: SHRINE_2_MARKERS, labels: [] },
+  { id: "shrine-3", title: SHRINE, src: "maps/shrine-3.png", markers: SHRINE_3_MARKERS, labels: [] },
   { id: "town", title: "Town", src: "maps/town.png", markers: [], labels: [] },
   { id: "castle-00", title: "Castle", src: "maps/castle-00.png", markers: [], labels: [] },
   { id: "castle-01", title: "Castle", src: "maps/castle-01.png", markers: [], labels: [] },

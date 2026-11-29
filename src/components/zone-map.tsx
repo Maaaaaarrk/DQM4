@@ -13,6 +13,7 @@ const SPRITE = {
   flower: "maps/icons/flower.png",
   tree: "maps/icons/tree.png",
   cave: "maps/icons/cave.png",
+  door: "maps/icons/door.png",
 } as const;
 
 export type MapPartyMember = {

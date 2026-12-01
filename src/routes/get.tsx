@@ -2,6 +2,7 @@ import { useCallback, useMemo, useRef, useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { toBlob } from "html-to-image";
 import { FamilyIcon, familyLabel } from "@/components/family-icon";
+import { MonsterSprite } from "@/components/monster-sprite";
 import { RankBadge } from "@/components/rank-badge";
 import { SiteDisclaimer } from "@/components/site-footer";
 import { SynthlineWordmark } from "@/components/synthline-wordmark";
@@ -12,6 +13,7 @@ import { TreeViewport, type TreeViewportHandle } from "@/components/tree-viewpor
 import { cn } from "@/lib/utils";
 import {
   MONSTERS,
+  fourParentIds,
   monster,
   ROOT_OPTIONS,
   searchSpecies,
@@ -40,6 +42,36 @@ const FAMILIES: Family[] = [
 
 const METALKID_REPO = "https://github.com/MetalKid/Databases";
 const PARCHMENT = "#f3e4b8";
+
+function FourParentStrip({ id }: { id: string }) {
+  const ids = fourParentIds(monster(id).monsterId);
+  if (ids.length !== 4) return null;
+  return (
+    <section aria-label="Four parents" className="shrink-0 border-b-[3px] border-chrome-hi bg-chrome px-3 py-2">
+      <h2 className="font-display text-xs font-extrabold tracking-widest text-gold">Four parents</h2>
+      <ul className="mt-1.5 flex flex-wrap gap-2">
+        {ids.map((parentId) => {
+          const parent = monster(parentId);
+          return (
+            <li key={parentId} className="min-w-0 max-w-full">
+              <Link
+                to="/monster"
+                search={{ monster: parent.id }}
+                className="flex max-w-full items-center gap-2 rounded-lg border-2 border-gold/50 bg-chrome px-2 py-1 hover:bg-chrome-hi"
+              >
+                <span className="grid size-9 shrink-0 place-items-center overflow-hidden rounded-md bg-parchment">
+                  <MonsterSprite id={parent.id} family={parent.family} size={36} alt="" />
+                </span>
+                <span className="truncate font-display text-sm font-extrabold text-gold">{parent.name}</span>
+                <RankBadge rank={parent.rank} />
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  );
+}
 
 function imageName(monsterName: string) {
   const safe = monsterName.replace(/[^\w.-]+/g, "-").replace(/^-|-$/g, "");
@@ -190,16 +222,19 @@ function GetGuide() {
         </div>
       </header>
 
-      <main ref={stageRef} className="stage-field relative min-h-0 flex-1 overflow-hidden">
-        <TreeViewport key={rootId} ref={viewportRef}>
-          <FamilyTree
-            key={rootId}
-            rootId={rootId}
-            orient={orient}
-            expandCommand={expandCommand}
-            onStructureChange={recenterTree}
-          />
-        </TreeViewport>
+      <main ref={stageRef} className="stage-field relative flex min-h-0 flex-1 flex-col overflow-hidden">
+        <FourParentStrip id={rootId} />
+        <div className="relative min-h-0 flex-1">
+          <TreeViewport key={rootId} ref={viewportRef}>
+            <FamilyTree
+              key={rootId}
+              rootId={rootId}
+              orient={orient}
+              expandCommand={expandCommand}
+              onStructureChange={recenterTree}
+            />
+          </TreeViewport>
+        </div>
       </main>
 
       <footer className="border-t-[3px] border-chrome-hi bg-chrome px-3 py-2">

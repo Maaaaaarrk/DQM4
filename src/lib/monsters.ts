@@ -3,6 +3,7 @@ import monsterRows from "@/data/dqm4/Monster.json";
 import rankRows from "@/data/dqm4/Rank.json";
 import scoutRows from "@/data/dqm4/ScoutSpot.json";
 import skillRows from "@/data/dqm4/Skill.json";
+import fourRows from "@/data/dqm4/FourSynthesis.json";
 import synthesisRows from "@/data/dqm4/MonsterSynthesis.json";
 import traitRows from "@/data/dqm4/Trait.json";
 
@@ -235,6 +236,10 @@ type RawSynth = {
   MonsterParent1Id: number;
   MonsterParent2Id: number;
 };
+type RawFour = {
+  MonsterResultId: number;
+  Parents: number[];
+};
 type RawSpot = {
   MonsterId: number;
   Area: string;
@@ -302,6 +307,41 @@ function toRef(raw: RawMonster): ParentRef {
     };
   }
   return { type: "species", id: raw.Identifier };
+}
+
+const fourByResult = new Map<number, string[]>();
+const fourChildrenByParent = new Map<string, string[]>();
+for (const row of fourRows as RawFour[]) {
+  if (!Array.isArray(row.Parents) || row.Parents.length !== 4) continue;
+  const result = rawById.get(row.MonsterResultId);
+  if (!result || isFamilyToken(result)) continue;
+  const ids: string[] = [];
+  let ok = true;
+  for (const parentId of row.Parents) {
+    const parent = rawById.get(parentId);
+    if (!parent || isFamilyToken(parent)) {
+      ok = false;
+      break;
+    }
+    ids.push(parent.Identifier);
+  }
+  if (!ok) continue;
+  fourByResult.set(row.MonsterResultId, ids);
+  for (const parentId of ids) {
+    const list = fourChildrenByParent.get(parentId);
+    if (list) list.push(result.Identifier);
+    else fourChildrenByParent.set(parentId, [result.Identifier]);
+  }
+}
+
+/** Species ids for a four-parent recipe. Empty when this monster has none. */
+export function fourParentIds(monsterId: number): string[] {
+  return fourByResult.get(monsterId) ?? [];
+}
+
+/** Results that list this species as one of four parents. */
+export function fourChildIds(id: string): string[] {
+  return fourChildrenByParent.get(id) ?? [];
 }
 
 function pickParents(resultId: number): [ParentRef, ParentRef] | [] {

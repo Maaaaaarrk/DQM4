@@ -19,6 +19,8 @@ import {
   SPECIES,
   TRAITS,
   buildsFrom,
+  fourChildIds,
+  fourParentIds,
   monster,
   searchSpecies,
   type ParentRef,
@@ -185,6 +187,8 @@ function DetailSheet({ id }: { id: string }) {
           </div>
         </div>
       </section>
+
+      <FourParents monsterId={m.monsterId} />
 
       <Section title="Habitat">
         {m.habitats.length || bushes.length ? (
@@ -411,6 +415,44 @@ function GrowthCurve({ values }: { values: number[] }) {
   );
 }
 
+function FourParents({ monsterId }: { monsterId: number }) {
+  const ids = fourParentIds(monsterId);
+  if (ids.length !== 4) return null;
+  return (
+    <Section title="Four parents">
+      <ul className="grid gap-2 sm:grid-cols-2">
+        {ids.map((parentId) => {
+          const parent = monster(parentId);
+          return (
+            <li
+              key={parentId}
+              className="flex items-center gap-3 rounded-xl border-2 border-gold/40 bg-chrome px-3 py-2"
+            >
+              <span className="grid size-14 shrink-0 place-items-center overflow-hidden rounded-xl bg-parchment ring-[3px] ring-white shadow-[0_0_0_2px_var(--color-gold-ring)]">
+                <MonsterSprite id={parent.id} family={parent.family} size={56} alt="" />
+              </span>
+              <span className="min-w-0 flex-1">
+                <Link
+                  to="/monster"
+                  search={{ monster: parent.id }}
+                  className="block truncate font-display text-lg font-extrabold text-gold hover:text-parchment"
+                >
+                  {parent.name}
+                </Link>
+                <span className="mt-1 flex flex-wrap items-center gap-1.5">
+                  <RankBadge rank={parent.rank} />
+                  <FamilyIcon family={parent.family} size="sm" />
+                  {parent.synthOnly ? <SynthIcon size="sm" /> : <ScoutIcon size="sm" />}
+                </span>
+              </span>
+            </li>
+          );
+        })}
+      </ul>
+    </Section>
+  );
+}
+
 function partnerLabel(partner: ParentRef): string {
   if (partner.type === "species") return monster(partner.id).name;
   const rank = partner.rank === "Any" ? "Any rank" : `${partner.rank} rank`;
@@ -419,7 +461,8 @@ function partnerLabel(partner: ParentRef): string {
 
 function Builds({ id }: { id: string }) {
   const options = buildsFrom(id);
-  if (!options.length) {
+  const fours = fourChildIds(id);
+  if (!options.length && !fours.length) {
     return <Empty>Nothing uses this monster as a parent.</Empty>;
   }
   return (
@@ -455,6 +498,35 @@ function Builds({ id }: { id: string }) {
               <p className="mt-1 truncate text-xs font-bold text-parchment">
                 Needs {partnerLabel(option.partner)}
               </p>
+            </span>
+          </li>
+        );
+      })}
+      {fours.map((resultId) => {
+        const result = monster(resultId);
+        return (
+          <li
+            key={`four:${resultId}`}
+            className="flex items-center gap-3 rounded-xl border-2 border-gold/40 bg-chrome px-3 py-2"
+          >
+            <span className="grid size-14 shrink-0 place-items-center overflow-hidden rounded-xl bg-parchment ring-[3px] ring-white shadow-[0_0_0_2px_var(--color-gold-ring)]">
+              <MonsterSprite id={result.id} family={result.family} size={56} alt="" />
+            </span>
+            <span className="min-w-0 flex-1">
+              <Link
+                to="/monster"
+                search={{ monster: result.id }}
+                className="block truncate font-display text-lg font-extrabold text-gold hover:text-parchment"
+              >
+                {result.name}
+              </Link>
+              <span className="mt-1 flex flex-wrap items-center gap-1.5">
+                <RankBadge rank={result.rank} />
+                <FamilyIcon family={result.family} size="sm" />
+                {result.synthOnly ? <SynthIcon size="sm" /> : <ScoutIcon size="sm" />}
+                <StatsLink id={result.id} />
+              </span>
+              <p className="mt-1 truncate text-xs font-bold text-parchment">One of four parents</p>
             </span>
           </li>
         );

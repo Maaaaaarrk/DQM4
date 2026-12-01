@@ -1,0 +1,200 @@
+[
+  {
+    "MonsterResultId": 946,
+    "Parents": [
+      945,
+      1013,
+      929,
+      938
+    ]
+  },
+  {
+    "MonsterResultId": 769,
+    "Parents": [
+      946,
+      735,
+      1082,
+      775
+    ]
+  },
+  {
+    "MonsterResultId": 831,
+    "Parents": [
+      846,
+      877,
+      924,
+      1082
+    ]
+  },
+  {
+    "MonsterResultId": 1086,
+    "Parents": [
+      848,
+      1068,
+      805,
+      957
+    ]
+  },
+  {
+    "MonsterResultId": 1006,
+    "Parents": [
+      676,
+      722,
+      954,
+      789
+    ]
+  },
+  {
+    "MonsterResultId": 965,
+    "Parents": [
+      862,
+      881,
+      967,
+      966
+    ]
+  },
+  {
+    "MonsterResultId": 741,
+    "Parents": [
+      911,
+      852,
+      743,
+      753
+    ]
+  },
+  {
+    "MonsterResultId": 793,
+    "Parents": [
+      934,
+      759,
+      726,
+      1084
+    ]
+  },
+  {
+    "MonsterResultId": 694,
+    "Parents": [
+      811,
+      916,
+      893,
+      958
+    ]
+  },
+  {
+    "MonsterResultId": 796,
+    "Parents": [
+      810,
+      946,
+      1015,
+      811
+    ]
+  },
+  {
+    "MonsterResultId": 934,
+    "Parents": [
+      941,
+      935,
+      944,
+      1066
+    ]
+  },
+  {
+    "MonsterResultId": 1063,
+    "Parents": [
+      1060,
+      793,
+      694,
+      796
+    ]
+  },
+  {
+    "MonsterResultId": 833,
+    "Parents": [
+      682,
+      837,
+      869,
+      1074
+    ]
+  },
+  {
+    "MonsterResultId": 736,
+    "Parents": [
+      961,
+      962,
+      964,
+      965
+    ]
+  },
+  {
+    "MonsterResultId": 811,
+    "Parents": [
+      696,
+      711,
+      687,
+      873
+    ]
+  },
+  {
+    "MonsterResultId": 702,
+    "Parents": [
+      801,
+      1047,
+      1029,
+      1033
+    ]
+  },
+  {
+    "MonsterResultId": 940,
+    "Parents": [
+      930,
+      718,
+      745,
+      739
+    ]
+  },
+  {
+    "MonsterResultId": 941,
+    "Parents": [
+      942,
+      1016,
+      1043,
+      1034
+    ]
+  },
+  {
+    "MonsterResultId": 916,
+    "Parents": [
+      696,
+      756,
+      728,
+      936
+    ]
+  },
+  {
+    "MonsterResultId": 1061,
+    "Parents": [
+      1062,
+      927,
+      928,
+      851
+    ]
+  },
+  {
+    "MonsterResultId": 1052,
+    "Parents": [
+      1050,
+      1051,
+      1053,
+      1033
+    ]
+  },
+  {
+    "MonsterResultId": 1056,
+    "Parents": [
+      1072,
+      1070,
+      1078,
+      1071
+    ]
+  }
+]

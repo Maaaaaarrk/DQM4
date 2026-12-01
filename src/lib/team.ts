@@ -2,6 +2,7 @@ import { familyLabel } from "@/components/family-icon";
 import { BUSH_SPOTS, bushAreaLine } from "@/lib/bush-spots";
 import {
   familyMembers,
+  fourParentIds,
   monster,
   parentKey,
   type Family,
@@ -221,8 +222,14 @@ export function canObtain(id: string, opts: ObtainOpts, seen = new Set<string>()
   const m = knownMonster(id);
   if (!m) return false;
   if (canScoutNow(m, opts.progress)) return true;
-  if (m.parents.length !== 2) return false;
-  return m.parents.every((parent) => parentObtainable(parent, opts, new Set(seen)));
+  if (m.parents.length === 2) {
+    return m.parents.every((parent) => parentObtainable(parent, opts, new Set(seen)));
+  }
+  const fours = fourParentIds(m.monsterId);
+  if (fours.length === 4) {
+    return fours.every((parentId) => canObtain(parentId, opts, new Set(seen)));
+  }
+  return false;
 }
 
 function parentObtainable(parent: ParentRef, opts: ObtainOpts, seen: Set<string>): boolean {
@@ -232,7 +239,7 @@ function parentObtainable(parent: ParentRef, opts: ObtainOpts, seen: Set<string>
   );
 }
 
-function pedigreePath(parentPath: string, slot: "0" | "1" | "up" | "dn", key: string) {
+function pedigreePath(parentPath: string, slot: string, key: string) {
   return `${parentPath}/${slot}:${key}`;
 }
 
@@ -250,19 +257,27 @@ export function treeObtainable(
   const m = knownMonster(id);
   if (!m) return false;
   if (canScoutNow(m, progress)) return true;
-  if (m.parents.length !== 2) return false;
-  const root = !path.includes("/");
-  return m.parents.every((parent, index) => {
-    const slot = root ? (index === 0 ? "up" : "dn") : index === 0 ? "0" : "1";
-    const child = pedigreePath(path, slot, parentKey(parent));
-    if (owned.has(child)) return true;
-    if (parent.type === "species") {
-      return treeObtainable(parent.id, child, owned, progress, new Set(seen));
-    }
-    return familyMembers(parent.family, parent.rank).some((member) =>
-      canObtain(member.id, { progress, have: new Set() }, new Set(seen)),
+  if (m.parents.length === 2) {
+    const root = !path.includes("/");
+    return m.parents.every((parent, index) => {
+      const slot = root ? (index === 0 ? "up" : "dn") : index === 0 ? "0" : "1";
+      const child = pedigreePath(path, slot, parentKey(parent));
+      if (owned.has(child)) return true;
+      if (parent.type === "species") {
+        return treeObtainable(parent.id, child, owned, progress, new Set(seen));
+      }
+      return familyMembers(parent.family, parent.rank).some((member) =>
+        canObtain(member.id, { progress, have: new Set() }, new Set(seen)),
+      );
+    });
+  }
+  const fours = fourParentIds(m.monsterId);
+  if (fours.length === 4) {
+    return fours.every((parentId) =>
+      canObtain(parentId, { progress, have: new Set() }, new Set(seen)),
     );
-  });
+  }
+  return false;
 }
 
 export type PlanStep = {
@@ -323,6 +338,9 @@ function statusLine(m: Monster, opts: ObtainOpts): { line: string; ready: boolea
     return { line: "Zone boss. Not a scout target.", ready: false };
   }
   if (m.parents.length === 2) return { line: "Synthesis", ready: canObtain(m.id, opts) };
+  if (fourParentIds(m.monsterId).length === 4) {
+    return { line: "Four parents", ready: canObtain(m.id, opts) };
+  }
   return { line: "No way to get this yet", ready: false };
 }
 
@@ -505,29 +523,53 @@ function needAt(
     memo.set(key, plan);
     return plan;
   }
-  if (m.parents.length !== 2) {
-    memo.set(key, "no");
-    return null;
-  }
   const next = new Set(seen);
   next.add(id);
-  const root = !path.includes("/");
-  const parts: ScoutNeed[] = [];
-  for (let index = 0; index < 2; index += 1) {
-    const parent = m.parents[index];
-    const slot = root ? (index === 0 ? "up" : "dn") : index === 0 ? "0" : "1";
-    const child = pedigreePath(path, slot, parentKey(parent));
-    if (owned.has(child)) {
-      parts.push(NOTHING);
-      continue;
+  if (m.parents.length === 2) {
+    const root = !path.includes("/");
+    const parts: ScoutNeed[] = [];
+    for (let index = 0; index < 2; index += 1) {
+      const parent = m.parents[index];
+      const slot = root ? (index === 0 ? "up" : "dn") : index === 0 ? "0" : "1";
+      const child = pedigreePath(path, slot, parentKey(parent));
+      if (owned.has(child)) {
+        parts.push(NOTHING);
+        continue;
+      }
+      const part =
+        parent.type === "species"
+          ? needAt(parent.id, child, owned, next, memo, picks, flags)
+          : needFamily(parent, child, owned, next, memo, picks, flags);
+      if (!part) return null;
+      parts.push(part);
     }
-    const part =
-      parent.type === "species"
-        ? needAt(parent.id, child, owned, next, memo, picks, flags)
-        : needFamily(parent, child, owned, next, memo, picks, flags);
-    if (!part) return null;
-    parts.push(part);
+    const plan = mergeNeeds(parts);
+    memo.set(key, plan);
+    return plan;
   }
+  const fours = fourParentIds(m.monsterId);
+  if (fours.length === 4) {
+    const parts: ScoutNeed[] = [];
+    for (let index = 0; index < 4; index += 1) {
+      const parentId = fours[index];
+      const child = pedigreePath(path, String(index), parentId);
+      if (owned.has(child)) {
+        parts.push(NOTHING);
+        continue;
+      }
+      const part = needAt(parentId, child, owned, next, memo, picks, flags);
+      if (!part) return null;
+      parts.push(part);
+    }
+    const plan = mergeNeeds(parts);
+    memo.set(key, plan);
+    return plan;
+  }
+  memo.set(key, "no");
+  return null;
+}
+
+function mergeNeeds(parts: ScoutNeed[]): ScoutNeed {
   const byId = new Map<string, ScoutHit>();
   const marks: { id: string; path: string }[] = [];
   const seenMarks = new Set<string>();
@@ -544,13 +586,11 @@ function needAt(
     }
   }
   const scouts = [...byId.values()];
-  const plan = {
+  return {
     area: scouts.length ? Math.max(...scouts.map((scout) => scout.area)) : -1,
     scouts,
     marks,
   };
-  memo.set(key, plan);
-  return plan;
 }
 
 function needFamily(

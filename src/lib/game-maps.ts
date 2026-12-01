@@ -1,6 +1,26 @@
+import extraMarkerRows from "@/data/dqm4/MapMarker.json";
 import { FIELD_MARKERS, SHRINE_2_MARKERS, SHRINE_3_MARKERS, SHRINE_MARKERS, SPELUNK_MARKERS, type MapMarker } from "@/lib/map-markers";
 
 export type MapLabel = { name: string; x: number; y: number };
+
+type MarkerRow = {
+  Map: string;
+  Kind: MapMarker["kind"];
+  X: number;
+  Y: number;
+  Short?: string;
+  Side?: "left" | "right";
+};
+
+const EXTRA_MARKERS = new Map<string, MapMarker[]>();
+for (const row of extraMarkerRows as MarkerRow[]) {
+  const marker: MapMarker = { kind: row.Kind, x: row.X, y: row.Y };
+  if (row.Short) marker.short = row.Short;
+  if (row.Side) marker.side = row.Side;
+  const list = EXTRA_MARKERS.get(row.Map);
+  if (list) list.push(marker);
+  else EXTRA_MARKERS.set(row.Map, [marker]);
+}
 
 export type GameMap = {
   id: string;
@@ -19,7 +39,7 @@ const FIELD_LABELS: MapLabel[] = [
 const FIELD_TITLE = "The Parchland, Witherwood Plains, The Sogswamp";
 const SHRINE = "Shrine of Serenity, Interior";
 
-export const GAME_MAPS: GameMap[] = [
+const GAME_MAP_LIST: GameMap[] = [
   { id: "field", title: FIELD_TITLE, src: "maps/field.png", markers: FIELD_MARKERS, labels: FIELD_LABELS },
   { id: "spelunk", title: "The Spelunk", src: "maps/spelunk.png", markers: SPELUNK_MARKERS, labels: [] },
   { id: "shrine-1", title: SHRINE, src: "maps/shrine-1.png", markers: SHRINE_MARKERS, labels: [] },
@@ -94,6 +114,11 @@ export const GAME_MAPS: GameMap[] = [
   { id: "wm101-dungeon00-13", title: "The Mega Mole Hole", src: "maps/wm101-dungeon00-13.png", markers: [], labels: [] },
   { id: "wm101-dungeon00-15", title: "The Mega Mole Hole", src: "maps/wm101-dungeon00-15.png", markers: [], labels: [] },
 ];
+
+export const GAME_MAPS: GameMap[] = GAME_MAP_LIST.map((map) => {
+  const extra = EXTRA_MARKERS.get(map.id);
+  return extra ? { ...map, markers: [...map.markers, ...extra] } : map;
+});
 
 /** Campaign area name to the map that opens from the timeline. Add new zones here. */
 const AREA_MAP: Record<string, string> = {

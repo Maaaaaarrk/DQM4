@@ -6,18 +6,58 @@
     "X": 58.26,
     "Y": 75.81,
     "Members": [
-      { "MonsterId": 644, "Weight": 20 },
-      { "MonsterId": 252, "Weight": 20 },
-      { "MonsterId": 218, "Weight": 20 },
-      { "MonsterId": 229, "Weight": 20 },
-      { "MonsterId": 273, "Weight": 100 }
+      {
+        "MonsterId": 644,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 252,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 218,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 229,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 273,
+        "Weight": 100
+      }
     ],
     "Odds": [
-      { "Kind": "monster", "Name": "Burr Baby", "NameJa": "とげぼうず", "Weight": 60 },
-      { "Kind": "item", "Name": "Cottontop", "NameJa": "コットン草", "Weight": 10 },
-      { "Kind": "item", "Name": "Wing of Bat", "NameJa": "蝙蝠の羽", "Weight": 10 },
-      { "Kind": "item", "Name": "Glass Frit", "NameJa": "磨き砂", "Weight": 10 },
-      { "Kind": "item", "Name": "Beast Bone", "NameJa": "獣の骨", "Weight": 10 }
+      {
+        "Kind": "monster",
+        "Name": "Burr Baby",
+        "NameJa": "とげぼうず",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Cottontop",
+        "NameJa": "コットン草",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Wing of Bat",
+        "NameJa": "蝙蝠の羽",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Glass Frit",
+        "NameJa": "磨き砂",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Beast Bone",
+        "NameJa": "獣の骨",
+        "Weight": 10
+      }
     ]
   },
   {
@@ -27,18 +67,58 @@
     "X": 24.13,
     "Y": 52.23,
     "Members": [
-      { "MonsterId": 119, "Weight": 20 },
-      { "MonsterId": 106, "Weight": 20 },
-      { "MonsterId": 243, "Weight": 20 },
-      { "MonsterId": 187, "Weight": 20 },
-      { "MonsterId": 663, "Weight": 100 }
+      {
+        "MonsterId": 119,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 106,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 243,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 187,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 663,
+        "Weight": 100
+      }
     ],
     "Odds": [
-      { "Kind": "monster", "Name": "Bludgerigar", "NameJa": "ピッキー", "Weight": 60 },
-      { "Kind": "item", "Name": "Slimedrop", "NameJa": "スライムゼリー", "Weight": 10 },
-      { "Kind": "item", "Name": "Iron Ore", "NameJa": "鉄鉱石", "Weight": 10 },
-      { "Kind": "item", "Name": "Faerie Fluff", "NameJa": "ようせいの綿花", "Weight": 10 },
-      { "Kind": "item", "Name": "Flurry Feather", "NameJa": "風切りの羽", "Weight": 10 }
+      {
+        "Kind": "monster",
+        "Name": "Bludgerigar",
+        "NameJa": "ピッキー",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Slimedrop",
+        "NameJa": "スライムゼリー",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Iron Ore",
+        "NameJa": "鉄鉱石",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Faerie Fluff",
+        "NameJa": "ようせいの綿花",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Flurry Feather",
+        "NameJa": "風切りの羽",
+        "Weight": 10
+      }
     ]
   },
   {
@@ -48,18 +128,58 @@
     "X": 52.77,
     "Y": 14.81,
     "Members": [
-      { "MonsterId": 663, "Weight": 20 },
-      { "MonsterId": 119, "Weight": 20 },
-      { "MonsterId": 236, "Weight": 20 },
-      { "MonsterId": 140, "Weight": 20 },
-      { "MonsterId": 243, "Weight": 100 }
+      {
+        "MonsterId": 663,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 119,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 236,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 140,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 243,
+        "Weight": 100
+      }
     ],
     "Odds": [
-      { "Kind": "monster", "Name": "Gloomy Grublin", "NameJa": "メソコボルト", "Weight": 60 },
-      { "Kind": "item", "Name": "Toad Oil", "NameJa": "ガマの油", "Weight": 10 },
-      { "Kind": "item", "Name": "Slimedrop", "NameJa": "スライムゼリー", "Weight": 10 },
-      { "Kind": "item", "Name": "Cottontop", "NameJa": "コットン草", "Weight": 10 },
-      { "Kind": "item", "Name": "Pink Pine", "NameJa": "きれいな枝", "Weight": 10 }
+      {
+        "Kind": "monster",
+        "Name": "Gloomy Grublin",
+        "NameJa": "メソコボルト",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Toad Oil",
+        "NameJa": "ガマの油",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Slimedrop",
+        "NameJa": "スライムゼリー",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Cottontop",
+        "NameJa": "コットン草",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Pink Pine",
+        "NameJa": "きれいな枝",
+        "Weight": 10
+      }
     ]
   },
   {
@@ -69,18 +189,58 @@
     "X": 27.17,
     "Y": 85.74,
     "Members": [
-      { "MonsterId": 252, "Weight": 20 },
-      { "MonsterId": 229, "Weight": 20 },
-      { "MonsterId": 273, "Weight": 20 },
-      { "MonsterId": 218, "Weight": 20 },
-      { "MonsterId": 644, "Weight": 100 }
+      {
+        "MonsterId": 252,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 229,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 273,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 218,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 644,
+        "Weight": 100
+      }
     ],
     "Odds": [
-      { "Kind": "monster", "Name": "Stark Raven", "NameJa": "おおがらす", "Weight": 60 },
-      { "Kind": "item", "Name": "Wing of Bat", "NameJa": "蝙蝠の羽", "Weight": 10 },
-      { "Kind": "item", "Name": "Flintstone", "NameJa": "漬け物石", "Weight": 10 },
-      { "Kind": "item", "Name": "Snakeskin", "NameJa": "へびのぬけがら", "Weight": 10 },
-      { "Kind": "item", "Name": "Beast Bone", "NameJa": "獣の骨", "Weight": 10 }
+      {
+        "Kind": "monster",
+        "Name": "Stark Raven",
+        "NameJa": "おおがらす",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Wing of Bat",
+        "NameJa": "蝙蝠の羽",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Flintstone",
+        "NameJa": "漬け物石",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Snakeskin",
+        "NameJa": "へびのぬけがら",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Beast Bone",
+        "NameJa": "獣の骨",
+        "Weight": 10
+      }
     ]
   },
   {
@@ -90,18 +250,58 @@
     "X": 64.51,
     "Y": 33.2,
     "Members": [
-      { "MonsterId": 140, "Weight": 20 },
-      { "MonsterId": 119, "Weight": 20 },
-      { "MonsterId": 663, "Weight": 20 },
-      { "MonsterId": 243, "Weight": 20 },
-      { "MonsterId": 260, "Weight": 100 }
+      {
+        "MonsterId": 140,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 119,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 663,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 243,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 260,
+        "Weight": 100
+      }
     ],
     "Odds": [
-      { "Kind": "monster", "Name": "Cumaulus", "NameJa": "ギズモ", "Weight": 60 },
-      { "Kind": "item", "Name": "Toad Oil", "NameJa": "ガマの油", "Weight": 10 },
-      { "Kind": "item", "Name": "Hardy Hide", "NameJa": "獣の皮", "Weight": 10 },
-      { "Kind": "item", "Name": "Pink Pine", "NameJa": "きれいな枝", "Weight": 10 },
-      { "Kind": "item", "Name": "Sparkly Sap", "NameJa": "かがやきの樹液", "Weight": 10 }
+      {
+        "Kind": "monster",
+        "Name": "Cumaulus",
+        "NameJa": "ギズモ",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Toad Oil",
+        "NameJa": "ガマの油",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Hardy Hide",
+        "NameJa": "獣の皮",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Pink Pine",
+        "NameJa": "きれいな枝",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Sparkly Sap",
+        "NameJa": "かがやきの樹液",
+        "Weight": 10
+      }
     ]
   },
   {
@@ -111,18 +311,58 @@
     "X": 15.49,
     "Y": 42.49,
     "Members": [
-      { "MonsterId": 218, "Weight": 20 },
-      { "MonsterId": 252, "Weight": 20 },
-      { "MonsterId": 243, "Weight": 20 },
-      { "MonsterId": 273, "Weight": 20 },
-      { "MonsterId": 663, "Weight": 100 }
+      {
+        "MonsterId": 218,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 252,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 243,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 273,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 663,
+        "Weight": 100
+      }
     ],
     "Odds": [
-      { "Kind": "monster", "Name": "Platypunk", "NameJa": "ももんじゃ", "Weight": 60 },
-      { "Kind": "item", "Name": "Narspicious", "NameJa": "妖草", "Weight": 10 },
-      { "Kind": "item", "Name": "Snakeskin", "NameJa": "へびのぬけがら", "Weight": 10 },
-      { "Kind": "item", "Name": "Cottontop", "NameJa": "コットン草", "Weight": 10 },
-      { "Kind": "item", "Name": "Slimedrop", "NameJa": "スライムゼリー", "Weight": 10 }
+      {
+        "Kind": "monster",
+        "Name": "Platypunk",
+        "NameJa": "ももんじゃ",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Narspicious",
+        "NameJa": "妖草",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Snakeskin",
+        "NameJa": "へびのぬけがら",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Cottontop",
+        "NameJa": "コットン草",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Slimedrop",
+        "NameJa": "スライムゼリー",
+        "Weight": 10
+      }
     ]
   },
   {
@@ -132,18 +372,58 @@
     "X": 58.99,
     "Y": 41.61,
     "Members": [
-      { "MonsterId": 106, "Weight": 20 },
-      { "MonsterId": 119, "Weight": 20 },
-      { "MonsterId": 243, "Weight": 20 },
-      { "MonsterId": 663, "Weight": 20 },
-      { "MonsterId": 187, "Weight": 100 }
+      {
+        "MonsterId": 106,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 119,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 243,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 663,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 187,
+        "Weight": 100
+      }
     ],
     "Odds": [
-      { "Kind": "monster", "Name": "Fright Bulb", "NameJa": "マンドラ", "Weight": 60 },
-      { "Kind": "item", "Name": "Mirrorstone", "NameJa": "かがみ石", "Weight": 10 },
-      { "Kind": "item", "Name": "Small Scale", "NameJa": "小さな鱗", "Weight": 10 },
-      { "Kind": "item", "Name": "Faerie Fluff", "NameJa": "ようせいの綿花", "Weight": 10 },
-      { "Kind": "item", "Name": "Snakeskin", "NameJa": "へびのぬけがら", "Weight": 10 }
+      {
+        "Kind": "monster",
+        "Name": "Fright Bulb",
+        "NameJa": "マンドラ",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Mirrorstone",
+        "NameJa": "かがみ石",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Small Scale",
+        "NameJa": "小さな鱗",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Faerie Fluff",
+        "NameJa": "ようせいの綿花",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Snakeskin",
+        "NameJa": "へびのぬけがら",
+        "Weight": 10
+      }
     ]
   },
   {
@@ -153,18 +433,58 @@
     "X": 76.13,
     "Y": 19.8,
     "Members": [
-      { "MonsterId": 236, "Weight": 20 },
-      { "MonsterId": 663, "Weight": 20 },
-      { "MonsterId": 243, "Weight": 20 },
-      { "MonsterId": 140, "Weight": 20 },
-      { "MonsterId": 119, "Weight": 100 }
+      {
+        "MonsterId": 236,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 663,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 243,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 140,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 119,
+        "Weight": 100
+      }
     ],
     "Odds": [
-      { "Kind": "monster", "Name": "Shell Slime", "NameJa": "スライムつむり", "Weight": 60 },
-      { "Kind": "item", "Name": "Toad Oil", "NameJa": "ガマの油", "Weight": 10 },
-      { "Kind": "item", "Name": "Wing of Bat", "NameJa": "蝙蝠の羽", "Weight": 10 },
-      { "Kind": "item", "Name": "Copper Ore", "NameJa": "銅の鉱石", "Weight": 10 },
-      { "Kind": "item", "Name": "Celestial Skein", "NameJa": "あまつゆのいと", "Weight": 10 }
+      {
+        "Kind": "monster",
+        "Name": "Shell Slime",
+        "NameJa": "スライムつむり",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Toad Oil",
+        "NameJa": "ガマの油",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Wing of Bat",
+        "NameJa": "蝙蝠の羽",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Copper Ore",
+        "NameJa": "銅の鉱石",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Celestial Skein",
+        "NameJa": "あまつゆのいと",
+        "Weight": 10
+      }
     ]
   },
   {
@@ -174,18 +494,58 @@
     "X": 22.06,
     "Y": 76.51,
     "Members": [
-      { "MonsterId": 273, "Weight": 20 },
-      { "MonsterId": 252, "Weight": 20 },
-      { "MonsterId": 218, "Weight": 20 },
-      { "MonsterId": 644, "Weight": 20 },
-      { "MonsterId": 229, "Weight": 100 }
+      {
+        "MonsterId": 273,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 252,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 218,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 644,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 229,
+        "Weight": 100
+      }
     ],
     "Odds": [
-      { "Kind": "monster", "Name": "Skipper", "NameJa": "スキッパー", "Weight": 60 },
-      { "Kind": "item", "Name": "Hardy Hide", "NameJa": "獣の皮", "Weight": 10 },
-      { "Kind": "item", "Name": "Flintstone", "NameJa": "漬け物石", "Weight": 10 },
-      { "Kind": "item", "Name": "Snakeskin", "NameJa": "へびのぬけがら", "Weight": 10 },
-      { "Kind": "item", "Name": "Pink Pine", "NameJa": "きれいな枝", "Weight": 10 }
+      {
+        "Kind": "monster",
+        "Name": "Skipper",
+        "NameJa": "スキッパー",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Hardy Hide",
+        "NameJa": "獣の皮",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Flintstone",
+        "NameJa": "漬け物石",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Snakeskin",
+        "NameJa": "へびのぬけがら",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Pink Pine",
+        "NameJa": "きれいな枝",
+        "Weight": 10
+      }
     ]
   },
   {
@@ -195,18 +555,2510 @@
     "X": 8.04,
     "Y": 20.56,
     "Members": [
-      { "MonsterId": 260, "Weight": 20 },
-      { "MonsterId": 119, "Weight": 20 },
-      { "MonsterId": 243, "Weight": 20 },
-      { "MonsterId": 663, "Weight": 20 },
-      { "MonsterId": 140, "Weight": 100 }
+      {
+        "MonsterId": 260,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 119,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 243,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 663,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 140,
+        "Weight": 100
+      }
     ],
     "Odds": [
-      { "Kind": "monster", "Name": "Toady", "NameJa": "フロッガー", "Weight": 60 },
-      { "Kind": "item", "Name": "Small Scale", "NameJa": "小さな鱗", "Weight": 10 },
-      { "Kind": "item", "Name": "Snakeskin", "NameJa": "へびのぬけがら", "Weight": 10 },
-      { "Kind": "item", "Name": "Wing of Bat", "NameJa": "蝙蝠の羽", "Weight": 10 },
-      { "Kind": "item", "Name": "Lamplight", "NameJa": "ふしぎなひだね", "Weight": 10 }
+      {
+        "Kind": "monster",
+        "Name": "Toady",
+        "NameJa": "フロッガー",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Small Scale",
+        "NameJa": "小さな鱗",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Snakeskin",
+        "NameJa": "へびのぬけがら",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Wing of Bat",
+        "NameJa": "蝙蝠の羽",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Lamplight",
+        "NameJa": "ふしぎなひだね",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 234,
+    "Area": "Soleil Sands",
+    "Map": "wm002-field-00",
+    "X": 52.92,
+    "Y": 31.84,
+    "Members": [
+      {
+        "MonsterId": 234,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 224,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 230,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 657,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Shadow",
+        "NameJa": "シャドー",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Blue Eye",
+        "NameJa": "ブルーアイ",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Copper Ore",
+        "NameJa": "銅の鉱石",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Fresh Water",
+        "NameJa": "きよめの水",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Twisted Talons",
+        "NameJa": "鋭い爪",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 655,
+    "Area": "Tourbillon Seabed",
+    "Map": "wm002-field-01",
+    "X": 27.84,
+    "Y": 79.01,
+    "Members": [
+      {
+        "MonsterId": 655,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 234,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 257,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 306,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 224,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Seasaur",
+        "NameJa": "ギャオース",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Tiny Tortoise Shell",
+        "NameJa": "小さなこうら",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Water Sedge",
+        "NameJa": "ふしぎな海草",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Celestial Skein",
+        "NameJa": "あまつゆのいと",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Crimson Coral",
+        "NameJa": "赤いサンゴ",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 224,
+    "Area": "Soleil Sands",
+    "Map": "wm002-field-00",
+    "X": 26.46,
+    "Y": 23.65,
+    "Members": [
+      {
+        "MonsterId": 224,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 234,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 657,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 230,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Raptile",
+        "NameJa": "スマイルリザード",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Pale Pearl",
+        "NameJa": "ホワイトパール",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Flintstone",
+        "NameJa": "漬け物石",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Flurry Feather",
+        "NameJa": "風切りの羽",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Thunderball",
+        "NameJa": "いかずちのたま",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 104,
+    "Area": "Tourbillon Seabed",
+    "Map": "wm002-field-01",
+    "X": 57.36,
+    "Y": 21.23,
+    "Members": [
+      {
+        "MonsterId": 104,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 234,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 306,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 224,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 655,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Healslime",
+        "NameJa": "ホイミスライム",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Waveweed",
+        "NameJa": "しおかぜ草",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Mirrorstone",
+        "NameJa": "かがみ石",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Blue Eye",
+        "NameJa": "ブルーアイ",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Twisted Talons",
+        "NameJa": "鋭い爪",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 230,
+    "Area": "Soleil Sands",
+    "Map": "wm002-field-00",
+    "X": 65.69,
+    "Y": 57.18,
+    "Members": [
+      {
+        "MonsterId": 230,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 234,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 657,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 224,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Scallop Slime",
+        "NameJa": "パールスライム",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Flurry Feather",
+        "NameJa": "風切りの羽",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Celestial Skein",
+        "NameJa": "あまつゆのいと",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Pale Pearl",
+        "NameJa": "ホワイトパール",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Savvy Sapphire",
+        "NameJa": "青い宝石",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 257,
+    "Area": "Tourbillon Seabed",
+    "Map": "wm002-field-01",
+    "X": 21.31,
+    "Y": 63.03,
+    "Members": [
+      {
+        "MonsterId": 257,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 224,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 104,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 655,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Suckling Ocker",
+        "NameJa": "オクトリーチ",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Waveweed",
+        "NameJa": "しおかぜ草",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Blue Eye",
+        "NameJa": "ブルーアイ",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Iron Ore",
+        "NameJa": "鉄鉱石",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Twisted Talons",
+        "NameJa": "鋭い爪",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 306,
+    "Area": "Tourbillon Seabed",
+    "Map": "wm002-field-01",
+    "X": 75.96,
+    "Y": 42.79,
+    "Members": [
+      {
+        "MonsterId": 306,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 234,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 257,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 655,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 224,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Crabid",
+        "NameJa": "ぐんたいガニ",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Glass Frit",
+        "NameJa": "磨き砂",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Blue Eye",
+        "NameJa": "ブルーアイ",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Celestial Skein",
+        "NameJa": "あまつゆのいと",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Twisted Talons",
+        "NameJa": "鋭い爪",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 657,
+    "Area": "Soleil Sands",
+    "Map": "wm002-field-00",
+    "X": 55.93,
+    "Y": 37.98,
+    "Members": [
+      {
+        "MonsterId": 657,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 224,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 230,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 234,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Kingfuschia",
+        "NameJa": "はなカワセミ",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Pale Pearl",
+        "NameJa": "ホワイトパール",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Waveweed",
+        "NameJa": "しおかぜ草",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Sun-Bleached Seashell",
+        "NameJa": "白い貝がら",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Crimson Coral",
+        "NameJa": "赤いサンゴ",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 306,
+    "Area": "Tourbillon Seabed",
+    "Map": "wm002-field-01",
+    "X": 56.18,
+    "Y": 71.08,
+    "Members": [
+      {
+        "MonsterId": 306,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 234,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 655,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 224,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 104,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Crabid",
+        "NameJa": "ぐんたいガニ",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Blue Eye",
+        "NameJa": "ブルーアイ",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Pale Pearl",
+        "NameJa": "ホワイトパール",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Copper Ore",
+        "NameJa": "銅の鉱石",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Thunderball",
+        "NameJa": "いかずちのたま",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 224,
+    "Area": "Soleil Sands",
+    "Map": "wm002-field-00",
+    "X": 34.53,
+    "Y": 44.62,
+    "Members": [
+      {
+        "MonsterId": 224,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 657,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 230,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 234,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Raptile",
+        "NameJa": "スマイルリザード",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Sun-Bleached Seashell",
+        "NameJa": "白い貝がら",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Narspicious",
+        "NameJa": "妖草",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Flurry Feather",
+        "NameJa": "風切りの羽",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Twisted Talons",
+        "NameJa": "鋭い爪",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 219,
+    "Area": "Grave Grove",
+    "Map": "wm003-field-00",
+    "X": 57.16,
+    "Y": 11.34,
+    "Members": [
+      {
+        "MonsterId": 219,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 716,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 957,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 141,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 158,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Pocus Poppet",
+        "NameJa": "ミステリドール",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Sparkly Sap",
+        "NameJa": "かがやきの樹液",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Fine Fur",
+        "NameJa": "ふさふさの毛皮",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Brighten Rock",
+        "NameJa": "ひかりの石",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Butterfly Wing",
+        "NameJa": "蝶の羽",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 122,
+    "Area": "Shiden's Terraces",
+    "Map": "wm003-field-00",
+    "X": 87.49,
+    "Y": 92.93,
+    "Members": [
+      {
+        "MonsterId": 122,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 957,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 716,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 219,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Boppin' Badger",
+        "NameJa": "ポンポコだぬき",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Green Eye",
+        "NameJa": "グリーンアイ",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Fresh Water",
+        "NameJa": "きよめの水",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Enchanted Stone",
+        "NameJa": "せいれいせき",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Thinkincense",
+        "NameJa": "さとりそう",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 716,
+    "Area": "Memory Hall Gardens",
+    "Map": "wm003-field-00",
+    "X": 62.95,
+    "Y": 94.88,
+    "Members": [
+      {
+        "MonsterId": 716,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 219,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 957,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 1011,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 705,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Lump Shaman",
+        "NameJa": "きめんどうし",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Fine Fur",
+        "NameJa": "ふさふさの毛皮",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Sparkly Sap",
+        "NameJa": "かがやきの樹液",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Lambswool",
+        "NameJa": "やわらかウール",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Mythril Ore",
+        "NameJa": "ミスリルこうせき",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 957,
+    "Area": "Grave Grove",
+    "Map": "wm003-field-00",
+    "X": 71.14,
+    "Y": 18.44,
+    "Members": [
+      {
+        "MonsterId": 957,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 158,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 219,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 141,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 716,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Bunny Slime",
+        "NameJa": "スラッピー",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Fine Fur",
+        "NameJa": "ふさふさの毛皮",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Fresh Water",
+        "NameJa": "きよめの水",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Thinkincense",
+        "NameJa": "さとりそう",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Brighten Rock",
+        "NameJa": "ひかりの石",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 901,
+    "Area": "Memory Hall Gardens",
+    "Map": "wm003-field-00",
+    "X": 15.83,
+    "Y": 78.98,
+    "Members": [
+      {
+        "MonsterId": 901,
+        "Weight": 5
+      },
+      {
+        "MonsterId": 716,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 957,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 219,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 705,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 1011,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Metal Slime",
+        "NameJa": "メタルスライム",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Green Eye",
+        "NameJa": "グリーンアイ",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Tiny Tortoise Shell",
+        "NameJa": "小さなこうら",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Platinum Ore",
+        "NameJa": "プラチナこうせき",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Thinkincense",
+        "NameJa": "さとりそう",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 141,
+    "Area": "Grave Grove",
+    "Map": "wm003-field-00",
+    "X": 72.51,
+    "Y": 38.86,
+    "Members": [
+      {
+        "MonsterId": 141,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 716,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 158,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 219,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 957,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Cyclown",
+        "NameJa": "かまいたち",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Fresh Water",
+        "NameJa": "きよめの水",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Iron Ore",
+        "NameJa": "鉄鉱石",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Slipweed",
+        "NameJa": "みかわしそう",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Enchanted Stone",
+        "NameJa": "せいれいせき",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 716,
+    "Area": "Shiden's Terraces",
+    "Map": "wm003-field-00",
+    "X": 71.59,
+    "Y": 64.84,
+    "Members": [
+      {
+        "MonsterId": 716,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 957,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 122,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 219,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Lump Shaman",
+        "NameJa": "きめんどうし",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Fine Fur",
+        "NameJa": "ふさふさの毛皮",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Sparkly Sap",
+        "NameJa": "かがやきの樹液",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Lambswool",
+        "NameJa": "やわらかウール",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Thunderball",
+        "NameJa": "いかずちのたま",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 1011,
+    "Area": "Memory Hall Gardens",
+    "Map": "wm003-field-00",
+    "X": 16.37,
+    "Y": 74.12,
+    "Members": [
+      {
+        "MonsterId": 1011,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 716,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 957,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 219,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 705,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Lantenant",
+        "NameJa": "とうろうへい",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Fresh Water",
+        "NameJa": "きよめの水",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Tiny Tortoise Shell",
+        "NameJa": "小さなこうら",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Thinkincense",
+        "NameJa": "さとりそう",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Spellbound Bough",
+        "NameJa": "まほうの樹木",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 957,
+    "Area": "Shiden's Terraces",
+    "Map": "wm003-field-00",
+    "X": 43.35,
+    "Y": 47.62,
+    "Members": [
+      {
+        "MonsterId": 957,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 122,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 219,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 716,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Bunny Slime",
+        "NameJa": "スラッピー",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Fine Fur",
+        "NameJa": "ふさふさの毛皮",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Sparkly Sap",
+        "NameJa": "かがやきの樹液",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Mythril Ore",
+        "NameJa": "ミスリルこうせき",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Slipweed",
+        "NameJa": "みかわしそう",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 705,
+    "Area": "Memory Hall Gardens",
+    "Map": "wm003-field-00",
+    "X": 18.42,
+    "Y": 89.48,
+    "Members": [
+      {
+        "MonsterId": 705,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 716,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 957,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 901,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 1011,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 219,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Jumping Jackal",
+        "NameJa": "かくとうパンサー",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Tiny Tortoise Shell",
+        "NameJa": "小さなこうら",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Fresh Water",
+        "NameJa": "きよめの水",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Lambswool",
+        "NameJa": "やわらかウール",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Magic Beast Hide",
+        "NameJa": "まじゅうの皮",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 913,
+    "Area": "Jokull Glacier",
+    "Map": "wm004-field-00",
+    "X": 46.18,
+    "Y": 90.2,
+    "Members": [
+      {
+        "MonsterId": 913,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 883,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 834,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 835,
+        "Weight": 5
+      },
+      {
+        "MonsterId": 968,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 813,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Knight Errant",
+        "NameJa": "よろいのきし",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Twisted Talons",
+        "NameJa": "鋭い爪",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Platinum Ore",
+        "NameJa": "プラチナこうせき",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Magic Beast Hide",
+        "NameJa": "まじゅうの皮",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Royal Soil",
+        "NameJa": "まりょくの土",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 883,
+    "Area": "Jokull Glacier",
+    "Map": "wm004-field-00",
+    "X": 37.26,
+    "Y": 78.92,
+    "Members": [
+      {
+        "MonsterId": 883,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 913,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 834,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 813,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 968,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Discombombulator",
+        "NameJa": "ポムポムボム",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Mythril Ore",
+        "NameJa": "ミスリルこうせき",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Artful Amethyst",
+        "NameJa": "紫の宝石",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Thunderball",
+        "NameJa": "いかずちのたま",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Twisted Talons",
+        "NameJa": "鋭い爪",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 834,
+    "Area": "Mount Snorfjall",
+    "Map": "wm004-field-00",
+    "X": 53.33,
+    "Y": 28.33,
+    "Members": [
+      {
+        "MonsterId": 834,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 883,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 913,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 861,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 777,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 1014,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Rockbomb",
+        "NameJa": "ばくだんいわ",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Mythril Ore",
+        "NameJa": "ミスリルこうせき",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Dragon Horn",
+        "NameJa": "ドラゴンのツノ",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Spellbound Bough",
+        "NameJa": "まほうの樹木",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Artful Amethyst",
+        "NameJa": "紫の宝石",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 861,
+    "Area": "Mount Snorfjall",
+    "Map": "wm004-field-00",
+    "X": 34.51,
+    "Y": 10.62,
+    "Members": [
+      {
+        "MonsterId": 861,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 883,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 834,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 1014,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 835,
+        "Weight": 5
+      },
+      {
+        "MonsterId": 913,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Frostburn",
+        "NameJa": "ブリザード",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Evencloth",
+        "NameJa": "夜の帳",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Artful Amethyst",
+        "NameJa": "紫の宝石",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Mythril Ore",
+        "NameJa": "ミスリルこうせき",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Twisted Talons",
+        "NameJa": "鋭い爪",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 968,
+    "Area": "Jokull Glacier",
+    "Map": "wm004-field-00",
+    "X": 38.35,
+    "Y": 48.77,
+    "Members": [
+      {
+        "MonsterId": 968,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 913,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 834,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 813,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 883,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Man o' War",
+        "NameJa": "しびれくらげ",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Thunderball",
+        "NameJa": "いかずちのたま",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Evencloth",
+        "NameJa": "夜の帳",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Twisted Talons",
+        "NameJa": "鋭い爪",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Royal Soil",
+        "NameJa": "まりょくの土",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 813,
+    "Area": "Jokull Glacier",
+    "Map": "wm004-field-00",
+    "X": 33.43,
+    "Y": 76.98,
+    "Members": [
+      {
+        "MonsterId": 813,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 883,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 913,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 835,
+        "Weight": 5
+      },
+      {
+        "MonsterId": 968,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 834,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Shivery Shrubbery",
+        "NameJa": "デビルスノー",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Lambswool",
+        "NameJa": "やわらかウール",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Densinium",
+        "NameJa": "ヘビーメタル",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Mythril Ore",
+        "NameJa": "ミスリルこうせき",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Evencloth",
+        "NameJa": "夜の帳",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 835,
+    "Area": "Jokull Glacier",
+    "Map": "wm004-field-00",
+    "X": 57.87,
+    "Y": 72.98,
+    "Members": [
+      {
+        "MonsterId": 835,
+        "Weight": 5
+      },
+      {
+        "MonsterId": 883,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 834,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 968,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 813,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Liquid Metal Slime",
+        "NameJa": "はぐれメタル",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Thunderball",
+        "NameJa": "いかずちのたま",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Mythril Ore",
+        "NameJa": "ミスリルこうせき",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Densinium",
+        "NameJa": "ヘビーメタル",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Platinum Ore",
+        "NameJa": "プラチナこうせき",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 777,
+    "Area": "Jokull Glacier",
+    "Map": "wm004-field-00",
+    "X": 48.39,
+    "Y": 72.62,
+    "Members": [
+      {
+        "MonsterId": 777,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 883,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 834,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 1014,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 913,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 861,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Spiny Slime",
+        "NameJa": "スピンスライム",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Twisted Talons",
+        "NameJa": "鋭い爪",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Royal Soil",
+        "NameJa": "まりょくの土",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Evencloth",
+        "NameJa": "夜の帳",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Thunderball",
+        "NameJa": "いかずちのたま",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 883,
+    "Area": "Mount Snorfjall",
+    "Map": "wm004-field-00",
+    "X": 65.22,
+    "Y": 46.69,
+    "Members": [
+      {
+        "MonsterId": 883,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 913,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 1014,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 861,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 835,
+        "Weight": 5
+      },
+      {
+        "MonsterId": 834,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Discombombulator",
+        "NameJa": "ポムポムボム",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Spellbound Bough",
+        "NameJa": "まほうの樹木",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Twisted Talons",
+        "NameJa": "鋭い爪",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Evencloth",
+        "NameJa": "夜の帳",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Artful Amethyst",
+        "NameJa": "紫の宝石",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 913,
+    "Area": "Jokull Glacier",
+    "Map": "wm004-field-00",
+    "X": 32.41,
+    "Y": 24.94,
+    "Members": [
+      {
+        "MonsterId": 913,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 968,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 834,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 813,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 883,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Knight Errant",
+        "NameJa": "よろいのきし",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Artful Amethyst",
+        "NameJa": "紫の宝石",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Lambswool",
+        "NameJa": "やわらかウール",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Magic Beast Hide",
+        "NameJa": "まじゅうの皮",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Densinium",
+        "NameJa": "ヘビーメタル",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 972,
+    "Area": "The Growing Plains",
+    "Map": "wm005-field-00",
+    "X": 71.36,
+    "Y": 29.4,
+    "Members": [
+      {
+        "MonsterId": 972,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 748,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 1000,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 211,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 899,
+        "Weight": 5
+      },
+      {
+        "MonsterId": 860,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Drag-Goon",
+        "NameJa": "ボスガルム",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Glimmergrass",
+        "NameJa": "かがやきそう",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Densinium",
+        "NameJa": "ヘビーメタル",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Spectralite",
+        "NameJa": "アレキサンドライト",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Chronocrystal",
+        "NameJa": "ときのすいしょう",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 748,
+    "Area": "The Growing Plains",
+    "Map": "wm005-field-00",
+    "X": 84.51,
+    "Y": 74.85,
+    "Members": [
+      {
+        "MonsterId": 748,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 972,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 1000,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 860,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 211,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Gryphon",
+        "NameJa": "サイレス",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Evencloth",
+        "NameJa": "夜の帳",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Sunny Citrine",
+        "NameJa": "黄色の宝石",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Serpent Skin",
+        "NameJa": "魔竜の皮",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Slime Crown",
+        "NameJa": "スライムのかんむり",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 1000,
+    "Area": "Fruit Platteau",
+    "Map": "wm005-field-00",
+    "X": 30.29,
+    "Y": 46.64,
+    "Members": [
+      {
+        "MonsterId": 1000,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 748,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 972,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 882,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 783,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Hades Helm",
+        "NameJa": "サターンヘルム",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Royal Ruby",
+        "NameJa": "赤い宝石",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Glimmergrass",
+        "NameJa": "かがやきそう",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Chronocrystal",
+        "NameJa": "ときのすいしょう",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Spectralite",
+        "NameJa": "アレキサンドライト",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 202,
+    "Area": "Lake Nectarine",
+    "Map": "wm005-field-00",
+    "X": 47.2,
+    "Y": 78.07,
+    "Members": [
+      {
+        "MonsterId": 202,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 748,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 1000,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 972,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 790,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Mottle Slime",
+        "NameJa": "ぶちスライム",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Mythril Ore",
+        "NameJa": "ミスリルこうせき",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Platinum Ore",
+        "NameJa": "プラチナこうせき",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Sainted Soma",
+        "NameJa": "天使のソーマ",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Black Tear",
+        "NameJa": "やみのなみだ",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 790,
+    "Area": "Lake Nectarine",
+    "Map": "wm005-field-00",
+    "X": 55.75,
+    "Y": 49.85,
+    "Members": [
+      {
+        "MonsterId": 790,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 748,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 1000,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 899,
+        "Weight": 5
+      },
+      {
+        "MonsterId": 202,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 972,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Soy Soldier",
+        "NameJa": "ソイソルジャー",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Glimmergrass",
+        "NameJa": "かがやきそう",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Mythril Ore",
+        "NameJa": "ミスリルこうせき",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Technicolour Dreamcloth",
+        "NameJa": "にじいろの布きれ",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Orichalcum",
+        "NameJa": "オリハルコン",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 211,
+    "Area": "The Growing Plains",
+    "Map": "wm005-field-00",
+    "X": 64.37,
+    "Y": 49.16,
+    "Members": [
+      {
+        "MonsterId": 211,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 748,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 860,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 972,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 899,
+        "Weight": 5
+      },
+      {
+        "MonsterId": 1000,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Odd Cob",
+        "NameJa": "キラーコーン",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Spellbound Bough",
+        "NameJa": "まほうの樹木",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Evencloth",
+        "NameJa": "夜の帳",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Black Tear",
+        "NameJa": "やみのなみだ",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Sainted Soma",
+        "NameJa": "天使のソーマ",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 860,
+    "Area": "The Growing Plains",
+    "Map": "wm005-field-00",
+    "X": 72.01,
+    "Y": 44.64,
+    "Members": [
+      {
+        "MonsterId": 860,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 1000,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 972,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 211,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 748,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Scourgette",
+        "NameJa": "ブラックベジター",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Royal Ruby",
+        "NameJa": "赤い宝石",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Dragon Horn",
+        "NameJa": "ドラゴンのツノ",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Sainted Soma",
+        "NameJa": "天使のソーマ",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Chronocrystal",
+        "NameJa": "ときのすいしょう",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 783,
+    "Area": "Fruit Platteau",
+    "Map": "wm005-field-00",
+    "X": 35.97,
+    "Y": 52.3,
+    "Members": [
+      {
+        "MonsterId": 783,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 972,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 1000,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 748,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 882,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Wild Slime",
+        "NameJa": "スライムファング",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Lambswool",
+        "NameJa": "やわらかウール",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Royal Ruby",
+        "NameJa": "赤い宝石",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Chronocrystal",
+        "NameJa": "ときのすいしょう",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Cumulonimbough",
+        "NameJa": "たそがれの樹木",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 1000,
+    "Area": "Lake Nectarine",
+    "Map": "wm005-field-00",
+    "X": 50.54,
+    "Y": 31.55,
+    "Members": [
+      {
+        "MonsterId": 1000,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 748,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 972,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 790,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 202,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Hades Helm",
+        "NameJa": "サターンヘルム",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Platinum Ore",
+        "NameJa": "プラチナこうせき",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Enchanted Stone",
+        "NameJa": "せいれいせき",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Orichalcum",
+        "NameJa": "オリハルコン",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Technicolour Dreamcloth",
+        "NameJa": "にじいろの布きれ",
+        "Weight": 10
+      }
+    ]
+  },
+  {
+    "MonsterId": 899,
+    "Area": "Lake Nectarine",
+    "Map": "wm005-field-00",
+    "X": 61.37,
+    "Y": 71.57,
+    "Members": [
+      {
+        "MonsterId": 899,
+        "Weight": 5
+      },
+      {
+        "MonsterId": 748,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 1000,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 790,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 202,
+        "Weight": 20
+      },
+      {
+        "MonsterId": 972,
+        "Weight": 100
+      }
+    ],
+    "Odds": [
+      {
+        "Kind": "monster",
+        "Name": "Metal King Slime",
+        "NameJa": "メタルキング",
+        "Weight": 60
+      },
+      {
+        "Kind": "item",
+        "Name": "Royal Soil",
+        "NameJa": "まりょくの土",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Brighten Rock",
+        "NameJa": "ひかりの石",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Sainted Soma",
+        "NameJa": "天使のソーマ",
+        "Weight": 10
+      },
+      {
+        "Kind": "item",
+        "Name": "Slime Crown",
+        "NameJa": "スライムのかんむり",
+        "Weight": 10
+      }
     ]
   }
 ]

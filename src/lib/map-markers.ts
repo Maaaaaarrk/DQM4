@@ -1,5 +1,27 @@
 export type MapMarker = {
-  kind: "flower" | "tree" | "cave" | "door";
+  kind:
+    | "flower"
+    | "tree"
+    | "cave"
+    | "door"
+    | "up"
+    | "down"
+    | "ladder"
+    | "gimmick"
+    | "portal"
+    | "warp"
+    | "safari"
+    | "expedition"
+    | "shop"
+    | "bank"
+    | "comm"
+    | "accessory"
+    | "arena"
+    | "ranch"
+    | "medal"
+    | "storage"
+    | "quest"
+    | "partner";
   x: number;
   y: number;
   area?: string;

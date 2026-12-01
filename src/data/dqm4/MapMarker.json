@@ -1,0 +1,2466 @@
+[
+  {
+    "Map": "castle-00",
+    "Kind": "door",
+    "X": 42.17,
+    "Y": 33.01,
+    "Short": "Field",
+    "Side": "left"
+  },
+  {
+    "Map": "castle-00",
+    "Kind": "door",
+    "X": 48.6,
+    "Y": 70.83
+  },
+  {
+    "Map": "castle-01",
+    "Kind": "door",
+    "X": 50,
+    "Y": 12.98,
+    "Short": "Town",
+    "Side": "left"
+  },
+  {
+    "Map": "castle-01",
+    "Kind": "door",
+    "X": 35,
+    "Y": 32.72
+  },
+  {
+    "Map": "castle-01",
+    "Kind": "door",
+    "X": 50,
+    "Y": 52.92
+  },
+  {
+    "Map": "castle-01",
+    "Kind": "partner",
+    "X": 40.12,
+    "Y": 17.39
+  },
+  {
+    "Map": "castle-01",
+    "Kind": "partner",
+    "X": 63.19,
+    "Y": 13.1
+  },
+  {
+    "Map": "castle-01",
+    "Kind": "partner",
+    "X": 34.73,
+    "Y": 43.48
+  },
+  {
+    "Map": "castle-01",
+    "Kind": "partner",
+    "X": 43.53,
+    "Y": 29.61
+  },
+  {
+    "Map": "castle-01",
+    "Kind": "quest",
+    "X": 53.46,
+    "Y": 39.62
+  },
+  {
+    "Map": "castle-02",
+    "Kind": "door",
+    "X": 50.2,
+    "Y": 29.78
+  },
+  {
+    "Map": "castle-02",
+    "Kind": "tree",
+    "X": 50.14,
+    "Y": 74.83
+  },
+  {
+    "Map": "castle-02",
+    "Kind": "portal",
+    "X": 45.47,
+    "Y": 48.5
+  },
+  {
+    "Map": "castle-02",
+    "Kind": "portal",
+    "X": 54.8,
+    "Y": 48.5
+  },
+  {
+    "Map": "castle-02",
+    "Kind": "portal",
+    "X": 43.17,
+    "Y": 44.43
+  },
+  {
+    "Map": "castle-02",
+    "Kind": "portal",
+    "X": 57.1,
+    "Y": 44.43
+  },
+  {
+    "Map": "castle-03",
+    "Kind": "door",
+    "X": 50,
+    "Y": 39
+  },
+  {
+    "Map": "castle-03",
+    "Kind": "door",
+    "X": 50,
+    "Y": 73.46
+  },
+  {
+    "Map": "farm",
+    "Kind": "door",
+    "X": 57.65,
+    "Y": 42.65,
+    "Short": "Town",
+    "Side": "left"
+  },
+  {
+    "Map": "farm",
+    "Kind": "warp",
+    "X": 56.72,
+    "Y": 39.17
+  },
+  {
+    "Map": "farm",
+    "Kind": "safari",
+    "X": 53.25,
+    "Y": 39.13
+  },
+  {
+    "Map": "farm",
+    "Kind": "expedition",
+    "X": 54.4,
+    "Y": 37.47
+  },
+  {
+    "Map": "farm",
+    "Kind": "storage",
+    "X": 53.83,
+    "Y": 38.57
+  },
+  {
+    "Map": "town",
+    "Kind": "door",
+    "X": 32.91,
+    "Y": 32.84,
+    "Short": "Paddock",
+    "Side": "left"
+  },
+  {
+    "Map": "town",
+    "Kind": "door",
+    "X": 48.03,
+    "Y": 30.06,
+    "Short": "Arena",
+    "Side": "left"
+  },
+  {
+    "Map": "town",
+    "Kind": "door",
+    "X": 33.88,
+    "Y": 48.65
+  },
+  {
+    "Map": "town",
+    "Kind": "door",
+    "X": 33.61,
+    "Y": 40.8,
+    "Short": "Item Shop",
+    "Side": "left"
+  },
+  {
+    "Map": "town",
+    "Kind": "door",
+    "X": 48,
+    "Y": 71.72
+  },
+  {
+    "Map": "town",
+    "Kind": "door",
+    "X": 69.07,
+    "Y": 28.78
+  },
+  {
+    "Map": "town",
+    "Kind": "door",
+    "X": 42.15,
+    "Y": 57.91
+  },
+  {
+    "Map": "town",
+    "Kind": "door",
+    "X": 53.41,
+    "Y": 58.08
+  },
+  {
+    "Map": "town",
+    "Kind": "door",
+    "X": 72.79,
+    "Y": 53.07,
+    "Short": "Tavern",
+    "Side": "left"
+  },
+  {
+    "Map": "town",
+    "Kind": "door",
+    "X": 36.93,
+    "Y": 54.27
+  },
+  {
+    "Map": "town",
+    "Kind": "shop",
+    "X": 30.7,
+    "Y": 42.2
+  },
+  {
+    "Map": "town",
+    "Kind": "bank",
+    "X": 33.3,
+    "Y": 43.27
+  },
+  {
+    "Map": "town",
+    "Kind": "comm",
+    "X": 75.23,
+    "Y": 51.77
+  },
+  {
+    "Map": "town",
+    "Kind": "accessory",
+    "X": 31.84,
+    "Y": 39.22
+  },
+  {
+    "Map": "town",
+    "Kind": "arena",
+    "X": 48.03,
+    "Y": 26
+  },
+  {
+    "Map": "town",
+    "Kind": "ranch",
+    "X": 29.7,
+    "Y": 30.23
+  },
+  {
+    "Map": "town",
+    "Kind": "medal",
+    "X": 70.93,
+    "Y": 27.27
+  },
+  {
+    "Map": "town",
+    "Kind": "partner",
+    "X": 45.95,
+    "Y": 47.06
+  },
+  {
+    "Map": "town",
+    "Kind": "partner",
+    "X": 35.76,
+    "Y": 43.35
+  },
+  {
+    "Map": "town",
+    "Kind": "partner",
+    "X": 53.23,
+    "Y": 59.9
+  },
+  {
+    "Map": "town",
+    "Kind": "partner",
+    "X": 44.47,
+    "Y": 26.23
+  },
+  {
+    "Map": "town",
+    "Kind": "partner",
+    "X": 70.92,
+    "Y": 54.74
+  },
+  {
+    "Map": "town",
+    "Kind": "partner",
+    "X": 38.09,
+    "Y": 51.49
+  },
+  {
+    "Map": "town",
+    "Kind": "partner",
+    "X": 51.6,
+    "Y": 26.23
+  },
+  {
+    "Map": "town",
+    "Kind": "partner",
+    "X": 53.04,
+    "Y": 32.8
+  },
+  {
+    "Map": "arena",
+    "Kind": "partner",
+    "X": 7.71,
+    "Y": 58.33
+  },
+  {
+    "Map": "arena",
+    "Kind": "partner",
+    "X": 89.2,
+    "Y": 57.62
+  },
+  {
+    "Map": "arena",
+    "Kind": "storage",
+    "X": 36.67,
+    "Y": 60.16
+  },
+  {
+    "Map": "arena",
+    "Kind": "door",
+    "X": 50,
+    "Y": 87.08,
+    "Short": "Town",
+    "Side": "left"
+  },
+  {
+    "Map": "arena",
+    "Kind": "arena",
+    "X": 37.83,
+    "Y": 38
+  },
+  {
+    "Map": "arena",
+    "Kind": "arena",
+    "X": 62.44,
+    "Y": 38
+  },
+  {
+    "Map": "arena",
+    "Kind": "arena",
+    "X": 19.67,
+    "Y": 42.56
+  },
+  {
+    "Map": "bar",
+    "Kind": "storage",
+    "X": 47.78,
+    "Y": 21.91
+  },
+  {
+    "Map": "bar",
+    "Kind": "door",
+    "X": 29.04,
+    "Y": 32.76,
+    "Short": "Town",
+    "Side": "left"
+  },
+  {
+    "Map": "bar",
+    "Kind": "comm",
+    "X": 57.07,
+    "Y": 27.16
+  },
+  {
+    "Map": "house-00",
+    "Kind": "partner",
+    "X": 36,
+    "Y": 50.31
+  },
+  {
+    "Map": "house-00",
+    "Kind": "door",
+    "X": 50,
+    "Y": 30,
+    "Short": "Town",
+    "Side": "left"
+  },
+  {
+    "Map": "house-01",
+    "Kind": "door",
+    "X": 50,
+    "Y": 30.22,
+    "Short": "Town",
+    "Side": "left"
+  },
+  {
+    "Map": "house-02",
+    "Kind": "door",
+    "X": 64.17,
+    "Y": 35.78,
+    "Short": "Town",
+    "Side": "left"
+  },
+  {
+    "Map": "house-03",
+    "Kind": "door",
+    "X": 69.56,
+    "Y": 50,
+    "Short": "Town",
+    "Side": "right"
+  },
+  {
+    "Map": "shop",
+    "Kind": "door",
+    "X": 70,
+    "Y": 50,
+    "Short": "Town",
+    "Side": "right"
+  },
+  {
+    "Map": "shop",
+    "Kind": "shop",
+    "X": 40.42,
+    "Y": 59.13
+  },
+  {
+    "Map": "shop",
+    "Kind": "bank",
+    "X": 59.71,
+    "Y": 68.27
+  },
+  {
+    "Map": "shop",
+    "Kind": "accessory",
+    "X": 40.09,
+    "Y": 40.8
+  },
+  {
+    "Map": "medal",
+    "Kind": "door",
+    "X": 36.07,
+    "Y": 64.22,
+    "Short": "Town",
+    "Side": "left"
+  },
+  {
+    "Map": "medal",
+    "Kind": "medal",
+    "X": 35.87,
+    "Y": 41.31
+  },
+  {
+    "Map": "shrine-1",
+    "Kind": "gimmick",
+    "X": 70.03,
+    "Y": 58.11
+  },
+  {
+    "Map": "shrine-1",
+    "Kind": "gimmick",
+    "X": 32.29,
+    "Y": 51.4
+  },
+  {
+    "Map": "wm002-dungeon00-00",
+    "Kind": "up",
+    "X": 52.05,
+    "Y": 24
+  },
+  {
+    "Map": "wm002-dungeon00-00",
+    "Kind": "door",
+    "X": 76.14,
+    "Y": 79.76,
+    "Short": "Hidden Grotto",
+    "Side": "right"
+  },
+  {
+    "Map": "wm002-dungeon00-00",
+    "Kind": "up",
+    "X": 58.67,
+    "Y": 72.43
+  },
+  {
+    "Map": "wm002-dungeon00-00",
+    "Kind": "door",
+    "X": 26.38,
+    "Y": 78.36,
+    "Short": "Tourbillon Seabed",
+    "Side": "left"
+  },
+  {
+    "Map": "wm002-dungeon00-00",
+    "Kind": "tree",
+    "X": 71.12,
+    "Y": 79.19
+  },
+  {
+    "Map": "wm002-dungeon00-00",
+    "Kind": "gimmick",
+    "X": 46.38,
+    "Y": 66.5
+  },
+  {
+    "Map": "wm002-dungeon00-00",
+    "Kind": "gimmick",
+    "X": 67.24,
+    "Y": 78.26
+  },
+  {
+    "Map": "wm002-dungeon00-00",
+    "Kind": "gimmick",
+    "X": 62.52,
+    "Y": 12.1
+  },
+  {
+    "Map": "wm002-dungeon00-01",
+    "Kind": "down",
+    "X": 49.57,
+    "Y": 23.38
+  },
+  {
+    "Map": "wm002-dungeon00-01",
+    "Kind": "down",
+    "X": 60.33,
+    "Y": 70.76
+  },
+  {
+    "Map": "wm002-dungeon00-01",
+    "Kind": "gimmick",
+    "X": 37.24,
+    "Y": 52.33
+  },
+  {
+    "Map": "wm002-dungeon00-01",
+    "Kind": "gimmick",
+    "X": 37.1,
+    "Y": 57.62
+  },
+  {
+    "Map": "wm002-dungeon00-01",
+    "Kind": "gimmick",
+    "X": 32.71,
+    "Y": 55.14
+  },
+  {
+    "Map": "wm002-dungeon00-01",
+    "Kind": "gimmick",
+    "X": 34.24,
+    "Y": 52.48
+  },
+  {
+    "Map": "wm002-dungeon00-01",
+    "Kind": "gimmick",
+    "X": 38.57,
+    "Y": 55.14
+  },
+  {
+    "Map": "wm002-dungeon00-01",
+    "Kind": "gimmick",
+    "X": 34.14,
+    "Y": 57.48
+  },
+  {
+    "Map": "wm002-dungeon00-01",
+    "Kind": "gimmick",
+    "X": 69.38,
+    "Y": 28.24
+  },
+  {
+    "Map": "wm002-dungeon00-02",
+    "Kind": "door",
+    "X": 34.52,
+    "Y": 49.83
+  },
+  {
+    "Map": "wm002-field-00",
+    "Kind": "tree",
+    "X": 70.11,
+    "Y": 66.87
+  },
+  {
+    "Map": "wm002-field-00",
+    "Kind": "tree",
+    "X": 39.89,
+    "Y": 44.89
+  },
+  {
+    "Map": "wm002-field-00",
+    "Kind": "tree",
+    "X": 22.31,
+    "Y": 25.54
+  },
+  {
+    "Map": "wm002-field-00",
+    "Kind": "portal",
+    "X": 55.71,
+    "Y": 50.93
+  },
+  {
+    "Map": "wm002-field-00",
+    "Kind": "flower",
+    "X": 58.95,
+    "Y": 54
+  },
+  {
+    "Map": "wm002-field-00",
+    "Kind": "flower",
+    "X": 41.88,
+    "Y": 51.99
+  },
+  {
+    "Map": "wm002-field-00",
+    "Kind": "flower",
+    "X": 18.59,
+    "Y": 48.29
+  },
+  {
+    "Map": "wm002-field-00",
+    "Kind": "flower",
+    "X": 49.05,
+    "Y": 61
+  },
+  {
+    "Map": "wm002-field-00",
+    "Kind": "flower",
+    "X": 16.43,
+    "Y": 19.38
+  },
+  {
+    "Map": "wm002-field-00",
+    "Kind": "flower",
+    "X": 49,
+    "Y": 38.56
+  },
+  {
+    "Map": "wm002-field-00",
+    "Kind": "down",
+    "X": 72.27,
+    "Y": 72.62,
+    "Short": "Tourbillon Seabed",
+    "Side": "left"
+  },
+  {
+    "Map": "wm002-field-00",
+    "Kind": "down",
+    "X": 20.44,
+    "Y": 51.7,
+    "Short": "Tourbillon Seabed",
+    "Side": "left"
+  },
+  {
+    "Map": "wm002-field-00",
+    "Kind": "down",
+    "X": 33.47,
+    "Y": 33.46,
+    "Short": "Tourbillon Seabed",
+    "Side": "left"
+  },
+  {
+    "Map": "wm002-field-01",
+    "Kind": "cave",
+    "X": 48.2,
+    "Y": 25.93
+  },
+  {
+    "Map": "wm002-field-01",
+    "Kind": "tree",
+    "X": 53.09,
+    "Y": 26.67
+  },
+  {
+    "Map": "wm002-field-01",
+    "Kind": "tree",
+    "X": 72.49,
+    "Y": 56.63
+  },
+  {
+    "Map": "wm002-field-01",
+    "Kind": "tree",
+    "X": 22.82,
+    "Y": 69.16
+  },
+  {
+    "Map": "wm002-field-01",
+    "Kind": "flower",
+    "X": 19.98,
+    "Y": 81.73
+  },
+  {
+    "Map": "wm002-field-01",
+    "Kind": "flower",
+    "X": 59.44,
+    "Y": 65.8
+  },
+  {
+    "Map": "wm002-field-01",
+    "Kind": "flower",
+    "X": 23.91,
+    "Y": 13.82
+  },
+  {
+    "Map": "wm002-field-01",
+    "Kind": "flower",
+    "X": 52.36,
+    "Y": 18.2
+  },
+  {
+    "Map": "wm002-field-01",
+    "Kind": "flower",
+    "X": 73.73,
+    "Y": 14.91
+  },
+  {
+    "Map": "wm002-field-01",
+    "Kind": "flower",
+    "X": 72.13,
+    "Y": 27.6
+  },
+  {
+    "Map": "wm002-field-01",
+    "Kind": "flower",
+    "X": 82,
+    "Y": 71.44
+  },
+  {
+    "Map": "wm002-field-01",
+    "Kind": "flower",
+    "X": 44.28,
+    "Y": 72.76
+  },
+  {
+    "Map": "wm002-field-01",
+    "Kind": "flower",
+    "X": 22.69,
+    "Y": 37.69
+  },
+  {
+    "Map": "wm002-field-01",
+    "Kind": "up",
+    "X": 34.93,
+    "Y": 36.79,
+    "Short": "Soleil Sands",
+    "Side": "left"
+  },
+  {
+    "Map": "wm002-field-01",
+    "Kind": "up",
+    "X": 22.13,
+    "Y": 52.7,
+    "Short": "Soleil Sands",
+    "Side": "left"
+  },
+  {
+    "Map": "wm002-field-01",
+    "Kind": "up",
+    "X": 73.52,
+    "Y": 73.82,
+    "Short": "Soleil Sands",
+    "Side": "left"
+  },
+  {
+    "Map": "wm003-dungeon00-00",
+    "Kind": "door",
+    "X": 18.98,
+    "Y": 66.89
+  },
+  {
+    "Map": "wm003-dungeon00-00",
+    "Kind": "door",
+    "X": 81.13,
+    "Y": 51.42
+  },
+  {
+    "Map": "wm003-dungeon00-00",
+    "Kind": "down",
+    "X": 51.87,
+    "Y": 56.6
+  },
+  {
+    "Map": "wm003-dungeon00-00",
+    "Kind": "ladder",
+    "X": 51.87,
+    "Y": 54.03
+  },
+  {
+    "Map": "wm003-dungeon00-00",
+    "Kind": "ladder",
+    "X": 25.58,
+    "Y": 44.63
+  },
+  {
+    "Map": "wm003-dungeon00-00",
+    "Kind": "ladder",
+    "X": 55.53,
+    "Y": 33.16
+  },
+  {
+    "Map": "wm003-dungeon00-00",
+    "Kind": "ladder",
+    "X": 35.89,
+    "Y": 34.5
+  },
+  {
+    "Map": "wm003-dungeon00-00",
+    "Kind": "ladder",
+    "X": 61.37,
+    "Y": 68.42
+  },
+  {
+    "Map": "wm003-dungeon00-00",
+    "Kind": "ladder",
+    "X": 34.26,
+    "Y": 43.58
+  },
+  {
+    "Map": "wm003-dungeon00-00",
+    "Kind": "gimmick",
+    "X": 37,
+    "Y": 43.63
+  },
+  {
+    "Map": "wm003-dungeon00-00",
+    "Kind": "gimmick",
+    "X": 48.24,
+    "Y": 39.39
+  },
+  {
+    "Map": "wm003-dungeon00-00",
+    "Kind": "gimmick",
+    "X": 27.47,
+    "Y": 60.05
+  },
+  {
+    "Map": "wm003-dungeon00-00",
+    "Kind": "gimmick",
+    "X": 49.63,
+    "Y": 57.89
+  },
+  {
+    "Map": "wm003-dungeon00-01",
+    "Kind": "up",
+    "X": 31.23,
+    "Y": 83.32
+  },
+  {
+    "Map": "wm003-dungeon00-01",
+    "Kind": "up",
+    "X": 77.28,
+    "Y": 77.91
+  },
+  {
+    "Map": "wm003-dungeon00-01",
+    "Kind": "down",
+    "X": 50.13,
+    "Y": 27.89
+  },
+  {
+    "Map": "wm003-dungeon00-01",
+    "Kind": "tree",
+    "X": 50,
+    "Y": 33.33
+  },
+  {
+    "Map": "wm003-dungeon00-01",
+    "Kind": "ladder",
+    "X": 50.07,
+    "Y": 25.23
+  },
+  {
+    "Map": "wm003-dungeon00-01",
+    "Kind": "ladder",
+    "X": 77.28,
+    "Y": 80.39
+  },
+  {
+    "Map": "wm003-dungeon00-01",
+    "Kind": "ladder",
+    "X": 31.23,
+    "Y": 85.73
+  },
+  {
+    "Map": "wm003-dungeon00-01",
+    "Kind": "gimmick",
+    "X": 57.68,
+    "Y": 17.53
+  },
+  {
+    "Map": "wm003-dungeon00-01",
+    "Kind": "gimmick",
+    "X": 23.92,
+    "Y": 49.58
+  },
+  {
+    "Map": "wm003-dungeon00-01",
+    "Kind": "gimmick",
+    "X": 31.63,
+    "Y": 22.87
+  },
+  {
+    "Map": "wm003-dungeon00-01",
+    "Kind": "gimmick",
+    "X": 23.63,
+    "Y": 86.03
+  },
+  {
+    "Map": "wm003-dungeon00-02",
+    "Kind": "up",
+    "X": 49.97,
+    "Y": 38.89
+  },
+  {
+    "Map": "wm003-dungeon00-02",
+    "Kind": "ladder",
+    "X": 50,
+    "Y": 41.32
+  },
+  {
+    "Map": "wm003-field-00",
+    "Kind": "down",
+    "X": 19.45,
+    "Y": 82.95
+  },
+  {
+    "Map": "wm003-field-00",
+    "Kind": "cave",
+    "X": 26.65,
+    "Y": 82.21
+  },
+  {
+    "Map": "wm003-field-00",
+    "Kind": "cave",
+    "X": 24.84,
+    "Y": 82.79
+  },
+  {
+    "Map": "wm003-field-00",
+    "Kind": "tree",
+    "X": 44.97,
+    "Y": 76.26
+  },
+  {
+    "Map": "wm003-field-00",
+    "Kind": "tree",
+    "X": 89.41,
+    "Y": 46.24
+  },
+  {
+    "Map": "wm003-field-00",
+    "Kind": "tree",
+    "X": 51.5,
+    "Y": 56.8
+  },
+  {
+    "Map": "wm003-field-00",
+    "Kind": "tree",
+    "X": 80.81,
+    "Y": 7.58
+  },
+  {
+    "Map": "wm003-field-00",
+    "Kind": "tree",
+    "X": 68.08,
+    "Y": 39.69
+  },
+  {
+    "Map": "wm003-field-00",
+    "Kind": "tree",
+    "X": 29.94,
+    "Y": 84.65
+  },
+  {
+    "Map": "wm003-field-00",
+    "Kind": "tree",
+    "X": 86.38,
+    "Y": 90.31
+  },
+  {
+    "Map": "wm003-field-00",
+    "Kind": "tree",
+    "X": 55.02,
+    "Y": 93.54
+  },
+  {
+    "Map": "wm003-field-00",
+    "Kind": "ladder",
+    "X": 19.45,
+    "Y": 82.29
+  },
+  {
+    "Map": "wm003-field-00",
+    "Kind": "ladder",
+    "X": 78.53,
+    "Y": 76.58
+  },
+  {
+    "Map": "wm003-field-00",
+    "Kind": "ladder",
+    "X": 50.58,
+    "Y": 69.93
+  },
+  {
+    "Map": "wm003-field-00",
+    "Kind": "portal",
+    "X": 37.07,
+    "Y": 13.36
+  },
+  {
+    "Map": "wm003-field-00",
+    "Kind": "flower",
+    "X": 86.26,
+    "Y": 65.9
+  },
+  {
+    "Map": "wm003-field-00",
+    "Kind": "flower",
+    "X": 50.69,
+    "Y": 83.18
+  },
+  {
+    "Map": "wm003-field-00",
+    "Kind": "flower",
+    "X": 80.71,
+    "Y": 77.16
+  },
+  {
+    "Map": "wm003-field-00",
+    "Kind": "flower",
+    "X": 31.68,
+    "Y": 71.11
+  },
+  {
+    "Map": "wm003-field-00",
+    "Kind": "flower",
+    "X": 71.13,
+    "Y": 7.34
+  },
+  {
+    "Map": "wm003-field-00",
+    "Kind": "flower",
+    "X": 16.27,
+    "Y": 81.02
+  },
+  {
+    "Map": "wm003-field-00",
+    "Kind": "flower",
+    "X": 77.89,
+    "Y": 48.95
+  },
+  {
+    "Map": "wm003-field-00",
+    "Kind": "flower",
+    "X": 42.64,
+    "Y": 49.97
+  },
+  {
+    "Map": "wm003-field-00",
+    "Kind": "flower",
+    "X": 18.92,
+    "Y": 93.87
+  },
+  {
+    "Map": "wm003-field-00",
+    "Kind": "flower",
+    "X": 77.34,
+    "Y": 13.94
+  },
+  {
+    "Map": "wm003-field-00",
+    "Kind": "flower",
+    "X": 69.98,
+    "Y": 94.79
+  },
+  {
+    "Map": "wm003-field-00",
+    "Kind": "flower",
+    "X": 63.86,
+    "Y": 70.73
+  },
+  {
+    "Map": "wm003-field-00",
+    "Kind": "flower",
+    "X": 90.41,
+    "Y": 34.32
+  },
+  {
+    "Map": "wm003-field-00",
+    "Kind": "flower",
+    "X": 53.04,
+    "Y": 11.89
+  },
+  {
+    "Map": "wm003-field-00",
+    "Kind": "flower",
+    "X": 67.88,
+    "Y": 33.49
+  },
+  {
+    "Map": "wm004-dungeon00-00",
+    "Kind": "door",
+    "X": 50.1,
+    "Y": 100.02
+  },
+  {
+    "Map": "wm004-dungeon00-00",
+    "Kind": "up",
+    "X": 4.64,
+    "Y": 43.35
+  },
+  {
+    "Map": "wm004-dungeon00-00",
+    "Kind": "up",
+    "X": 22.86,
+    "Y": 14.53
+  },
+  {
+    "Map": "wm004-dungeon00-00",
+    "Kind": "ladder",
+    "X": 40.93,
+    "Y": 62.32
+  },
+  {
+    "Map": "wm004-dungeon00-00",
+    "Kind": "ladder",
+    "X": 67,
+    "Y": 45.07
+  },
+  {
+    "Map": "wm004-dungeon00-00",
+    "Kind": "ladder",
+    "X": 22.86,
+    "Y": 17
+  },
+  {
+    "Map": "wm004-dungeon00-00",
+    "Kind": "gimmick",
+    "X": 50.07,
+    "Y": 57.93
+  },
+  {
+    "Map": "wm004-dungeon00-00",
+    "Kind": "gimmick",
+    "X": 16.07,
+    "Y": 58.29
+  },
+  {
+    "Map": "wm004-dungeon00-00",
+    "Kind": "gimmick",
+    "X": 17.07,
+    "Y": 67.29
+  },
+  {
+    "Map": "wm004-dungeon00-00",
+    "Kind": "gimmick",
+    "X": 73.36,
+    "Y": 26.36
+  },
+  {
+    "Map": "wm004-dungeon00-00",
+    "Kind": "gimmick",
+    "X": 49.64,
+    "Y": 11.36
+  },
+  {
+    "Map": "wm004-dungeon00-00",
+    "Kind": "gimmick",
+    "X": 51.21,
+    "Y": 78.5
+  },
+  {
+    "Map": "wm004-dungeon00-01",
+    "Kind": "up",
+    "X": 57.49,
+    "Y": 4.76
+  },
+  {
+    "Map": "wm004-dungeon00-01",
+    "Kind": "up",
+    "X": 63.68,
+    "Y": 88.04
+  },
+  {
+    "Map": "wm004-dungeon00-01",
+    "Kind": "down",
+    "X": 23.26,
+    "Y": 19.64
+  },
+  {
+    "Map": "wm004-dungeon00-01",
+    "Kind": "down",
+    "X": 4.87,
+    "Y": 58.32
+  },
+  {
+    "Map": "wm004-dungeon00-01",
+    "Kind": "ladder",
+    "X": 46.36,
+    "Y": 31.86
+  },
+  {
+    "Map": "wm004-dungeon00-01",
+    "Kind": "ladder",
+    "X": 48.46,
+    "Y": 51.39
+  },
+  {
+    "Map": "wm004-dungeon00-01",
+    "Kind": "ladder",
+    "X": 63.54,
+    "Y": 90.46
+  },
+  {
+    "Map": "wm004-dungeon00-01",
+    "Kind": "ladder",
+    "X": 50,
+    "Y": 81.29
+  },
+  {
+    "Map": "wm004-dungeon00-01",
+    "Kind": "ladder",
+    "X": 23.26,
+    "Y": 17.14
+  },
+  {
+    "Map": "wm004-dungeon00-01",
+    "Kind": "gimmick",
+    "X": 72,
+    "Y": 50.07
+  },
+  {
+    "Map": "wm004-dungeon00-01",
+    "Kind": "gimmick",
+    "X": 67,
+    "Y": 12.5
+  },
+  {
+    "Map": "wm004-dungeon00-01",
+    "Kind": "gimmick",
+    "X": 19.57,
+    "Y": 36.75
+  },
+  {
+    "Map": "wm004-dungeon00-01",
+    "Kind": "gimmick",
+    "X": 44.07,
+    "Y": 14.39
+  },
+  {
+    "Map": "wm004-dungeon00-01",
+    "Kind": "gimmick",
+    "X": 27.57,
+    "Y": 51.14
+  },
+  {
+    "Map": "wm004-dungeon00-01",
+    "Kind": "gimmick",
+    "X": 36.29,
+    "Y": 76.21
+  },
+  {
+    "Map": "wm004-dungeon00-01",
+    "Kind": "gimmick",
+    "X": 70.93,
+    "Y": 36.79
+  },
+  {
+    "Map": "wm004-dungeon00-02",
+    "Kind": "up",
+    "X": 43.01,
+    "Y": 95.29
+  },
+  {
+    "Map": "wm004-dungeon00-02",
+    "Kind": "down",
+    "X": 63.4,
+    "Y": 92.74
+  },
+  {
+    "Map": "wm004-dungeon00-02",
+    "Kind": "down",
+    "X": 41.74,
+    "Y": 4.67
+  },
+  {
+    "Map": "wm004-dungeon00-02",
+    "Kind": "tree",
+    "X": 46.68,
+    "Y": 75.9
+  },
+  {
+    "Map": "wm004-dungeon00-02",
+    "Kind": "ladder",
+    "X": 50,
+    "Y": 46.39
+  },
+  {
+    "Map": "wm004-dungeon00-02",
+    "Kind": "ladder",
+    "X": 74.29,
+    "Y": 48.04
+  },
+  {
+    "Map": "wm004-dungeon00-02",
+    "Kind": "ladder",
+    "X": 63.4,
+    "Y": 90.24
+  },
+  {
+    "Map": "wm004-dungeon00-02",
+    "Kind": "ladder",
+    "X": 25.79,
+    "Y": 46.46
+  },
+  {
+    "Map": "wm004-dungeon00-02",
+    "Kind": "gimmick",
+    "X": 52.82,
+    "Y": 20.43
+  },
+  {
+    "Map": "wm004-dungeon00-02",
+    "Kind": "gimmick",
+    "X": 77.93,
+    "Y": 19.43
+  },
+  {
+    "Map": "wm004-dungeon00-02",
+    "Kind": "gimmick",
+    "X": 87.89,
+    "Y": 41.93
+  },
+  {
+    "Map": "wm004-dungeon00-02",
+    "Kind": "gimmick",
+    "X": 35.79,
+    "Y": 14.93
+  },
+  {
+    "Map": "wm004-dungeon00-02",
+    "Kind": "gimmick",
+    "X": 47.64,
+    "Y": 51.93
+  },
+  {
+    "Map": "wm004-dungeon00-02",
+    "Kind": "gimmick",
+    "X": 46.36,
+    "Y": 20.5
+  },
+  {
+    "Map": "wm004-dungeon00-02",
+    "Kind": "gimmick",
+    "X": 55.5,
+    "Y": 76.89
+  },
+  {
+    "Map": "wm004-dungeon00-02",
+    "Kind": "gimmick",
+    "X": 87.89,
+    "Y": 46.64
+  },
+  {
+    "Map": "wm004-dungeon00-02",
+    "Kind": "gimmick",
+    "X": 62.26,
+    "Y": 77.36
+  },
+  {
+    "Map": "wm004-dungeon00-02",
+    "Kind": "gimmick",
+    "X": 63.21,
+    "Y": 62.71
+  },
+  {
+    "Map": "wm004-dungeon00-03",
+    "Kind": "down",
+    "X": 50.09,
+    "Y": 95.61
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "cave",
+    "X": 50.53,
+    "Y": 23.73
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "tree",
+    "X": 52.22,
+    "Y": 58.99
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "tree",
+    "X": 34.38,
+    "Y": 74
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "tree",
+    "X": 57.62,
+    "Y": 84.13
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "tree",
+    "X": 65.65,
+    "Y": 17.29
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "tree",
+    "X": 47.84,
+    "Y": 26.58
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "tree",
+    "X": 69.1,
+    "Y": 68.42
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "ladder",
+    "X": 66.68,
+    "Y": 28.95
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "ladder",
+    "X": 62.81,
+    "Y": 17.02
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "ladder",
+    "X": 67.78,
+    "Y": 64.62
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "ladder",
+    "X": 62.73,
+    "Y": 74.26
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "ladder",
+    "X": 35.79,
+    "Y": 36.95
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "ladder",
+    "X": 47.28,
+    "Y": 68.24
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "ladder",
+    "X": 34.95,
+    "Y": 49.05
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "ladder",
+    "X": 53.37,
+    "Y": 60.69
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "ladder",
+    "X": 62.88,
+    "Y": 22.33
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "ladder",
+    "X": 53.29,
+    "Y": 69.31
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "ladder",
+    "X": 70.99,
+    "Y": 36.55
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "ladder",
+    "X": 59.38,
+    "Y": 40.1
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "ladder",
+    "X": 32.8,
+    "Y": 13.84
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "ladder",
+    "X": 53.15,
+    "Y": 31.39
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "ladder",
+    "X": 71.23,
+    "Y": 39.39
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "gimmick",
+    "X": 49.63,
+    "Y": 46.74
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "portal",
+    "X": 31.03,
+    "Y": 95.12
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "flower",
+    "X": 50.44,
+    "Y": 19.63
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "flower",
+    "X": 69.35,
+    "Y": 54.55
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "flower",
+    "X": 34.08,
+    "Y": 48.63
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "flower",
+    "X": 67.02,
+    "Y": 90.03
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "flower",
+    "X": 40.3,
+    "Y": 34.76
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "flower",
+    "X": 50.44,
+    "Y": 5.38
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "flower",
+    "X": 32.58,
+    "Y": 69.8
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "flower",
+    "X": 56.4,
+    "Y": 65.26
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "flower",
+    "X": 34.16,
+    "Y": 14.74
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "flower",
+    "X": 55.71,
+    "Y": 40.59
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "flower",
+    "X": 52.98,
+    "Y": 88.24
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "flower",
+    "X": 68.87,
+    "Y": 12.56
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "flower",
+    "X": 31.6,
+    "Y": 34.96
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "flower",
+    "X": 67.37,
+    "Y": 30.08
+  },
+  {
+    "Map": "wm004-field-00",
+    "Kind": "flower",
+    "X": 56.23,
+    "Y": 51.68
+  },
+  {
+    "Map": "wm005-dungeon00-00",
+    "Kind": "up",
+    "X": 69.54,
+    "Y": 53.17
+  },
+  {
+    "Map": "wm005-dungeon00-00",
+    "Kind": "up",
+    "X": 56.74,
+    "Y": 88.89
+  },
+  {
+    "Map": "wm005-dungeon00-00",
+    "Kind": "up",
+    "X": 61.65,
+    "Y": 77
+  },
+  {
+    "Map": "wm005-dungeon00-00",
+    "Kind": "up",
+    "X": 28.17,
+    "Y": 9.53
+  },
+  {
+    "Map": "wm005-dungeon00-00",
+    "Kind": "up",
+    "X": 67.76,
+    "Y": 26.52
+  },
+  {
+    "Map": "wm005-dungeon00-00",
+    "Kind": "door",
+    "X": 96.77,
+    "Y": 50
+  },
+  {
+    "Map": "wm005-dungeon00-00",
+    "Kind": "ladder",
+    "X": 69.54,
+    "Y": 55.57
+  },
+  {
+    "Map": "wm005-dungeon00-00",
+    "Kind": "ladder",
+    "X": 28.17,
+    "Y": 11.91
+  },
+  {
+    "Map": "wm005-dungeon00-01",
+    "Kind": "down",
+    "X": 62.03,
+    "Y": 76.73
+  },
+  {
+    "Map": "wm005-dungeon00-01",
+    "Kind": "down",
+    "X": 69.51,
+    "Y": 58
+  },
+  {
+    "Map": "wm005-dungeon00-01",
+    "Kind": "down",
+    "X": 55.81,
+    "Y": 88.98
+  },
+  {
+    "Map": "wm005-dungeon00-01",
+    "Kind": "down",
+    "X": 28.41,
+    "Y": 14.86
+  },
+  {
+    "Map": "wm005-dungeon00-01",
+    "Kind": "down",
+    "X": 65.99,
+    "Y": 25.4
+  },
+  {
+    "Map": "wm005-dungeon00-01",
+    "Kind": "tree",
+    "X": 25.96,
+    "Y": 40.37
+  },
+  {
+    "Map": "wm005-dungeon00-01",
+    "Kind": "ladder",
+    "X": 69.51,
+    "Y": 55.43
+  },
+  {
+    "Map": "wm005-dungeon00-01",
+    "Kind": "ladder",
+    "X": 28.41,
+    "Y": 12.28
+  },
+  {
+    "Map": "wm005-dungeon01-00",
+    "Kind": "up",
+    "X": 18.49,
+    "Y": 93.99
+  },
+  {
+    "Map": "wm005-dungeon01-00",
+    "Kind": "up",
+    "X": 9.33,
+    "Y": 53.9
+  },
+  {
+    "Map": "wm005-dungeon01-00",
+    "Kind": "ladder",
+    "X": 81.23,
+    "Y": 12.36
+  },
+  {
+    "Map": "wm005-dungeon01-00",
+    "Kind": "ladder",
+    "X": 17.91,
+    "Y": 32.9
+  },
+  {
+    "Map": "wm005-dungeon01-00",
+    "Kind": "ladder",
+    "X": 16.22,
+    "Y": 83.8
+  },
+  {
+    "Map": "wm005-dungeon01-00",
+    "Kind": "gimmick",
+    "X": 29.34,
+    "Y": 85.75
+  },
+  {
+    "Map": "wm005-dungeon01-00",
+    "Kind": "gimmick",
+    "X": 24.52,
+    "Y": 17.91
+  },
+  {
+    "Map": "wm005-dungeon01-00",
+    "Kind": "gimmick",
+    "X": 66.61,
+    "Y": 92.78
+  },
+  {
+    "Map": "wm005-dungeon01-01",
+    "Kind": "up",
+    "X": 53.59,
+    "Y": 87.3
+  },
+  {
+    "Map": "wm005-dungeon01-01",
+    "Kind": "door",
+    "X": 49.98,
+    "Y": 8.27
+  },
+  {
+    "Map": "wm005-dungeon01-01",
+    "Kind": "up",
+    "X": 46.62,
+    "Y": 87.31
+  },
+  {
+    "Map": "wm005-dungeon01-01",
+    "Kind": "down",
+    "X": 18.4,
+    "Y": 94.37
+  },
+  {
+    "Map": "wm005-dungeon01-01",
+    "Kind": "down",
+    "X": 9.2,
+    "Y": 57.63
+  },
+  {
+    "Map": "wm005-dungeon01-01",
+    "Kind": "up",
+    "X": 18.4,
+    "Y": 91.06
+  },
+  {
+    "Map": "wm005-dungeon01-02",
+    "Kind": "up",
+    "X": 49.99,
+    "Y": 74.46
+  },
+  {
+    "Map": "wm005-dungeon01-02",
+    "Kind": "down",
+    "X": 49.92,
+    "Y": 90.12
+  },
+  {
+    "Map": "wm005-dungeon01-02",
+    "Kind": "down",
+    "X": 15.63,
+    "Y": 93.35
+  },
+  {
+    "Map": "wm005-dungeon01-02",
+    "Kind": "tree",
+    "X": 56.31,
+    "Y": 82.96
+  },
+  {
+    "Map": "wm005-dungeon01-02",
+    "Kind": "gimmick",
+    "X": 19.26,
+    "Y": 55.31
+  },
+  {
+    "Map": "wm005-dungeon01-02",
+    "Kind": "gimmick",
+    "X": 77.21,
+    "Y": 45.16
+  },
+  {
+    "Map": "wm005-dungeon01-02",
+    "Kind": "gimmick",
+    "X": 35.71,
+    "Y": 25.89
+  },
+  {
+    "Map": "wm005-dungeon01-02",
+    "Kind": "gimmick",
+    "X": 42.86,
+    "Y": 81.62
+  },
+  {
+    "Map": "wm005-dungeon01-03",
+    "Kind": "down",
+    "X": 50.23,
+    "Y": 74.46
+  },
+  {
+    "Map": "wm005-field-00",
+    "Kind": "cave",
+    "X": 7.03,
+    "Y": 43.45
+  },
+  {
+    "Map": "wm005-field-00",
+    "Kind": "cave",
+    "X": 49.53,
+    "Y": 81.62
+  },
+  {
+    "Map": "wm005-field-00",
+    "Kind": "tree",
+    "X": 87.76,
+    "Y": 63.03
+  },
+  {
+    "Map": "wm005-field-00",
+    "Kind": "tree",
+    "X": 25.07,
+    "Y": 70.24
+  },
+  {
+    "Map": "wm005-field-00",
+    "Kind": "tree",
+    "X": 47.3,
+    "Y": 46.26
+  },
+  {
+    "Map": "wm005-field-00",
+    "Kind": "tree",
+    "X": 52.42,
+    "Y": 69.83
+  },
+  {
+    "Map": "wm005-field-00",
+    "Kind": "tree",
+    "X": 39.69,
+    "Y": 31.58
+  },
+  {
+    "Map": "wm005-field-00",
+    "Kind": "tree",
+    "X": 62.2,
+    "Y": 35.39
+  },
+  {
+    "Map": "wm005-field-00",
+    "Kind": "tree",
+    "X": 11.98,
+    "Y": 45.05
+  },
+  {
+    "Map": "wm005-field-00",
+    "Kind": "tree",
+    "X": 71.03,
+    "Y": 67.68
+  },
+  {
+    "Map": "wm005-field-00",
+    "Kind": "gimmick",
+    "X": 30.76,
+    "Y": 54.45
+  },
+  {
+    "Map": "wm005-field-00",
+    "Kind": "gimmick",
+    "X": 44.92,
+    "Y": 27.06
+  },
+  {
+    "Map": "wm005-field-00",
+    "Kind": "gimmick",
+    "X": 41.26,
+    "Y": 79.75
+  },
+  {
+    "Map": "wm005-field-00",
+    "Kind": "gimmick",
+    "X": 35.48,
+    "Y": 41.86
+  },
+  {
+    "Map": "wm005-field-00",
+    "Kind": "gimmick",
+    "X": 9.94,
+    "Y": 28.01
+  },
+  {
+    "Map": "wm005-field-00",
+    "Kind": "gimmick",
+    "X": 26.42,
+    "Y": 55.08
+  },
+  {
+    "Map": "wm005-field-00",
+    "Kind": "portal",
+    "X": 91.41,
+    "Y": 28.91
+  },
+  {
+    "Map": "wm005-field-00",
+    "Kind": "flower",
+    "X": 93.45,
+    "Y": 67.78
+  },
+  {
+    "Map": "wm005-field-00",
+    "Kind": "flower",
+    "X": 58.41,
+    "Y": 46.73
+  },
+  {
+    "Map": "wm005-field-00",
+    "Kind": "flower",
+    "X": 7.93,
+    "Y": 34.43
+  },
+  {
+    "Map": "wm005-field-00",
+    "Kind": "flower",
+    "X": 14.91,
+    "Y": 22.49
+  },
+  {
+    "Map": "wm005-field-00",
+    "Kind": "flower",
+    "X": 65.17,
+    "Y": 67.61
+  },
+  {
+    "Map": "wm005-field-00",
+    "Kind": "flower",
+    "X": 82.59,
+    "Y": 44.68
+  },
+  {
+    "Map": "wm005-field-00",
+    "Kind": "flower",
+    "X": 47.09,
+    "Y": 72.34
+  },
+  {
+    "Map": "wm005-field-00",
+    "Kind": "flower",
+    "X": 36.49,
+    "Y": 78.92
+  },
+  {
+    "Map": "wm005-field-00",
+    "Kind": "flower",
+    "X": 93.05,
+    "Y": 59.21
+  },
+  {
+    "Map": "wm005-field-00",
+    "Kind": "flower",
+    "X": 91.25,
+    "Y": 36.52
+  },
+  {
+    "Map": "wm005-field-00",
+    "Kind": "flower",
+    "X": 56.34,
+    "Y": 27.6
+  },
+  {
+    "Map": "wm005-field-00",
+    "Kind": "flower",
+    "X": 31.38,
+    "Y": 20.91
+  },
+  {
+    "Map": "wm005-field-00",
+    "Kind": "flower",
+    "X": 66.73,
+    "Y": 29.98
+  },
+  {
+    "Map": "wm005-field-00",
+    "Kind": "flower",
+    "X": 16.7,
+    "Y": 71.04
+  },
+  {
+    "Map": "wm005-field-00",
+    "Kind": "flower",
+    "X": 89.59,
+    "Y": 20.21
+  },
+  {
+    "Map": "wm006-dungeon00-00",
+    "Kind": "door",
+    "X": 50.03,
+    "Y": 99.36
+  },
+  {
+    "Map": "wm006-dungeon00-00",
+    "Kind": "up",
+    "X": 54.01,
+    "Y": 3.99
+  },
+  {
+    "Map": "wm006-dungeon00-00",
+    "Kind": "tree",
+    "X": 53.57,
+    "Y": 82.86
+  },
+  {
+    "Map": "wm006-dungeon00-01",
+    "Kind": "up",
+    "X": 4.07,
+    "Y": 46.21
+  },
+  {
+    "Map": "wm006-dungeon00-01",
+    "Kind": "down",
+    "X": 44.86,
+    "Y": 4.14
+  },
+  {
+    "Map": "wm006-dungeon00-02",
+    "Kind": "up",
+    "X": 46.07,
+    "Y": 96
+  },
+  {
+    "Map": "wm006-dungeon00-02",
+    "Kind": "down",
+    "X": 4,
+    "Y": 54.64
+  },
+  {
+    "Map": "wm006-dungeon00-03",
+    "Kind": "up",
+    "X": 53.98,
+    "Y": 3.89
+  },
+  {
+    "Map": "wm006-dungeon00-03",
+    "Kind": "down",
+    "X": 53.94,
+    "Y": 96.05
+  },
+  {
+    "Map": "wm006-dungeon00-03",
+    "Kind": "tree",
+    "X": 53.57,
+    "Y": 82.86
+  },
+  {
+    "Map": "wm006-dungeon00-04",
+    "Kind": "down",
+    "X": 45.86,
+    "Y": 4.29
+  },
+  {
+    "Map": "wm006-dungeon00-04",
+    "Kind": "warp",
+    "X": 82.14,
+    "Y": 39.29
+  },
+  {
+    "Map": "wm006-dungeon00-05",
+    "Kind": "up",
+    "X": 46.07,
+    "Y": 95.71
+  },
+  {
+    "Map": "wm006-dungeon00-05",
+    "Kind": "gimmick",
+    "X": 50.14,
+    "Y": 51.34
+  },
+  {
+    "Map": "wm006-dungeon00-05",
+    "Kind": "gimmick",
+    "X": 72.85,
+    "Y": 66.18
+  },
+  {
+    "Map": "wm006-dungeon00-05",
+    "Kind": "warp",
+    "X": 88.86,
+    "Y": 49.94
+  },
+  {
+    "Map": "wm006-dungeon00-06",
+    "Kind": "up",
+    "X": 53.79,
+    "Y": 3.93
+  },
+  {
+    "Map": "wm006-dungeon00-06",
+    "Kind": "down",
+    "X": 53.79,
+    "Y": 96.14
+  },
+  {
+    "Map": "wm006-dungeon00-06",
+    "Kind": "tree",
+    "X": 53.57,
+    "Y": 82.86
+  },
+  {
+    "Map": "wm006-dungeon00-07",
+    "Kind": "up",
+    "X": 45.93,
+    "Y": 96.07
+  },
+  {
+    "Map": "wm006-dungeon00-07",
+    "Kind": "down",
+    "X": 45.93,
+    "Y": 3.93
+  },
+  {
+    "Map": "wm006-dungeon00-07",
+    "Kind": "gimmick",
+    "X": 57.86,
+    "Y": 57
+  },
+  {
+    "Map": "wm006-dungeon00-07",
+    "Kind": "gimmick",
+    "X": 50,
+    "Y": 82.14
+  },
+  {
+    "Map": "wm006-dungeon00-08",
+    "Kind": "up",
+    "X": 53.86,
+    "Y": 3.93
+  },
+  {
+    "Map": "wm006-dungeon00-08",
+    "Kind": "down",
+    "X": 53.71,
+    "Y": 96.07
+  },
+  {
+    "Map": "wm006-dungeon00-08",
+    "Kind": "tree",
+    "X": 53.57,
+    "Y": 82.86
+  },
+  {
+    "Map": "wm006-dungeon00-09",
+    "Kind": "down",
+    "X": 45.77,
+    "Y": 4.07
+  },
+  {
+    "Map": "wm006-dungeon00-09",
+    "Kind": "warp",
+    "X": 60.71,
+    "Y": 65
+  },
+  {
+    "Map": "wm006-dungeon00-10",
+    "Kind": "gimmick",
+    "X": 46.87,
+    "Y": 87.3
+  },
+  {
+    "Map": "wm006-dungeon00-10",
+    "Kind": "gimmick",
+    "X": 80.5,
+    "Y": 42.86
+  },
+  {
+    "Map": "wm006-dungeon00-10",
+    "Kind": "warp",
+    "X": 88.86,
+    "Y": 49.94
+  },
+  {
+    "Map": "wm006-dungeon00-10",
+    "Kind": "warp",
+    "X": 57.14,
+    "Y": 50
+  },
+  {
+    "Map": "wm006-dungeon00-11",
+    "Kind": "up",
+    "X": 45.07,
+    "Y": 95.71
+  },
+  {
+    "Map": "wm006-dungeon00-11",
+    "Kind": "warp",
+    "X": 49.95,
+    "Y": 10.79
+  },
+  {
+    "Map": "wm006-dungeon00-12",
+    "Kind": "up",
+    "X": 53.86,
+    "Y": 4
+  },
+  {
+    "Map": "wm006-dungeon00-12",
+    "Kind": "down",
+    "X": 53.71,
+    "Y": 96.07
+  },
+  {
+    "Map": "wm006-dungeon00-12",
+    "Kind": "tree",
+    "X": 53.57,
+    "Y": 82.86
+  },
+  {
+    "Map": "wm006-dungeon00-13",
+    "Kind": "up",
+    "X": 4.07,
+    "Y": 45.86
+  },
+  {
+    "Map": "wm006-dungeon00-13",
+    "Kind": "down",
+    "X": 46.43,
+    "Y": 4.07
+  },
+  {
+    "Map": "wm006-dungeon00-13",
+    "Kind": "ladder",
+    "X": 53.75,
+    "Y": 42.86
+  },
+  {
+    "Map": "wm006-dungeon00-13",
+    "Kind": "gimmick",
+    "X": 44.32,
+    "Y": 88
+  },
+  {
+    "Map": "wm006-dungeon00-13",
+    "Kind": "gimmick",
+    "X": 83.86,
+    "Y": 29.29
+  },
+  {
+    "Map": "wm006-dungeon00-13",
+    "Kind": "gimmick",
+    "X": 44.29,
+    "Y": 12.36
+  },
+  {
+    "Map": "wm006-dungeon00-13",
+    "Kind": "gimmick",
+    "X": 62.86,
+    "Y": 71.29
+  },
+  {
+    "Map": "wm006-dungeon00-13",
+    "Kind": "gimmick",
+    "X": 43.43,
+    "Y": 29.29
+  },
+  {
+    "Map": "wm006-dungeon00-13",
+    "Kind": "gimmick",
+    "X": 80.57,
+    "Y": 33.57
+  },
+  {
+    "Map": "wm006-dungeon00-13",
+    "Kind": "gimmick",
+    "X": 9.75,
+    "Y": 57.86
+  },
+  {
+    "Map": "wm006-dungeon00-13",
+    "Kind": "gimmick",
+    "X": 85.64,
+    "Y": 45
+  },
+  {
+    "Map": "wm006-dungeon00-13",
+    "Kind": "gimmick",
+    "X": 62.11,
+    "Y": 58.89
+  },
+  {
+    "Map": "wm006-dungeon00-13",
+    "Kind": "gimmick",
+    "X": 62.86,
+    "Y": 68.93
+  },
+  {
+    "Map": "wm006-dungeon00-14",
+    "Kind": "up",
+    "X": 46.07,
+    "Y": 96.14
+  },
+  {
+    "Map": "wm006-dungeon00-14",
+    "Kind": "down",
+    "X": 4.01,
+    "Y": 54.52
+  },
+  {
+    "Map": "wm006-dungeon00-14",
+    "Kind": "tree",
+    "X": 45.51,
+    "Y": 85.31
+  },
+  {
+    "Map": "wm006-dungeon00-14",
+    "Kind": "gimmick",
+    "X": 73.29,
+    "Y": 35.09
+  },
+  {
+    "Map": "wm006-dungeon00-14",
+    "Kind": "gimmick",
+    "X": 16.09,
+    "Y": 35.77
+  },
+  {
+    "Map": "wm006-dungeon00-15",
+    "Kind": "down",
+    "X": 54,
+    "Y": 96.14
+  },
+  {
+    "Map": "wm006-field-00",
+    "Kind": "cave",
+    "X": 50,
+    "Y": 49.54
+  },
+  {
+    "Map": "wm101-dungeon00-00",
+    "Kind": "warp",
+    "X": 50,
+    "Y": 50
+  },
+  {
+    "Map": "wm101-dungeon00-01",
+    "Kind": "warp",
+    "X": 50,
+    "Y": 50
+  },
+  {
+    "Map": "wm101-dungeon00-02",
+    "Kind": "warp",
+    "X": 50,
+    "Y": 50
+  },
+  {
+    "Map": "wm101-dungeon00-03",
+    "Kind": "warp",
+    "X": 50,
+    "Y": 50
+  },
+  {
+    "Map": "wm101-dungeon00-04",
+    "Kind": "warp",
+    "X": 50,
+    "Y": 50
+  },
+  {
+    "Map": "wm101-dungeon00-05",
+    "Kind": "warp",
+    "X": 50,
+    "Y": 50
+  },
+  {
+    "Map": "wm101-dungeon00-06",
+    "Kind": "warp",
+    "X": 50,
+    "Y": 50
+  },
+  {
+    "Map": "wm101-dungeon00-07",
+    "Kind": "warp",
+    "X": 50,
+    "Y": 50
+  },
+  {
+    "Map": "wm101-dungeon00-08",
+    "Kind": "warp",
+    "X": 50,
+    "Y": 50
+  },
+  {
+    "Map": "wm101-dungeon00-09",
+    "Kind": "warp",
+    "X": 50,
+    "Y": 50
+  },
+  {
+    "Map": "wm101-dungeon00-10",
+    "Kind": "warp",
+    "X": 50,
+    "Y": 50
+  },
+  {
+    "Map": "wm101-dungeon00-11",
+    "Kind": "warp",
+    "X": 50,
+    "Y": 50
+  },
+  {
+    "Map": "wm101-dungeon00-12",
+    "Kind": "warp",
+    "X": 50,
+    "Y": 50
+  },
+  {
+    "Map": "wm101-dungeon00-13",
+    "Kind": "warp",
+    "X": 50,
+    "Y": 50
+  },
+  {
+    "Map": "wm101-dungeon00-15",
+    "Kind": "warp",
+    "X": 50,
+    "Y": 50
+  }
+]

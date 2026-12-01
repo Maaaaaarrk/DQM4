@@ -14,6 +14,24 @@ const SPRITE = {
   tree: "maps/icons/tree.png",
   cave: "maps/icons/cave.png",
   door: "maps/icons/door.png",
+  up: "maps/icons/up.png",
+  down: "maps/icons/down.png",
+  ladder: "maps/icons/ladder.png",
+  gimmick: "maps/icons/gimmick.png",
+  portal: "maps/icons/portal.png",
+  warp: "maps/icons/warp.png",
+  safari: "maps/icons/safari.png",
+  expedition: "maps/icons/expedition.png",
+  shop: "maps/icons/shop.png",
+  bank: "maps/icons/bank.png",
+  comm: "maps/icons/comm.png",
+  accessory: "maps/icons/accessory.png",
+  arena: "maps/icons/arena.png",
+  ranch: "maps/icons/ranch.png",
+  medal: "maps/icons/medal.png",
+  storage: "maps/icons/storage.png",
+  quest: "maps/icons/quest.png",
+  partner: "maps/icons/partner.png",
 } as const;
 
 export type MapPartyMember = {
@@ -168,9 +186,9 @@ export function MapMarkToggle({
 }
 
 function MapMarkers({ markers, compact }: { markers: readonly MapMarker[]; compact: boolean }) {
-  return markers.map((marker) => (
+  return markers.map((marker, index) => (
     <span
-      key={`${marker.kind}-${marker.x}-${marker.y}`}
+      key={`${index}:${marker.kind}:${marker.x}:${marker.y}`}
       className="pointer-events-none absolute z-10 -translate-x-1/2 -translate-y-1/2"
       style={{ left: `${marker.x}%`, top: `${marker.y}%`, width: "6%" }}
     >

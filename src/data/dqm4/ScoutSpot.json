@@ -1,6 +1,6 @@
 [
   {
-    "MonsterId": 101,
+    "MonsterId": 229,
     "Area": "The Parchland",
     "AreaJa": "カラット荒野",
     "Time": null,
@@ -9,138 +9,18 @@
   },
   {
     "MonsterId": 101,
-    "Area": "Witherwood Plains",
-    "AreaJa": "カレキ平原",
-    "Time": null,
-    "Where": null,
-    "Boss": false
-  },
-  {
-    "MonsterId": 101,
-    "Area": "Witherwood Plains",
-    "AreaJa": "カレキ平原",
-    "Time": null,
-    "Where": "In water",
-    "Boss": false
-  },
-  {
-    "MonsterId": 101,
-    "Area": "The Sogswamp",
-    "AreaJa": "ジメジメ湿原",
-    "Time": null,
-    "Where": null,
-    "Boss": false
-  },
-  {
-    "MonsterId": 103,
-    "Area": "Shrine of Serenity, Interior",
-    "AreaJa": "沈黙のほこら・地下１階",
-    "Time": null,
-    "Where": null,
-    "Boss": false
-  },
-  {
-    "MonsterId": 103,
-    "Area": "Shrine of Serenity, Interior",
-    "AreaJa": "沈黙のほこら・地下１階",
-    "Time": null,
-    "Where": "Low air",
-    "Boss": false
-  },
-  {
-    "MonsterId": 106,
-    "Area": "Witherwood Plains",
-    "AreaJa": "カレキ平原",
-    "Time": null,
-    "Where": null,
-    "Boss": false
-  },
-  {
-    "MonsterId": 106,
-    "Area": "Witherwood Plains",
-    "AreaJa": "カレキ平原",
-    "Time": null,
-    "Where": "Low air",
-    "Boss": false
-  },
-  {
-    "MonsterId": 116,
-    "Area": "Witherwood Plains",
-    "AreaJa": "カレキ平原",
-    "Time": null,
-    "Where": null,
-    "Boss": false
-  },
-  {
-    "MonsterId": 116,
-    "Area": "Witherwood Plains",
-    "AreaJa": "カレキ平原",
-    "Time": null,
-    "Where": "Low air",
-    "Boss": false
-  },
-  {
-    "MonsterId": 128,
-    "Area": "Witherwood Plains",
-    "AreaJa": "カレキ平原",
-    "Time": null,
-    "Where": null,
-    "Boss": false
-  },
-  {
-    "MonsterId": 128,
-    "Area": "Witherwood Plains",
-    "AreaJa": "カレキ平原",
-    "Time": null,
-    "Where": "Low air",
-    "Boss": false
-  },
-  {
-    "MonsterId": 130,
-    "Area": "The Spelunk",
-    "AreaJa": "荒れ地の洞くつ",
-    "Time": null,
-    "Where": null,
-    "Boss": false
-  },
-  {
-    "MonsterId": 140,
-    "Area": "The Sogswamp",
-    "AreaJa": "ジメジメ湿原",
-    "Time": null,
-    "Where": null,
-    "Boss": false
-  },
-  {
-    "MonsterId": 140,
-    "Area": "The Sogswamp",
-    "AreaJa": "ジメジメ湿原",
-    "Time": null,
-    "Where": "Low air",
-    "Boss": false
-  },
-  {
-    "MonsterId": 142,
-    "Area": "The Sogswamp",
-    "AreaJa": "ジメジメ湿原",
-    "Time": null,
-    "Where": null,
-    "Boss": false
-  },
-  {
-    "MonsterId": 142,
-    "Area": "The Sogswamp",
-    "AreaJa": "ジメジメ湿原",
-    "Time": null,
-    "Where": "Low air",
-    "Boss": false
-  },
-  {
-    "MonsterId": 149,
     "Area": "The Parchland",
     "AreaJa": "カラット荒野",
-    "Time": "Night",
+    "Time": null,
     "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 643,
+    "Area": "The Parchland",
+    "AreaJa": "カラット荒野",
+    "Time": "Day",
+    "Where": "Underground",
     "Boss": false
   },
   {
@@ -152,27 +32,59 @@
     "Boss": false
   },
   {
-    "MonsterId": 149,
-    "Area": "The Sogswamp",
-    "AreaJa": "ジメジメ湿原",
-    "Time": "Night",
-    "Where": "Low air",
+    "MonsterId": 643,
+    "Area": "The Parchland",
+    "AreaJa": "カラット荒野",
+    "Time": "Day",
+    "Where": null,
     "Boss": false
   },
   {
-    "MonsterId": 157,
-    "Area": "The Spelunk",
-    "AreaJa": "荒れ地の洞くつ",
+    "MonsterId": 149,
+    "Area": "The Parchland",
+    "AreaJa": "カラット荒野",
+    "Time": "Night",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 218,
+    "Area": "The Parchland",
+    "AreaJa": "カラット荒野",
     "Time": null,
     "Where": null,
     "Boss": false
   },
   {
-    "MonsterId": 157,
-    "Area": "The Spelunk",
-    "AreaJa": "荒れ地の洞くつ",
+    "MonsterId": 273,
+    "Area": "The Parchland",
+    "AreaJa": "カラット荒野",
     "Time": null,
-    "Where": "Low air",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 644,
+    "Area": "The Parchland",
+    "AreaJa": "カラット荒野",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 252,
+    "Area": "The Parchland",
+    "AreaJa": "カラット荒野",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 222,
+    "Area": "The Parchland",
+    "AreaJa": "カラット荒野",
+    "Time": "Day",
+    "Where": null,
     "Boss": false
   },
   {
@@ -184,15 +96,7 @@
     "Boss": false
   },
   {
-    "MonsterId": 171,
-    "Area": "Witherwood Plains",
-    "AreaJa": "カレキ平原",
-    "Time": "Day",
-    "Where": null,
-    "Boss": false
-  },
-  {
-    "MonsterId": 187,
+    "MonsterId": 106,
     "Area": "Witherwood Plains",
     "AreaJa": "カレキ平原",
     "Time": null,
@@ -203,54 +107,14 @@
     "MonsterId": 187,
     "Area": "Witherwood Plains",
     "AreaJa": "カレキ平原",
-    "Time": "Night",
-    "Where": "Low air",
-    "Boss": false
-  },
-  {
-    "MonsterId": 188,
-    "Area": "Shrine of Serenity, Interior",
-    "AreaJa": "沈黙のほこら・地下１階",
     "Time": null,
     "Where": null,
     "Boss": false
   },
   {
-    "MonsterId": 188,
-    "Area": "Shrine of Serenity, Interior",
-    "AreaJa": "沈黙のほこら・地下１階",
-    "Time": null,
-    "Where": "Low air",
-    "Boss": false
-  },
-  {
-    "MonsterId": 191,
-    "Area": "Shrine of Serenity, Interior",
-    "AreaJa": "沈黙のほこら・地下１階",
-    "Time": null,
-    "Where": null,
-    "Boss": false
-  },
-  {
-    "MonsterId": 194,
-    "Area": "The Spelunk",
-    "AreaJa": "荒れ地の洞くつ",
-    "Time": null,
-    "Where": null,
-    "Boss": false
-  },
-  {
-    "MonsterId": 194,
-    "Area": "The Spelunk",
-    "AreaJa": "荒れ地の洞くつ",
-    "Time": null,
-    "Where": "Low air",
-    "Boss": false
-  },
-  {
-    "MonsterId": 204,
-    "Area": "Shrine of Serenity, Interior",
-    "AreaJa": "沈黙のほこら・地下１階",
+    "MonsterId": 260,
+    "Area": "The Sogswamp",
+    "AreaJa": "ジメジメ湿原",
     "Time": null,
     "Where": null,
     "Boss": false
@@ -264,94 +128,6 @@
     "Boss": false
   },
   {
-    "MonsterId": 218,
-    "Area": "The Parchland",
-    "AreaJa": "カラット荒野",
-    "Time": null,
-    "Where": null,
-    "Boss": false
-  },
-  {
-    "MonsterId": 218,
-    "Area": "The Parchland",
-    "AreaJa": "カラット荒野",
-    "Time": "Night",
-    "Where": "Low air",
-    "Boss": false
-  },
-  {
-    "MonsterId": 222,
-    "Area": "The Parchland",
-    "AreaJa": "カラット荒野",
-    "Time": "Day",
-    "Where": null,
-    "Boss": false
-  },
-  {
-    "MonsterId": 229,
-    "Area": "The Parchland",
-    "AreaJa": "カラット荒野",
-    "Time": null,
-    "Where": null,
-    "Boss": false
-  },
-  {
-    "MonsterId": 229,
-    "Area": "The Parchland",
-    "AreaJa": "カラット荒野",
-    "Time": "Night",
-    "Where": "Low air",
-    "Boss": false
-  },
-  {
-    "MonsterId": 229,
-    "Area": "The Parchland",
-    "AreaJa": "カラット荒野",
-    "Time": "Day",
-    "Where": "Underground",
-    "Boss": false
-  },
-  {
-    "MonsterId": 236,
-    "Area": "The Sogswamp",
-    "AreaJa": "ジメジメ湿原",
-    "Time": null,
-    "Where": null,
-    "Boss": false
-  },
-  {
-    "MonsterId": 236,
-    "Area": "The Sogswamp",
-    "AreaJa": "ジメジメ湿原",
-    "Time": null,
-    "Where": "Low air",
-    "Boss": false
-  },
-  {
-    "MonsterId": 238,
-    "Area": "The Spelunk",
-    "AreaJa": "荒れ地の洞くつ",
-    "Time": null,
-    "Where": null,
-    "Boss": false
-  },
-  {
-    "MonsterId": 238,
-    "Area": "The Spelunk",
-    "AreaJa": "荒れ地の洞くつ",
-    "Time": null,
-    "Where": "Low air",
-    "Boss": false
-  },
-  {
-    "MonsterId": 252,
-    "Area": "The Parchland",
-    "AreaJa": "カラット荒野",
-    "Time": null,
-    "Where": null,
-    "Boss": false
-  },
-  {
     "MonsterId": 254,
     "Area": "The Sogswamp",
     "AreaJa": "ジメジメ湿原",
@@ -360,10 +136,26 @@
     "Boss": false
   },
   {
-    "MonsterId": 259,
+    "MonsterId": 116,
     "Area": "Witherwood Plains",
     "AreaJa": "カレキ平原",
-    "Time": "Night",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 128,
+    "Area": "Witherwood Plains",
+    "AreaJa": "カレキ平原",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 171,
+    "Area": "Witherwood Plains",
+    "AreaJa": "カレキ平原",
+    "Time": "Day",
     "Where": null,
     "Boss": false
   },
@@ -376,7 +168,23 @@
     "Boss": false
   },
   {
-    "MonsterId": 260,
+    "MonsterId": 901,
+    "Area": "Witherwood Plains",
+    "AreaJa": "カレキ平原",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 140,
+    "Area": "The Sogswamp",
+    "AreaJa": "ジメジメ湿原",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 101,
     "Area": "The Sogswamp",
     "AreaJa": "ジメジメ湿原",
     "Time": null,
@@ -384,7 +192,87 @@
     "Boss": false
   },
   {
-    "MonsterId": 260,
+    "MonsterId": 236,
+    "Area": "The Sogswamp",
+    "AreaJa": "ジメジメ湿原",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 645,
+    "Area": "The Sogswamp",
+    "AreaJa": "ジメジメ湿原",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 101,
+    "Area": "Witherwood Plains",
+    "AreaJa": "カレキ平原",
+    "Time": "Day",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 187,
+    "Area": "Witherwood Plains",
+    "AreaJa": "カレキ平原",
+    "Time": "Day",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 101,
+    "Area": "Witherwood Plains",
+    "AreaJa": "カレキ平原",
+    "Time": "Night",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 187,
+    "Area": "Witherwood Plains",
+    "AreaJa": "カレキ平原",
+    "Time": "Night",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 101,
+    "Area": "Witherwood Plains",
+    "AreaJa": "カレキ平原",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 643,
+    "Area": "The Sogswamp",
+    "AreaJa": "ジメジメ湿原",
+    "Time": "Day",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 149,
+    "Area": "The Sogswamp",
+    "AreaJa": "ジメジメ湿原",
+    "Time": "Night",
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 901,
+    "Area": "The Sogswamp",
+    "AreaJa": "ジメジメ湿原",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 142,
     "Area": "The Sogswamp",
     "AreaJa": "ジメジメ湿原",
     "Time": null,
@@ -392,49 +280,17 @@
     "Boss": false
   },
   {
-    "MonsterId": 260,
-    "Area": "Shrine of Serenity, Interior",
-    "AreaJa": "沈黙のほこら・地下１階",
-    "Time": null,
-    "Where": null,
-    "Boss": false
-  },
-  {
-    "MonsterId": 260,
-    "Area": "Shrine of Serenity, Interior",
-    "AreaJa": "沈黙のほこら・地下１階",
-    "Time": null,
-    "Where": "In water",
-    "Boss": false
-  },
-  {
-    "MonsterId": 273,
-    "Area": "The Parchland",
-    "AreaJa": "カラット荒野",
-    "Time": null,
-    "Where": null,
-    "Boss": false
-  },
-  {
-    "MonsterId": 273,
-    "Area": "The Parchland",
-    "AreaJa": "カラット荒野",
+    "MonsterId": 259,
+    "Area": "Witherwood Plains",
+    "AreaJa": "カレキ平原",
     "Time": "Night",
-    "Where": "Low air",
+    "Where": null,
     "Boss": false
   },
   {
     "MonsterId": 313,
     "Area": "The Parchland",
     "AreaJa": "カラット荒野",
-    "Time": null,
-    "Where": null,
-    "Boss": true
-  },
-  {
-    "MonsterId": 320,
-    "Area": "Witherwood Plains",
-    "AreaJa": "カレキ平原",
     "Time": null,
     "Where": null,
     "Boss": true
@@ -448,31 +304,15 @@
     "Boss": true
   },
   {
-    "MonsterId": 643,
-    "Area": "The Parchland",
-    "AreaJa": "カラット荒野",
-    "Time": "Day",
+    "MonsterId": 320,
+    "Area": "Witherwood Plains",
+    "AreaJa": "カレキ平原",
+    "Time": null,
     "Where": null,
-    "Boss": false
+    "Boss": true
   },
   {
     "MonsterId": 643,
-    "Area": "The Parchland",
-    "AreaJa": "カラット荒野",
-    "Time": "Day",
-    "Where": "Underground",
-    "Boss": false
-  },
-  {
-    "MonsterId": 643,
-    "Area": "The Sogswamp",
-    "AreaJa": "ジメジメ湿原",
-    "Time": "Day",
-    "Where": null,
-    "Boss": false
-  },
-  {
-    "MonsterId": 644,
     "Area": "The Parchland",
     "AreaJa": "カラット荒野",
     "Time": null,
@@ -480,25 +320,3145 @@
     "Boss": false
   },
   {
-    "MonsterId": 645,
-    "Area": "The Sogswamp",
-    "AreaJa": "ジメジメ湿原",
+    "MonsterId": 101,
+    "Area": "Witherwood Plains",
+    "AreaJa": "カレキ平原",
     "Time": null,
-    "Where": null,
+    "Where": "In water",
     "Boss": false
   },
   {
-    "MonsterId": 645,
-    "Area": "The Sogswamp",
-    "AreaJa": "ジメジメ湿原",
+    "MonsterId": 194,
+    "Area": "The Spelunk",
+    "AreaJa": "荒れ地の洞くつ",
     "Time": null,
     "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 157,
+    "Area": "The Spelunk",
+    "AreaJa": "荒れ地の洞くつ",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 238,
+    "Area": "The Spelunk",
+    "AreaJa": "荒れ地の洞くつ",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 130,
+    "Area": "The Spelunk",
+    "AreaJa": "荒れ地の洞くつ",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 191,
+    "Area": "Shrine of Serenity, Interior",
+    "AreaJa": "沈黙のほこら・地下１階",
+    "Time": null,
+    "Where": null,
     "Boss": false
   },
   {
     "MonsterId": 645,
     "Area": "Shrine of Serenity, Interior",
     "AreaJa": "沈黙のほこら・地下１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 260,
+    "Area": "Shrine of Serenity, Interior",
+    "AreaJa": "沈黙のほこら・地下１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 204,
+    "Area": "Shrine of Serenity, Interior",
+    "AreaJa": "沈黙のほこら・地下１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 103,
+    "Area": "Shrine of Serenity, Interior",
+    "AreaJa": "沈黙のほこら・地下１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 188,
+    "Area": "Shrine of Serenity, Interior",
+    "AreaJa": "沈黙のほこら・地下１階",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 260,
+    "Area": "Shrine of Serenity, Interior",
+    "AreaJa": "沈黙のほこら・地下１階",
+    "Time": null,
+    "Where": "In water",
+    "Boss": false
+  },
+  {
+    "MonsterId": 140,
+    "Area": "The Sogswamp",
+    "AreaJa": "ジメジメ湿原",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 106,
+    "Area": "Witherwood Plains",
+    "AreaJa": "カレキ平原",
+    "Time": "Day",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 106,
+    "Area": "Witherwood Plains",
+    "AreaJa": "カレキ平原",
+    "Time": "Night",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 665,
+    "Area": "Soleil Sands",
+    "AreaJa": "トコナッツ海岸",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 263,
+    "Area": "Soleil Sands",
+    "AreaJa": "トコナッツ海岸",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 183,
+    "Area": "Soleil Sands",
+    "AreaJa": "トコナッツ海岸",
+    "Time": "Day",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 231,
+    "Area": "Soleil Sands",
+    "AreaJa": "トコナッツ海岸",
+    "Time": "Night",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 657,
+    "Area": "Soleil Sands",
+    "AreaJa": "トコナッツ海岸",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 138,
+    "Area": "Soleil Sands",
+    "AreaJa": "トコナッツ海岸",
+    "Time": "Day",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 132,
+    "Area": "Soleil Sands",
+    "AreaJa": "トコナッツ海岸",
+    "Time": "Night",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 230,
+    "Area": "Soleil Sands",
+    "AreaJa": "トコナッツ海岸",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 161,
+    "Area": "Soleil Sands",
+    "AreaJa": "トコナッツ海岸",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 901,
+    "Area": "Soleil Sands",
+    "AreaJa": "トコナッツ海岸",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 126,
+    "Area": "Soleil Sands",
+    "AreaJa": "トコナッツ海岸",
+    "Time": null,
+    "Where": "Underground",
+    "Boss": false
+  },
+  {
+    "MonsterId": 126,
+    "Area": "Soleil Sands",
+    "AreaJa": "トコナッツ海岸",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 822,
+    "Area": "Soleil Sands",
+    "AreaJa": "トコナッツ海岸",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 664,
+    "Area": "Tourbillon Seabed",
+    "AreaJa": "うずしお海底",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 195,
+    "Area": "Tourbillon Seabed",
+    "AreaJa": "うずしお海底",
+    "Time": "Day",
+    "Where": "Underground",
+    "Boss": false
+  },
+  {
+    "MonsterId": 206,
+    "Area": "Tourbillon Seabed",
+    "AreaJa": "うずしお海底",
+    "Time": "Night",
+    "Where": "Underground",
+    "Boss": false
+  },
+  {
+    "MonsterId": 257,
+    "Area": "Tourbillon Seabed",
+    "AreaJa": "うずしお海底",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 664,
+    "Area": "Tourbillon Seabed",
+    "AreaJa": "うずしお海底",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 653,
+    "Area": "Tourbillon Seabed",
+    "AreaJa": "うずしお海底",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 109,
+    "Area": "Tourbillon Seabed",
+    "AreaJa": "うずしお海底",
+    "Time": "Day",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 186,
+    "Area": "Tourbillon Seabed",
+    "AreaJa": "うずしお海底",
+    "Time": "Night",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 306,
+    "Area": "Tourbillon Seabed",
+    "AreaJa": "うずしお海底",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 950,
+    "Area": "Tourbillon Seabed",
+    "AreaJa": "うずしお海底",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 198,
+    "Area": "Tourbillon Seabed",
+    "AreaJa": "うずしお海底",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 753,
+    "Area": "Tourbillon Seabed",
+    "AreaJa": "うずしお海底",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 198,
+    "Area": "Tourbillon Seabed",
+    "AreaJa": "うずしお海底",
+    "Time": null,
+    "Where": "中空",
+    "Boss": false
+  },
+  {
+    "MonsterId": 653,
+    "Area": "Tourbillon Seabed",
+    "AreaJa": "うずしお海底",
+    "Time": null,
+    "Where": "高空",
+    "Boss": false
+  },
+  {
+    "MonsterId": 198,
+    "Area": "Tourbillon Seabed",
+    "AreaJa": "うずしお海底",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 104,
+    "Area": "Tourbillon Seabed",
+    "AreaJa": "うずしお海底",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 104,
+    "Area": "Tourbillon Seabed",
+    "AreaJa": "うずしお海底",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 104,
+    "Area": "Tourbillon Seabed",
+    "AreaJa": "うずしお海底",
+    "Time": null,
+    "Where": "中空",
+    "Boss": false
+  },
+  {
+    "MonsterId": 195,
+    "Area": "Tourbillon Seabed",
+    "AreaJa": "うずしお海底",
+    "Time": "Day",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 206,
+    "Area": "Tourbillon Seabed",
+    "AreaJa": "うずしお海底",
+    "Time": "Night",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 664,
+    "Area": "Tourbillon Seabed",
+    "AreaJa": "うずしお海底",
+    "Time": null,
+    "Where": "中空",
+    "Boss": false
+  },
+  {
+    "MonsterId": 653,
+    "Area": "Tourbillon Seabed",
+    "AreaJa": "うずしお海底",
+    "Time": null,
+    "Where": "中空",
+    "Boss": false
+  },
+  {
+    "MonsterId": 664,
+    "Area": "Tourbillon Seabed",
+    "AreaJa": "うずしお海底",
+    "Time": null,
+    "Where": "高空",
+    "Boss": false
+  },
+  {
+    "MonsterId": 653,
+    "Area": "Tourbillon Seabed",
+    "AreaJa": "うずしお海底",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 271,
+    "Area": "The Sunken Ship, Lower Deck",
+    "AreaJa": "沈没船・下層",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 271,
+    "Area": "The Sunken Ship, Lower Deck",
+    "AreaJa": "沈没船・下層",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 155,
+    "Area": "The Sunken Ship, Lower Deck",
+    "AreaJa": "沈没船・下層",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 245,
+    "Area": "The Sunken Ship, Lower Deck",
+    "AreaJa": "沈没船・下層",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 131,
+    "Area": "The Sunken Ship, Lower Deck",
+    "AreaJa": "沈没船・下層",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 1022,
+    "Area": "The Sunken Ship, Lower Deck",
+    "AreaJa": "沈没船・下層",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 802,
+    "Area": "The Sunken Ship, Upper Deck",
+    "AreaJa": "沈没船・上層",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 245,
+    "Area": "The Sunken Ship, Upper Deck",
+    "AreaJa": "沈没船・上層",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 1022,
+    "Area": "The Sunken Ship, Upper Deck",
+    "AreaJa": "沈没船・上層",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 820,
+    "Area": "The Sunken Ship, Upper Deck",
+    "AreaJa": "沈没船・上層",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 820,
+    "Area": "The Sunken Ship, Upper Deck",
+    "AreaJa": "沈没船・上層",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 155,
+    "Area": "The Sunken Ship, Upper Deck",
+    "AreaJa": "沈没船・上層",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 131,
+    "Area": "The Sunken Ship, Upper Deck",
+    "AreaJa": "沈没船・上層",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 820,
+    "Area": "The Sunken Ship, Upper Deck",
+    "AreaJa": "沈没船・上層",
+    "Time": null,
+    "Where": "中空",
+    "Boss": false
+  },
+  {
+    "MonsterId": 271,
+    "Area": "The Sunken Ship, Upper Deck",
+    "AreaJa": "沈没船・上層",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 271,
+    "Area": "The Sunken Ship, Upper Deck",
+    "AreaJa": "沈没船・上層",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 160,
+    "Area": "Grave Grove",
+    "AreaJa": "ヒガンノ竹林",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 158,
+    "Area": "Grave Grove",
+    "AreaJa": "ヒガンノ竹林",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 267,
+    "Area": "Grave Grove",
+    "AreaJa": "ヒガンノ竹林",
+    "Time": "Day",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 714,
+    "Area": "Grave Grove",
+    "AreaJa": "ヒガンノ竹林",
+    "Time": "Night",
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 115,
+    "Area": "Grave Grove",
+    "AreaJa": "ヒガンノ竹林",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 141,
+    "Area": "Grave Grove",
+    "AreaJa": "ヒガンノ竹林",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 1010,
+    "Area": "Grave Grove",
+    "AreaJa": "ヒガンノ竹林",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 269,
+    "Area": "Grave Grove",
+    "AreaJa": "ヒガンノ竹林",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 879,
+    "Area": "Grave Grove",
+    "AreaJa": "ヒガンノ竹林",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 162,
+    "Area": "Grave Grove",
+    "AreaJa": "ヒガンノ竹林",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 772,
+    "Area": "Shiden's Terraces",
+    "AreaJa": "シデン棚田",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 120,
+    "Area": "Shiden's Terraces",
+    "AreaJa": "シデン棚田",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 122,
+    "Area": "Shiden's Terraces",
+    "AreaJa": "シデン棚田",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 926,
+    "Area": "Shiden's Terraces",
+    "AreaJa": "シデン棚田",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 127,
+    "Area": "Shiden's Terraces",
+    "AreaJa": "シデン棚田",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 709,
+    "Area": "Shiden's Terraces",
+    "AreaJa": "シデン棚田",
+    "Time": "Day",
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 223,
+    "Area": "Shiden's Terraces",
+    "AreaJa": "シデン棚田",
+    "Time": "Night",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 647,
+    "Area": "Shiden's Terraces",
+    "AreaJa": "シデン棚田",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 647,
+    "Area": "Shiden's Terraces",
+    "AreaJa": "シデン棚田",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 669,
+    "Area": "Memory Hall Gardens",
+    "AreaJa": "からくり庭園",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 901,
+    "Area": "Memory Hall Gardens",
+    "AreaJa": "からくり庭園",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 918,
+    "Area": "Memory Hall Gardens",
+    "AreaJa": "からくり庭園",
+    "Time": "Day",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 695,
+    "Area": "Memory Hall Gardens",
+    "AreaJa": "からくり庭園",
+    "Time": "Night",
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 1011,
+    "Area": "Memory Hall Gardens",
+    "AreaJa": "からくり庭園",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 101,
+    "Area": "Memory Hall Gardens",
+    "AreaJa": "からくり庭園",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 1054,
+    "Area": "Memory Hall Gardens",
+    "AreaJa": "からくり庭園",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 705,
+    "Area": "Memory Hall Gardens",
+    "AreaJa": "からくり庭園",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 239,
+    "Area": "Memory Hall Gardens",
+    "AreaJa": "からくり庭園",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 131,
+    "Area": "Memory Hall Gardens",
+    "AreaJa": "からくり庭園",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 160,
+    "Area": "Grave Grove",
+    "AreaJa": "ヒガンノ竹林",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 709,
+    "Area": "Shiden's Terraces",
+    "AreaJa": "シデン棚田",
+    "Time": "Day",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 160,
+    "Area": "Shiden's Terraces",
+    "AreaJa": "シデン棚田",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 160,
+    "Area": "Shiden's Terraces",
+    "AreaJa": "シデン棚田",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 1010,
+    "Area": "Shiden's Terraces",
+    "AreaJa": "シデン棚田",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 115,
+    "Area": "Shiden's Terraces",
+    "AreaJa": "シデン棚田",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 115,
+    "Area": "Memory Hall Gardens",
+    "AreaJa": "からくり庭園",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 1010,
+    "Area": "Memory Hall Gardens",
+    "AreaJa": "からくり庭園",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 160,
+    "Area": "Memory Hall Gardens",
+    "AreaJa": "からくり庭園",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 160,
+    "Area": "Memory Hall Gardens",
+    "AreaJa": "からくり庭園",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 239,
+    "Area": "Memory Hall Gardens",
+    "AreaJa": "からくり庭園",
+    "Time": "Day",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 695,
+    "Area": "Memory Hall Gardens",
+    "AreaJa": "からくり庭園",
+    "Time": "Night",
+    "Where": "中空",
+    "Boss": false
+  },
+  {
+    "MonsterId": 695,
+    "Area": "Memory Hall Gardens",
+    "AreaJa": "からくり庭園",
+    "Time": "Night",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 772,
+    "Area": "Shiden's Terraces",
+    "AreaJa": "シデン棚田",
+    "Time": "Day",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 772,
+    "Area": "Shiden's Terraces",
+    "AreaJa": "シデン棚田",
+    "Time": "Night",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 901,
+    "Area": "Shiden's Terraces",
+    "AreaJa": "シデン棚田",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 901,
+    "Area": "Grave Grove",
+    "AreaJa": "ヒガンノ竹林",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 208,
+    "Area": "Memory Hall, Level 1",
+    "AreaJa": "からくり屋敷・１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 669,
+    "Area": "Memory Hall, Level 1",
+    "AreaJa": "からくり屋敷・１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 239,
+    "Area": "Memory Hall, Level 1",
+    "AreaJa": "からくり屋敷・１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 1036,
+    "Area": "Memory Hall, Level 1",
+    "AreaJa": "からくり屋敷・１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 121,
+    "Area": "Memory Hall, Basement",
+    "AreaJa": "からくり屋敷・地下１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 956,
+    "Area": "Memory Hall, Basement",
+    "AreaJa": "からくり屋敷・地下１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 239,
+    "Area": "Memory Hall, Basement",
+    "AreaJa": "からくり屋敷・地下１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 154,
+    "Area": "Memory Hall, Basement",
+    "AreaJa": "からくり屋敷・地下１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 208,
+    "Area": "Memory Hall, Basement",
+    "AreaJa": "からくり屋敷・地下１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 1036,
+    "Area": "Memory Hall, Basement",
+    "AreaJa": "からくり屋敷・地下１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 674,
+    "Area": "Memory Hall, Basement",
+    "AreaJa": "からくり屋敷・地下１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 131,
+    "Area": "Memory Hall, Basement",
+    "AreaJa": "からくり屋敷・地下１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 221,
+    "Area": "Jokull Glacier",
+    "AreaJa": "ガチゴチ氷河",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 968,
+    "Area": "Jokull Glacier",
+    "AreaJa": "ガチゴチ氷河",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 809,
+    "Area": "Jokull Glacier",
+    "AreaJa": "ガチゴチ氷河",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 867,
+    "Area": "Jokull Glacier",
+    "AreaJa": "ガチゴチ氷河",
+    "Time": "Day",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 827,
+    "Area": "Jokull Glacier",
+    "AreaJa": "ガチゴチ氷河",
+    "Time": "Night",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 901,
+    "Area": "Jokull Glacier",
+    "AreaJa": "ガチゴチ氷河",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 901,
+    "Area": "Klakatorf Icefield",
+    "AreaJa": "シバレル雪原",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 199,
+    "Area": "Jokull Glacier",
+    "AreaJa": "ガチゴチ氷河",
+    "Time": null,
+    "Where": "Underground",
+    "Boss": false
+  },
+  {
+    "MonsterId": 199,
+    "Area": "Jokull Glacier",
+    "AreaJa": "ガチゴチ氷河",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 788,
+    "Area": "Jokull Glacier",
+    "AreaJa": "ガチゴチ氷河",
+    "Time": "Day",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 852,
+    "Area": "Jokull Glacier",
+    "AreaJa": "ガチゴチ氷河",
+    "Time": "Night",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 703,
+    "Area": "Jokull Glacier",
+    "AreaJa": "ガチゴチ氷河",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 813,
+    "Area": "Jokull Glacier",
+    "AreaJa": "ガチゴチ氷河",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 703,
+    "Area": "Jokull Glacier",
+    "AreaJa": "ガチゴチ氷河",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 788,
+    "Area": "Klakatorf Icefield",
+    "AreaJa": "シバレル雪原",
+    "Time": "Day",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 703,
+    "Area": "Klakatorf Icefield",
+    "AreaJa": "シバレル雪原",
+    "Time": "Day",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 703,
+    "Area": "Klakatorf Icefield",
+    "AreaJa": "シバレル雪原",
+    "Time": "Night",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 852,
+    "Area": "Klakatorf Icefield",
+    "AreaJa": "シバレル雪原",
+    "Time": "Night",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 813,
+    "Area": "Klakatorf Icefield",
+    "AreaJa": "シバレル雪原",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 867,
+    "Area": "Klakatorf Icefield",
+    "AreaJa": "シバレル雪原",
+    "Time": "Day",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 827,
+    "Area": "Klakatorf Icefield",
+    "AreaJa": "シバレル雪原",
+    "Time": "Night",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 199,
+    "Area": "Klakatorf Icefield",
+    "AreaJa": "シバレル雪原",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 703,
+    "Area": "Klakatorf Icefield",
+    "AreaJa": "シバレル雪原",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 199,
+    "Area": "Klakatorf Icefield",
+    "AreaJa": "シバレル雪原",
+    "Time": null,
+    "Where": "Underground",
+    "Boss": false
+  },
+  {
+    "MonsterId": 703,
+    "Area": "Klakatorf Icefield",
+    "AreaJa": "シバレル雪原",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 777,
+    "Area": "Mount Snorfjall",
+    "AreaJa": "ゴウセツ岳",
+    "Time": "Day",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 1014,
+    "Area": "Mount Snorfjall",
+    "AreaJa": "ゴウセツ岳",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 774,
+    "Area": "Mount Snorfjall",
+    "AreaJa": "ゴウセツ岳",
+    "Time": "Day",
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 998,
+    "Area": "Mount Snorfjall",
+    "AreaJa": "ゴウセツ岳",
+    "Time": "Night",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 861,
+    "Area": "Mount Snorfjall",
+    "AreaJa": "ゴウセツ岳",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 777,
+    "Area": "Mount Snorfjall",
+    "AreaJa": "ゴウセツ岳",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 775,
+    "Area": "Mount Snorfjall",
+    "AreaJa": "ゴウセツ岳",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 774,
+    "Area": "Mount Snorfjall",
+    "AreaJa": "ゴウセツ岳",
+    "Time": "Day",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 835,
+    "Area": "Mount Snorfjall",
+    "AreaJa": "ゴウセツ岳",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 858,
+    "Area": "Mount Snorfjall",
+    "AreaJa": "ゴウセツ岳",
+    "Time": "Day",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 785,
+    "Area": "Mount Snorfjall",
+    "AreaJa": "ゴウセツ岳",
+    "Time": "Night",
+    "Where": "中空",
+    "Boss": false
+  },
+  {
+    "MonsterId": 698,
+    "Area": "Mount Snorfjall",
+    "AreaJa": "ゴウセツ岳",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 178,
+    "Area": "Mount Snorfjall",
+    "AreaJa": "ゴウセツ岳",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 978,
+    "Area": "Mount Snorfjall",
+    "AreaJa": "ゴウセツ岳",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 775,
+    "Area": "Mount Snorfjall",
+    "AreaJa": "ゴウセツ岳",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 785,
+    "Area": "Mount Snorfjall",
+    "AreaJa": "ゴウセツ岳",
+    "Time": "Night",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 998,
+    "Area": "Mount Snorfjall",
+    "AreaJa": "ゴウセツ岳",
+    "Time": "Night",
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 785,
+    "Area": "Mount Snorfjall",
+    "AreaJa": "ゴウセツ岳",
+    "Time": "Night",
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 848,
+    "Area": "Mount Snorfjall",
+    "AreaJa": "ゴウセツ岳",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 765,
+    "Area": "Jokull Glacier",
+    "AreaJa": "ガチゴチ氷河",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 221,
+    "Area": "Klakatorf Icefield",
+    "AreaJa": "シバレル雪原",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 131,
+    "Area": "Jokull Glacier",
+    "AreaJa": "ガチゴチ氷河",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 892,
+    "Area": "Mount Snorfjall",
+    "AreaJa": "ゴウセツ岳",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 855,
+    "Area": "Mount Snorfjall",
+    "AreaJa": "ゴウセツ岳",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 835,
+    "Area": "Klakatorf Icefield",
+    "AreaJa": "シバレル雪原",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 862,
+    "Area": "Doomboog, Level 1",
+    "AreaJa": "わざわいの塔・１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 417,
+    "Area": "Doomboog, Level 1",
+    "AreaJa": "わざわいの塔・１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 767,
+    "Area": "Doomboog, Level 1",
+    "AreaJa": "わざわいの塔・１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 862,
+    "Area": "Doomboog, Level 2",
+    "AreaJa": "わざわいの塔・２階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 417,
+    "Area": "Doomboog, Level 2",
+    "AreaJa": "わざわいの塔・２階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 767,
+    "Area": "Doomboog, Level 2",
+    "AreaJa": "わざわいの塔・２階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 947,
+    "Area": "Doomboog, Level 2",
+    "AreaJa": "わざわいの塔・２階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 683,
+    "Area": "Doomboog, Level 2",
+    "AreaJa": "わざわいの塔・２階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 686,
+    "Area": "Doomboog, Level 3",
+    "AreaJa": "わざわいの塔・３階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 417,
+    "Area": "Doomboog, Level 3",
+    "AreaJa": "わざわいの塔・３階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 683,
+    "Area": "Doomboog, Level 3",
+    "AreaJa": "わざわいの塔・３階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 947,
+    "Area": "Doomboog, Level 3",
+    "AreaJa": "わざわいの塔・３階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 767,
+    "Area": "Doomboog, Level 3",
+    "AreaJa": "わざわいの塔・３階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 862,
+    "Area": "Doomboog, Level 3",
+    "AreaJa": "わざわいの塔・３階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 1004,
+    "Area": "Doomboog, Level 1",
+    "AreaJa": "わざわいの塔・１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 1004,
+    "Area": "Doomboog, Level 2",
+    "AreaJa": "わざわいの塔・２階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 892,
+    "Area": "Doomboog, Level 3",
+    "AreaJa": "わざわいの塔・３階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 147,
+    "Area": "The Growing Plains",
+    "AreaJa": "リョクオー平野",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 169,
+    "Area": "The Growing Plains",
+    "AreaJa": "リョクオー平野",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 211,
+    "Area": "The Growing Plains",
+    "AreaJa": "リョクオー平野",
+    "Time": "Day",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 211,
+    "Area": "The Growing Plains",
+    "AreaJa": "リョクオー平野",
+    "Time": "Night",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 147,
+    "Area": "The Growing Plains",
+    "AreaJa": "リョクオー平野",
+    "Time": "Day",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 147,
+    "Area": "The Growing Plains",
+    "AreaJa": "リョクオー平野",
+    "Time": "Night",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 661,
+    "Area": "The Growing Plains",
+    "AreaJa": "リョクオー平野",
+    "Time": "Day",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 912,
+    "Area": "The Growing Plains",
+    "AreaJa": "リョクオー平野",
+    "Time": "Night",
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 212,
+    "Area": "The Growing Plains",
+    "AreaJa": "リョクオー平野",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 211,
+    "Area": "The Growing Plains",
+    "AreaJa": "リョクオー平野",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 169,
+    "Area": "The Growing Plains",
+    "AreaJa": "リョクオー平野",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 860,
+    "Area": "The Growing Plains",
+    "AreaJa": "リョクオー平野",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 681,
+    "Area": "The Growing Plains",
+    "AreaJa": "リョクオー平野",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 826,
+    "Area": "The Growing Plains",
+    "AreaJa": "リョクオー平野",
+    "Time": "Day",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 201,
+    "Area": "The Growing Plains",
+    "AreaJa": "リョクオー平野",
+    "Time": "Night",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 901,
+    "Area": "The Growing Plains",
+    "AreaJa": "リョクオー平野",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 991,
+    "Area": "The Growing Plains",
+    "AreaJa": "リョクオー平野",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 147,
+    "Area": "Fruit Platteau",
+    "AreaJa": "もぎもぎ台地",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 1009,
+    "Area": "Fruit Platteau",
+    "AreaJa": "もぎもぎ台地",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 661,
+    "Area": "Fruit Platteau",
+    "AreaJa": "もぎもぎ台地",
+    "Time": "Day",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 912,
+    "Area": "Fruit Platteau",
+    "AreaJa": "もぎもぎ台地",
+    "Time": "Night",
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 668,
+    "Area": "Fruit Platteau",
+    "AreaJa": "もぎもぎ台地",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 882,
+    "Area": "Fruit Platteau",
+    "AreaJa": "もぎもぎ台地",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 783,
+    "Area": "Fruit Platteau",
+    "AreaJa": "もぎもぎ台地",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 679,
+    "Area": "Fruit Platteau",
+    "AreaJa": "もぎもぎ台地",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 910,
+    "Area": "Fruit Platteau",
+    "AreaJa": "もぎもぎ台地",
+    "Time": "Night",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 857,
+    "Area": "Fruit Platteau",
+    "AreaJa": "もぎもぎ台地",
+    "Time": "Day",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 835,
+    "Area": "Fruit Platteau",
+    "AreaJa": "もぎもぎ台地",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 977,
+    "Area": "Fruit Platteau",
+    "AreaJa": "もぎもぎ台地",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 147,
+    "Area": "Lake Nectarine",
+    "AreaJa": "ネクタリア湖",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 661,
+    "Area": "Lake Nectarine",
+    "AreaJa": "ネクタリア湖",
+    "Time": "Day",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 912,
+    "Area": "Lake Nectarine",
+    "AreaJa": "ネクタリア湖",
+    "Time": "Night",
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 212,
+    "Area": "The Growing Plains",
+    "AreaJa": "リョクオー平野",
+    "Time": null,
+    "Where": "Underground",
+    "Boss": false
+  },
+  {
+    "MonsterId": 1007,
+    "Area": "Lake Nectarine",
+    "AreaJa": "ネクタリア湖",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 949,
+    "Area": "Lake Nectarine",
+    "AreaJa": "ネクタリア湖",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 865,
+    "Area": "Lake Nectarine",
+    "AreaJa": "ネクタリア湖",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 202,
+    "Area": "Lake Nectarine",
+    "AreaJa": "ネクタリア湖",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 202,
+    "Area": "Lake Nectarine",
+    "AreaJa": "ネクタリア湖",
+    "Time": "Day",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 202,
+    "Area": "Lake Nectarine",
+    "AreaJa": "ネクタリア湖",
+    "Time": "Night",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 790,
+    "Area": "Lake Nectarine",
+    "AreaJa": "ネクタリア湖",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 949,
+    "Area": "Lake Nectarine",
+    "AreaJa": "ネクタリア湖",
+    "Time": "Day",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 949,
+    "Area": "Lake Nectarine",
+    "AreaJa": "ネクタリア湖",
+    "Time": "Night",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 757,
+    "Area": "Lake Nectarine",
+    "AreaJa": "ネクタリア湖",
+    "Time": "Day",
+    "Where": "Underground",
+    "Boss": false
+  },
+  {
+    "MonsterId": 762,
+    "Area": "Lake Nectarine",
+    "AreaJa": "ネクタリア湖",
+    "Time": "Night",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 757,
+    "Area": "Lake Nectarine",
+    "AreaJa": "ネクタリア湖",
+    "Time": "Day",
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 835,
+    "Area": "Lake Nectarine",
+    "AreaJa": "ネクタリア湖",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 899,
+    "Area": "Lake Nectarine",
+    "AreaJa": "ネクタリア湖",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 780,
+    "Area": "Lake Nectarine",
+    "AreaJa": "ネクタリア湖",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 892,
+    "Area": "Fruit Platteau",
+    "AreaJa": "もぎもぎ台地",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 855,
+    "Area": "Fruit Platteau",
+    "AreaJa": "もぎもぎ台地",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 899,
+    "Area": "The Growing Plains",
+    "AreaJa": "リョクオー平野",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 899,
+    "Area": "Fruit Platteau",
+    "AreaJa": "もぎもぎ台地",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 650,
+    "Area": "Pineapple Palace, Lower Ring",
+    "AreaJa": "パインパレス・下層",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 784,
+    "Area": "Pineapple Palace, Lower Ring",
+    "AreaJa": "パインパレス・下層",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 784,
+    "Area": "Pineapple Palace, Lower Ring",
+    "AreaJa": "パインパレス・下層",
+    "Time": null,
+    "Where": "中空",
+    "Boss": false
+  },
+  {
+    "MonsterId": 737,
+    "Area": "Pineapple Palace, Lower Ring",
+    "AreaJa": "パインパレス・下層",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 1009,
+    "Area": "Pineapple Palace, Lower Ring",
+    "AreaJa": "パインパレス・下層",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 843,
+    "Area": "Pineapple Palace, Upper Ring",
+    "AreaJa": "パインパレス・上層",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 650,
+    "Area": "Pineapple Palace, Upper Ring",
+    "AreaJa": "パインパレス・上層",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 1032,
+    "Area": "Pineapple Palace, Upper Ring",
+    "AreaJa": "パインパレス・上層",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 784,
+    "Area": "Pineapple Palace, Upper Ring",
+    "AreaJa": "パインパレス・上層",
+    "Time": null,
+    "Where": "中空",
+    "Boss": false
+  },
+  {
+    "MonsterId": 668,
+    "Area": "Pineapple Palace, Upper Ring",
+    "AreaJa": "パインパレス・上層",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 784,
+    "Area": "Pineapple Palace, Upper Ring",
+    "AreaJa": "パインパレス・上層",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 737,
+    "Area": "Pineapple Palace, Upper Ring",
+    "AreaJa": "パインパレス・上層",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 256,
+    "Area": "The Cornucopion, Basement",
+    "AreaJa": "豊作の神殿・地下１階",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 832,
+    "Area": "The Cornucopion, Basement",
+    "AreaJa": "豊作の神殿・地下１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 984,
+    "Area": "The Cornucopion, Basement",
+    "AreaJa": "豊作の神殿・地下１階",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 691,
+    "Area": "The Cornucopion, Basement",
+    "AreaJa": "豊作の神殿・地下１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 264,
+    "Area": "The Cornucopion, Basement",
+    "AreaJa": "豊作の神殿・地下１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 906,
+    "Area": "The Cornucopion, Basement",
+    "AreaJa": "豊作の神殿・地下１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 1026,
+    "Area": "The Cornucopion, Level 1",
+    "AreaJa": "豊作の神殿・１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 691,
+    "Area": "The Cornucopion, Level 1",
+    "AreaJa": "豊作の神殿・１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 1007,
+    "Area": "The Cornucopion, Level 1",
+    "AreaJa": "豊作の神殿・１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 865,
+    "Area": "The Cornucopion, Level 1",
+    "AreaJa": "豊作の神殿・１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 1007,
+    "Area": "The Cornucopion, Level 1",
+    "AreaJa": "豊作の神殿・１階",
+    "Time": null,
+    "Where": "中空",
+    "Boss": false
+  },
+  {
+    "MonsterId": 832,
+    "Area": "The Cornucopion, Level 1",
+    "AreaJa": "豊作の神殿・１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 984,
+    "Area": "The Cornucopion, Level 1",
+    "AreaJa": "豊作の神殿・１階",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 906,
+    "Area": "The Cornucopion, Level 1",
+    "AreaJa": "豊作の神殿・１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 1026,
+    "Area": "The Cornucopion, Level 2",
+    "AreaJa": "豊作の神殿・２階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 1007,
+    "Area": "The Cornucopion, Level 2",
+    "AreaJa": "豊作の神殿・２階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 865,
+    "Area": "The Cornucopion, Level 2",
+    "AreaJa": "豊作の神殿・２階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 832,
+    "Area": "The Cornucopion, Level 2",
+    "AreaJa": "豊作の神殿・２階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 984,
+    "Area": "The Cornucopion, Level 2",
+    "AreaJa": "豊作の神殿・２階",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 691,
+    "Area": "The Cornucopion, Level 2",
+    "AreaJa": "豊作の神殿・２階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 906,
+    "Area": "The Cornucopion, Level 2",
+    "AreaJa": "豊作の神殿・２階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 110,
+    "Area": "The Cornucopion, Level 2",
+    "AreaJa": "豊作の神殿・２階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 110,
+    "Area": "The Cornucopion, Level 2",
+    "AreaJa": "豊作の神殿・２階",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 256,
+    "Area": "The Cornucopion, Basement",
+    "AreaJa": "豊作の神殿・地下１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 131,
+    "Area": "Pineapple Palace, Lower Ring",
+    "AreaJa": "パインパレス・下層",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 892,
+    "Area": "Pineapple Palace, Upper Ring",
+    "AreaJa": "パインパレス・上層",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 674,
+    "Area": "The Cornucopion, Basement",
+    "AreaJa": "豊作の神殿・地下１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 131,
+    "Area": "The Cornucopion, Basement",
+    "AreaJa": "豊作の神殿・地下１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 1004,
+    "Area": "The Cornucopion, Level 1",
+    "AreaJa": "豊作の神殿・１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 131,
+    "Area": "The Cornucopion, Level 1",
+    "AreaJa": "豊作の神殿・１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 1004,
+    "Area": "The Cornucopion, Level 2",
+    "AreaJa": "豊作の神殿・２階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 674,
+    "Area": "The Cornucopion, Level 2",
+    "AreaJa": "豊作の神殿・２階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 795,
+    "Area": "Lament's Roost, Level 2",
+    "AreaJa": "愁嘆の魔巣・２階",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 754,
+    "Area": "Lament's Roost, Level 2",
+    "AreaJa": "愁嘆の魔巣・２階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 880,
+    "Area": "Lament's Roost, Level 2",
+    "AreaJa": "愁嘆の魔巣・２階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 880,
+    "Area": "Lament's Roost, Level 2",
+    "AreaJa": "愁嘆の魔巣・２階",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 880,
+    "Area": "Lament's Roost, Level 2",
+    "AreaJa": "愁嘆の魔巣・２階",
+    "Time": null,
+    "Where": "中空",
+    "Boss": false
+  },
+  {
+    "MonsterId": 795,
+    "Area": "Lament's Roost, Level 2",
+    "AreaJa": "愁嘆の魔巣・２階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 875,
+    "Area": "Lament's Roost, Level 2",
+    "AreaJa": "愁嘆の魔巣・２階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 976,
+    "Area": "Lament's Roost, Level 3",
+    "AreaJa": "愁嘆の魔巣・３階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 880,
+    "Area": "Lament's Roost, Level 3",
+    "AreaJa": "愁嘆の魔巣・３階",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 754,
+    "Area": "Lament's Roost, Level 3",
+    "AreaJa": "愁嘆の魔巣・３階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 795,
+    "Area": "Lament's Roost, Level 3",
+    "AreaJa": "愁嘆の魔巣・３階",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 875,
+    "Area": "Lament's Roost, Level 3",
+    "AreaJa": "愁嘆の魔巣・３階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 880,
+    "Area": "Lament's Roost, Level 3",
+    "AreaJa": "愁嘆の魔巣・３階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 880,
+    "Area": "Lament's Roost, Level 3",
+    "AreaJa": "愁嘆の魔巣・３階",
+    "Time": null,
+    "Where": "中空",
+    "Boss": false
+  },
+  {
+    "MonsterId": 795,
+    "Area": "Lament's Roost, Level 3",
+    "AreaJa": "愁嘆の魔巣・３階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 131,
+    "Area": "Lament's Roost, Level 3",
+    "AreaJa": "愁嘆の魔巣・３階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 976,
+    "Area": "Lament's Roost, Level 5",
+    "AreaJa": "愁嘆の魔巣・５階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 754,
+    "Area": "Lament's Roost, Level 5",
+    "AreaJa": "愁嘆の魔巣・５階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 875,
+    "Area": "Lament's Roost, Level 5",
+    "AreaJa": "愁嘆の魔巣・５階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 880,
+    "Area": "Lament's Roost, Level 5",
+    "AreaJa": "愁嘆の魔巣・５階",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 880,
+    "Area": "Lament's Roost, Level 5",
+    "AreaJa": "愁嘆の魔巣・５階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 880,
+    "Area": "Lament's Roost, Level 5",
+    "AreaJa": "愁嘆の魔巣・５階",
+    "Time": null,
+    "Where": "中空",
+    "Boss": false
+  },
+  {
+    "MonsterId": 795,
+    "Area": "Lament's Roost, Level 5",
+    "AreaJa": "愁嘆の魔巣・５階",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 768,
+    "Area": "Lament's Roost, Level 5",
+    "AreaJa": "愁嘆の魔巣・５階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 880,
+    "Area": "Lament's Roost, Level 6",
+    "AreaJa": "愁嘆の魔巣・６階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 880,
+    "Area": "Lament's Roost, Level 6",
+    "AreaJa": "愁嘆の魔巣・６階",
+    "Time": null,
+    "Where": "中空",
+    "Boss": false
+  },
+  {
+    "MonsterId": 880,
+    "Area": "Lament's Roost, Level 6",
+    "AreaJa": "愁嘆の魔巣・６階",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 875,
+    "Area": "Lament's Roost, Level 6",
+    "AreaJa": "愁嘆の魔巣・６階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 754,
+    "Area": "Lament's Roost, Level 6",
+    "AreaJa": "愁嘆の魔巣・６階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 795,
+    "Area": "Lament's Roost, Level 6",
+    "AreaJa": "愁嘆の魔巣・６階",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 768,
+    "Area": "Lament's Roost, Level 6",
+    "AreaJa": "愁嘆の魔巣・６階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 795,
+    "Area": "Lament's Roost, Level 6",
+    "AreaJa": "愁嘆の魔巣・６階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 1045,
+    "Area": "Lament's Roost, Level 6",
+    "AreaJa": "愁嘆の魔巣・６階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 976,
+    "Area": "Lament's Roost, Level 6",
+    "AreaJa": "愁嘆の魔巣・６階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 819,
+    "Area": "Lament's Roost, Level 6",
+    "AreaJa": "愁嘆の魔巣・６階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 768,
+    "Area": "Lament's Roost, Level 8",
+    "AreaJa": "愁嘆の魔巣・８階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 880,
+    "Area": "Lament's Roost, Level 8",
+    "AreaJa": "愁嘆の魔巣・８階",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 880,
+    "Area": "Lament's Roost, Level 8",
+    "AreaJa": "愁嘆の魔巣・８階",
+    "Time": null,
+    "Where": "中空",
+    "Boss": false
+  },
+  {
+    "MonsterId": 1045,
+    "Area": "Lament's Roost, Level 8",
+    "AreaJa": "愁嘆の魔巣・８階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 819,
+    "Area": "Lament's Roost, Level 8",
+    "AreaJa": "愁嘆の魔巣・８階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 976,
+    "Area": "Lament's Roost, Level 8",
+    "AreaJa": "愁嘆の魔巣・８階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 795,
+    "Area": "Lament's Roost, Level 8",
+    "AreaJa": "愁嘆の魔巣・８階",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 983,
+    "Area": "Lament's Roost, Level 8",
+    "AreaJa": "愁嘆の魔巣・８階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 892,
+    "Area": "Lament's Roost, Level 8",
+    "AreaJa": "愁嘆の魔巣・８階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 880,
+    "Area": "Lament's Roost, Level 10",
+    "AreaJa": "愁嘆の魔巣・１０階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 880,
+    "Area": "Lament's Roost, Level 10",
+    "AreaJa": "愁嘆の魔巣・１０階",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 880,
+    "Area": "Lament's Roost, Level 10",
+    "AreaJa": "愁嘆の魔巣・１０階",
+    "Time": null,
+    "Where": "中空",
+    "Boss": false
+  },
+  {
+    "MonsterId": 768,
+    "Area": "Lament's Roost, Level 10",
+    "AreaJa": "愁嘆の魔巣・１０階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 976,
+    "Area": "Lament's Roost, Level 10",
+    "AreaJa": "愁嘆の魔巣・１０階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 983,
+    "Area": "Lament's Roost, Level 10",
+    "AreaJa": "愁嘆の魔巣・１０階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 989,
+    "Area": "Lament's Roost, Level 10",
+    "AreaJa": "愁嘆の魔巣・１０階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 819,
+    "Area": "Lament's Roost, Level 10",
+    "AreaJa": "愁嘆の魔巣・１０階",
+    "Time": null,
+    "Where": "中空",
+    "Boss": false
+  },
+  {
+    "MonsterId": 819,
+    "Area": "Lament's Roost, Level 10",
+    "AreaJa": "愁嘆の魔巣・１０階",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 787,
+    "Area": "Lament's Roost, Level 10",
+    "AreaJa": "愁嘆の魔巣・１０階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 819,
+    "Area": "Lament's Roost, Level 10",
+    "AreaJa": "愁嘆の魔巣・１０階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 1045,
+    "Area": "Lament's Roost, Level 10",
+    "AreaJa": "愁嘆の魔巣・１０階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 983,
+    "Area": "Lament's Roost, Level 11",
+    "AreaJa": "愁嘆の魔巣・１１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 976,
+    "Area": "Lament's Roost, Level 11",
+    "AreaJa": "愁嘆の魔巣・１１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 989,
+    "Area": "Lament's Roost, Level 11",
+    "AreaJa": "愁嘆の魔巣・１１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 880,
+    "Area": "Lament's Roost, Level 11",
+    "AreaJa": "愁嘆の魔巣・１１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 880,
+    "Area": "Lament's Roost, Level 11",
+    "AreaJa": "愁嘆の魔巣・１１階",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 880,
+    "Area": "Lament's Roost, Level 11",
+    "AreaJa": "愁嘆の魔巣・１１階",
+    "Time": null,
+    "Where": "中空",
+    "Boss": false
+  },
+  {
+    "MonsterId": 727,
+    "Area": "Lament's Roost, Level 11",
+    "AreaJa": "愁嘆の魔巣・１１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 787,
+    "Area": "Lament's Roost, Level 11",
+    "AreaJa": "愁嘆の魔巣・１１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 760,
+    "Area": "Lament's Roost, Level 11",
+    "AreaJa": "愁嘆の魔巣・１１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 819,
+    "Area": "Lament's Roost, Level 11",
+    "AreaJa": "愁嘆の魔巣・１１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 768,
+    "Area": "Lament's Roost, Level 11",
+    "AreaJa": "愁嘆の魔巣・１１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 819,
+    "Area": "Lament's Roost, Level 11",
+    "AreaJa": "愁嘆の魔巣・１１階",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 819,
+    "Area": "Lament's Roost, Level 11",
+    "AreaJa": "愁嘆の魔巣・１１階",
+    "Time": null,
+    "Where": "中空",
+    "Boss": false
+  },
+  {
+    "MonsterId": 1045,
+    "Area": "Lament's Roost, Level 11",
+    "AreaJa": "愁嘆の魔巣・１１階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 983,
+    "Area": "Lament's Roost, Level 12",
+    "AreaJa": "愁嘆の魔巣・１２階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 819,
+    "Area": "Lament's Roost, Level 12",
+    "AreaJa": "愁嘆の魔巣・１２階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 989,
+    "Area": "Lament's Roost, Level 12",
+    "AreaJa": "愁嘆の魔巣・１２階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 727,
+    "Area": "Lament's Roost, Level 12",
+    "AreaJa": "愁嘆の魔巣・１２階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 754,
+    "Area": "Lament's Roost, Level 12",
+    "AreaJa": "愁嘆の魔巣・１２階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 875,
+    "Area": "Lament's Roost, Level 12",
+    "AreaJa": "愁嘆の魔巣・１２階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 768,
+    "Area": "Lament's Roost, Level 12",
+    "AreaJa": "愁嘆の魔巣・１２階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 877,
+    "Area": "Lament's Roost, Level 12",
+    "AreaJa": "愁嘆の魔巣・１２階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 976,
+    "Area": "Lament's Roost, Level 12",
+    "AreaJa": "愁嘆の魔巣・１２階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 787,
+    "Area": "Lament's Roost, Level 12",
+    "AreaJa": "愁嘆の魔巣・１２階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 1045,
+    "Area": "Lament's Roost, Level 12",
+    "AreaJa": "愁嘆の魔巣・１２階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 877,
+    "Area": "Lament's Roost, Level 12",
+    "AreaJa": "愁嘆の魔巣・１２階",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 839,
+    "Area": "Lament's Roost, Level 12",
+    "AreaJa": "愁嘆の魔巣・１２階",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 839,
+    "Area": "Lament's Roost, Level 12",
+    "AreaJa": "愁嘆の魔巣・１２階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 877,
+    "Area": "Lament's Roost, Level 12",
+    "AreaJa": "愁嘆の魔巣・１２階",
+    "Time": null,
+    "Where": "中空",
+    "Boss": false
+  },
+  {
+    "MonsterId": 795,
+    "Area": "Lament's Roost, Level 12",
+    "AreaJa": "愁嘆の魔巣・１２階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 921,
+    "Area": "Lament's Roost, Level 14",
+    "AreaJa": "愁嘆の魔巣・１４階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 760,
+    "Area": "Lament's Roost, Level 14",
+    "AreaJa": "愁嘆の魔巣・１４階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 877,
+    "Area": "Lament's Roost, Level 14",
+    "AreaJa": "愁嘆の魔巣・１４階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 877,
+    "Area": "Lament's Roost, Level 14",
+    "AreaJa": "愁嘆の魔巣・１４階",
+    "Time": null,
+    "Where": "高空",
+    "Boss": false
+  },
+  {
+    "MonsterId": 877,
+    "Area": "Lament's Roost, Level 14",
+    "AreaJa": "愁嘆の魔巣・１４階",
+    "Time": null,
+    "Where": "中空",
+    "Boss": false
+  },
+  {
+    "MonsterId": 787,
+    "Area": "Lament's Roost, Level 14",
+    "AreaJa": "愁嘆の魔巣・１４階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 839,
+    "Area": "Lament's Roost, Level 14",
+    "AreaJa": "愁嘆の魔巣・１４階",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 839,
+    "Area": "Lament's Roost, Level 14",
+    "AreaJa": "愁嘆の魔巣・１４階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 727,
+    "Area": "Lament's Roost, Level 14",
+    "AreaJa": "愁嘆の魔巣・１４階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 839,
+    "Area": "Lament's Roost, Level 15",
+    "AreaJa": "愁嘆の魔巣・１５階",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 877,
+    "Area": "Lament's Roost, Level 15",
+    "AreaJa": "愁嘆の魔巣・１５階",
+    "Time": null,
+    "Where": "Low air",
+    "Boss": false
+  },
+  {
+    "MonsterId": 760,
+    "Area": "Lament's Roost, Level 15",
+    "AreaJa": "愁嘆の魔巣・１５階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 787,
+    "Area": "Lament's Roost, Level 15",
+    "AreaJa": "愁嘆の魔巣・１５階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 921,
+    "Area": "Lament's Roost, Level 15",
+    "AreaJa": "愁嘆の魔巣・１５階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 768,
+    "Area": "Lament's Roost, Level 15",
+    "AreaJa": "愁嘆の魔巣・１５階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 877,
+    "Area": "Lament's Roost, Level 15",
+    "AreaJa": "愁嘆の魔巣・１５階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 789,
+    "Area": "Lament's Roost, Level 15",
+    "AreaJa": "愁嘆の魔巣・１５階",
+    "Time": null,
+    "Where": null,
+    "Boss": false
+  },
+  {
+    "MonsterId": 727,
+    "Area": "Lament's Roost, Level 15",
+    "AreaJa": "愁嘆の魔巣・１５階",
     "Time": null,
     "Where": null,
     "Boss": false

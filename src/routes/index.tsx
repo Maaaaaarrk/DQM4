@@ -55,6 +55,14 @@ const GUIDES = [
     icon: false,
   },
   {
+    to: "/accessories",
+    search: { item: "" },
+    kicker: "Gear",
+    title: "Accessories",
+    body: "Every accessory, the bonus at each upgrade, the chests and shop list, and the traits you can add at the Accessory Workshop.",
+    icon: false,
+  },
+  {
     to: "/team",
     search: {},
     kicker: "Party",

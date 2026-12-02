@@ -18,6 +18,7 @@ English names are from [MetalKid Databases](https://github.com/MetalKid/Database
 - **Monster details** shows caps, traits, skill, drops, growth, resistances, and habitat.
 - **Skills** lists each skill, its talent-point costs, and the traits and abilities it teaches.
 - **Personalities** shows how each personality raises or lowers growth.
+- **Accessories** lists each accessory, its upgrade bonuses, where to find it, and the traits the Accessory Workshop can add.
 - **Team planner** holds four main slots and four reserve slots. A large monster fills two slots. The lineup stays in this browser. A share link carries only the party.
 - **Maps** opens each field, dungeon, and town map.
 

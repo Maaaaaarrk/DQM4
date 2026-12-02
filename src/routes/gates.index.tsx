@@ -20,9 +20,10 @@ function GateIndex() {
           <section className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm leading-relaxed text-chrome">
             <h1 className="font-display text-2xl font-extrabold text-chrome">Campaign gates</h1>
             <p className="mt-2">
-              Four teleportals open the next region. Each one waits on an arena category. The page for a gate
-              lists that category, the highest ordinary wild level before the tournament, and ten teams built
-              from monsters you can reach by then.
+              Four teleportals open the next region. Each one waits on an arena category. Two story battles
+              follow them: Thespidor in the Cornucopion, then Lucifus at the end of Lament's Roost. The page
+              for a gate lists the highest ordinary wild level before that fight, and ten teams built from
+              monsters you can reach by then.
             </p>
           </section>
           <ul className="flex flex-col gap-3">
@@ -34,12 +35,14 @@ function GateIndex() {
                   className="block rounded-2xl border-2 border-gold bg-chrome px-5 py-4 text-left shadow-[0_6px_0_rgb(0_0_0_/0.25)] transition hover:-translate-y-0.5 hover:bg-chrome-hi"
                 >
                   <span className="font-display text-xs font-extrabold tracking-widest text-gold/70">
-                    {`Teleportal ${gate.portal} · Category ${gate.category}`}
+                    {gate.story
+                      ? (gate.kicker ?? "Story battle")
+                      : `Teleportal ${gate.portal} · Category ${gate.category}`}
                   </span>
                   <h2 className="mt-1 font-display text-2xl font-extrabold leading-tight text-gold">
-                    {gate.destination}
+                    {gate.story ? gate.title : gate.destination}
                   </h2>
-                  <p className="mt-2 text-sm leading-relaxed text-parchment">{gate.opens}</p>
+                  <p className="mt-2 text-sm leading-relaxed text-parchment">{gate.card ?? gate.opens}</p>
                 </Link>
               </li>
             ))}

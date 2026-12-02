@@ -1,4 +1,5 @@
 import gateRows from "@/data/dqm4/Gate.json";
+import rosterRows from "@/data/dqm4/GateRoster.json";
 import type { Family, Rank } from "@/lib/monsters";
 
 export type GateFighter = {
@@ -42,12 +43,18 @@ export type GateWildSpot = {
 export type Gate = {
   id: string;
   order: number;
-  portal: number;
-  zone: number;
+  /** Set for a story battle. Teleportal pages leave this out. */
+  story?: boolean;
+  /** Eyebrow for a story battle. A teleportal builds its eyebrow from zone, portal, and category. */
+  kicker?: string;
+  /** Short line on the gates landing. A teleportal uses `opens`. */
+  card?: string;
+  portal?: number;
+  zone?: number;
   title: string;
   destination: string;
   opens: string;
-  category: string;
+  category?: string;
   requirement: string;
   playerLevel: number;
   wildLevel: number;
@@ -67,6 +74,19 @@ export type Gate = {
 
 export const GATES = gateRows as Gate[];
 
+export type GateRoster = {
+  id: string;
+  monsters: string[];
+  metalMonsters?: string[];
+};
+
+const ROSTERS = new Map((rosterRows as GateRoster[]).map((row) => [row.id, row]));
+
 export function gateById(id: string): Gate | null {
   return GATES.find((gate) => gate.id === id) ?? null;
+}
+
+/** Monsters the search for this teleportal actually tested. */
+export function gateRoster(id: string): GateRoster | null {
+  return ROSTERS.get(id) ?? null;
 }

@@ -1,10 +1,11 @@
 import { useState } from "react";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
-import { HaveFlag } from "@/components/have-flag";
 import { MonsterSprite } from "@/components/monster-sprite";
 import { SiteFooter } from "@/components/site-footer";
 import { SynthlineWordmark } from "@/components/synthline-wordmark";
-import { gateById, type Gate, type GateMember, type GateTeam } from "@/lib/gates";
+import { gateById, gateRoster, type Gate, type GateMember, type GateTeam } from "@/lib/gates";
+import { monster, RANK_ORDER, type Monster, type Rank } from "@/lib/monsters";
+import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/gates/$gate")({
   loader: ({ params }) => {
@@ -25,7 +26,7 @@ function stepLimit(gate: Gate): number {
 }
 
 function levelLine(gate: Gate): string {
-  return `The ten teams are level ${gate.playerLevel}. That is the wild level plus the larger of five levels and ten percent of the wild level. Each monster is its default size and Professional, which changes no stat. It spends ${gate.talentPoints} talent points on its own skill and has no second skill. Those points are the three-point skill growth at this level, plus 25 percent for the synthesis bonus, kept as a whole number. Stats are the species cap multiplied by that stat's growth-table step at this level, then divided by the last step of the same table.`;
+  return `The ten teams are level ${gate.playerLevel}. That is the wild level plus the larger of five levels and ten percent of the wild level, kept as a whole number. Each monster is its default size and Professional, which changes no stat. It spends ${gate.talentPoints} talent points on its own skill and has no second skill. Those points are the three-point skill growth at this level, plus 25 percent for the synthesis bonus, kept as a whole number. Stats are the species cap multiplied by that stat's growth-table step at this level, then divided by the last step of the same table.`;
 }
 
 function poolLine(gate: Gate, pool: number, metal: boolean): string {
@@ -34,14 +35,20 @@ function poolLine(gate: Gate, pool: number, metal: boolean): string {
   const metalNote = metal
     ? " The band's Metal Slime is included, and syntheses that start from it are included."
     : "";
-  return `The search uses ${pool} monsters: ones you can scout in the areas below, and ones you can synthesize ${reach} from those scouts.${metalNote} The first teleportal stops at two steps, and each teleportal after that allows two more. A zone boss is not a scout. A four-parent result is left out. A recipe that needs a plus total is left out. Wild metal slimes stay out of the catch list.`;
+  const ladder = gate.story
+    ? "The first gate stops at two steps, and each gate after that allows two more."
+    : "The first teleportal stops at two steps, and each teleportal after that allows two more.";
+  return `The search uses ${pool} monsters: ones you can scout in the areas below, and ones you can synthesize ${reach} from those scouts.${metalNote} ${ladder} A zone boss is not a scout. A four-parent result is left out. A recipe that needs a plus total is left out. Wild metal slimes stay out of the catch list.`;
 }
 
-function ringLine(gate: Gate): string {
+function ringLine(gate: Gate, metal: boolean): string {
   if (gate.order === 1) {
     return "The band that metallicises monsters turns on when Soleil Sands is reported finished, if that downloadable content is installed. This tournament is before that report.";
   }
-  return "Soleil Sands has been reported finished, so the band that metallicises monsters is available if that downloadable content is installed. The teams leave that band out unless you include it. Including it adds a Metal Slime, and later syntheses can use that Metal Slime.";
+  const choice = metal
+    ? "These teams include that band's Metal Slime, and later syntheses can use that Metal Slime."
+    : "These teams leave that band out. Including it adds a Metal Slime, and later syntheses can use that Metal Slime.";
+  return `Soleil Sands has been reported finished, so the band that metallicises monsters is available if that downloadable content is installed. ${choice}`;
 }
 
 function wildLine(gate: Gate): string {
@@ -55,7 +62,51 @@ function wildLine(gate: Gate): string {
     ([monster, areas]) => `a level ${gate.wildLevel} ${monster} in ${placeList(areas)}`,
   );
   const listed = parts.length === 1 ? parts[0] : `${parts.slice(0, -1).join(", ")} and ${parts.at(-1)}`;
-  return `The highest ordinary wild monster in the areas open before this tournament is ${listed}. Large monsters in those areas are left out of that count.`;
+  const event = gate.story ? "battle" : "tournament";
+  return `The highest ordinary wild monster in the areas open before this ${event} is ${listed}. Large monsters in those areas are left out of that count.`;
+}
+
+function MetalToggle({ value, onChange }: { value: boolean; onChange: (next: boolean) => void }) {
+  return (
+    <div role="group" aria-label="Metal Slime" className="inline-flex max-w-full flex-wrap rounded-md border-2 border-chrome p-0.5">
+      {(
+        [
+          [false, "No Metal Slime"],
+          [true, "Metal Slime"],
+        ] as const
+      ).map(([mode, label]) => {
+        const on = value === mode;
+        return (
+          <button
+            key={label}
+            type="button"
+            aria-pressed={on}
+            onClick={() => onChange(mode)}
+            className={cn(
+              "min-h-11 rounded px-3 font-display text-sm font-extrabold",
+              on ? "bg-chrome text-gold" : "text-chrome",
+            )}
+          >
+            {label}
+          </button>
+        );
+      })}
+    </div>
+  );
+}
+
+function rosterGroups(ids: string[]): { rank: Rank; monsters: Monster[] }[] {
+  const buckets = new Map<Rank, Monster[]>();
+  for (const id of ids) {
+    const row = monster(id);
+    const list = buckets.get(row.rank) ?? [];
+    list.push(row);
+    buckets.set(row.rank, list);
+  }
+  return RANK_ORDER.filter((rank) => buckets.has(rank)).map((rank) => ({
+    rank,
+    monsters: (buckets.get(rank) ?? []).sort((a, b) => a.name.localeCompare(b.name)),
+  }));
 }
 
 function Member({ member }: { member: GateMember }) {
@@ -84,6 +135,9 @@ function GatePage() {
   const showMetal = metalReady && includeMetal;
   const teams: GateTeam[] = showMetal ? (gate.metalTeams ?? []) : gate.teams;
   const pool = showMetal ? (gate.metalPool ?? gate.pool) : gate.pool;
+  const roster = gateRoster(gate.id);
+  const rosterIds = showMetal ? (roster?.metalMonsters ?? []) : (roster?.monsters ?? []);
+  const setMetal = (next: boolean) => setMetalFor(next ? gate.id : null);
   return (
     <div className="flex min-h-screen flex-col bg-chrome text-ink">
       <header className="chrome-bar flex min-h-14 flex-wrap items-center gap-3 px-3 py-2">
@@ -98,30 +152,29 @@ function GatePage() {
         <div className="mx-auto flex max-w-3xl flex-col gap-3">
           <section className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm leading-relaxed text-chrome">
             <p className="font-display text-xs font-extrabold tracking-widest text-chrome/70">
-              {`Zone ${gate.zone} · teleportal ${gate.portal} · Category ${gate.category}`}
+              {gate.story
+                ? (gate.kicker ?? "Story battle")
+                : `Zone ${gate.zone} · teleportal ${gate.portal} · Category ${gate.category}`}
             </p>
             <h1 className="mt-1 font-display text-2xl font-extrabold text-chrome">{gate.title}</h1>
+            {metalReady ? (
+              <div className="mt-3">
+                <MetalToggle value={includeMetal} onChange={setMetal} />
+              </div>
+            ) : null}
             <p className="mt-2">{gate.requirement}</p>
-            <p className="mt-2">{`It opens ${gate.opens}.`}</p>
+            <p className="mt-2">{gate.story ? gate.opens : `It opens ${gate.opens}.`}</p>
             <p className="mt-2">{wildLine(gate)}</p>
             <p className="mt-2">{levelLine(gate)}</p>
             <p className="mt-2">{poolLine(gate, pool, showMetal)}</p>
-            <p className="mt-2">{ringLine(gate)}</p>
+            <p className="mt-2">{ringLine(gate, showMetal)}</p>
             <p className="mt-2">{gate.areas.join(" · ")}</p>
           </section>
 
           <section className="flex flex-col gap-3">
             <div className="flex min-h-11 flex-wrap items-center justify-between gap-2">
               <h2 className="font-display text-xl font-extrabold text-gold">Ten teams</h2>
-              {metalReady ? (
-                <span className="text-parchment">
-                  <HaveFlag
-                    checked={includeMetal}
-                    onChange={() => setMetalFor(includeMetal ? null : gate.id)}
-                    label="Include the band's Metal Slime"
-                  />
-                </span>
-              ) : null}
+              {metalReady ? <MetalToggle value={includeMetal} onChange={setMetal} /> : null}
             </div>
             {teams.length === 0 ? (
               <p className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm text-chrome">
@@ -146,13 +199,19 @@ function GatePage() {
           </section>
 
           <section className="flex flex-col gap-3">
-            <h2 className="font-display text-xl font-extrabold text-gold">{`Category ${gate.category} matches`}</h2>
-            <p className="text-sm leading-relaxed text-parchment">
-              These are the three teams in the tournament. The numbers are the stats stored for that match.
+            <h2 className="font-display text-xl font-extrabold text-gold">
+              {gate.story ? "The battle" : `Category ${gate.category} matches`}
+            </h2>
+            <p className="text-sm leading-relaxed text-chrome">
+              {gate.story
+                ? "These are the two forms in this battle. The numbers are the stats stored for each form."
+                : "These are the three teams in the tournament. The numbers are the stats stored for that match."}
             </p>
             {gate.matches.map((match) => (
               <article key={match.match} className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm text-chrome">
-                <h3 className="font-display text-lg font-extrabold">{`Match ${match.match}`}</h3>
+                <h3 className="font-display text-lg font-extrabold">
+                  {gate.story ? `Form ${match.match}` : `Match ${match.match}`}
+                </h3>
                 <ul className="mt-2 flex flex-col gap-2">
                   {match.monsters.map((monster, monsterIndex) => (
                     <li key={`${match.match}-${monsterIndex}-${monster.id ?? monster.name}`} className="leading-relaxed">
@@ -168,6 +227,40 @@ function GatePage() {
                   ))}
                 </ul>
               </article>
+            ))}
+          </section>
+
+          <section className="flex flex-col gap-3" aria-labelledby="usable-monsters">
+            <div className="flex min-h-11 flex-wrap items-center justify-between gap-2">
+              <h2 id="usable-monsters" className="font-display text-xl font-extrabold text-gold">
+                Usable monsters
+              </h2>
+              {metalReady ? <MetalToggle value={includeMetal} onChange={setMetal} /> : null}
+            </div>
+            <p className="text-sm leading-relaxed text-chrome">
+              {rosterIds.length > 0
+                ? `These ${rosterIds.length} monsters were in the search.`
+                : "The monster list for this gate is not in yet."}
+            </p>
+            {rosterGroups(rosterIds).map((group) => (
+              <div key={group.rank} className="flex flex-col gap-2">
+                <h3 className="font-display text-lg font-extrabold text-chrome">{`${group.rank} rank`}</h3>
+                <ul className="grid gap-2 sm:grid-cols-2">
+                  {group.monsters.map((row) => (
+                    <li key={row.id}>
+                      <Member
+                        member={{
+                          id: row.id,
+                          name: row.name,
+                          family: row.family,
+                          rank: row.rank,
+                          size: row.large ? "L" : "S",
+                        }}
+                      />
+                    </li>
+                  ))}
+                </ul>
+              </div>
             ))}
           </section>
         </div>

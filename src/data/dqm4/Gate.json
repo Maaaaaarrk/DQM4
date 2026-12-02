@@ -2826,5 +2826,1343 @@
         ]
       }
     ]
+  },
+  {
+    "id": "thespidor",
+    "order": 5,
+    "story": true,
+    "kicker": "The Cornucopion",
+    "card": "Thespidor, then Thespidor Revival.",
+    "title": "Thespidor",
+    "destination": "The Cornucopion",
+    "opens": "Winning Thespidor Revival returns the Soul Leaf and opens Category B. You go back to the monsters' world. Lament's Roost is set as a destination after the shrine battle that follows, and the revival ritual after that battle.",
+    "requirement": "Report Lushland finished. The story then sends you to the Cornucopion, where you fight Thespidor and then Thespidor Revival.",
+    "playerLevel": 60,
+    "wildLevel": 55,
+    "wildMonster": "Dame Cob, Foebergine, Frighturn, Mimic, Mohawker",
+    "wildAreas": [
+      "Fruit Platteau",
+      "Pineapple Palace, Upper Ring",
+      "The Cornucopion, Basement",
+      "The Cornucopion, Level 1",
+      "The Cornucopion, Level 2"
+    ],
+    "wildSpots": [
+      {
+        "area": "Fruit Platteau",
+        "monster": "Mimic",
+        "level": 55
+      },
+      {
+        "area": "Pineapple Palace, Upper Ring",
+        "monster": "Mimic",
+        "level": 55
+      },
+      {
+        "area": "The Cornucopion, Basement",
+        "monster": "Mohawker",
+        "level": 55
+      },
+      {
+        "area": "The Cornucopion, Level 1",
+        "monster": "Dame Cob",
+        "level": 55
+      },
+      {
+        "area": "The Cornucopion, Level 1",
+        "monster": "Foebergine",
+        "level": 55
+      },
+      {
+        "area": "The Cornucopion, Level 1",
+        "monster": "Frighturn",
+        "level": 55
+      },
+      {
+        "area": "The Cornucopion, Level 1",
+        "monster": "Mohawker",
+        "level": 55
+      },
+      {
+        "area": "The Cornucopion, Level 2",
+        "monster": "Dame Cob",
+        "level": 55
+      },
+      {
+        "area": "The Cornucopion, Level 2",
+        "monster": "Foebergine",
+        "level": 55
+      },
+      {
+        "area": "The Cornucopion, Level 2",
+        "monster": "Frighturn",
+        "level": 55
+      },
+      {
+        "area": "The Cornucopion, Level 2",
+        "monster": "Mohawker",
+        "level": 55
+      }
+    ],
+    "pool": 498,
+    "talentPoints": 75,
+    "areas": [
+      "The Parchland",
+      "Witherwood Plains",
+      "The Sogswamp",
+      "The Spelunk",
+      "Shrine of Serenity, Interior",
+      "Soleil Sands",
+      "Tourbillon Seabed",
+      "The Sunken Ship, Lower Deck",
+      "The Sunken Ship, Upper Deck",
+      "Grave Grove",
+      "Shiden's Terraces",
+      "Memory Hall Gardens",
+      "Memory Hall, Level 1",
+      "Memory Hall, Basement",
+      "Jokull Glacier",
+      "Klakatorf Icefield",
+      "Mount Snorfjall",
+      "Doomboog, Level 1",
+      "Doomboog, Level 2",
+      "Doomboog, Level 3",
+      "The Growing Plains",
+      "Fruit Platteau",
+      "Lake Nectarine",
+      "Pineapple Palace, Lower Ring",
+      "Pineapple Palace, Upper Ring",
+      "The Cornucopion, Basement",
+      "The Cornucopion, Level 1",
+      "The Cornucopion, Level 2"
+    ],
+    "matches": [
+      {
+        "match": 1,
+        "monsters": [
+          {
+            "id": "thespidor",
+            "name": "Thespidor",
+            "level": 70,
+            "hp": 5320,
+            "mp": 9999,
+            "attack": 310,
+            "defence": 183,
+            "agility": 388,
+            "wisdom": 350,
+            "skills": []
+          }
+        ]
+      },
+      {
+        "match": 2,
+        "monsters": [
+          {
+            "id": "thespidor-revival",
+            "name": "Thespidor Revival",
+            "level": 75,
+            "hp": 6510,
+            "mp": 9999,
+            "attack": 386,
+            "defence": 215,
+            "agility": 341,
+            "wisdom": 437,
+            "skills": []
+          }
+        ]
+      }
+    ],
+    "teams": [
+      {
+        "score": 0.821,
+        "wins": 0.772,
+        "members": [
+          {
+            "id": "elysian-dragling",
+            "name": "Elysian Dragling",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "slime-snack",
+            "name": "Slime Snack",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "indignus",
+            "name": "Indignus",
+            "family": "dragon",
+            "rank": "A",
+            "size": "L"
+          }
+        ]
+      },
+      {
+        "score": 0.816,
+        "wins": 0.769,
+        "members": [
+          {
+            "id": "elysian-dragling",
+            "name": "Elysian Dragling",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "king-hydra",
+            "name": "King Hydra",
+            "family": "dragon",
+            "rank": "A",
+            "size": "L"
+          },
+          {
+            "id": "gangleclaw",
+            "name": "Gangleclaw",
+            "family": "nature",
+            "rank": "B",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.814,
+        "wins": 0.783,
+        "members": [
+          {
+            "id": "elysian-dragling",
+            "name": "Elysian Dragling",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "dark-sabrecat",
+            "name": "Dark Sabrecat",
+            "family": "beast",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "king-hydra",
+            "name": "King Hydra",
+            "family": "dragon",
+            "rank": "A",
+            "size": "L"
+          }
+        ]
+      },
+      {
+        "score": 0.799,
+        "wins": 0.726,
+        "members": [
+          {
+            "id": "dark-sabrecat",
+            "name": "Dark Sabrecat",
+            "family": "beast",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "elysian-dragling",
+            "name": "Elysian Dragling",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "indignus",
+            "name": "Indignus",
+            "family": "dragon",
+            "rank": "A",
+            "size": "L"
+          }
+        ]
+      },
+      {
+        "score": 0.794,
+        "wins": 0.731,
+        "members": [
+          {
+            "id": "gangleclaw",
+            "name": "Gangleclaw",
+            "family": "nature",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "elysian-dragling",
+            "name": "Elysian Dragling",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "indignus",
+            "name": "Indignus",
+            "family": "dragon",
+            "rank": "A",
+            "size": "L"
+          }
+        ]
+      },
+      {
+        "score": 0.784,
+        "wins": 0.736,
+        "members": [
+          {
+            "id": "elysian-dragling",
+            "name": "Elysian Dragling",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "headless-horseman",
+            "name": "Headless Horseman",
+            "family": "undead",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "king-hydra",
+            "name": "King Hydra",
+            "family": "dragon",
+            "rank": "A",
+            "size": "L"
+          }
+        ]
+      },
+      {
+        "score": 0.781,
+        "wins": 0.711,
+        "members": [
+          {
+            "id": "elysian-dragling",
+            "name": "Elysian Dragling",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "indignus",
+            "name": "Indignus",
+            "family": "dragon",
+            "rank": "A",
+            "size": "L"
+          },
+          {
+            "id": "angel-slime",
+            "name": "Angel Slime",
+            "family": "slime",
+            "rank": "E",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.779,
+        "wins": 0.706,
+        "members": [
+          {
+            "id": "ne-er-do-well",
+            "name": "Ne'er-Do-Well",
+            "family": "material",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "elysian-dragling",
+            "name": "Elysian Dragling",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "indignus",
+            "name": "Indignus",
+            "family": "dragon",
+            "rank": "A",
+            "size": "L"
+          }
+        ]
+      },
+      {
+        "score": 0.778,
+        "wins": 0.736,
+        "members": [
+          {
+            "id": "elysian-dragling",
+            "name": "Elysian Dragling",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "goobonce",
+            "name": "Goobonce",
+            "family": "demon",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "king-hydra",
+            "name": "King Hydra",
+            "family": "dragon",
+            "rank": "A",
+            "size": "L"
+          }
+        ]
+      },
+      {
+        "score": 0.767,
+        "wins": 0.701,
+        "members": [
+          {
+            "id": "slime-snack",
+            "name": "Slime Snack",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "angel-slime",
+            "name": "Angel Slime",
+            "family": "slime",
+            "rank": "E",
+            "size": "S"
+          },
+          {
+            "id": "indignus",
+            "name": "Indignus",
+            "family": "dragon",
+            "rank": "A",
+            "size": "L"
+          }
+        ]
+      }
+    ],
+    "metalPool": 506,
+    "metalTeams": [
+      {
+        "score": 0.838,
+        "wins": 0.792,
+        "members": [
+          {
+            "id": "elysian-dragling",
+            "name": "Elysian Dragling",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "gangleclaw",
+            "name": "Gangleclaw",
+            "family": "nature",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "king-hydra",
+            "name": "King Hydra",
+            "family": "dragon",
+            "rank": "A",
+            "size": "L"
+          }
+        ]
+      },
+      {
+        "score": 0.824,
+        "wins": 0.783,
+        "members": [
+          {
+            "id": "gize-the-red",
+            "name": "Gize the Red",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "elysian-dragling",
+            "name": "Elysian Dragling",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "king-hydra",
+            "name": "King Hydra",
+            "family": "dragon",
+            "rank": "A",
+            "size": "L"
+          }
+        ]
+      },
+      {
+        "score": 0.808,
+        "wins": 0.763,
+        "members": [
+          {
+            "id": "ne-er-do-well",
+            "name": "Ne'er-Do-Well",
+            "family": "material",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "elysian-dragling",
+            "name": "Elysian Dragling",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "king-hydra",
+            "name": "King Hydra",
+            "family": "dragon",
+            "rank": "A",
+            "size": "L"
+          }
+        ]
+      },
+      {
+        "score": 0.795,
+        "wins": 0.748,
+        "members": [
+          {
+            "id": "rashaverak",
+            "name": "Rashaverak",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "elysian-dragling",
+            "name": "Elysian Dragling",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "king-hydra",
+            "name": "King Hydra",
+            "family": "dragon",
+            "rank": "A",
+            "size": "L"
+          }
+        ]
+      },
+      {
+        "score": 0.794,
+        "wins": 0.755,
+        "members": [
+          {
+            "id": "lieutenant-goreham-hogg",
+            "name": "Lieutenant Goreham-Hogg",
+            "family": "demon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "elysian-dragling",
+            "name": "Elysian Dragling",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "king-hydra",
+            "name": "King Hydra",
+            "family": "dragon",
+            "rank": "A",
+            "size": "L"
+          }
+        ]
+      },
+      {
+        "score": 0.794,
+        "wins": 0.752,
+        "members": [
+          {
+            "id": "equinox",
+            "name": "Equinox",
+            "family": "beast",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "elysian-dragling",
+            "name": "Elysian Dragling",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "king-hydra",
+            "name": "King Hydra",
+            "family": "dragon",
+            "rank": "A",
+            "size": "L"
+          }
+        ]
+      },
+      {
+        "score": 0.792,
+        "wins": 0.744,
+        "members": [
+          {
+            "id": "elysian-dragling",
+            "name": "Elysian Dragling",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "lieutenant-goresby-purrvis",
+            "name": "Lieutenant Goresby-Purrvis",
+            "family": "demon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "king-hydra",
+            "name": "King Hydra",
+            "family": "dragon",
+            "rank": "A",
+            "size": "L"
+          }
+        ]
+      },
+      {
+        "score": 0.785,
+        "wins": 0.734,
+        "members": [
+          {
+            "id": "tyriant",
+            "name": "Tyriant",
+            "family": "undead",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "elysian-dragling",
+            "name": "Elysian Dragling",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "king-hydra",
+            "name": "King Hydra",
+            "family": "dragon",
+            "rank": "A",
+            "size": "L"
+          }
+        ]
+      },
+      {
+        "score": 0.781,
+        "wins": 0.737,
+        "members": [
+          {
+            "id": "the-dragonlord",
+            "name": "The Dragonlord",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "elysian-dragling",
+            "name": "Elysian Dragling",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "king-hydra",
+            "name": "King Hydra",
+            "family": "dragon",
+            "rank": "A",
+            "size": "L"
+          }
+        ]
+      },
+      {
+        "score": 0.781,
+        "wins": 0.733,
+        "members": [
+          {
+            "id": "elysian-dragling",
+            "name": "Elysian Dragling",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "gracos",
+            "name": "Gracos",
+            "family": "demon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "king-hydra",
+            "name": "King Hydra",
+            "family": "dragon",
+            "rank": "A",
+            "size": "L"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lucifus",
+    "order": 6,
+    "story": true,
+    "kicker": "Lucifus's Nest",
+    "card": "Lucifus, the Fallen Eagle, then Lucifus, Eagle of Death.",
+    "title": "Lucifus",
+    "destination": "Lucifus's Nest",
+    "opens": "The ending follows that second win, and that ending opens Category S.",
+    "requirement": "This battle is at Lucifus's Nest. It starts after the last battle the story records in Lament's Roost before it. You fight Lucifus, the Fallen Eagle, then Lucifus, Eagle of Death.",
+    "playerLevel": 77,
+    "wildLevel": 70,
+    "wildMonster": "Mimic",
+    "wildAreas": [
+      "Lament's Roost, Level 8"
+    ],
+    "wildSpots": [
+      {
+        "area": "Lament's Roost, Level 8",
+        "monster": "Mimic",
+        "level": 70
+      }
+    ],
+    "pool": 498,
+    "talentPoints": 95,
+    "areas": [
+      "The Parchland",
+      "Witherwood Plains",
+      "The Sogswamp",
+      "The Spelunk",
+      "Shrine of Serenity, Interior",
+      "Soleil Sands",
+      "Tourbillon Seabed",
+      "The Sunken Ship, Lower Deck",
+      "The Sunken Ship, Upper Deck",
+      "Grave Grove",
+      "Shiden's Terraces",
+      "Memory Hall Gardens",
+      "Memory Hall, Level 1",
+      "Memory Hall, Basement",
+      "Jokull Glacier",
+      "Klakatorf Icefield",
+      "Mount Snorfjall",
+      "Doomboog, Level 1",
+      "Doomboog, Level 2",
+      "Doomboog, Level 3",
+      "The Growing Plains",
+      "Fruit Platteau",
+      "Lake Nectarine",
+      "Pineapple Palace, Lower Ring",
+      "Pineapple Palace, Upper Ring",
+      "The Cornucopion, Basement",
+      "The Cornucopion, Level 1",
+      "The Cornucopion, Level 2",
+      "Lament's Roost, Level 2",
+      "Lament's Roost, Level 3",
+      "Lament's Roost, Level 5",
+      "Lament's Roost, Level 6",
+      "Lament's Roost, Level 8",
+      "Lament's Roost, Level 10",
+      "Lament's Roost, Level 11",
+      "Lament's Roost, Level 12",
+      "Lament's Roost, Level 14",
+      "Lament's Roost, Level 15"
+    ],
+    "matches": [
+      {
+        "match": 1,
+        "monsters": [
+          {
+            "id": "lucifus-the-fallen-eagle",
+            "name": "Lucifus, the Fallen Eagle",
+            "level": 95,
+            "hp": 10440,
+            "mp": 9999,
+            "attack": 526,
+            "defence": 333,
+            "agility": 510,
+            "wisdom": 389,
+            "skills": []
+          }
+        ]
+      },
+      {
+        "match": 2,
+        "monsters": [
+          {
+            "id": "lucifus-eagle-of-death",
+            "name": "Lucifus, Eagle of Death",
+            "level": 100,
+            "hp": 11360,
+            "mp": 9999,
+            "attack": 632,
+            "defence": 404,
+            "agility": 623,
+            "wisdom": 566,
+            "skills": []
+          }
+        ]
+      }
+    ],
+    "teams": [
+      {
+        "score": 0.707,
+        "wins": 0.638,
+        "members": [
+          {
+            "id": "jerkules",
+            "name": "Jerkules",
+            "family": "demon",
+            "rank": "B",
+            "size": "L"
+          },
+          {
+            "id": "hellspawn",
+            "name": "Hellspawn",
+            "family": "undead",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "king-cureslime",
+            "name": "King Cureslime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.707,
+        "wins": 0.646,
+        "members": [
+          {
+            "id": "tentacular",
+            "name": "Tentacular",
+            "family": "nature",
+            "rank": "A",
+            "size": "L"
+          },
+          {
+            "id": "hellspawn",
+            "name": "Hellspawn",
+            "family": "undead",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "king-cureslime",
+            "name": "King Cureslime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.699,
+        "wins": 0.624,
+        "members": [
+          {
+            "id": "indignus",
+            "name": "Indignus",
+            "family": "dragon",
+            "rank": "A",
+            "size": "L"
+          },
+          {
+            "id": "hellspawn",
+            "name": "Hellspawn",
+            "family": "undead",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "king-cureslime",
+            "name": "King Cureslime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.69,
+        "wins": 0.624,
+        "members": [
+          {
+            "id": "hellspawn",
+            "name": "Hellspawn",
+            "family": "undead",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "tentacular",
+            "name": "Tentacular",
+            "family": "nature",
+            "rank": "A",
+            "size": "L"
+          },
+          {
+            "id": "slime-snack",
+            "name": "Slime Snack",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.684,
+        "wins": 0.612,
+        "members": [
+          {
+            "id": "spinchilla",
+            "name": "Spinchilla",
+            "family": "nature",
+            "rank": "D",
+            "size": "S"
+          },
+          {
+            "id": "hellspawn",
+            "name": "Hellspawn",
+            "family": "undead",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "jerkules",
+            "name": "Jerkules",
+            "family": "demon",
+            "rank": "B",
+            "size": "L"
+          }
+        ]
+      },
+      {
+        "score": 0.682,
+        "wins": 0.601,
+        "members": [
+          {
+            "id": "indignus",
+            "name": "Indignus",
+            "family": "dragon",
+            "rank": "A",
+            "size": "L"
+          },
+          {
+            "id": "hellspawn",
+            "name": "Hellspawn",
+            "family": "undead",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "spinchilla",
+            "name": "Spinchilla",
+            "family": "nature",
+            "rank": "D",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.681,
+        "wins": 0.586,
+        "members": [
+          {
+            "id": "spinchilla",
+            "name": "Spinchilla",
+            "family": "nature",
+            "rank": "D",
+            "size": "S"
+          },
+          {
+            "id": "jerkules",
+            "name": "Jerkules",
+            "family": "demon",
+            "rank": "B",
+            "size": "L"
+          },
+          {
+            "id": "elysian-dragling",
+            "name": "Elysian Dragling",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.675,
+        "wins": 0.604,
+        "members": [
+          {
+            "id": "jerkules",
+            "name": "Jerkules",
+            "family": "demon",
+            "rank": "B",
+            "size": "L"
+          },
+          {
+            "id": "flutter-slime",
+            "name": "Flutter Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "hellspawn",
+            "name": "Hellspawn",
+            "family": "undead",
+            "rank": "B",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.671,
+        "wins": 0.597,
+        "members": [
+          {
+            "id": "king-cureslime",
+            "name": "King Cureslime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "elysian-dragling",
+            "name": "Elysian Dragling",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "king-hydra",
+            "name": "King Hydra",
+            "family": "dragon",
+            "rank": "A",
+            "size": "L"
+          }
+        ]
+      },
+      {
+        "score": 0.668,
+        "wins": 0.583,
+        "members": [
+          {
+            "id": "hellspawn",
+            "name": "Hellspawn",
+            "family": "undead",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "slime-snack",
+            "name": "Slime Snack",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "indignus",
+            "name": "Indignus",
+            "family": "dragon",
+            "rank": "A",
+            "size": "L"
+          }
+        ]
+      }
+    ],
+    "metalPool": 506,
+    "metalTeams": [
+      {
+        "score": 0.732,
+        "wins": 0.657,
+        "members": [
+          {
+            "id": "king-jester-slime",
+            "name": "King Jester Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "elysian-dragling",
+            "name": "Elysian Dragling",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "king-hydra",
+            "name": "King Hydra",
+            "family": "dragon",
+            "rank": "A",
+            "size": "L"
+          }
+        ]
+      },
+      {
+        "score": 0.722,
+        "wins": 0.668,
+        "members": [
+          {
+            "id": "jerkules",
+            "name": "Jerkules",
+            "family": "demon",
+            "rank": "B",
+            "size": "L"
+          },
+          {
+            "id": "hellspawn",
+            "name": "Hellspawn",
+            "family": "undead",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "elysian-dragling",
+            "name": "Elysian Dragling",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.707,
+        "wins": 0.642,
+        "members": [
+          {
+            "id": "king-hydra",
+            "name": "King Hydra",
+            "family": "dragon",
+            "rank": "A",
+            "size": "L"
+          },
+          {
+            "id": "spinchilla",
+            "name": "Spinchilla",
+            "family": "nature",
+            "rank": "D",
+            "size": "S"
+          },
+          {
+            "id": "elysian-dragling",
+            "name": "Elysian Dragling",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.699,
+        "wins": 0.632,
+        "members": [
+          {
+            "id": "indignus",
+            "name": "Indignus",
+            "family": "dragon",
+            "rank": "A",
+            "size": "L"
+          },
+          {
+            "id": "hellspawn",
+            "name": "Hellspawn",
+            "family": "undead",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "spinchilla",
+            "name": "Spinchilla",
+            "family": "nature",
+            "rank": "D",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.689,
+        "wins": 0.591,
+        "members": [
+          {
+            "id": "gangleclaw",
+            "name": "Gangleclaw",
+            "family": "nature",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "elysian-dragling",
+            "name": "Elysian Dragling",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "king-hydra",
+            "name": "King Hydra",
+            "family": "dragon",
+            "rank": "A",
+            "size": "L"
+          }
+        ]
+      },
+      {
+        "score": 0.678,
+        "wins": 0.608,
+        "members": [
+          {
+            "id": "elysian-dragling",
+            "name": "Elysian Dragling",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "king-cureslime",
+            "name": "King Cureslime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "jerkules",
+            "name": "Jerkules",
+            "family": "demon",
+            "rank": "B",
+            "size": "L"
+          }
+        ]
+      },
+      {
+        "score": 0.678,
+        "wins": 0.599,
+        "members": [
+          {
+            "id": "king-hydra",
+            "name": "King Hydra",
+            "family": "dragon",
+            "rank": "A",
+            "size": "L"
+          },
+          {
+            "id": "king-jester-slime",
+            "name": "King Jester Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "spinchilla",
+            "name": "Spinchilla",
+            "family": "nature",
+            "rank": "D",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.677,
+        "wins": 0.613,
+        "members": [
+          {
+            "id": "haunted-housekeeper",
+            "name": "Haunted Housekeeper",
+            "family": "undead",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "elysian-dragling",
+            "name": "Elysian Dragling",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "king-hydra",
+            "name": "King Hydra",
+            "family": "dragon",
+            "rank": "A",
+            "size": "L"
+          }
+        ]
+      },
+      {
+        "score": 0.672,
+        "wins": 0.594,
+        "members": [
+          {
+            "id": "elysian-dragling",
+            "name": "Elysian Dragling",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "indignus",
+            "name": "Indignus",
+            "family": "dragon",
+            "rank": "A",
+            "size": "L"
+          },
+          {
+            "id": "angel-slime",
+            "name": "Angel Slime",
+            "family": "slime",
+            "rank": "E",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.672,
+        "wins": 0.612,
+        "members": [
+          {
+            "id": "gize-the-red",
+            "name": "Gize the Red",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "elysian-dragling",
+            "name": "Elysian Dragling",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "king-hydra",
+            "name": "King Hydra",
+            "family": "dragon",
+            "rank": "A",
+            "size": "L"
+          }
+        ]
+      }
+    ]
   }
 ]

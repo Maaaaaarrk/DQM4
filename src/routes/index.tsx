@@ -83,7 +83,7 @@ const GUIDES = [
     search: {},
     kicker: "Campaign",
     title: "Campaign gates",
-    body: "One page for the four teleportals. Each gate has its own page, with the arena category that opens it and ten teams you can reach before that tournament.",
+    body: "The four teleportals, then the battles with Thespidor and Lucifus. Each gate has its own page, with ten teams you can reach before that fight.",
     icon: false,
   },
 ] as const;

@@ -33,6 +33,7 @@ import {
   slotFits,
   slotIsLarge,
   areaIndex,
+  canScoutNow,
   slotKey,
   slotMonsterId,
   spotLine,
@@ -68,6 +69,8 @@ function TeamPlanner() {
   const [query, setQuery] = useState("");
   const [copied, setCopied] = useState(false);
   const [timelineOpen, setTimelineOpen] = useState(false);
+  const [reachedOnly, setReachedOnly] = useState(false);
+  const [confirmReset, setConfirmReset] = useState(false);
   const [treeOrient, setTreeOrient] = useState<TreeOrient>("horizontal");
   const focusKey = focus ? slotKey(focus.bank, focus.index) : null;
   const focusPaths = useMemo(
@@ -114,6 +117,27 @@ function TeamPlanner() {
       reserve: encodeLineup(reserve),
     });
   }, [ready, progress, trees, picksBySlot, main, reserve]);
+
+  useEffect(() => {
+    if (!confirmReset) return;
+    function onKey(event: KeyboardEvent) {
+      if (event.key === "Escape") setConfirmReset(false);
+    }
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [confirmReset]);
+
+  function resetAll() {
+    setMain(emptySlots());
+    setReserve(emptySlots());
+    setTrees({});
+    setPicksBySlot({});
+    setProgress(0);
+    setFocus(null);
+    setPicking(null);
+    setQuery("");
+    setConfirmReset(false);
+  }
 
   useEffect(() => {
     if (!ready) return;
@@ -214,6 +238,13 @@ function TeamPlanner() {
         <div className="ml-auto flex flex-wrap gap-2">
           <button
             type="button"
+            onClick={() => setConfirmReset(true)}
+            className="rounded-lg border-2 border-gold px-3 py-1 font-display text-sm font-extrabold text-gold"
+          >
+            Reset all
+          </button>
+          <button
+            type="button"
             onClick={() => void copyLink()}
             className="rounded-lg border-2 border-gold px-3 py-1 font-display text-sm font-extrabold text-gold"
           >
@@ -235,6 +266,17 @@ function TeamPlanner() {
               <h2 className="font-display text-xs font-extrabold tracking-widest text-chrome">
                 Furthest area reached
               </h2>
+              <button
+                type="button"
+                aria-pressed={reachedOnly}
+                onClick={() => setReachedOnly((on) => !on)}
+                className={cn(
+                  "rounded-lg border-2 px-3 py-1 font-display text-sm font-extrabold",
+                  reachedOnly ? "border-gold bg-chrome text-gold" : "border-chrome/20 text-muted",
+                )}
+              >
+                Reached areas only
+              </button>
               <Link
                 to="/maps"
                 search={{ map: "", area: "", monsters: "" }}
@@ -274,7 +316,12 @@ function TeamPlanner() {
           </section>
 
           {timelineOpen ? (
-            <ScoutTimelinePanel members={timelineMembers} progress={progress} onScouted={markScouted} />
+            <ScoutTimelinePanel
+              members={timelineMembers}
+              progress={progress}
+              reachedOnly={reachedOnly}
+              onScouted={markScouted}
+            />
           ) : null}
 
           {(["main", "reserve"] as const).map((bank) => (
@@ -283,6 +330,7 @@ function TeamPlanner() {
               bank={bank}
               slots={bank === "main" ? main : reserve}
               progress={progress}
+              reachedOnly={reachedOnly}
               trees={trees}
               focus={focus}
               onFocus={(index) => {
@@ -308,6 +356,7 @@ function TeamPlanner() {
               query={query}
               onQuery={setQuery}
               progress={progress}
+              reachedOnly={reachedOnly}
               onPick={addMonster}
             />
           ) : null}
@@ -317,6 +366,7 @@ function TeamPlanner() {
               id={focused.id}
               treeKey={focusKey}
               progress={progress}
+              reachedOnly={reachedOnly}
               large={slotIsLarge(focus.bank === "main" ? main : reserve, focus.index)}
               canGrow={
                 focus.index < 3 && !(focus.bank === "main" ? main : reserve)[focus.index + 1]
@@ -365,6 +415,44 @@ function TeamPlanner() {
         </div>
       </main>
       <SiteFooter />
+      {confirmReset ? (
+        <div
+          className="fixed inset-0 z-50 grid place-items-center bg-chrome/80 p-4"
+          onClick={() => setConfirmReset(false)}
+        >
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="reset-team-title"
+            className="w-full max-w-md rounded-2xl border-2 border-gold bg-chrome p-4 text-gold"
+            onClick={(event) => event.stopPropagation()}
+          >
+            <h2 id="reset-team-title" className="font-display text-xl font-extrabold">
+              Reset the team planner?
+            </h2>
+            <p className="mt-2 text-sm font-bold leading-relaxed text-parchment">
+              This clears the main party, the reserve, every Have it mark, and family choices. The furthest area goes back to The Parchland.
+            </p>
+            <div className="mt-4 flex flex-wrap justify-end gap-2">
+              <button
+                type="button"
+                autoFocus
+                onClick={() => setConfirmReset(false)}
+                className="rounded-lg border-2 border-gold px-3 py-2 font-display text-sm font-extrabold text-gold"
+              >
+                Cancel
+              </button>
+              <button
+                type="button"
+                onClick={resetAll}
+                className="rounded-lg border-2 border-gold bg-gold px-3 py-2 font-display text-sm font-extrabold text-chrome"
+              >
+                Reset all
+              </button>
+            </div>
+          </div>
+        </div>
+      ) : null}
     </div>
   );
 }
@@ -373,6 +461,7 @@ function PartyBank({
   bank,
   slots,
   progress,
+  reachedOnly,
   trees,
   focus,
   onFocus,
@@ -382,6 +471,7 @@ function PartyBank({
   bank: Bank;
   slots: Slots;
   progress: number;
+  reachedOnly: boolean;
   trees: Record<string, string[]>;
   focus: { bank: Bank; index: number } | null;
   onFocus: (index: number) => void;
@@ -416,7 +506,7 @@ function PartyBank({
     const owned = new Set(trees[slotKey(bank, slotIndex)] ?? []);
     const status = owned.has(id)
       ? { line: "Have it" }
-      : monsterStatus(id, { progress, have: NO_HAVE });
+      : monsterStatus(id, { progress, have: NO_HAVE, reachedOnly });
     const canGrow = large || (slotIndex < 3 && !slots[slotIndex + 1]);
     cells.push(
       <div
@@ -499,6 +589,7 @@ function Picker({
   query,
   onQuery,
   progress,
+  reachedOnly,
   onPick,
 }: {
   slots: Slots;
@@ -506,6 +597,7 @@ function Picker({
   query: string;
   onQuery: (value: string) => void;
   progress: number;
+  reachedOnly: boolean;
   onPick: (id: string) => void;
 }) {
   const roomy = slotFits(slots, index, true);
@@ -536,7 +628,7 @@ function Picker({
               <span className="min-w-0">
                 <span className="block truncate font-display font-extrabold">{candidate.name}</span>
                 <span className="text-xs font-bold text-parchment">
-                  {monsterStatus(candidate.id, { progress, have: NO_HAVE }).line}
+                  {monsterStatus(candidate.id, { progress, have: NO_HAVE, reachedOnly }).line}
                 </span>
               </span>
               {candidate.large && roomy ? (
@@ -556,6 +648,7 @@ function Plan({
   id,
   treeKey,
   progress,
+  reachedOnly,
   large,
   canGrow,
   paths,
@@ -571,6 +664,7 @@ function Plan({
   id: string;
   treeKey: string;
   progress: number;
+  reachedOnly: boolean;
   large: boolean;
   canGrow: boolean;
   paths: ReadonlySet<string>;
@@ -586,8 +680,9 @@ function Plan({
   const m = monster(id);
   const status = paths.has(id)
     ? { line: "Have it" }
-    : monsterStatus(id, { progress, have: NO_HAVE });
+    : monsterStatus(id, { progress, have: NO_HAVE, reachedOnly });
   const spot = earliestScout(m);
+  const scoutNow = canScoutNow(m, progress);
   const boss = m.habitats.some((habitat) => habitat.boss) && !spot;
   const viewportRef = useRef<TreeViewportHandle>(null);
   const [expandMode, setExpandMode] = useState<"all" | "now" | "scouts">("now");
@@ -608,7 +703,7 @@ function Plan({
   const detailFor = (monsterId: string, path: string) => {
     if (paths.has(path)) return "Have it";
     if (!monsterId) return undefined;
-    return monsterStatus(monsterId, { progress, have: NO_HAVE }).line;
+    return monsterStatus(monsterId, { progress, have: NO_HAVE, reachedOnly }).line;
   };
 
   return (
@@ -618,14 +713,27 @@ function Plan({
         <div className="min-w-0">
           <h2 className="font-display text-2xl font-extrabold">{m.name}</h2>
           <p className="mt-1 flex flex-wrap items-center gap-2 text-sm font-bold text-gold">
-            <span>{boss ? "Zone boss. Not a scout target." : spot ? spotLine(spot) : status.line}</span>
-            <SpotMap id={m.id} area={spot?.area ?? m.habitats.find((row) => row.boss)?.area} />
+            <span>
+              {boss
+                ? "Zone boss. Not a scout target."
+                : spot && (!reachedOnly || scoutNow)
+                  ? spotLine(spot)
+                  : status.line}
+            </span>
+            {spot && (!reachedOnly || scoutNow) ? (
+              <SpotMap id={m.id} area={spot.area} />
+            ) : boss ? (
+              <SpotMap id={m.id} area={m.habitats.find((row) => row.boss)?.area} />
+            ) : null}
           </p>
         </div>
         <SizeButton large={large} disabled={!large && !canGrow} onClick={() => onSize(!large)} />
         <div className="ml-auto flex flex-col gap-2 text-gold">
           <HaveFlag checked={paths.has(id)} onChange={() => onHave(id)} label="Have it" />
-          <HaveFlag checked={treeObtainable(id, id, paths, progress)} label="Can get it now" />
+          <HaveFlag
+            checked={treeObtainable(id, id, paths, progress, new Set(), reachedOnly)}
+            label="Can get it now"
+          />
         </div>
         <button
           type="button"
@@ -635,6 +743,11 @@ function Plan({
           Remove from party
         </button>
       </div>
+      {reachedOnly && spot && !scoutNow && status.line === "Synthesis" ? (
+        <p className="border-t-2 border-gold/40 px-4 py-2 text-sm font-bold text-parchment">
+          {m.name} can be scouted in {spot.area}. The timeline lists parts you can synth from the areas you have reached.
+        </p>
+      ) : null}
       <div className="flex flex-wrap items-center justify-between gap-2 border-t-2 border-gold px-4 py-2">
         <button
           type="button"
@@ -1069,15 +1182,20 @@ function TimelineSwitch({
 function ScoutTimelinePanel({
   members,
   progress,
+  reachedOnly,
   onScouted,
 }: {
   members: { key: string; id: string; owned: string[]; picks?: Record<string, string> }[];
   progress: number;
+  reachedOnly: boolean;
   onScouted: (marks: TimelineMark[]) => void;
 }) {
   const [bosses, setBosses] = useState(false);
   const [rares, setRares] = useState(false);
-  const timeline = useMemo(() => scoutTimeline(members, { bosses, rares }), [members, bosses, rares]);
+  const timeline = useMemo(
+    () => scoutTimeline(members, { bosses, rares, reachedOnly, progress }),
+    [members, bosses, rares, reachedOnly, progress],
+  );
   const [marks, setMarks] = useState<MapMarks>("portrait");
   return (
     <section className="rounded-2xl border-2 border-gold bg-chrome p-4 text-gold">
@@ -1094,7 +1212,9 @@ function ScoutTimelinePanel({
         </div>
       </div>
       <p className="mt-1 text-sm font-bold text-parchment">
-        Earliest area first. Area bosses and rare spawns stay off until you turn them on.
+        {reachedOnly
+          ? "Earliest area first. Scouts stay inside the areas you have reached. A later monster is built from parts you can get."
+          : "Earliest area first. Area bosses and rare spawns stay off until you turn them on."}
       </p>
       {members.length === 0 ? (
         <p className="mt-4 text-sm font-bold">Add monsters to the party to build the timeline.</p>
@@ -1124,7 +1244,7 @@ function ScoutTimelinePanel({
           <ul className="mt-2 grid gap-1">
             {timeline.blocked.map((block) => (
               <li key={block.id} className="text-sm font-bold text-parchment">
-                {monster(block.id).name}. {block.line}
+                {block.name ?? monster(block.id).name}. {block.line}
               </li>
             ))}
           </ul>

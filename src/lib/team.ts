@@ -5,6 +5,7 @@ import {
   fourParentIds,
   monster,
   parentKey,
+  recipeParents,
   type Family,
   type Monster,
   type ParentRef,
@@ -213,7 +214,15 @@ export function slotFits(slots: Slots, index: number, large: boolean): boolean {
 type ObtainOpts = {
   progress: number;
   have: Set<string>;
+  /** Ignore scouts past the furthest area and use a synthesis recipe instead. */
+  reachedOnly?: boolean;
 };
+
+function synthesisPair(m: Monster, reachedOnly: boolean): [ParentRef, ParentRef] | [] {
+  if (m.parents.length === 2) return m.parents;
+  if (!reachedOnly || fourParentIds(m.monsterId).length === 4) return [];
+  return recipeParents(m.monsterId);
+}
 
 export function canObtain(id: string, opts: ObtainOpts, seen = new Set<string>()): boolean {
   if (opts.have.has(id)) return true;
@@ -222,8 +231,9 @@ export function canObtain(id: string, opts: ObtainOpts, seen = new Set<string>()
   const m = knownMonster(id);
   if (!m) return false;
   if (canScoutNow(m, opts.progress)) return true;
-  if (m.parents.length === 2) {
-    return m.parents.every((parent) => parentObtainable(parent, opts, new Set(seen)));
+  const pair = synthesisPair(m, opts.reachedOnly === true);
+  if (pair.length === 2) {
+    return pair.every((parent) => parentObtainable(parent, opts, new Set(seen)));
   }
   const fours = fourParentIds(m.monsterId);
   if (fours.length === 4) {
@@ -250,6 +260,7 @@ export function treeObtainable(
   owned: ReadonlySet<string>,
   progress: number,
   seen = new Set<string>(),
+  reachedOnly = false,
 ): boolean {
   if (owned.has(path)) return true;
   if (seen.has(id)) return false;
@@ -257,24 +268,25 @@ export function treeObtainable(
   const m = knownMonster(id);
   if (!m) return false;
   if (canScoutNow(m, progress)) return true;
-  if (m.parents.length === 2) {
+  const pair = synthesisPair(m, reachedOnly);
+  if (pair.length === 2) {
     const root = !path.includes("/");
-    return m.parents.every((parent, index) => {
+    return pair.every((parent, index) => {
       const slot = root ? (index === 0 ? "up" : "dn") : index === 0 ? "0" : "1";
       const child = pedigreePath(path, slot, parentKey(parent));
       if (owned.has(child)) return true;
       if (parent.type === "species") {
-        return treeObtainable(parent.id, child, owned, progress, new Set(seen));
+        return treeObtainable(parent.id, child, owned, progress, new Set(seen), reachedOnly);
       }
       return familyMembers(parent.family, parent.rank).some((member) =>
-        canObtain(member.id, { progress, have: new Set() }, new Set(seen)),
+        canObtain(member.id, { progress, have: new Set(), reachedOnly }, new Set(seen)),
       );
     });
   }
   const fours = fourParentIds(m.monsterId);
   if (fours.length === 4) {
     return fours.every((parentId) =>
-      canObtain(parentId, { progress, have: new Set() }, new Set(seen)),
+      canObtain(parentId, { progress, have: new Set(), reachedOnly }, new Set(seen)),
     );
   }
   return false;
@@ -331,6 +343,12 @@ function statusLine(m: Monster, opts: ObtainOpts): { line: string; ready: boolea
   if (canScoutNow(m, opts.progress)) {
     const spot = earliestScout(m);
     return { line: spot ? `Scout now · ${spotLine(spot)}` : "Scout now", ready: true };
+  }
+  if (opts.reachedOnly) {
+    const pair = synthesisPair(m, true);
+    if (pair.length === 2 || fourParentIds(m.monsterId).length === 4) {
+      return { line: "Synthesis", ready: canObtain(m.id, opts) };
+    }
   }
   const spot = earliestScout(m);
   if (spot) return { line: `After ${spot.area} · ${spotLine(spot)}`, ready: false };
@@ -390,6 +408,8 @@ export type TimelineZone = {
 
 export type TimelineBlock = {
   id: string;
+  /** Set when this row is not a species id, such as a family parent. */
+  name?: string;
   line: string;
 };
 
@@ -409,15 +429,30 @@ export type TimelineOptions = {
   bosses?: boolean;
   /** Chance spawns with no standing point, such as Slime Stack. */
   rares?: boolean;
+  /** Skip scouts past this area index and synthesize those monsters instead. */
+  reachedOnly?: boolean;
+  /** Furthest reached area index. Used when reachedOnly is set. */
+  progress?: number;
 };
 
 type TimelineFlags = {
   bosses: boolean;
   rares: boolean;
+  reachedOnly: boolean;
+  progress: number;
 };
 
 function timelineFlags(options?: TimelineOptions): TimelineFlags {
-  return { bosses: options?.bosses === true, rares: options?.rares === true };
+  return {
+    bosses: options?.bosses === true,
+    rares: options?.rares === true,
+    reachedOnly: options?.reachedOnly === true,
+    progress: options?.progress ?? 0,
+  };
+}
+
+function scoutHere(area: number, flags: TimelineFlags): boolean {
+  return !flags.reachedOnly || area <= flags.progress;
 }
 
 function standingSpots(m: Monster, bosses: boolean): ScoutSpot[] {
@@ -459,15 +494,32 @@ function catchPlan(m: Monster, flags: TimelineFlags): { area: number; lines: str
   };
 }
 
+type TimelineGap = { id: string; name: string };
+
 type ScoutNeed = {
   area: number;
   scouts: ScoutHit[];
   marks: { id: string; path: string }[];
+  gaps: TimelineGap[];
 };
 
 type NeedMemo = Map<string, ScoutNeed | "no">;
 
-const NOTHING: ScoutNeed = { area: -1, scouts: [], marks: [] };
+const NOTHING: ScoutNeed = { area: -1, scouts: [], marks: [], gaps: [] };
+
+function unmetParent(parent: ParentRef): ScoutNeed {
+  if (parent.type === "species") {
+    const row = knownMonster(parent.id);
+    return { area: -1, scouts: [], marks: [], gaps: [{ id: parent.id, name: row?.name ?? parent.id }] };
+  }
+  const rank = parent.rank === "Any" ? "Any Rank" : `${parent.rank} Rank`;
+  return {
+    area: -1,
+    scouts: [],
+    marks: [],
+    gaps: [{ id: parent.tokenId, name: `${familyLabel(parent.family)} - ${rank}` }],
+  };
+}
 
 function ownedKey(path: string, owned: ReadonlySet<string>): string {
   const marks: string[] = [];
@@ -514,22 +566,24 @@ function needAt(
     return null;
   }
   const caught = catchPlan(m, flags);
-  if (caught) {
+  if (caught && scoutHere(caught.area, flags)) {
     const plan = {
       area: caught.area,
       scouts: [{ id: m.id, area: caught.area }],
       marks: [{ id: m.id, path }],
+      gaps: [],
     };
     memo.set(key, plan);
     return plan;
   }
   const next = new Set(seen);
   next.add(id);
-  if (m.parents.length === 2) {
+  const pair = synthesisPair(m, flags.reachedOnly);
+  if (pair.length === 2) {
     const root = !path.includes("/");
     const parts: ScoutNeed[] = [];
     for (let index = 0; index < 2; index += 1) {
-      const parent = m.parents[index];
+      const parent = pair[index];
       const slot = root ? (index === 0 ? "up" : "dn") : index === 0 ? "0" : "1";
       const child = pedigreePath(path, slot, parentKey(parent));
       if (owned.has(child)) {
@@ -540,7 +594,11 @@ function needAt(
         parent.type === "species"
           ? needAt(parent.id, child, owned, next, memo, picks, flags)
           : needFamily(parent, child, owned, next, memo, picks, flags);
-      if (!part) return null;
+      if (!part) {
+        if (!flags.reachedOnly) return null;
+        parts.push(unmetParent(parent));
+        continue;
+      }
       parts.push(part);
     }
     const plan = mergeNeeds(parts);
@@ -558,7 +616,11 @@ function needAt(
         continue;
       }
       const part = needAt(parentId, child, owned, next, memo, picks, flags);
-      if (!part) return null;
+      if (!part) {
+        if (!flags.reachedOnly) return null;
+        parts.push(unmetParent({ type: "species", id: parentId }));
+        continue;
+      }
       parts.push(part);
     }
     const plan = mergeNeeds(parts);
@@ -573,6 +635,8 @@ function mergeNeeds(parts: ScoutNeed[]): ScoutNeed {
   const byId = new Map<string, ScoutHit>();
   const marks: { id: string; path: string }[] = [];
   const seenMarks = new Set<string>();
+  const gaps: TimelineGap[] = [];
+  const seenGaps = new Set<string>();
   for (const part of parts) {
     for (const scout of part.scouts) {
       const prev = byId.get(scout.id);
@@ -584,12 +648,18 @@ function mergeNeeds(parts: ScoutNeed[]): ScoutNeed {
       seenMarks.add(token);
       marks.push(mark);
     }
+    for (const gap of part.gaps) {
+      if (seenGaps.has(gap.id)) continue;
+      seenGaps.add(gap.id);
+      gaps.push(gap);
+    }
   }
   const scouts = [...byId.values()];
   return {
     area: scouts.length ? Math.max(...scouts.map((scout) => scout.area)) : -1,
     scouts,
     marks,
+    gaps,
   };
 }
 
@@ -610,7 +680,8 @@ function needFamily(
   }
   const scoutable = members.flatMap((member) => {
     const caught = catchPlan(member, flags);
-    return caught ? [{ area: caught.area }] : [];
+    if (!caught || !scoutHere(caught.area, flags)) return [];
+    return [{ area: caught.area }];
   });
   if (scoutable.length) {
     const area = Math.min(...scoutable.map((spot) => spot.area));
@@ -619,20 +690,34 @@ function needFamily(
       area,
       scouts: [{ id, area, wildcard: { family: parent.family, rank: parent.rank } }],
       marks: [{ id, path }],
+      gaps: [],
     };
   }
   let best: ScoutNeed | null = null;
+  let fallback: ScoutNeed | null = null;
   for (const member of members) {
     const plan = needAt(member.id, path, owned, new Set(seen), memo, picks, flags);
     if (!plan) continue;
+    if (plan.gaps.length > 0 && plan.scouts.length === 0) {
+      if (!fallback || plan.gaps.length < fallback.gaps.length) fallback = plan;
+      continue;
+    }
     if (!best || betterNeed(plan, best)) best = plan;
   }
-  return best;
+  return best ?? fallback;
 }
 
-function blockLine(id: string): string {
+function blockLine(id: string, flags: TimelineFlags): string {
   const m = knownMonster(id);
   if (!m) return "Unknown monster";
+  if (m.habitats.some((habitat) => habitat.boss) && !flags.bosses) return "Zone boss. Not a scout target.";
+  if (flags.reachedOnly) {
+    const caught = catchPlan(m, flags);
+    if (caught && !scoutHere(caught.area, flags)) {
+      const area = CAMPAIGN_AREAS[caught.area] ?? "a later area";
+      return `Scout in ${area}, which you have not reached.`;
+    }
+  }
   if (m.habitats.some((habitat) => habitat.boss)) return "Zone boss. Not a scout target.";
   return "No scout leads to this monster.";
 }
@@ -712,7 +797,7 @@ export function scoutTimeline(members: readonly TimelineMember[], options?: Time
     if (!plan) {
       if (!seenBlocked.has(member.id)) {
         seenBlocked.add(member.id);
-        blocked.push({ id: member.id, line: blockLine(member.id) });
+        blocked.push({ id: member.id, line: blockLine(member.id, flags) });
       }
       continue;
     }
@@ -733,6 +818,15 @@ export function scoutTimeline(members: readonly TimelineMember[], options?: Time
       if (!row.marks.some((item) => item.key === entry.key && item.path === entry.path)) row.marks.push(entry);
       if (mark.id !== member.id && !seenHere.has(mark.id)) row.targets.add(monsterRow.name);
       seenHere.add(mark.id);
+    }
+    for (const gap of plan.gaps) {
+      if (seenBlocked.has(gap.id)) continue;
+      seenBlocked.add(gap.id);
+      blocked.push({
+        id: gap.id,
+        name: gap.name,
+        line: "Not in the areas you have reached.",
+      });
     }
   }
 

@@ -344,13 +344,14 @@ export function fourChildIds(id: string): string[] {
   return fourChildrenByParent.get(id) ?? [];
 }
 
-function pickParents(resultId: number): [ParentRef, ParentRef] | [] {
+function chooseParents(resultId: number): {
+  specific: [ParentRef, ParentRef] | null;
+  wildcard: [ParentRef, ParentRef] | null;
+} {
   const recs = recipesByResult.get(resultId);
-  if (!recs?.length) return [];
-  const catchable = scouted.has(resultId);
-
   let specific: [ParentRef, ParentRef] | null = null;
   let wildcard: [ParentRef, ParentRef] | null = null;
+  if (!recs?.length) return { specific, wildcard };
   for (const s of recs) {
     const a = rawById.get(s.MonsterParent1Id);
     const b = rawById.get(s.MonsterParent2Id);
@@ -360,10 +361,20 @@ function pickParents(resultId: number): [ParentRef, ParentRef] | [] {
     if (!familyPair && !specific) specific = pair;
     if (familyPair && !wildcard) wildcard = pair;
   }
+  return { specific, wildcard };
+}
 
+function pickParents(resultId: number): [ParentRef, ParentRef] | [] {
+  const { specific, wildcard } = chooseParents(resultId);
   if (specific) return specific;
-  if (catchable) return [];
+  if (scouted.has(resultId)) return [];
   return wildcard ?? [];
+}
+
+/** Species pair, or the family pair when that is the only recipe. */
+export function recipeParents(resultId: number): [ParentRef, ParentRef] | [] {
+  const { specific, wildcard } = chooseParents(resultId);
+  return specific ?? wildcard ?? [];
 }
 
 function toMonster(raw: RawMonster): Monster {

@@ -1,9 +1,11 @@
 import { useEffect, useMemo, useState } from "react";
 import { createFileRoute, Link, useRouter } from "@tanstack/react-router";
+import { PuzzleNote } from "@/components/puzzle-overlay";
 import { BushNumber, GrassIcon, MapMarkToggle, MapView, type MapMarks, type MapPin } from "@/components/zone-map";
 import { SiteFooter } from "@/components/site-footer";
 import { SynthlineWordmark } from "@/components/synthline-wordmark";
 import { GAME_MAPS, mapById } from "@/lib/game-maps";
+import { puzzleForMap } from "@/lib/puzzles";
 import { MONSTERS } from "@/lib/monsters";
 import { BUSH_SPOTS, bushGroupLine, type BushSpot } from "@/lib/bush-spots";
 import { anchorDetail, followerDetail, pointInvolves, SCOUT_POINTS, type ScoutFollower, type ScoutPoint } from "@/lib/scout-points";
@@ -183,6 +185,7 @@ function MapsPage() {
     void navigate({ search: emptySearch(), replace: true });
   }
   const open = mapById(search.map);
+  const puzzle = open ? puzzleForMap(open.id) : null;
   const requested = useMemo(
     () => search.monsters.split(",").filter((id) => id in MONSTERS),
     [search.monsters],
@@ -404,6 +407,11 @@ function MapsPage() {
                 <span className="size-3 rounded-sm border-2 border-elite bg-parchment" />
                 Red border and a large portrait: an elite.
               </span>
+              {puzzle ? (
+                <span className="basis-full">
+                  <PuzzleNote puzzle={puzzle} />
+                </span>
+              ) : null}
               {bushGroups.length ? (
                 <span>
                   Each numbered row is one bush. That number is on its grass. The figures on the row add up to the whole bush. Items are the outcomes that are not a monster.

@@ -1,8 +1,10 @@
 import portraitIds from "@/data/dqm4/portrait-ids.json";
 import { FamilyIcon } from "@/components/family-icon";
+import { PuzzleMarks, PuzzleNote } from "@/components/puzzle-overlay";
 import type { MapLabel } from "@/lib/game-maps";
 import type { MapMarker } from "@/lib/map-markers";
 import type { Family } from "@/lib/monsters";
+import { puzzleCoversMarker, puzzleForSrc } from "@/lib/puzzles";
 import { cn, publicAsset } from "@/lib/utils";
 
 const HAVE_PORTRAIT = new Set(portraitIds as string[]);
@@ -583,15 +585,21 @@ export function MapView({
   fit?: boolean;
   marks?: MapMarks;
 }) {
+  const puzzle = compact ? null : puzzleForSrc(src);
+  const placed = puzzle
+    ? markers.filter((marker) => marker.kind !== "gimmick" || !puzzleCoversMarker(puzzle, marker.x, marker.y))
+    : markers;
   return (
-    <div
-      className="relative mx-auto overflow-hidden rounded-xl border-2 border-gold-ring bg-chrome"
-      style={fit ? { width: "min(100cqw, 100cqh)", aspectRatio: "1" } : undefined}
-    >
+    <div>
+      <div
+        className="relative mx-auto overflow-hidden rounded-xl border-2 border-gold-ring bg-chrome"
+        style={fit ? { width: "min(100cqw, 100cqh)", aspectRatio: "1" } : undefined}
+      >
       <img src={publicAsset(src)} alt="" className={cn("block", fit ? "h-full w-full" : "w-full")} />
       {/* The picture sets the frame size. A size container on this frame collapses that picture. */}
       <div className="@container absolute inset-0">
-        <MapMarkers markers={markers} compact={compact} />
+        <MapMarkers markers={placed} compact={compact} />
+        {puzzle ? <PuzzleMarks puzzle={puzzle} src={src} /> : null}
         <SpawnPins pins={pins.filter((pin) => !pin.bush && !pin.boss)} compact={compact} marks={marks} onPick={onPick} />
         {compact ? null : <FollowerPins pins={pins.filter((pin) => !pin.bush)} marks={marks} onPick={onPick} />}
         <SpawnPins pins={pins.filter((pin) => pin.boss)} compact={compact} marks={marks} onPick={onPick} />
@@ -609,6 +617,12 @@ export function MapView({
         <SpawnPins pins={pins.filter((pin) => pin.bush)} compact={compact} marks={marks} onPick={onPick} />
         {compact ? null : <FollowerPins pins={pins.filter((pin) => pin.bush)} marks={marks} onPick={onPick} />}
       </div>
+      </div>
+      {puzzle && !fit ? (
+        <div className="mt-2 rounded-md border-2 border-gold bg-chrome px-2 py-1.5">
+          <PuzzleNote puzzle={puzzle} />
+        </div>
+      ) : null}
     </div>
   );
 }

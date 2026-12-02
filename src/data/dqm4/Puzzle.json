@@ -1,0 +1,794 @@
+[
+  {
+    "map": "wm004-dungeon00-00",
+    "mode": "flip",
+    "note": "A switch flips every door of its color, and every door that pairs that color with another. A door with two colors flips from either of those colors. All flips every door. The doors start shut.",
+    "marks": [
+      {
+        "id": "door-1",
+        "kind": "door",
+        "colors": [
+          "blue"
+        ],
+        "x": 73.2,
+        "y": 35.7
+      },
+      {
+        "id": "door-2",
+        "kind": "door",
+        "colors": [
+          "red"
+        ],
+        "x": 46.1,
+        "y": 75.6
+      },
+      {
+        "id": "door-3",
+        "kind": "door",
+        "colors": [
+          "white"
+        ],
+        "x": 31.5,
+        "y": 49.7
+      },
+      {
+        "id": "door-4",
+        "kind": "door",
+        "colors": [
+          "yellow"
+        ],
+        "x": 67,
+        "y": 68.4
+      },
+      {
+        "id": "door-5",
+        "kind": "door",
+        "colors": [
+          "yellow"
+        ],
+        "x": 53.7,
+        "y": 35.7
+      },
+      {
+        "id": "switch-6",
+        "kind": "switch",
+        "colors": [
+          "all"
+        ],
+        "x": 16.1,
+        "y": 58.3
+      },
+      {
+        "id": "switch-7",
+        "kind": "switch",
+        "colors": [
+          "blue"
+        ],
+        "x": 50.1,
+        "y": 57.9
+      },
+      {
+        "id": "switch-8",
+        "kind": "switch",
+        "colors": [
+          "red"
+        ],
+        "x": 51.2,
+        "y": 78.5
+      },
+      {
+        "id": "switch-9",
+        "kind": "switch",
+        "colors": [
+          "white"
+        ],
+        "x": 49.6,
+        "y": 11.4
+      },
+      {
+        "id": "switch-10",
+        "kind": "switch",
+        "colors": [
+          "yellow"
+        ],
+        "x": 17.1,
+        "y": 67.3
+      },
+      {
+        "id": "switch-11",
+        "kind": "switch",
+        "colors": [
+          "yellow"
+        ],
+        "x": 73.4,
+        "y": 26.4
+      }
+    ]
+  },
+  {
+    "map": "wm004-dungeon00-01",
+    "mode": "flip",
+    "note": "A switch flips every door of its color, and every door that pairs that color with another. A door with two colors flips from either of those colors. All flips every door. The doors start shut.",
+    "marks": [
+      {
+        "id": "door-1",
+        "kind": "door",
+        "colors": [
+          "blue"
+        ],
+        "x": 34.9,
+        "y": 84.8
+      },
+      {
+        "id": "door-2",
+        "kind": "door",
+        "colors": [
+          "blue"
+        ],
+        "x": 54.8,
+        "y": 62.1
+      },
+      {
+        "id": "door-3",
+        "kind": "door",
+        "colors": [
+          "red"
+        ],
+        "x": 38.6,
+        "y": 51.1
+      },
+      {
+        "id": "door-4",
+        "kind": "door",
+        "colors": [
+          "red"
+        ],
+        "x": 26.9,
+        "y": 62.1
+      },
+      {
+        "id": "door-5",
+        "kind": "door",
+        "colors": [
+          "red"
+        ],
+        "x": 65.6,
+        "y": 69.1
+      },
+      {
+        "id": "door-6",
+        "kind": "door",
+        "colors": [
+          "red"
+        ],
+        "x": 68.5,
+        "y": 31.9
+      },
+      {
+        "id": "door-7",
+        "kind": "door",
+        "colors": [
+          "white"
+        ],
+        "x": 50,
+        "y": 22.5
+      },
+      {
+        "id": "door-8",
+        "kind": "door",
+        "colors": [
+          "yellow"
+        ],
+        "x": 58.9,
+        "y": 36.8
+      },
+      {
+        "id": "door-9",
+        "kind": "door",
+        "colors": [
+          "yellow"
+        ],
+        "x": 50,
+        "y": 41.8
+      },
+      {
+        "id": "door-10",
+        "kind": "door",
+        "colors": [
+          "yellow"
+        ],
+        "x": 29.2,
+        "y": 36.8
+      },
+      {
+        "id": "switch-11",
+        "kind": "switch",
+        "colors": [
+          "all"
+        ],
+        "x": 44.1,
+        "y": 14.4
+      },
+      {
+        "id": "switch-12",
+        "kind": "switch",
+        "colors": [
+          "blue"
+        ],
+        "x": 36.3,
+        "y": 76.2
+      },
+      {
+        "id": "switch-13",
+        "kind": "switch",
+        "colors": [
+          "red"
+        ],
+        "x": 27.6,
+        "y": 51.1
+      },
+      {
+        "id": "switch-14",
+        "kind": "switch",
+        "colors": [
+          "red"
+        ],
+        "x": 67,
+        "y": 12.5
+      },
+      {
+        "id": "switch-15",
+        "kind": "switch",
+        "colors": [
+          "white"
+        ],
+        "x": 19.6,
+        "y": 36.8
+      },
+      {
+        "id": "switch-16",
+        "kind": "switch",
+        "colors": [
+          "yellow"
+        ],
+        "x": 72,
+        "y": 50.1
+      },
+      {
+        "id": "switch-17",
+        "kind": "switch",
+        "colors": [
+          "yellow"
+        ],
+        "x": 70.9,
+        "y": 36.8
+      }
+    ]
+  },
+  {
+    "map": "wm004-dungeon00-02",
+    "mode": "flip",
+    "note": "A switch flips every door of its color, and every door that pairs that color with another. A door with two colors flips from either of those colors. All flips every door. The doors start shut.",
+    "marks": [
+      {
+        "id": "door-1",
+        "kind": "door",
+        "colors": [
+          "blue"
+        ],
+        "x": 11.6,
+        "y": 55.4
+      },
+      {
+        "id": "door-2",
+        "kind": "door",
+        "colors": [
+          "blue",
+          "red"
+        ],
+        "x": 67.9,
+        "y": 69.6
+      },
+      {
+        "id": "door-3",
+        "kind": "door",
+        "colors": [
+          "blue",
+          "yellow"
+        ],
+        "x": 26.7,
+        "y": 36.8
+      },
+      {
+        "id": "door-4",
+        "kind": "door",
+        "colors": [
+          "green"
+        ],
+        "x": 82.6,
+        "y": 32.5
+      },
+      {
+        "id": "door-5",
+        "kind": "door",
+        "colors": [
+          "green"
+        ],
+        "x": 67.5,
+        "y": 55.2
+      },
+      {
+        "id": "door-6",
+        "kind": "door",
+        "colors": [
+          "green"
+        ],
+        "x": 67.9,
+        "y": 84.4
+      },
+      {
+        "id": "door-7",
+        "kind": "door",
+        "colors": [
+          "red"
+        ],
+        "x": 65.6,
+        "y": 36.8
+      },
+      {
+        "id": "door-8",
+        "kind": "door",
+        "colors": [
+          "red"
+        ],
+        "x": 87.5,
+        "y": 55.2
+      },
+      {
+        "id": "door-9",
+        "kind": "door",
+        "colors": [
+          "red",
+          "yellow"
+        ],
+        "x": 50,
+        "y": 28.6
+      },
+      {
+        "id": "door-10",
+        "kind": "door",
+        "colors": [
+          "red",
+          "yellow"
+        ],
+        "x": 72.6,
+        "y": 24.6
+      },
+      {
+        "id": "door-11",
+        "kind": "door",
+        "colors": [
+          "white"
+        ],
+        "x": 50,
+        "y": 70
+      },
+      {
+        "id": "door-12",
+        "kind": "door",
+        "colors": [
+          "yellow"
+        ],
+        "x": 50,
+        "y": 36.8
+      },
+      {
+        "id": "door-13",
+        "kind": "door",
+        "colors": [
+          "yellow"
+        ],
+        "x": 31,
+        "y": 65.9
+      },
+      {
+        "id": "door-14",
+        "kind": "door",
+        "colors": [
+          "yellow"
+        ],
+        "x": 16.6,
+        "y": 36.8
+      },
+      {
+        "id": "door-15",
+        "kind": "door",
+        "colors": [
+          "yellow"
+        ],
+        "x": 11.6,
+        "y": 46.1
+      },
+      {
+        "id": "switch-16",
+        "kind": "switch",
+        "colors": [
+          "all"
+        ],
+        "x": 55.7,
+        "y": 76.9
+      },
+      {
+        "id": "switch-17",
+        "kind": "switch",
+        "colors": [
+          "blue"
+        ],
+        "x": 88.1,
+        "y": 41.9
+      },
+      {
+        "id": "switch-18",
+        "kind": "switch",
+        "colors": [
+          "blue"
+        ],
+        "x": 47.8,
+        "y": 51.9
+      },
+      {
+        "id": "switch-19",
+        "kind": "switch",
+        "colors": [
+          "green"
+        ],
+        "x": 78.2,
+        "y": 19.7
+      },
+      {
+        "id": "switch-20",
+        "kind": "switch",
+        "colors": [
+          "red"
+        ],
+        "x": 53,
+        "y": 20.4
+      },
+      {
+        "id": "switch-21",
+        "kind": "switch",
+        "colors": [
+          "red"
+        ],
+        "x": 88.1,
+        "y": 46.6
+      },
+      {
+        "id": "switch-22",
+        "kind": "switch",
+        "colors": [
+          "white"
+        ],
+        "x": 63.6,
+        "y": 62.7
+      },
+      {
+        "id": "switch-23",
+        "kind": "switch",
+        "colors": [
+          "yellow"
+        ],
+        "x": 47,
+        "y": 20.4
+      },
+      {
+        "id": "switch-24",
+        "kind": "switch",
+        "colors": [
+          "yellow"
+        ],
+        "x": 36.2,
+        "y": 15.1
+      },
+      {
+        "id": "switch-25",
+        "kind": "switch",
+        "colors": [
+          "yellow"
+        ],
+        "x": 62.7,
+        "y": 77.1
+      }
+    ]
+  },
+  {
+    "map": "wm006-dungeon00-13",
+    "mode": "flip",
+    "note": "A switch flips every door of its color, and every door that pairs that color with another. A door with two colors flips from either of those colors. All flips every door. The doors start shut.",
+    "marks": [
+      {
+        "id": "door-1",
+        "kind": "door",
+        "colors": [
+          "blue"
+        ],
+        "x": 46.4,
+        "y": 48.4
+      },
+      {
+        "id": "door-2",
+        "kind": "door",
+        "colors": [
+          "blue"
+        ],
+        "x": 27.9,
+        "y": 24.3
+      },
+      {
+        "id": "door-3",
+        "kind": "door",
+        "colors": [
+          "blue"
+        ],
+        "x": 53.6,
+        "y": 73.2
+      },
+      {
+        "id": "door-4",
+        "kind": "door",
+        "colors": [
+          "blue"
+        ],
+        "x": 83.9,
+        "y": 64.3
+      },
+      {
+        "id": "door-5",
+        "kind": "door",
+        "colors": [
+          "blue",
+          "yellow"
+        ],
+        "x": 60.7,
+        "y": 78.2
+      },
+      {
+        "id": "door-6",
+        "kind": "door",
+        "colors": [
+          "blue",
+          "yellow"
+        ],
+        "x": 37.1,
+        "y": 83.2
+      },
+      {
+        "id": "door-7",
+        "kind": "door",
+        "colors": [
+          "green"
+        ],
+        "x": 60.7,
+        "y": 87.5
+      },
+      {
+        "id": "door-8",
+        "kind": "door",
+        "colors": [
+          "green"
+        ],
+        "x": 46.4,
+        "y": 78.2
+      },
+      {
+        "id": "door-9",
+        "kind": "door",
+        "colors": [
+          "green"
+        ],
+        "x": 64.3,
+        "y": 37.1
+      },
+      {
+        "id": "door-10",
+        "kind": "door",
+        "colors": [
+          "red"
+        ],
+        "x": 27.9,
+        "y": 38.9
+      },
+      {
+        "id": "door-11",
+        "kind": "door",
+        "colors": [
+          "red"
+        ],
+        "x": 37.1,
+        "y": 31.4
+      },
+      {
+        "id": "door-12",
+        "kind": "door",
+        "colors": [
+          "red"
+        ],
+        "x": 71.4,
+        "y": 31.4
+      },
+      {
+        "id": "door-13",
+        "kind": "door",
+        "colors": [
+          "red",
+          "blue"
+        ],
+        "x": 18.6,
+        "y": 31.4
+      },
+      {
+        "id": "door-14",
+        "kind": "door",
+        "colors": [
+          "white"
+        ],
+        "x": 27.9,
+        "y": 78.2
+      },
+      {
+        "id": "door-15",
+        "kind": "door",
+        "colors": [
+          "yellow"
+        ],
+        "x": 71.4,
+        "y": 53.6
+      },
+      {
+        "id": "switch-16",
+        "kind": "switch",
+        "colors": [
+          "all"
+        ],
+        "x": 9.8,
+        "y": 57.9
+      },
+      {
+        "id": "switch-17",
+        "kind": "switch",
+        "colors": [
+          "blue"
+        ],
+        "x": 62.9,
+        "y": 68.9
+      },
+      {
+        "id": "switch-18",
+        "kind": "switch",
+        "colors": [
+          "blue"
+        ],
+        "x": 85.6,
+        "y": 45
+      },
+      {
+        "id": "switch-19",
+        "kind": "switch",
+        "colors": [
+          "blue"
+        ],
+        "x": 44.3,
+        "y": 12.4
+      },
+      {
+        "id": "switch-20",
+        "kind": "switch",
+        "colors": [
+          "green"
+        ],
+        "x": 62.1,
+        "y": 58.9
+      },
+      {
+        "id": "switch-21",
+        "kind": "switch",
+        "colors": [
+          "red"
+        ],
+        "x": 43.4,
+        "y": 29.3
+      },
+      {
+        "id": "switch-22",
+        "kind": "switch",
+        "colors": [
+          "red"
+        ],
+        "x": 80.6,
+        "y": 33.6
+      },
+      {
+        "id": "switch-23",
+        "kind": "switch",
+        "colors": [
+          "white"
+        ],
+        "x": 44.3,
+        "y": 88
+      },
+      {
+        "id": "switch-24",
+        "kind": "switch",
+        "colors": [
+          "yellow"
+        ],
+        "x": 62.9,
+        "y": 71.3
+      },
+      {
+        "id": "switch-25",
+        "kind": "switch",
+        "colors": [
+          "yellow"
+        ],
+        "x": 83.9,
+        "y": 29.3
+      }
+    ]
+  },
+  {
+    "map": "wm002-dungeon00-01",
+    "mode": "order",
+    "note": "Five switches store the numbers 1 to 5. One switch in the same set stores no number. The chest holds the key that opens the iron-barred door on the sunken ship. A failed try fights a Cannibox.",
+    "marks": [
+      {
+        "id": "chest",
+        "kind": "chest",
+        "x": 35.2,
+        "y": 49.8
+      },
+      {
+        "id": "switch-5",
+        "kind": "switch",
+        "step": 5,
+        "x": 38.6,
+        "y": 55.1
+      },
+      {
+        "id": "switch-4",
+        "kind": "switch",
+        "step": 4,
+        "x": 34.1,
+        "y": 57.5
+      },
+      {
+        "id": "switch-1",
+        "kind": "switch",
+        "step": 1,
+        "x": 37.2,
+        "y": 52.3
+      },
+      {
+        "id": "switch-2",
+        "kind": "switch",
+        "step": 2,
+        "x": 34.2,
+        "y": 52.5
+      },
+      {
+        "id": "switch-3",
+        "kind": "switch",
+        "step": 3,
+        "x": 37.1,
+        "y": 57.6
+      },
+      {
+        "id": "switch-x",
+        "kind": "switch",
+        "step": null,
+        "x": 32.7,
+        "y": 55.1
+      }
+    ]
+  }
+]

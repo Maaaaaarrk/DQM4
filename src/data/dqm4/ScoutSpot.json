@@ -541,7 +541,7 @@
     "AreaJa": "トコナッツ海岸",
     "Time": null,
     "Where": null,
-    "Boss": false
+    "Boss": true
   },
   {
     "MonsterId": 664,
@@ -621,7 +621,7 @@
     "AreaJa": "うずしお海底",
     "Time": null,
     "Where": null,
-    "Boss": false
+    "Boss": true
   },
   {
     "MonsterId": 198,
@@ -637,7 +637,7 @@
     "AreaJa": "うずしお海底",
     "Time": null,
     "Where": null,
-    "Boss": false
+    "Boss": true
   },
   {
     "MonsterId": 198,
@@ -933,7 +933,7 @@
     "AreaJa": "ヒガンノ竹林",
     "Time": null,
     "Where": null,
-    "Boss": false
+    "Boss": true
   },
   {
     "MonsterId": 162,
@@ -973,7 +973,7 @@
     "AreaJa": "シデン棚田",
     "Time": null,
     "Where": "Low air",
-    "Boss": false
+    "Boss": true
   },
   {
     "MonsterId": 127,
@@ -1069,7 +1069,7 @@
     "AreaJa": "からくり庭園",
     "Time": null,
     "Where": null,
-    "Boss": false
+    "Boss": true
   },
   {
     "MonsterId": 705,
@@ -1637,7 +1637,7 @@
     "AreaJa": "ゴウセツ岳",
     "Time": null,
     "Where": null,
-    "Boss": false
+    "Boss": true
   },
   {
     "MonsterId": 775,
@@ -1677,7 +1677,7 @@
     "AreaJa": "ゴウセツ岳",
     "Time": null,
     "Where": null,
-    "Boss": false
+    "Boss": true
   },
   {
     "MonsterId": 765,
@@ -1685,7 +1685,7 @@
     "AreaJa": "ガチゴチ氷河",
     "Time": null,
     "Where": null,
-    "Boss": false
+    "Boss": true
   },
   {
     "MonsterId": 221,
@@ -1997,7 +1997,7 @@
     "AreaJa": "リョクオー平野",
     "Time": null,
     "Where": null,
-    "Boss": false
+    "Boss": true
   },
   {
     "MonsterId": 147,
@@ -2093,7 +2093,7 @@
     "AreaJa": "もぎもぎ台地",
     "Time": null,
     "Where": null,
-    "Boss": false
+    "Boss": true
   },
   {
     "MonsterId": 147,
@@ -2245,7 +2245,7 @@
     "AreaJa": "ネクタリア湖",
     "Time": null,
     "Where": null,
-    "Boss": false
+    "Boss": true
   },
   {
     "MonsterId": 892,

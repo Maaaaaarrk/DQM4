@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AccessoriesRouteImport } from './routes/accessories'
 import { Route as BuildRouteImport } from './routes/build'
+import { Route as GatesRouteImport } from './routes/gates'
 import { Route as GetRouteImport } from './routes/get'
 import { Route as MapsRouteImport } from './routes/maps'
 import { Route as MonsterRouteImport } from './routes/monster'
@@ -19,6 +20,8 @@ import { Route as MonstersRouteImport } from './routes/monsters'
 import { Route as PersonalitiesRouteImport } from './routes/personalities'
 import { Route as SkillsRouteImport } from './routes/skills'
 import { Route as TeamRouteImport } from './routes/team'
+import { Route as GatesIndexRouteImport } from './routes/gates.index'
+import { Route as GatesGateRouteImport } from './routes/gates.$gate'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -33,6 +36,11 @@ const AccessoriesRoute = AccessoriesRouteImport.update({
 const BuildRoute = BuildRouteImport.update({
   id: '/build',
   path: '/build',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GatesRoute = GatesRouteImport.update({
+  id: '/gates',
+  path: '/gates',
   getParentRoute: () => rootRouteImport,
 } as any)
 const GetRoute = GetRouteImport.update({
@@ -70,11 +78,22 @@ const TeamRoute = TeamRouteImport.update({
   path: '/team',
   getParentRoute: () => rootRouteImport,
 } as any)
+const GatesIndexRoute = GatesIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => GatesRoute,
+} as any)
+const GatesGateRoute = GatesGateRouteImport.update({
+  id: '/$gate',
+  path: '/$gate',
+  getParentRoute: () => GatesRoute,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/accessories': typeof AccessoriesRoute
   '/build': typeof BuildRoute
+  '/gates': typeof GatesRouteWithChildren
   '/get': typeof GetRoute
   '/maps': typeof MapsRoute
   '/monster': typeof MonsterRoute
@@ -82,6 +101,8 @@ export interface FileRoutesByFullPath {
   '/personalities': typeof PersonalitiesRoute
   '/skills': typeof SkillsRoute
   '/team': typeof TeamRoute
+  '/gates/$gate': typeof GatesGateRoute
+  '/gates/': typeof GatesIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -94,12 +115,15 @@ export interface FileRoutesByTo {
   '/personalities': typeof PersonalitiesRoute
   '/skills': typeof SkillsRoute
   '/team': typeof TeamRoute
+  '/gates/$gate': typeof GatesGateRoute
+  '/gates': typeof GatesIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/accessories': typeof AccessoriesRoute
   '/build': typeof BuildRoute
+  '/gates': typeof GatesRouteWithChildren
   '/get': typeof GetRoute
   '/maps': typeof MapsRoute
   '/monster': typeof MonsterRoute
@@ -107,6 +131,8 @@ export interface FileRoutesById {
   '/personalities': typeof PersonalitiesRoute
   '/skills': typeof SkillsRoute
   '/team': typeof TeamRoute
+  '/gates/$gate': typeof GatesGateRoute
+  '/gates/': typeof GatesIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -114,6 +140,7 @@ export interface FileRouteTypes {
     | '/'
     | '/accessories'
     | '/build'
+    | '/gates'
     | '/get'
     | '/maps'
     | '/monster'
@@ -121,6 +148,8 @@ export interface FileRouteTypes {
     | '/personalities'
     | '/skills'
     | '/team'
+    | '/gates/$gate'
+    | '/gates/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -133,11 +162,14 @@ export interface FileRouteTypes {
     | '/personalities'
     | '/skills'
     | '/team'
+    | '/gates/$gate'
+    | '/gates'
   id:
     | '__root__'
     | '/'
     | '/accessories'
     | '/build'
+    | '/gates'
     | '/get'
     | '/maps'
     | '/monster'
@@ -145,12 +177,15 @@ export interface FileRouteTypes {
     | '/personalities'
     | '/skills'
     | '/team'
+    | '/gates/$gate'
+    | '/gates/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AccessoriesRoute: typeof AccessoriesRoute
   BuildRoute: typeof BuildRoute
+  GatesRoute: typeof GatesRouteWithChildren
   GetRoute: typeof GetRoute
   MapsRoute: typeof MapsRoute
   MonsterRoute: typeof MonsterRoute
@@ -181,6 +216,13 @@ declare module '@tanstack/react-router' {
       path: '/build'
       fullPath: '/build'
       preLoaderRoute: typeof BuildRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/gates': {
+      id: '/gates'
+      path: '/gates'
+      fullPath: '/gates'
+      preLoaderRoute: typeof GatesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/get': {
@@ -232,13 +274,40 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TeamRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/gates/': {
+      id: '/gates/'
+      path: '/'
+      fullPath: '/gates/'
+      preLoaderRoute: typeof GatesIndexRouteImport
+      parentRoute: typeof GatesRoute
+    }
+    '/gates/$gate': {
+      id: '/gates/$gate'
+      path: '/$gate'
+      fullPath: '/gates/$gate'
+      preLoaderRoute: typeof GatesGateRouteImport
+      parentRoute: typeof GatesRoute
+    }
   }
 }
+
+interface GatesRouteChildren {
+  GatesGateRoute: typeof GatesGateRoute
+  GatesIndexRoute: typeof GatesIndexRoute
+}
+
+const GatesRouteChildren: GatesRouteChildren = {
+  GatesGateRoute: GatesGateRoute,
+  GatesIndexRoute: GatesIndexRoute,
+}
+
+const GatesRouteWithChildren = GatesRoute._addFileChildren(GatesRouteChildren)
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AccessoriesRoute: AccessoriesRoute,
   BuildRoute: BuildRoute,
+  GatesRoute: GatesRouteWithChildren,
   GetRoute: GetRoute,
   MapsRoute: MapsRoute,
   MonsterRoute: MonsterRoute,

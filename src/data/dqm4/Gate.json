@@ -1,0 +1,2133 @@
+[
+  {
+    "id": "malta",
+    "order": 1,
+    "portal": 1,
+    "zone": 2,
+    "title": "First teleportal",
+    "destination": "Soleil Sands",
+    "opens": "Soleil Sands, Tourbillon Seabed, and the Sunken Ship",
+    "category": "G",
+    "requirement": "Win the Category G tournament. The synthesis lesson plays after that win, and the lesson is what opens this teleportal.",
+    "playerLevel": 23,
+    "wildLevel": 13,
+    "wildMonster": "Metal Slime",
+    "wildAreas": [
+      "Witherwood Plains",
+      "The Sogswamp"
+    ],
+    "wildSpots": [
+      {
+        "area": "Witherwood Plains",
+        "monster": "Metal Slime",
+        "level": 13
+      },
+      {
+        "area": "The Sogswamp",
+        "monster": "Metal Slime",
+        "level": 13
+      }
+    ],
+    "pool": 45,
+    "areas": [
+      "The Parchland",
+      "Witherwood Plains",
+      "The Sogswamp",
+      "The Spelunk",
+      "Shrine of Serenity, Interior"
+    ],
+    "matches": [
+      {
+        "match": 1,
+        "monsters": [
+          {
+            "id": "khalamari-kid",
+            "name": "Khalamari Kid",
+            "level": 8,
+            "hp": 48,
+            "mp": 34,
+            "attack": 35,
+            "defence": 31,
+            "agility": 27,
+            "wisdom": 36,
+            "skills": []
+          },
+          {
+            "id": "vegandragora",
+            "name": "Vegandragora",
+            "level": 8,
+            "hp": 37,
+            "mp": 32,
+            "attack": 35,
+            "defence": 20,
+            "agility": 23,
+            "wisdom": 20,
+            "skills": []
+          },
+          {
+            "id": "candy-cat",
+            "name": "Candy Cat",
+            "level": 8,
+            "hp": 36,
+            "mp": 28,
+            "attack": 32,
+            "defence": 25,
+            "agility": 24,
+            "wisdom": 25,
+            "skills": []
+          },
+          {
+            "id": "sacksquatch",
+            "name": "Sacksquatch",
+            "level": 8,
+            "hp": 37,
+            "mp": 31,
+            "attack": 29,
+            "defence": 27,
+            "agility": 22,
+            "wisdom": 26,
+            "skills": []
+          }
+        ]
+      },
+      {
+        "match": 2,
+        "monsters": [
+          {
+            "id": "string-fella",
+            "name": "String Fella",
+            "level": 9,
+            "hp": 41,
+            "mp": 28,
+            "attack": 36,
+            "defence": 23,
+            "agility": 30,
+            "wisdom": 31,
+            "skills": []
+          },
+          {
+            "id": "night-uipusu",
+            "name": "Will-o'-the-Whips",
+            "level": 9,
+            "hp": 40,
+            "mp": 31,
+            "attack": 35,
+            "defence": 23,
+            "agility": 29,
+            "wisdom": 33,
+            "skills": []
+          },
+          {
+            "id": "firespirit",
+            "name": "Firespirit",
+            "level": 9,
+            "hp": 42,
+            "mp": 33,
+            "attack": 24,
+            "defence": 31,
+            "agility": 27,
+            "wisdom": 34,
+            "skills": []
+          },
+          {
+            "id": "skeleton",
+            "name": "Skeleton",
+            "level": 9,
+            "hp": 43,
+            "mp": 21,
+            "attack": 38,
+            "defence": 28,
+            "agility": 24,
+            "wisdom": 25,
+            "skills": []
+          }
+        ]
+      },
+      {
+        "match": 3,
+        "monsters": [
+          {
+            "id": "lips",
+            "name": "Lips",
+            "level": 10,
+            "hp": 63,
+            "mp": 49,
+            "attack": 39,
+            "defence": 42,
+            "agility": 31,
+            "wisdom": 33,
+            "skills": []
+          },
+          {
+            "id": "funghoul",
+            "name": "Funghoul",
+            "level": 10,
+            "hp": 59,
+            "mp": 35,
+            "attack": 46,
+            "defence": 46,
+            "agility": 40,
+            "wisdom": 34,
+            "skills": []
+          },
+          {
+            "id": "hammerhood",
+            "name": "Hammerhood",
+            "level": 10,
+            "hp": 64,
+            "mp": 26,
+            "attack": 49,
+            "defence": 45,
+            "agility": 32,
+            "wisdom": 25,
+            "skills": []
+          },
+          {
+            "id": "lump-wizard",
+            "name": "Lump Wizard",
+            "level": 10,
+            "hp": 59,
+            "mp": 41,
+            "attack": 34,
+            "defence": 46,
+            "agility": 41,
+            "wisdom": 53,
+            "skills": []
+          }
+        ]
+      }
+    ],
+    "teams": [
+      {
+        "score": 0.698,
+        "wins": 0.569,
+        "members": [
+          {
+            "id": "burrbaby",
+            "name": "Burr Baby",
+            "family": "material",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "platypunk",
+            "name": "Platypunk",
+            "family": "beast",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.698,
+        "wins": 0.569,
+        "members": [
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "platypunk",
+            "name": "Platypunk",
+            "family": "beast",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "skipper",
+            "name": "Skipper",
+            "family": "undead",
+            "rank": "G",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.694,
+        "wins": 0.563,
+        "members": [
+          {
+            "id": "ghost",
+            "name": "Ghost",
+            "family": "undead",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "bunicorn",
+            "name": "Bunicorn",
+            "family": "beast",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.694,
+        "wins": 0.563,
+        "members": [
+          {
+            "id": "littledevil",
+            "name": "Little Devil",
+            "family": "demon",
+            "rank": "F",
+            "size": "S"
+          },
+          {
+            "id": "ghost",
+            "name": "Ghost",
+            "family": "undead",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.692,
+        "wins": 0.56,
+        "members": [
+          {
+            "id": "dragonthorn",
+            "name": "Dragonthorn",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "damselfly",
+            "name": "Damselfly",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.687,
+        "wins": 0.553,
+        "members": [
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "platypunk",
+            "name": "Platypunk",
+            "family": "beast",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "candy-cat",
+            "name": "Candy Cat",
+            "family": "beast",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.687,
+        "wins": 0.553,
+        "members": [
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "platypunk",
+            "name": "Platypunk",
+            "family": "beast",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "funky-ferret",
+            "name": "Funky Ferret",
+            "family": "beast",
+            "rank": "G",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.687,
+        "wins": 0.553,
+        "members": [
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "lampling",
+            "name": "Lampling",
+            "family": "material",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "cumaulus",
+            "name": "Cumaulus",
+            "family": "material",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.687,
+        "wins": 0.553,
+        "members": [
+          {
+            "id": "teeny-sanguini",
+            "name": "Teeny Sanguini",
+            "family": "demon",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "dracky",
+            "name": "Dracky",
+            "family": "demon",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.685,
+        "wins": 0.55,
+        "members": [
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "splatypunk",
+            "name": "Splatypunk",
+            "family": "beast",
+            "rank": "E",
+            "size": "S"
+          },
+          {
+            "id": "shell-slime",
+            "name": "Shell Slime",
+            "family": "slime",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "taiboku",
+    "order": 2,
+    "portal": 2,
+    "zone": 3,
+    "title": "Second teleportal",
+    "destination": "Taiboku",
+    "opens": "Grave Grove, Shiden's Terraces, and Memory Hall",
+    "category": "E",
+    "requirement": "Report the Soleil Sands region finished. That opens Category F. Win Category F, which opens Category E. This teleportal opens when you win Category E.",
+    "playerLevel": 30,
+    "wildLevel": 20,
+    "wildMonster": "Cannibox",
+    "wildAreas": [
+      "The Sunken Ship, Lower Deck",
+      "The Sunken Ship, Upper Deck"
+    ],
+    "wildSpots": [
+      {
+        "area": "The Sunken Ship, Lower Deck",
+        "monster": "Cannibox",
+        "level": 20
+      },
+      {
+        "area": "The Sunken Ship, Upper Deck",
+        "monster": "Barracuda",
+        "level": 20
+      }
+    ],
+    "pool": 85,
+    "areas": [
+      "The Parchland",
+      "Witherwood Plains",
+      "The Sogswamp",
+      "The Spelunk",
+      "Shrine of Serenity, Interior",
+      "Soleil Sands",
+      "Tourbillon Seabed",
+      "The Sunken Ship, Lower Deck",
+      "The Sunken Ship, Upper Deck"
+    ],
+    "matches": [
+      {
+        "match": 1,
+        "monsters": [
+          {
+            "id": "gremlin",
+            "name": "Gremlin",
+            "level": 21,
+            "hp": 125,
+            "mp": 94,
+            "attack": 66,
+            "defence": 45,
+            "agility": 76,
+            "wisdom": 92,
+            "skills": []
+          },
+          {
+            "id": "slime-knight",
+            "name": "Slime Knight",
+            "level": 21,
+            "hp": 121,
+            "mp": 62,
+            "attack": 84,
+            "defence": 86,
+            "agility": 71,
+            "wisdom": 80,
+            "skills": []
+          },
+          {
+            "id": "mandrake-major",
+            "name": "Mandrake Major",
+            "level": 21,
+            "hp": 129,
+            "mp": 54,
+            "attack": 79,
+            "defence": 71,
+            "agility": 60,
+            "wisdom": 87,
+            "skills": []
+          },
+          {
+            "id": "mitey-oak",
+            "name": "Mitey Oak",
+            "level": 21,
+            "hp": 129,
+            "mp": 66,
+            "attack": 86,
+            "defence": 81,
+            "agility": 54,
+            "wisdom": 61,
+            "skills": []
+          }
+        ]
+      },
+      {
+        "match": 2,
+        "monsters": [
+          {
+            "id": "nail-blighter",
+            "name": "Nail Blighter",
+            "level": 22,
+            "hp": 132,
+            "mp": 56,
+            "attack": 91,
+            "defence": 74,
+            "agility": 81,
+            "wisdom": 65,
+            "skills": []
+          },
+          {
+            "id": "brownie",
+            "name": "Brownie",
+            "level": 22,
+            "hp": 133,
+            "mp": 52,
+            "attack": 95,
+            "defence": 92,
+            "agility": 71,
+            "wisdom": 56,
+            "skills": []
+          },
+          {
+            "id": "meowgician",
+            "name": "Meowgician",
+            "level": 22,
+            "hp": 136,
+            "mp": 75,
+            "attack": 58,
+            "defence": 68,
+            "agility": 79,
+            "wisdom": 98,
+            "skills": []
+          },
+          {
+            "id": "mahotsukai",
+            "name": "Prestidigitator",
+            "level": 22,
+            "hp": 131,
+            "mp": 81,
+            "attack": 66,
+            "defence": 68,
+            "agility": 84,
+            "wisdom": 95,
+            "skills": []
+          }
+        ]
+      },
+      {
+        "match": 3,
+        "monsters": [
+          {
+            "id": "powie-yowie",
+            "name": "Powie Yowie",
+            "level": 23,
+            "hp": 138,
+            "mp": 48,
+            "attack": 95,
+            "defence": 90,
+            "agility": 86,
+            "wisdom": 68,
+            "skills": []
+          },
+          {
+            "id": "stabosaur",
+            "name": "Stabosaur",
+            "level": 23,
+            "hp": 141,
+            "mp": 53,
+            "attack": 93,
+            "defence": 81,
+            "agility": 83,
+            "wisdom": 63,
+            "skills": []
+          },
+          {
+            "id": "silvapithecus",
+            "name": "Silvapithecus",
+            "level": 23,
+            "hp": 136,
+            "mp": 72,
+            "attack": 75,
+            "defence": 86,
+            "agility": 81,
+            "wisdom": 108,
+            "skills": []
+          },
+          {
+            "id": "sugarstar-slime",
+            "name": "Sugarstar Slime",
+            "level": 23,
+            "hp": 127,
+            "mp": 78,
+            "attack": 72,
+            "defence": 98,
+            "agility": 105,
+            "wisdom": 102,
+            "skills": []
+          }
+        ]
+      }
+    ],
+    "teams": [
+      {
+        "score": 0.851,
+        "wins": 0.789,
+        "members": [
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "erazor-blade",
+            "name": "Erazor Blade",
+            "family": "material",
+            "rank": "F",
+            "size": "S"
+          },
+          {
+            "id": "damselfly",
+            "name": "Damselfly",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.849,
+        "wins": 0.786,
+        "members": [
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "damselfly",
+            "name": "Damselfly",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "sham-hatwitch",
+            "name": "Sham Hatwitch",
+            "family": "beast",
+            "rank": "G",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.848,
+        "wins": 0.786,
+        "members": [
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "damselfly",
+            "name": "Damselfly",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "hammerhood",
+            "name": "Hammerhood",
+            "family": "beast",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.84,
+        "wins": 0.774,
+        "members": [
+          {
+            "id": "damselfly",
+            "name": "Damselfly",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "ogre",
+            "name": "Ogre",
+            "family": "demon",
+            "rank": "E",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.839,
+        "wins": 0.774,
+        "members": [
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "damselfly",
+            "name": "Damselfly",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "chumaju",
+            "name": "Tongue Fu Fighter",
+            "family": "beast",
+            "rank": "F",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.831,
+        "wins": 0.761,
+        "members": [
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "damselfly",
+            "name": "Damselfly",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "feral-slime",
+            "name": "Feral Slime",
+            "family": "slime",
+            "rank": "F",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.831,
+        "wins": 0.758,
+        "members": [
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "damselfly",
+            "name": "Damselfly",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "sacksquatch",
+            "name": "Sacksquatch",
+            "family": "material",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.83,
+        "wins": 0.761,
+        "members": [
+          {
+            "id": "damselfly",
+            "name": "Damselfly",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "raptile",
+            "name": "Raptile",
+            "family": "dragon",
+            "rank": "F",
+            "size": "S"
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.822,
+        "wins": 0.745,
+        "members": [
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "mudraker",
+            "name": "Mudraker",
+            "family": "material",
+            "rank": "F",
+            "size": "S"
+          },
+          {
+            "id": "damselfly",
+            "name": "Damselfly",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.819,
+        "wins": 0.742,
+        "members": [
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "damselfly",
+            "name": "Damselfly",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "scallop-slime",
+            "name": "Scallop Slime",
+            "family": "slime",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "juhyo",
+    "order": 3,
+    "portal": 3,
+    "zone": 4,
+    "title": "Third teleportal",
+    "destination": "Morkenheim",
+    "opens": "Jokull Glacier, Klakatorf Icefield, Mount Snorfjall, and Doomboog",
+    "category": "D",
+    "requirement": "Report Taiboku finished. That opens Category D. This teleportal opens when you win Category D.",
+    "playerLevel": 41,
+    "wildLevel": 31,
+    "wildMonster": "Wight Watchman",
+    "wildAreas": [
+      "Memory Hall, Level 1",
+      "Memory Hall, Basement"
+    ],
+    "wildSpots": [
+      {
+        "area": "Memory Hall, Level 1",
+        "monster": "Wight Watchman",
+        "level": 31
+      },
+      {
+        "area": "Memory Hall, Basement",
+        "monster": "Wight Watchman",
+        "level": 31
+      }
+    ],
+    "pool": 129,
+    "areas": [
+      "The Parchland",
+      "Witherwood Plains",
+      "The Sogswamp",
+      "The Spelunk",
+      "Shrine of Serenity, Interior",
+      "Soleil Sands",
+      "Tourbillon Seabed",
+      "The Sunken Ship, Lower Deck",
+      "The Sunken Ship, Upper Deck",
+      "Grave Grove",
+      "Shiden's Terraces",
+      "Memory Hall Gardens",
+      "Memory Hall, Level 1",
+      "Memory Hall, Basement"
+    ],
+    "matches": [
+      {
+        "match": 1,
+        "monsters": [
+          {
+            "id": "bite-bulb",
+            "name": "Bite Bulb",
+            "level": 33,
+            "hp": 268,
+            "mp": 114,
+            "attack": 126,
+            "defence": 104,
+            "agility": 153,
+            "wisdom": 111,
+            "skills": []
+          },
+          {
+            "id": "brimstone-bulb",
+            "name": "Brimstone Bulb",
+            "level": 33,
+            "hp": 309,
+            "mp": 109,
+            "attack": 132,
+            "defence": 100,
+            "agility": 130,
+            "wisdom": 111,
+            "skills": []
+          },
+          {
+            "id": "soy-soldier",
+            "name": "Soy Soldier",
+            "level": 33,
+            "hp": 300,
+            "mp": 127,
+            "attack": 166,
+            "defence": 81,
+            "agility": 127,
+            "wisdom": 93,
+            "skills": []
+          },
+          {
+            "id": "odd-cob",
+            "name": "Odd Cob",
+            "level": 33,
+            "hp": 285,
+            "mp": 132,
+            "attack": 166,
+            "defence": 93,
+            "agility": 146,
+            "wisdom": 104,
+            "skills": []
+          }
+        ]
+      },
+      {
+        "match": 2,
+        "monsters": [
+          {
+            "id": "night-emperor",
+            "name": "Night Emperor",
+            "level": 34,
+            "hp": 311,
+            "mp": 112,
+            "attack": 163,
+            "defence": 129,
+            "agility": 112,
+            "wisdom": 131,
+            "skills": []
+          },
+          {
+            "id": "hulagan",
+            "name": "Hulagan",
+            "level": 34,
+            "hp": 315,
+            "mp": 112,
+            "attack": 155,
+            "defence": 107,
+            "agility": 136,
+            "wisdom": 100,
+            "skills": []
+          },
+          {
+            "id": "succubat",
+            "name": "Succubat",
+            "level": 34,
+            "hp": 302,
+            "mp": 124,
+            "attack": 144,
+            "defence": 98,
+            "agility": 150,
+            "wisdom": 145,
+            "skills": []
+          },
+          {
+            "id": "kisser",
+            "name": "Kisser",
+            "level": 34,
+            "hp": 315,
+            "mp": 103,
+            "attack": 125,
+            "defence": 110,
+            "agility": 126,
+            "wisdom": 179,
+            "skills": []
+          }
+        ]
+      },
+      {
+        "match": 3,
+        "monsters": [
+          {
+            "id": "wild-slime",
+            "name": "Wild Slime",
+            "level": 36,
+            "hp": 357,
+            "mp": 76,
+            "attack": 186,
+            "defence": 106,
+            "agility": 113,
+            "wisdom": 116,
+            "skills": []
+          },
+          {
+            "id": "seasaur",
+            "name": "Seasaur",
+            "level": 36,
+            "hp": 502,
+            "mp": 128,
+            "attack": 226,
+            "defence": 177,
+            "agility": 127,
+            "wisdom": 116,
+            "skills": []
+          },
+          {
+            "id": "buffalogre",
+            "name": "Buffalogre",
+            "level": 36,
+            "hp": 349,
+            "mp": 81,
+            "attack": 172,
+            "defence": 166,
+            "agility": 128,
+            "wisdom": 76,
+            "skills": []
+          }
+        ]
+      }
+    ],
+    "teams": [
+      {
+        "score": 0.819,
+        "wins": 0.742,
+        "members": [
+          {
+            "id": "feral-slime",
+            "name": "Feral Slime",
+            "family": "slime",
+            "rank": "F",
+            "size": "S"
+          },
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "damselfly",
+            "name": "Damselfly",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.784,
+        "wins": 0.695,
+        "members": [
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "damselfly",
+            "name": "Damselfly",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "chumaju",
+            "name": "Tongue Fu Fighter",
+            "family": "beast",
+            "rank": "F",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.767,
+        "wins": 0.673,
+        "members": [
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "damselfly",
+            "name": "Damselfly",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "mandrake-major",
+            "name": "Mandrake Major",
+            "family": "dragon",
+            "rank": "E",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.76,
+        "wins": 0.66,
+        "members": [
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "damselfly",
+            "name": "Damselfly",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "feralball",
+            "name": "Feralball",
+            "family": "beast",
+            "rank": "G",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.742,
+        "wins": 0.632,
+        "members": [
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "damselfly",
+            "name": "Damselfly",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "cumaulus",
+            "name": "Cumaulus",
+            "family": "material",
+            "rank": "G",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.733,
+        "wins": 0.623,
+        "members": [
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "dragonthorn",
+            "name": "Dragonthorn",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "damselfly",
+            "name": "Damselfly",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.726,
+        "wins": 0.61,
+        "members": [
+          {
+            "id": "firespirit",
+            "name": "Firespirit",
+            "family": "undead",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "damselfly",
+            "name": "Damselfly",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.716,
+        "wins": 0.594,
+        "members": [
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "damselfly",
+            "name": "Damselfly",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "platypunk",
+            "name": "Platypunk",
+            "family": "beast",
+            "rank": "G",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.714,
+        "wins": 0.594,
+        "members": [
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "damselfly",
+            "name": "Damselfly",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "metal-slime",
+            "name": "Metal Slime",
+            "family": "slime",
+            "rank": "E",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.713,
+        "wins": 0.601,
+        "members": [
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "damselfly",
+            "name": "Damselfly",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "merman",
+            "name": "Merman",
+            "family": "demon",
+            "rank": "F",
+            "size": "S"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "taiju",
+    "order": 4,
+    "portal": 4,
+    "zone": 5,
+    "title": "Fourth teleportal",
+    "destination": "Lushland",
+    "opens": "The Growing Plains, Fruit Platteau, Lake Nectarine, the Pineapple Palace, and the Cornucopion",
+    "category": "C",
+    "requirement": "Report Morkenheim finished. That opens Category C. This teleportal opens when you win Category C.",
+    "playerLevel": 51,
+    "wildLevel": 41,
+    "wildMonster": "Moosifer",
+    "wildAreas": [
+      "Doomboog, Level 3"
+    ],
+    "wildSpots": [
+      {
+        "area": "Doomboog, Level 3",
+        "monster": "Moosifer",
+        "level": 41
+      }
+    ],
+    "pool": 164,
+    "areas": [
+      "The Parchland",
+      "Witherwood Plains",
+      "The Sogswamp",
+      "The Spelunk",
+      "Shrine of Serenity, Interior",
+      "Soleil Sands",
+      "Tourbillon Seabed",
+      "The Sunken Ship, Lower Deck",
+      "The Sunken Ship, Upper Deck",
+      "Grave Grove",
+      "Shiden's Terraces",
+      "Memory Hall Gardens",
+      "Memory Hall, Level 1",
+      "Memory Hall, Basement",
+      "Jokull Glacier",
+      "Klakatorf Icefield",
+      "Mount Snorfjall",
+      "Doomboog, Level 1",
+      "Doomboog, Level 2",
+      "Doomboog, Level 3"
+    ],
+    "matches": [
+      {
+        "match": 1,
+        "monsters": [
+          {
+            "id": "damselfly",
+            "name": "Damselfly",
+            "level": 41,
+            "hp": 438,
+            "mp": 171,
+            "attack": 175,
+            "defence": 97,
+            "agility": 300,
+            "wisdom": 190,
+            "skills": []
+          },
+          {
+            "id": "chewlip",
+            "name": "Chewlip",
+            "level": 41,
+            "hp": 452,
+            "mp": 160,
+            "attack": 226,
+            "defence": 164,
+            "agility": 171,
+            "wisdom": 230,
+            "skills": []
+          },
+          {
+            "id": "horknight",
+            "name": "Horknight",
+            "level": 41,
+            "hp": 455,
+            "mp": 145,
+            "attack": 212,
+            "defence": 186,
+            "agility": 219,
+            "wisdom": 142,
+            "skills": []
+          },
+          {
+            "id": "lantenant",
+            "name": "Lantenant",
+            "level": 41,
+            "hp": 462,
+            "mp": 149,
+            "attack": 201,
+            "defence": 186,
+            "agility": 197,
+            "wisdom": 175,
+            "skills": []
+          }
+        ]
+      },
+      {
+        "match": 2,
+        "monsters": [
+          {
+            "id": "wight-prince",
+            "name": "Wight Prince",
+            "level": 42,
+            "hp": 451,
+            "mp": 251,
+            "attack": 183,
+            "defence": 164,
+            "agility": 202,
+            "wisdom": 273,
+            "skills": []
+          },
+          {
+            "id": "grandpa-slime",
+            "name": "Grandpa Slime",
+            "level": 42,
+            "hp": 656,
+            "mp": 280,
+            "attack": 203,
+            "defence": 292,
+            "agility": 205,
+            "wisdom": 359,
+            "skills": []
+          },
+          {
+            "id": "wizened-wizard",
+            "name": "Wizened Wizard",
+            "level": 42,
+            "hp": 468,
+            "mp": 194,
+            "attack": 171,
+            "defence": 164,
+            "agility": 205,
+            "wisdom": 270,
+            "skills": []
+          }
+        ]
+      },
+      {
+        "match": 3,
+        "monsters": [
+          {
+            "id": "exterminape",
+            "name": "Exterminape",
+            "level": 44,
+            "hp": 793,
+            "mp": 192,
+            "attack": 278,
+            "defence": 232,
+            "agility": 184,
+            "wisdom": 175,
+            "skills": []
+          },
+          {
+            "id": "jockilles",
+            "name": "Jockilles",
+            "level": 44,
+            "hp": 787,
+            "mp": 186,
+            "attack": 260,
+            "defence": 289,
+            "agility": 149,
+            "wisdom": 245,
+            "skills": []
+          }
+        ]
+      }
+    ],
+    "teams": [
+      {
+        "score": 0.804,
+        "wins": 0.723,
+        "members": [
+          {
+            "id": "blizzybody",
+            "name": "Blizzybody",
+            "family": "material",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "damselfly",
+            "name": "Damselfly",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.792,
+        "wins": 0.708,
+        "members": [
+          {
+            "id": "mangleclaw",
+            "name": "Mangleclaw",
+            "family": "nature",
+            "rank": "D",
+            "size": "S"
+          },
+          {
+            "id": "blizzybody",
+            "name": "Blizzybody",
+            "family": "material",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "damselfly",
+            "name": "Damselfly",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.791,
+        "wins": 0.704,
+        "members": [
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "damselfly",
+            "name": "Damselfly",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "funky-ferret",
+            "name": "Funky Ferret",
+            "family": "beast",
+            "rank": "G",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.773,
+        "wins": 0.701,
+        "members": [
+          {
+            "id": "she-slime",
+            "name": "She-Slime",
+            "family": "slime",
+            "rank": "F",
+            "size": "S"
+          },
+          {
+            "id": "damselfly",
+            "name": "Damselfly",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "fright-bulb",
+            "name": "Fright Bulb",
+            "family": "slime",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "funky-ferret",
+            "name": "Funky Ferret",
+            "family": "beast",
+            "rank": "G",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.772,
+        "wins": 0.679,
+        "members": [
+          {
+            "id": "damselfly",
+            "name": "Damselfly",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "spinchilla",
+            "name": "Spinchilla",
+            "family": "nature",
+            "rank": "D",
+            "size": "S"
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.77,
+        "wins": 0.682,
+        "members": [
+          {
+            "id": "fright-bulb",
+            "name": "Fright Bulb",
+            "family": "slime",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "damselfly",
+            "name": "Damselfly",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "kingfuschia",
+            "name": "Kingfuschia",
+            "family": "nature",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "funky-ferret",
+            "name": "Funky Ferret",
+            "family": "beast",
+            "rank": "G",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.768,
+        "wins": 0.676,
+        "members": [
+          {
+            "id": "funky-ferret",
+            "name": "Funky Ferret",
+            "family": "beast",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "scarfish",
+            "name": "Scarfish",
+            "family": "undead",
+            "rank": "F",
+            "size": "S"
+          },
+          {
+            "id": "damselfly",
+            "name": "Damselfly",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.768,
+        "wins": 0.678,
+        "members": [
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "blizzybody",
+            "name": "Blizzybody",
+            "family": "material",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "mangleclaw",
+            "name": "Mangleclaw",
+            "family": "nature",
+            "rank": "D",
+            "size": "S"
+          },
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 0.768,
+        "wins": 0.697,
+        "members": [
+          {
+            "id": "damselfly",
+            "name": "Damselfly",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "funky-ferret",
+            "name": "Funky Ferret",
+            "family": "beast",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "eyevory-tusk-tusk",
+            "name": "Eyevory Tusk-Tusk",
+            "family": "beast",
+            "rank": "B",
+            "size": "L"
+          }
+        ]
+      },
+      {
+        "score": 0.76,
+        "wins": 0.66,
+        "members": [
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "swarmtroop",
+            "name": "Swarmtroop",
+            "family": "nature",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "damselfly",
+            "name": "Damselfly",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
+          }
+        ]
+      }
+    ]
+  }
+]

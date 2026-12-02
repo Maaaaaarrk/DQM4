@@ -78,6 +78,14 @@ const GUIDES = [
     body: "Every field, dungeon, and town map. Open one to see where each monster stands.",
     icon: false,
   },
+  {
+    to: "/gates",
+    search: {},
+    kicker: "Campaign",
+    title: "Campaign gates",
+    body: "One page for the four teleportals. Each gate has its own page, with the arena category that opens it and ten teams you can reach before that tournament.",
+    icon: false,
+  },
 ] as const;
 
 function Landing() {

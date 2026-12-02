@@ -1,0 +1,138 @@
+import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { MonsterSprite } from "@/components/monster-sprite";
+import { SiteFooter } from "@/components/site-footer";
+import { SynthlineWordmark } from "@/components/synthline-wordmark";
+import { gateById, type Gate, type GateMember } from "@/lib/gates";
+
+export const Route = createFileRoute("/gates/$gate")({
+  loader: ({ params }) => {
+    const gate = gateById(params.gate);
+    if (!gate) throw notFound();
+    return gate;
+  },
+  component: GatePage,
+});
+
+function placeList(areas: string[]): string {
+  if (areas.length === 1) return areas[0] ?? "";
+  return `${areas.slice(0, -1).join(", ")} and ${areas.at(-1)}`;
+}
+
+function wildLine(gate: Gate): string {
+  const groups = new Map<string, string[]>();
+  for (const spot of gate.wildSpots) {
+    const areas = groups.get(spot.monster) ?? [];
+    areas.push(spot.area);
+    groups.set(spot.monster, areas);
+  }
+  const parts = [...groups.entries()].map(
+    ([monster, areas]) => `a level ${gate.wildLevel} ${monster} in ${placeList(areas)}`,
+  );
+  const listed = parts.length === 1 ? parts[0] : `${parts.slice(0, -1).join(", ")} and ${parts.at(-1)}`;
+  return `The highest ordinary wild monster in the areas open before this tournament is ${listed}. Large monsters in those areas are left out of that count.`;
+}
+
+function Member({ member }: { member: GateMember }) {
+  return (
+    <Link
+      to="/monster"
+      search={{ monster: member.id }}
+      className="flex min-h-11 items-center gap-2 rounded-lg border-2 border-gold/40 bg-chrome/10 px-2 py-1 text-chrome hover:border-gold"
+    >
+      <MonsterSprite id={member.id} family={member.family} size={40} alt="" />
+      <span className="min-w-0">
+        <span className="block font-display text-sm font-extrabold leading-tight">{member.name}</span>
+        <span className="block text-xs leading-tight">
+          {`${member.rank} rank${member.size === "L" ? " · large, two slots" : ""}`}
+        </span>
+      </span>
+    </Link>
+  );
+}
+
+function GatePage() {
+  const gate = Route.useLoaderData();
+  return (
+    <div className="flex min-h-screen flex-col bg-chrome text-ink">
+      <header className="chrome-bar flex min-h-14 flex-wrap items-center gap-3 px-3 py-2">
+        <Link to="/" className="shrink-0 hover:brightness-110" aria-label="Synthline home">
+          <SynthlineWordmark className="h-7" />
+        </Link>
+        <Link to="/gates" className="font-display text-sm font-extrabold text-gold hover:underline">
+          All gates
+        </Link>
+      </header>
+      <main className="stage-field min-h-0 flex-1 overflow-auto px-4 py-4">
+        <div className="mx-auto flex max-w-3xl flex-col gap-3">
+          <section className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm leading-relaxed text-chrome">
+            <p className="font-display text-xs font-extrabold tracking-widest text-chrome/70">
+              {`Zone ${gate.zone} · teleportal ${gate.portal} · Category ${gate.category}`}
+            </p>
+            <h1 className="mt-1 font-display text-2xl font-extrabold text-chrome">{gate.title}</h1>
+            <p className="mt-2">{gate.requirement}</p>
+            <p className="mt-2">{`It opens ${gate.opens}.`}</p>
+            <p className="mt-2">{wildLine(gate)}</p>
+            <p className="mt-2">
+              {`The ten teams are level ${gate.playerLevel}, ten above that wild level. Each monster is its default size and Professional, which changes no stat. Its own skill is maxed and it has no second skill. Stats are the species cap multiplied by that stat's growth-table step at this level, then divided by the last step of the same table.`}
+            </p>
+            <p className="mt-2">
+              {`The search uses ${gate.pool} monsters: ones you can scout in the areas below, and ones you can synthesize in one or two steps from those scouts. A zone boss is not a scout. A four-parent result is left out.`}
+            </p>
+            <p className="mt-2">{gate.areas.join(" · ")}</p>
+          </section>
+
+          <section className="flex flex-col gap-3">
+            <h2 className="font-display text-xl font-extrabold text-gold">Ten teams</h2>
+            {gate.teams.length === 0 ? (
+              <p className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm text-chrome">
+                The team list for this gate is not in yet.
+              </p>
+            ) : (
+              gate.teams.map((team, index) => (
+                <article key={`${index}-${team.members.map((member) => member.id).join("-")}`} className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4">
+                  <h3 className="font-display text-lg font-extrabold text-chrome">
+                    {`${index + 1}. Wins ${Math.round(team.wins * 100)}% of the searched team fights`}
+                  </h3>
+                  <ul className="mt-3 grid gap-2 sm:grid-cols-2">
+                    {team.members.map((member, memberIndex) => (
+                      <li key={`${memberIndex}-${member.id}`}>
+                        <Member member={member} />
+                      </li>
+                    ))}
+                  </ul>
+                </article>
+              ))
+            )}
+          </section>
+
+          <section className="flex flex-col gap-3">
+            <h2 className="font-display text-xl font-extrabold text-gold">{`Category ${gate.category} matches`}</h2>
+            <p className="text-sm leading-relaxed text-parchment">
+              These are the three teams in the tournament. The numbers are the stats stored for that match.
+            </p>
+            {gate.matches.map((match) => (
+              <article key={match.match} className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm text-chrome">
+                <h3 className="font-display text-lg font-extrabold">{`Match ${match.match}`}</h3>
+                <ul className="mt-2 flex flex-col gap-2">
+                  {match.monsters.map((monster, monsterIndex) => (
+                    <li key={`${match.match}-${monsterIndex}-${monster.id ?? monster.name}`} className="leading-relaxed">
+                      {monster.id ? (
+                        <Link to="/monster" search={{ monster: monster.id }} className="font-display font-extrabold hover:underline">
+                          {monster.name}
+                        </Link>
+                      ) : (
+                        <span className="font-display font-extrabold">{monster.name}</span>
+                      )}
+                      {` · level ${monster.level} · HP ${monster.hp} · MP ${monster.mp} · Attack ${monster.attack} · Defence ${monster.defence} · Agility ${monster.agility} · Wisdom ${monster.wisdom}`}
+                    </li>
+                  ))}
+                </ul>
+              </article>
+            ))}
+          </section>
+        </div>
+      </main>
+      <SiteFooter />
+    </div>
+  );
+}

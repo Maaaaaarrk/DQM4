@@ -6,6 +6,7 @@ import { RankBadge } from "@/components/rank-badge";
 import { MonsterSprite } from "@/components/monster-sprite";
 import { StatsLink } from "@/components/stats-link";
 import { ScoutIcon } from "@/components/scout-icon";
+import { FourParentPlace } from "@/components/four-parents";
 import { SkillUnlocks } from "@/components/skill-unlocks";
 import { SynthIcon } from "@/components/synth-icon";
 import { SiteFooter } from "@/components/site-footer";
@@ -20,7 +21,6 @@ import {
   TRAITS,
   buildsFrom,
   fourChildIds,
-  fourParentIds,
   monster,
   searchSpecies,
   type ParentRef,
@@ -188,7 +188,7 @@ function DetailSheet({ id }: { id: string }) {
         </div>
       </section>
 
-      <FourParents monsterId={m.monsterId} />
+      <FourParentPlace monsterId={m.monsterId} />
 
       <Section title="Habitat">
         {m.habitats.length || bushes.length ? (
@@ -415,44 +415,6 @@ function GrowthCurve({ values }: { values: number[] }) {
   );
 }
 
-function FourParents({ monsterId }: { monsterId: number }) {
-  const ids = fourParentIds(monsterId);
-  if (ids.length !== 4) return null;
-  return (
-    <Section title="Four parents">
-      <ul className="grid gap-2 sm:grid-cols-2">
-        {ids.map((parentId) => {
-          const parent = monster(parentId);
-          return (
-            <li
-              key={parentId}
-              className="flex items-center gap-3 rounded-xl border-2 border-gold/40 bg-chrome px-3 py-2"
-            >
-              <span className="grid size-14 shrink-0 place-items-center overflow-hidden rounded-xl bg-parchment ring-[3px] ring-white shadow-[0_0_0_2px_var(--color-gold-ring)]">
-                <MonsterSprite id={parent.id} family={parent.family} size={56} alt="" />
-              </span>
-              <span className="min-w-0 flex-1">
-                <Link
-                  to="/monster"
-                  search={{ monster: parent.id }}
-                  className="block truncate font-display text-lg font-extrabold text-gold hover:text-parchment"
-                >
-                  {parent.name}
-                </Link>
-                <span className="mt-1 flex flex-wrap items-center gap-1.5">
-                  <RankBadge rank={parent.rank} />
-                  <FamilyIcon family={parent.family} size="sm" />
-                  {parent.synthOnly ? <SynthIcon size="sm" /> : <ScoutIcon size="sm" />}
-                </span>
-              </span>
-            </li>
-          );
-        })}
-      </ul>
-    </Section>
-  );
-}
-
 function partnerLabel(partner: ParentRef): string {
   if (partner.type === "species") return monster(partner.id).name;
   const rank = partner.rank === "Any" ? "Any rank" : `${partner.rank} rank`;
@@ -526,7 +488,7 @@ function Builds({ id }: { id: string }) {
                 {result.synthOnly ? <SynthIcon size="sm" /> : <ScoutIcon size="sm" />}
                 <StatsLink id={result.id} />
               </span>
-              <p className="mt-1 truncate text-xs font-bold text-parchment">One of four parents</p>
+              <p className="mt-1 truncate text-xs font-bold text-parchment">One of the four grandparents</p>
             </span>
           </li>
         );

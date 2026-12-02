@@ -218,9 +218,10 @@ type ObtainOpts = {
   reachedOnly?: boolean;
 };
 
-function synthesisPair(m: Monster, reachedOnly: boolean): [ParentRef, ParentRef] | [] {
+/** Stored species pair, or the family recipe when that is the only pair. Four-parent recipes stay out. */
+export function synthesisPair(m: Monster): [ParentRef, ParentRef] | [] {
   if (m.parents.length === 2) return m.parents;
-  if (!reachedOnly || fourParentIds(m.monsterId).length === 4) return [];
+  if (fourParentIds(m.monsterId).length === 4) return [];
   return recipeParents(m.monsterId);
 }
 
@@ -231,7 +232,7 @@ export function canObtain(id: string, opts: ObtainOpts, seen = new Set<string>()
   const m = knownMonster(id);
   if (!m) return false;
   if (canScoutNow(m, opts.progress)) return true;
-  const pair = synthesisPair(m, opts.reachedOnly === true);
+  const pair = synthesisPair(m);
   if (pair.length === 2) {
     return pair.every((parent) => parentObtainable(parent, opts, new Set(seen)));
   }
@@ -268,7 +269,7 @@ export function treeObtainable(
   const m = knownMonster(id);
   if (!m) return false;
   if (canScoutNow(m, progress)) return true;
-  const pair = synthesisPair(m, reachedOnly);
+  const pair = synthesisPair(m);
   if (pair.length === 2) {
     const root = !path.includes("/");
     return pair.every((parent, index) => {
@@ -340,15 +341,13 @@ export function parentPlan(parent: ParentRef, opts: ObtainOpts): PlanStep {
 
 function statusLine(m: Monster, opts: ObtainOpts): { line: string; ready: boolean } {
   if (opts.have.has(m.id)) return { line: "Have it", ready: true };
+  if (synthesisFirst(m.id, opts.progress, opts.reachedOnly === true)) {
+    const four = fourParentIds(m.monsterId).length === 4 && m.parents.length !== 2;
+    return { line: four ? "Four parents" : "Synthesis", ready: canObtain(m.id, opts) };
+  }
   if (canScoutNow(m, opts.progress)) {
     const spot = earliestScout(m);
     return { line: spot ? `Scout now · ${spotLine(spot)}` : "Scout now", ready: true };
-  }
-  if (opts.reachedOnly) {
-    const pair = synthesisPair(m, true);
-    if (pair.length === 2 || fourParentIds(m.monsterId).length === 4) {
-      return { line: "Synthesis", ready: canObtain(m.id, opts) };
-    }
   }
   const spot = earliestScout(m);
   if (spot) return { line: `After ${spot.area} · ${spotLine(spot)}`, ready: false };
@@ -543,6 +542,73 @@ function pickKey(path: string, picks: Readonly<Record<string, string>>): string 
   return marks.join("|");
 }
 
+/** A finished synthesis with no missing parts, when it is ready in an earlier area than the scout. */
+function preferPlan(scout: ScoutNeed | null, synth: ScoutNeed | null): ScoutNeed | null {
+  if (!synth) return scout;
+  if (!scout) return synth;
+  if (synth.gaps.length > 0) return scout;
+  if (synth.scouts.length === 0) return synth;
+  if (synth.area < scout.area) return synth;
+  return scout;
+}
+
+function synthesisNeed(
+  m: Monster,
+  path: string,
+  owned: ReadonlySet<string>,
+  seen: Set<string>,
+  memo: NeedMemo,
+  picks: Readonly<Record<string, string>>,
+  flags: TimelineFlags,
+): ScoutNeed | null {
+  const pair = synthesisPair(m);
+  if (pair.length === 2) {
+    const root = !path.includes("/");
+    const parts: ScoutNeed[] = [];
+    for (let index = 0; index < 2; index += 1) {
+      const parent = pair[index];
+      const slot = root ? (index === 0 ? "up" : "dn") : index === 0 ? "0" : "1";
+      const child = pedigreePath(path, slot, parentKey(parent));
+      if (owned.has(child)) {
+        parts.push(NOTHING);
+        continue;
+      }
+      const part =
+        parent.type === "species"
+          ? needAt(parent.id, child, owned, seen, memo, picks, flags)
+          : needFamily(parent, child, owned, seen, memo, picks, flags);
+      if (!part) {
+        if (!flags.reachedOnly) return null;
+        parts.push(unmetParent(parent));
+        continue;
+      }
+      parts.push(part);
+    }
+    return mergeNeeds(parts);
+  }
+  const fours = fourParentIds(m.monsterId);
+  if (fours.length === 4) {
+    const parts: ScoutNeed[] = [];
+    for (let index = 0; index < 4; index += 1) {
+      const parentId = fours[index];
+      const child = pedigreePath(path, String(index), parentId);
+      if (owned.has(child)) {
+        parts.push(NOTHING);
+        continue;
+      }
+      const part = needAt(parentId, child, owned, seen, memo, picks, flags);
+      if (!part) {
+        if (!flags.reachedOnly) return null;
+        parts.push(unmetParent({ type: "species", id: parentId }));
+        continue;
+      }
+      parts.push(part);
+    }
+    return mergeNeeds(parts);
+  }
+  return null;
+}
+
 function needAt(
   id: string,
   path: string,
@@ -566,69 +632,38 @@ function needAt(
     return null;
   }
   const caught = catchPlan(m, flags);
-  if (caught && scoutHere(caught.area, flags)) {
-    const plan = {
-      area: caught.area,
-      scouts: [{ id: m.id, area: caught.area }],
-      marks: [{ id: m.id, path }],
-      gaps: [],
-    };
-    memo.set(key, plan);
-    return plan;
-  }
+  const scout =
+    caught && scoutHere(caught.area, flags)
+      ? {
+          area: caught.area,
+          scouts: [{ id: m.id, area: caught.area }],
+          marks: [{ id: m.id, path }],
+          gaps: [],
+        }
+      : null;
   const next = new Set(seen);
   next.add(id);
-  const pair = synthesisPair(m, flags.reachedOnly);
-  if (pair.length === 2) {
-    const root = !path.includes("/");
-    const parts: ScoutNeed[] = [];
-    for (let index = 0; index < 2; index += 1) {
-      const parent = pair[index];
-      const slot = root ? (index === 0 ? "up" : "dn") : index === 0 ? "0" : "1";
-      const child = pedigreePath(path, slot, parentKey(parent));
-      if (owned.has(child)) {
-        parts.push(NOTHING);
-        continue;
-      }
-      const part =
-        parent.type === "species"
-          ? needAt(parent.id, child, owned, next, memo, picks, flags)
-          : needFamily(parent, child, owned, next, memo, picks, flags);
-      if (!part) {
-        if (!flags.reachedOnly) return null;
-        parts.push(unmetParent(parent));
-        continue;
-      }
-      parts.push(part);
-    }
-    const plan = mergeNeeds(parts);
-    memo.set(key, plan);
-    return plan;
+  const plan = preferPlan(scout, synthesisNeed(m, path, owned, next, memo, picks, flags));
+  if (!plan) {
+    memo.set(key, "no");
+    return null;
   }
-  const fours = fourParentIds(m.monsterId);
-  if (fours.length === 4) {
-    const parts: ScoutNeed[] = [];
-    for (let index = 0; index < 4; index += 1) {
-      const parentId = fours[index];
-      const child = pedigreePath(path, String(index), parentId);
-      if (owned.has(child)) {
-        parts.push(NOTHING);
-        continue;
-      }
-      const part = needAt(parentId, child, owned, next, memo, picks, flags);
-      if (!part) {
-        if (!flags.reachedOnly) return null;
-        parts.push(unmetParent({ type: "species", id: parentId }));
-        continue;
-      }
-      parts.push(part);
-    }
-    const plan = mergeNeeds(parts);
-    memo.set(key, plan);
-    return plan;
-  }
-  memo.set(key, "no");
-  return null;
+  memo.set(key, plan);
+  return plan;
+}
+
+const synthesisFirstCache = new Map<string, boolean>();
+
+/** True when the timeline builds this monster from parents instead of scouting it. */
+export function synthesisFirst(id: string, progress: number, reachedOnly = false): boolean {
+  const key = `${id}\n${progress}\n${reachedOnly ? 1 : 0}`;
+  const cached = synthesisFirstCache.get(key);
+  if (cached != null) return cached;
+  const flags: TimelineFlags = { bosses: false, rares: false, reachedOnly, progress };
+  const plan = needAt(id, id, new Set(), new Set(), new Map(), {}, flags);
+  const earlier = Boolean(plan && !plan.marks.some((mark) => mark.id === id && mark.path === id));
+  synthesisFirstCache.set(key, earlier);
+  return earlier;
 }
 
 function mergeNeeds(parts: ScoutNeed[]): ScoutNeed {

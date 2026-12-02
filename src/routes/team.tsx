@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { FamilyIcon } from "@/components/family-icon";
 import { FamilyTree, type ExpandCommand, type TreeOrient } from "@/components/family-tree";
+import { FourParentPlace } from "@/components/four-parents";
 import { HaveFlag } from "@/components/have-flag";
 import { MonsterSprite } from "@/components/monster-sprite";
 import { RankBadge } from "@/components/rank-badge";
@@ -41,7 +42,7 @@ import {
   type Bank,
   type Slots,
 } from "@/lib/team";
-import { monster, searchSpecies, type Monster } from "@/lib/monsters";
+import { fourParentIds, monster, searchSpecies, type Monster } from "@/lib/monsters";
 import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/team")({
@@ -684,6 +685,11 @@ function Plan({
   const spot = earliestScout(m);
   const scoutNow = canScoutNow(m, progress);
   const boss = m.habitats.some((habitat) => habitat.boss) && !spot;
+  const showHabitat =
+    status.line !== "Synthesis" &&
+    status.line !== "Four parents" &&
+    Boolean(spot) &&
+    (!reachedOnly || scoutNow);
   const viewportRef = useRef<TreeViewportHandle>(null);
   const [expandMode, setExpandMode] = useState<"all" | "now" | "scouts">("now");
   const [expandCommand, setExpandCommand] = useState<ExpandCommand>({
@@ -714,13 +720,9 @@ function Plan({
           <h2 className="font-display text-2xl font-extrabold">{m.name}</h2>
           <p className="mt-1 flex flex-wrap items-center gap-2 text-sm font-bold text-gold">
             <span>
-              {boss
-                ? "Zone boss. Not a scout target."
-                : spot && (!reachedOnly || scoutNow)
-                  ? spotLine(spot)
-                  : status.line}
+              {boss ? "Zone boss. Not a scout target." : showHabitat && spot ? spotLine(spot) : status.line}
             </span>
-            {spot && (!reachedOnly || scoutNow) ? (
+            {showHabitat && spot ? (
               <SpotMap id={m.id} area={spot.area} />
             ) : boss ? (
               <SpotMap id={m.id} area={m.habitats.find((row) => row.boss)?.area} />
@@ -743,10 +745,21 @@ function Plan({
           Remove from party
         </button>
       </div>
-      {reachedOnly && spot && !scoutNow && status.line === "Synthesis" ? (
-        <p className="border-t-2 border-gold/40 px-4 py-2 text-sm font-bold text-parchment">
-          {m.name} can be scouted in {spot.area}. The timeline lists parts you can synth from the areas you have reached.
+      {status.line === "Synthesis" && spot ? (
+        <p className="flex flex-wrap items-center gap-2 border-t-2 border-gold/40 px-4 py-2 text-sm font-bold text-parchment">
+          <span>
+            {m.name} can also be scouted in {spot.area}.
+            {reachedOnly && !scoutNow
+              ? " The timeline lists parts you can synth from the areas you have reached."
+              : null}
+          </span>
+          <SpotMap id={m.id} area={spot.area} />
         </p>
+      ) : null}
+      {fourParentIds(m.monsterId).length === 4 ? (
+        <div className="border-t-2 border-gold/40 px-4 py-3">
+          <FourParentPlace monsterId={m.monsterId} />
+        </div>
       ) : null}
       <div className="flex flex-wrap items-center justify-between gap-2 border-t-2 border-gold px-4 py-2">
         <button
@@ -813,6 +826,7 @@ function Plan({
             onPicksChange={onPicksChange}
             onHave={onHave}
             detailFor={detailFor}
+            recipes
             onStructureChange={() => viewportRef.current?.frame()}
           />
         </TreeViewport>

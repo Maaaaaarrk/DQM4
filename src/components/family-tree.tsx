@@ -3,14 +3,13 @@ import { MonsterCard } from "@/components/monster-card";
 import { WildcardCard } from "@/components/wildcard-card";
 import {
   familyMembers,
-  hasParents,
   monster,
   parentKey,
   type Family,
   type ParentRef,
   type Rank,
 } from "@/lib/monsters";
-import { canScoutNow, earliestScout } from "@/lib/team";
+import { canScoutNow, earliestScout, synthesisFirst, synthesisPair } from "@/lib/team";
 
 export type TreeOrient = "horizontal" | "vertical";
 
@@ -94,9 +93,28 @@ function sz(path: string, metrics: Metrics): Size {
   return metrics[path] ?? FALLBACK;
 }
 
-function canOpen(node: NodeKind, path: string, picks: Picks, ancestors: Set<string>): boolean {
+/** Species pair already on the monster, or the family recipe when this tree is allowed to show it. */
+function parentsOf(id: string, recipes: boolean): [ParentRef, ParentRef] | [] {
+  const row = monster(id);
+  if (row.parents.length === 2) return row.parents;
+  if (!recipes) return [];
+  return synthesisPair(row);
+}
+
+function parentPair(id: string, recipes: boolean): [ParentRef, ParentRef] | null {
+  const parents = parentsOf(id, recipes);
+  return parents.length === 2 ? parents : null;
+}
+
+function canOpen(
+  node: NodeKind,
+  path: string,
+  picks: Picks,
+  ancestors: Set<string>,
+  recipes: boolean,
+): boolean {
   const id = speciesId(node, path, picks);
-  if (!id || !hasParents(id) || ancestors.has(id)) return false;
+  if (!id || ancestors.has(id) || parentsOf(id, recipes).length !== 2) return false;
   return true;
 }
 
@@ -156,11 +174,12 @@ function layoutSubtree(
   picks: Picks,
   ancestors: Set<string>,
   owned: ReadonlySet<string>,
+  recipes: boolean,
 ): Packed {
   const self = sz(path, metrics);
   const id = speciesId(node, path, picks);
   const looping = Boolean(id && ancestors.has(id));
-  const expandable = !owned.has(path) && canOpen(node, path, picks, ancestors);
+  const expandable = !owned.has(path) && canOpen(node, path, picks, ancestors, recipes);
   const card: Box = {
     path,
     node,
@@ -188,7 +207,19 @@ function layoutSubtree(
 
   const next = new Set(ancestors);
   next.add(id);
-  const [pa, pb] = monster(id).parents as [ParentRef, ParentRef];
+  const pair = parentPair(id, recipes);
+  if (!pair) {
+    return {
+      boxes: [card],
+      w: self.w,
+      h: self.h,
+      cardX: 0,
+      cardY: 0,
+      ax: self.ax,
+      ay: self.ay,
+    };
+  }
+  const [pa, pb] = pair;
   const L = layoutSubtree(
     fromRef(pa),
     childPath(path, "0", parentKey(pa)),
@@ -198,6 +229,7 @@ function layoutSubtree(
     picks,
     next,
     owned,
+    recipes,
   );
   const R = layoutSubtree(
     fromRef(pb),
@@ -208,6 +240,7 @@ function layoutSubtree(
     picks,
     next,
     owned,
+    recipes,
   );
 
   const rX0 = L.w + SUBTREE_GAP;
@@ -342,15 +375,16 @@ function layout(
   orient: TreeOrient,
   owned: ReadonlySet<string>,
   gateRoot: boolean,
+  recipes: boolean,
 ) {
   const boxes: Box[] = [];
   const rootPath = rootId;
   const focus = sz(rootPath, metrics);
-  const root = monster(rootId);
   const rootNode: NodeKind = { type: "species", id: rootId };
   const collapseRoot = gateRoot && !open.has(rootPath);
+  const rootParents = parentsOf(rootId, recipes);
 
-  if (root.parents.length !== 2 || owned.has(rootPath) || collapseRoot) {
+  if (rootParents.length !== 2 || owned.has(rootPath) || collapseRoot) {
     boxes.push({
       path: rootPath,
       node: rootNode,
@@ -364,7 +398,7 @@ function layout(
       expandable: false,
     });
   } else {
-    const [p1, p2] = root.parents;
+    const [p1, p2] = rootParents;
     const n1 = fromRef(p1);
     const n2 = fromRef(p2);
     const path1 = childPath(rootPath, "up", parentKey(p1));
@@ -379,8 +413,9 @@ function layout(
       picks,
       seen,
       owned,
+      recipes,
     );
-    const R = layoutSubtree(n2, path2, "down", open, metrics, picks, seen, owned);
+    const R = layoutSubtree(n2, path2, "down", open, metrics, picks, seen, owned, recipes);
 
     if (orient === "vertical") {
       const rX0 = L.w + SUBTREE_GAP;
@@ -467,18 +502,20 @@ function expandDeep(
   into: Set<string>,
   ancestors: Set<string> = new Set(),
   picks: Picks = {},
+  recipes = false,
 ) {
-  if (ancestors.has(id) || !hasParents(id)) return;
+  const parents = parentsOf(id, recipes);
+  if (ancestors.has(id) || parents.length !== 2) return;
   into.add(path);
   const next = new Set(ancestors);
   next.add(id);
-  const [a, b] = monster(id).parents as [ParentRef, ParentRef];
+  const [a, b] = parents;
   const pathA = childPath(path, "0", parentKey(a));
   const pathB = childPath(path, "1", parentKey(b));
   const idA = a.type === "species" ? a.id : picks[pathA];
   const idB = b.type === "species" ? b.id : picks[pathB];
-  if (idA) expandDeep(idA, pathA, into, next, picks);
-  if (idB) expandDeep(idB, pathB, into, next, picks);
+  if (idA) expandDeep(idA, pathA, into, next, picks, recipes);
+  if (idB) expandDeep(idB, pathB, into, next, picks, recipes);
 }
 
 function expandScoutable(
@@ -487,33 +524,35 @@ function expandScoutable(
   into: Set<string>,
   ancestors: Set<string> = new Set(),
   picks: Picks = {},
+  recipes = false,
 ) {
-  if (ancestors.has(id) || !hasParents(id)) return;
+  const parents = parentsOf(id, recipes);
+  if (ancestors.has(id) || parents.length !== 2) return;
   if (!monster(id).synthOnly) return;
   into.add(path);
   const next = new Set(ancestors);
   next.add(id);
-  const [a, b] = monster(id).parents as [ParentRef, ParentRef];
+  const [a, b] = parents;
   const pathA = childPath(path, "0", parentKey(a));
   const pathB = childPath(path, "1", parentKey(b));
   const idA = a.type === "species" ? a.id : picks[pathA];
   const idB = b.type === "species" ? b.id : picks[pathB];
-  if (idA) expandScoutable(idA, pathA, into, next, picks);
-  if (idB) expandScoutable(idB, pathB, into, next, picks);
+  if (idA) expandScoutable(idA, pathA, into, next, picks, recipes);
+  if (idB) expandScoutable(idB, pathB, into, next, picks, recipes);
 }
 
-function expandScoutablePaths(rootId: string, picks: Picks): Set<string> {
+function expandScoutablePaths(rootId: string, picks: Picks, recipes = false): Set<string> {
   const s = new Set<string>();
-  const root = monster(rootId);
-  if (root.parents.length !== 2) return s;
-  const [p1, p2] = root.parents;
+  const parents = parentsOf(rootId, recipes);
+  if (parents.length !== 2) return s;
+  const [p1, p2] = parents;
   const path1 = childPath(rootId, "up", parentKey(p1));
   const path2 = childPath(rootId, "dn", parentKey(p2));
   const seen = new Set([rootId]);
   const id1 = p1.type === "species" ? p1.id : picks[path1];
   const id2 = p2.type === "species" ? p2.id : picks[path2];
-  if (id1) expandScoutable(id1, path1, s, seen, picks);
-  if (id2) expandScoutable(id2, path2, s, seen, picks);
+  if (id1) expandScoutable(id1, path1, s, seen, picks, recipes);
+  if (id2) expandScoutable(id2, path2, s, seen, picks, recipes);
   return s;
 }
 
@@ -532,15 +571,17 @@ function expandStopped(
   picks: Picks,
   mode: "now" | "all",
   progress: number,
+  recipes: boolean,
 ) {
   const id = ref.type === "species" ? ref.id : picks[path];
-  if (!id || ancestors.has(id) || !hasParents(id) || isScoutStop(id, mode, progress)) return;
+  const pair = id ? parentPair(id, recipes) : null;
+  if (!id || !pair || ancestors.has(id) || isScoutStop(id, mode, progress)) return;
   into.add(path);
   const next = new Set(ancestors);
   next.add(id);
-  const [a, b] = monster(id).parents as [ParentRef, ParentRef];
-  expandStopped(a, childPath(path, "0", parentKey(a)), into, next, picks, mode, progress);
-  expandStopped(b, childPath(path, "1", parentKey(b)), into, next, picks, mode, progress);
+  const [a, b] = pair;
+  expandStopped(a, childPath(path, "0", parentKey(a)), into, next, picks, mode, progress, recipes);
+  expandStopped(b, childPath(path, "1", parentKey(b)), into, next, picks, mode, progress, recipes);
 }
 
 function expandToScout(
@@ -549,34 +590,35 @@ function expandToScout(
   mode: "now" | "all",
   progress: number,
   gateRoot: boolean,
+  recipes = false,
 ): Set<string> {
   const s = new Set<string>();
-  const root = monster(rootId);
-  if (root.parents.length !== 2) return s;
-  if (gateRoot && isScoutStop(rootId, mode, progress)) return s;
+  const parents = parentsOf(rootId, recipes);
+  if (parents.length !== 2) return s;
+  if (gateRoot && isScoutStop(rootId, mode, progress) && !synthesisFirst(rootId, progress)) return s;
   if (gateRoot) s.add(rootId);
-  const [p1, p2] = root.parents;
+  const [p1, p2] = parents;
   const path1 = childPath(rootId, "up", parentKey(p1));
   const path2 = childPath(rootId, "dn", parentKey(p2));
   const seen = new Set([rootId]);
-  expandStopped(p1, path1, s, seen, picks, mode, progress);
-  expandStopped(p2, path2, s, seen, picks, mode, progress);
+  expandStopped(p1, path1, s, seen, picks, mode, progress, recipes);
+  expandStopped(p2, path2, s, seen, picks, mode, progress, recipes);
   return s;
 }
 
-function expandAllPaths(rootId: string, picks: Picks, includeRoot = false): Set<string> {
+function expandAllPaths(rootId: string, picks: Picks, includeRoot = false, recipes = false): Set<string> {
   const s = new Set<string>();
-  const root = monster(rootId);
-  if (root.parents.length !== 2) return s;
+  const parents = parentsOf(rootId, recipes);
+  if (parents.length !== 2) return s;
   if (includeRoot) s.add(rootId);
-  const [p1, p2] = root.parents;
+  const [p1, p2] = parents;
   const path1 = childPath(rootId, "up", parentKey(p1));
   const path2 = childPath(rootId, "dn", parentKey(p2));
   const seen = new Set([rootId]);
   const id1 = p1.type === "species" ? p1.id : picks[path1];
   const id2 = p2.type === "species" ? p2.id : picks[path2];
-  if (id1) expandDeep(id1, path1, s, seen, picks);
-  if (id2) expandDeep(id2, path2, s, seen, picks);
+  if (id1) expandDeep(id1, path1, s, seen, picks, recipes);
+  if (id2) expandDeep(id2, path2, s, seen, picks, recipes);
   return s;
 }
 
@@ -614,11 +656,12 @@ function openForCommand(
   picks: Picks,
   command: ExpandCommand | undefined,
   gateRoot: boolean,
+  recipes = false,
 ): Set<string> | null {
   if (!command || command.seq === 0) return null;
   const progress = command.progress ?? 0;
   if (command.action === "none") return new Set();
-  if (command.action === "scoutable") return expandScoutablePaths(rootId, picks);
+  if (command.action === "scoutable") return expandScoutablePaths(rootId, picks, recipes);
   if (command.action === "now" || command.action === "scouts") {
     return expandToScout(
       rootId,
@@ -626,9 +669,10 @@ function openForCommand(
       command.action === "now" ? "now" : "all",
       progress,
       gateRoot,
+      recipes,
     );
   }
-  return expandAllPaths(rootId, picks, gateRoot);
+  return expandAllPaths(rootId, picks, gateRoot, recipes);
 }
 
 const NO_OWNED: ReadonlySet<string> = new Set();
@@ -645,6 +689,7 @@ export function FamilyTree({
   picks: picksProp,
   onPicksChange,
   gateRoot = false,
+  recipes = false,
 }: {
   rootId: string;
   orient?: TreeOrient;
@@ -661,11 +706,13 @@ export function FamilyTree({
   onPicksChange?: (picks: Picks) => void;
   /** When set, the root's parents show only while the root path is open. */
   gateRoot?: boolean;
+  /** Show the family recipe for a scoutable monster whose stored pedigree is empty. */
+  recipes?: boolean;
 }) {
   const [open, setOpen] = useState<Set<string>>(() => {
-    const commanded = openForCommand(rootId, picksProp ?? {}, expandCommand, gateRoot);
+    const commanded = openForCommand(rootId, picksProp ?? {}, expandCommand, gateRoot, recipes);
     if (commanded) return commanded;
-    if (startExpanded) return expandAllPaths(rootId, picksProp ?? {}, gateRoot);
+    if (startExpanded) return expandAllPaths(rootId, picksProp ?? {}, gateRoot, recipes);
     const s = new Set<string>();
     if (rootId === "warhog") {
       const root = monster(rootId);
@@ -697,10 +744,10 @@ export function FamilyTree({
   }
 
   const { boxes, wires, width, height } = useMemo(
-    () => layout(rootId, open, metrics, picks, orient, owned ?? NO_OWNED, gateRoot),
+    () => layout(rootId, open, metrics, picks, orient, owned ?? NO_OWNED, gateRoot, recipes),
     // ownedKey tracks the path set contents. The set identity changes every render.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [rootId, open, metrics, picks, orient, ownedKey],
+    [rootId, open, metrics, picks, orient, ownedKey, gateRoot, recipes],
   );
 
   useEffect(() => {
@@ -708,7 +755,7 @@ export function FamilyTree({
     const progress = expandCommand.progress ?? 0;
     if (expandCommand.action === "none") setOpen(new Set());
     else if (expandCommand.action === "scoutable") {
-      setOpen(expandScoutablePaths(rootId, picks));
+      setOpen(expandScoutablePaths(rootId, picks, recipes));
     } else if (expandCommand.action === "now" || expandCommand.action === "scouts") {
       setOpen(
         expandToScout(
@@ -717,11 +764,12 @@ export function FamilyTree({
           expandCommand.action === "now" ? "now" : "all",
           progress,
           gateRoot,
+          recipes,
         ),
       );
-    } else setOpen(expandAllPaths(rootId, picks, gateRoot));
+    } else setOpen(expandAllPaths(rootId, picks, gateRoot, recipes));
     requestRecenter();
-  }, [expandCommand, rootId]);
+  }, [expandCommand, rootId, recipes]);
 
   useLayoutEffect(() => {
     if (ownedKeyRef.current !== ownedKey || orientRef.current !== orient) {
@@ -781,7 +829,9 @@ export function FamilyTree({
         if (openPath.startsWith(`${path}/`)) next.delete(openPath);
       }
       if (!id) next.delete(path);
-      else if (startExpanded || !monster(id).synthOnly) expandDeep(id, path, next, new Set(), nextPicks);
+      else if (startExpanded || !monster(id).synthOnly) {
+        expandDeep(id, path, next, new Set(), nextPicks, recipes);
+      }
       return next;
     });
     requestRecenter(path);

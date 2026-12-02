@@ -10,7 +10,7 @@ Read [README.md](README.md) for the guides and how to run the app.
 - Credit English names to MetalKid Databases. The How to get footer links that credit.
 - The UI shows English. Japanese stays in the JSON.
 - `synthOnly` is true when that species has no row in `ScoutSpot.json`.
-- `pickParents` prefers a species-specific pair. A scoutable result with no specific pair has no parents in the tree. Any other result uses the family-and-rank wildcard pair.
+- `pickParents` prefers a species-specific pair. A scoutable result with no specific pair keeps `parents` empty. The How to get and team trees still show that family recipe. Any other result stores the family-and-rank wildcard pair. A four-parent recipe is the grandparent generation: the four species can be paired either way, and each parent can be any monster.
 - A family parent is `{ type: "family", tokenId, family, rank }`. The user picks the species.
 - Portraits are `public/portraits/{identifier}.png`. A missing portrait uses the family icon.
 - Leave `*.local` files untracked. Commit the derived JSON and the images the site serves.

@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { createFileRoute, Link, useRouter } from "@tanstack/react-router";
 import { PuzzleNote } from "@/components/puzzle-overlay";
-import { BushNumber, GrassIcon, MapMarkToggle, MapView, type MapMarks, type MapPin } from "@/components/zone-map";
+import { BushNumber, GrassIcon, MapMarkToggle, MapView, PuzzleHintToggle, type MapMarks, type MapPin } from "@/components/zone-map";
 import { SiteFooter } from "@/components/site-footer";
 import { SynthlineWordmark } from "@/components/synthline-wordmark";
 import { GAME_MAPS, mapById } from "@/lib/game-maps";
@@ -193,6 +193,7 @@ function MapsPage() {
   const [selectedId, setSelectedId] = useState<string | null>(requested.length === 1 ? requested[0] : null);
   const [selectedKey, setSelectedKey] = useState<string | null>(null);
   const [marks, setMarks] = useState<MapMarks>("portrait");
+  const [hints, setHints] = useState(true);
   const [shown, setShown] = useState<Set<string> | null>(null);
   const [when, setWhen] = useState<When>("all");
   const [scoutsOnly, setScoutsOnly] = useState(true);
@@ -349,6 +350,7 @@ function MapsPage() {
             </button>
           </div>
           <MapMarkToggle value={marks} onChange={setMarks} tone="chrome" />
+          <PuzzleHintToggle value={hints} onChange={setHints} tone="chrome" />
         </div>
         <ul className="mx-auto grid w-full max-w-5xl grid-cols-2 gap-3 lg:grid-cols-3 lg:gap-4">
           {GAME_MAPS.filter((map) => !scoutsOnly || MAPS_WITH_SPAWNS.has(map.id)).map((map) => (
@@ -378,6 +380,7 @@ function MapsPage() {
               <h2 className="min-w-0 font-display text-base font-extrabold text-gold">{search.area || open.title}</h2>
               <div className="flex shrink-0 items-center gap-2">
                 <MapMarkToggle value={marks} onChange={setMarks} />
+                <PuzzleHintToggle value={hints} onChange={setHints} />
                 <button
                   type="button"
                   autoFocus
@@ -407,7 +410,7 @@ function MapsPage() {
                 <span className="size-3 rounded-sm border-2 border-elite bg-parchment" />
                 Red border and a large portrait: an elite.
               </span>
-              {puzzle ? (
+              {puzzle && hints ? (
                 <span className="basis-full">
                   <PuzzleNote puzzle={puzzle} />
                 </span>
@@ -563,6 +566,7 @@ function MapsPage() {
                 labels={open.labels}
                 pins={pins}
                 marks={marks}
+                hints={hints}
                 fit
                 onPick={(key) => {
                   const row = keyed.find((item) => item.key === key);

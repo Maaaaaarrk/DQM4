@@ -143,6 +143,33 @@ export function GrassIcon({ className, n }: { className?: string; n?: number }) 
   );
 }
 
+export function PuzzleHintToggle({
+  value,
+  onChange,
+  tone = "gold",
+}: {
+  value: boolean;
+  onChange: (value: boolean) => void;
+  tone?: "gold" | "chrome";
+}) {
+  const onChrome = tone === "gold";
+  return (
+    <div role="group" aria-label="Puzzle hints" className={cn("inline-flex rounded-md border-2 p-0.5", onChrome ? "border-gold" : "border-chrome")}>
+      <button
+        type="button"
+        aria-pressed={value}
+        onClick={() => onChange(!value)}
+        className={cn(
+          "rounded px-2 py-0.5 font-display text-xs font-extrabold",
+          onChrome ? (value ? "bg-gold text-chrome" : "text-gold") : value ? "bg-chrome text-gold" : "text-chrome",
+        )}
+      >
+        Hints
+      </button>
+    </div>
+  );
+}
+
 export function MapMarkToggle({
   value,
   onChange,
@@ -575,6 +602,7 @@ export function MapView({
   compact = false,
   fit = false,
   marks = "portrait",
+  hints = true,
 }: {
   src: string;
   markers: readonly MapMarker[];
@@ -584,8 +612,9 @@ export function MapView({
   compact?: boolean;
   fit?: boolean;
   marks?: MapMarks;
+  hints?: boolean;
 }) {
-  const puzzle = compact ? null : puzzleForSrc(src);
+  const puzzle = compact || !hints ? null : puzzleForSrc(src);
   const placed = puzzle
     ? markers.filter((marker) => marker.kind !== "gimmick" || !puzzleCoversMarker(puzzle, marker.x, marker.y))
     : markers;

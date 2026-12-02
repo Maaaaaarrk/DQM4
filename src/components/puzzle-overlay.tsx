@@ -11,6 +11,15 @@ const FILL: Record<PuzzleColor, string> = {
   all: "bg-chrome",
 };
 
+const BORDER: Record<PuzzleColor, string> = {
+  blue: "border-size-badge",
+  red: "border-elite",
+  yellow: "border-gold",
+  white: "border-parchment",
+  green: "border-grass",
+  all: "border-gold",
+};
+
 const COLOR_LABEL: Record<PuzzleColor, string> = {
   blue: "Blue",
   red: "Red",
@@ -25,56 +34,29 @@ function shares(left: readonly PuzzleColor[], right: readonly PuzzleColor[]): bo
   return left.some((color) => right.includes(color));
 }
 
-const TARGET_GAP = 6.6;
-
-function placedMarks(marks: readonly PuzzleMark[]): { mark: PuzzleMark; x: number; y: number }[] {
-  const placed = marks.map((mark) => ({ mark, x: mark.x, y: mark.y }));
-  for (let pass = 0; pass < 80; pass++) {
-    for (let i = 0; i < placed.length; i++) {
-      for (let j = i + 1; j < placed.length; j++) {
-        const left = placed[i];
-        const right = placed[j];
-        let dx = right.x - left.x;
-        let dy = right.y - left.y;
-        let gap = Math.hypot(dx, dy);
-        if (gap >= TARGET_GAP) continue;
-        if (gap < 0.01) {
-          dx = 0.2;
-          dy = 0.1;
-          gap = Math.hypot(dx, dy);
-        }
-        const push = (TARGET_GAP - gap) / 2;
-        left.x -= (dx / gap) * push;
-        left.y -= (dy / gap) * push;
-        right.x += (dx / gap) * push;
-        right.y += (dy / gap) * push;
-      }
-    }
-  }
-  return placed;
-}
-
 function markLabel(mark: PuzzleMark): string {
   if (mark.kind === "chest") return "Chest";
+  if (mark.kind === "key") return "Locked door";
+  if (mark.kind === "stairs") return "Stairs";
+  if (mark.kind === "battle") return "Switch that starts a battle";
+  if (mark.kind === "door" && !(mark.colors ?? []).length) return "Door";
   if (mark.step === null) return "Switch with no stored number";
-  if (typeof mark.step === "number") return `Switch ${mark.step}`;
+  if (typeof mark.step === "number") return `Step ${mark.step}`;
   const colors = mark.colors ?? [];
   const name = colors.map((color) => COLOR_LABEL[color]).join(" and ");
   return `${name} ${mark.kind}`;
 }
 
 export function PuzzleNote({ puzzle }: { puzzle: Puzzle }) {
-  const spread = useMemo(
-    () => placedMarks(puzzle.marks).some((item) => Math.hypot(item.x - item.mark.x, item.y - item.mark.y) > 1.2),
-    [puzzle],
-  );
   return (
     <span className="block text-xs font-bold leading-snug text-parchment">
       {puzzle.note}{" "}
+      {puzzle.path?.length || puzzle.trails?.length ? "The line is one way through." : null}{" "}
       {puzzle.mode === "flip"
-        ? "Circles are switches and squares are doors. Select one to see the marks that share its colors."
-        : "Select a switch to mark this set."}{" "}
-      {spread ? "A small dot stays on a crowded spot. The larger mark beside it is the same object." : null}
+        ? "Circles are switches and squares are doors. A number is the press order. Select one to see the marks that share its colors."
+        : puzzle.mode === "order"
+          ? "Press the numbered switches in that order."
+          : null}
       {puzzle.mode === "flip" ? (
         <span className="mt-1 flex flex-wrap gap-x-3 gap-y-1">
           {(Object.keys(COLOR_LABEL) as PuzzleColor[]).map((color) => (
@@ -98,57 +80,70 @@ export function PuzzleMarks({
 }) {
   const [pick, setPick] = useState<{ src: string; id: string } | null>(null);
   const picked = pick && pick.src === src ? puzzle.marks.find((mark) => mark.id === pick.id) ?? null : null;
-  const placed = useMemo(() => placedMarks(puzzle.marks), [puzzle]);
-  return placed.flatMap(({ mark, x, y }) => {
-    const on = picked?.id === mark.id;
-    const lit = picked ? (puzzle.mode === "order" ? true : shares(picked.colors ?? [], mark.colors ?? [])) : true;
-    const colors = mark.colors ?? [];
-    const numbered = typeof mark.step === "number";
-    const shifted = Math.hypot(x - mark.x, y - mark.y) > 1.2;
-    const face = cn(
-      "border-2 border-chrome",
-      mark.kind === "switch" ? "rounded-full" : "rounded-sm",
-      mark.kind === "chest" && "border-gold bg-gold",
-      numbered && "bg-chrome font-display text-xs font-extrabold leading-none text-gold",
-      mark.step === null && "border-gold bg-chrome",
-      colors.length === 1 && FILL[colors[0]],
-      colors.includes("all") && "border-gold text-gold",
-      !lit && "opacity-40",
-    );
-    const button = (
-      <button
-        key={mark.id}
-        type="button"
-        aria-pressed={on}
-        aria-label={markLabel(mark)}
-        onClick={() => setPick(on ? null : { src, id: mark.id })}
-        className={cn(
-          "absolute z-20 flex aspect-square -translate-x-1/2 -translate-y-1/2 items-center justify-center overflow-hidden",
-          face,
-          on && "z-30 ring-2 ring-gold",
-        )}
-        style={{ left: `${x}%`, top: `${y}%`, width: "6%" }}
-      >
-        {colors.length > 1
-          ? colors.map((color) => <span key={color} className={cn("h-full flex-1", FILL[color])} />)
-          : null}
-        {colors.includes("all") ? "All" : null}
-        {numbered ? mark.step : null}
-      </button>
-    );
-    if (!shifted) return [button];
-    return [
-      <span
-        key={`${mark.id}-spot`}
-        aria-hidden
-        className={cn("pointer-events-none absolute z-10 flex aspect-square -translate-x-1/2 -translate-y-1/2 overflow-hidden", face)}
-        style={{ left: `${mark.x}%`, top: `${mark.y}%`, width: "2.4%" }}
-      >
-        {colors.length > 1
-          ? colors.map((color) => <span key={color} className={cn("h-full flex-1", FILL[color])} />)
-          : null}
-      </span>,
-      button,
-    ];
-  });
+  const lines = useMemo(() => {
+    const groups = [...(puzzle.trails ?? [])];
+    if (puzzle.path?.length) groups.unshift(puzzle.path);
+    return groups.map((line) => line.map((point) => `${point.x},${point.y}`).join(" "));
+  }, [puzzle]);
+  return (
+    <>
+      {lines.length ? (
+        <svg className="pointer-events-none absolute inset-0 z-40 h-full w-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+          {lines.map((points, index) => (
+            <polyline
+              key={index}
+              points={points}
+              fill="none"
+              className="stroke-gold"
+              strokeWidth={2.5}
+              strokeLinejoin="round"
+              strokeLinecap="round"
+              vectorEffect="non-scaling-stroke"
+            />
+          ))}
+        </svg>
+      ) : null}
+      {puzzle.marks.map((mark) => {
+        const on = picked?.id === mark.id;
+        const lit = picked ? (puzzle.mode === "order" ? true : shares(picked.colors ?? [], mark.colors ?? [])) : true;
+        const colors = mark.colors ?? [];
+        const numbered = typeof mark.step === "number";
+        const ring = colors[0] ? BORDER[colors[0]] : "border-gold";
+        const face = cn(
+          "border-2 border-chrome",
+          mark.kind === "switch" || mark.kind === "battle" ? "rounded-full" : "rounded-sm",
+          mark.kind === "chest" && "border-gold bg-gold",
+          mark.kind === "key" && "border-gold bg-chrome",
+          mark.kind === "stairs" && "border-gold bg-gold",
+          mark.kind === "battle" && "border-elite bg-chrome",
+          numbered && "bg-chrome font-display font-extrabold leading-none text-gold",
+          numbered && ring,
+          mark.step === null && mark.kind === "switch" && "border-gold bg-chrome",
+          !numbered && colors.length === 1 && FILL[colors[0]],
+          !numbered && colors.includes("all") && "border-gold text-gold",
+          !lit && "opacity-40",
+        );
+        return (
+          <button
+            key={mark.id}
+            type="button"
+            aria-pressed={on}
+            aria-label={markLabel(mark)}
+            onClick={() => setPick(on ? null : { src, id: mark.id })}
+            className={cn(
+              "absolute z-50 flex aspect-square -translate-x-1/2 -translate-y-1/2 items-center justify-center overflow-hidden @container",
+              face,
+              on && "ring-2 ring-gold",
+            )}
+            style={{ left: `${mark.x}%`, top: `${mark.y}%`, width: numbered ? "2.6%" : "1.8%" }}
+          >
+            {colors.length > 1
+              ? colors.map((color) => <span key={color} className={cn("h-full flex-1", FILL[color])} />)
+              : null}
+            {numbered ? <span className="leading-none text-[62cqmin]">{mark.step}</span> : null}
+          </button>
+        );
+      })}
+    </>
+  );
 }

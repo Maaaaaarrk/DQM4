@@ -4,18 +4,22 @@ export type PuzzleColor = "blue" | "red" | "yellow" | "white" | "green" | "all";
 
 export type PuzzleMark = {
   id: string;
-  kind: "switch" | "door" | "chest";
+  kind: "switch" | "door" | "chest" | "key" | "stairs" | "battle";
   colors?: PuzzleColor[];
   step?: number | null;
   x: number;
   y: number;
 };
 
+export type PuzzlePoint = { x: number; y: number };
+
 export type Puzzle = {
   map: string;
-  mode: "flip" | "order";
+  mode: "flip" | "order" | "path";
   note: string;
   marks: PuzzleMark[];
+  path?: PuzzlePoint[];
+  trails?: PuzzlePoint[][];
 };
 
 const PUZZLES = puzzleRows as Puzzle[];

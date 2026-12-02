@@ -7,7 +7,7 @@ import { HaveFlag } from "@/components/have-flag";
 import { MonsterSprite } from "@/components/monster-sprite";
 import { RankBadge } from "@/components/rank-badge";
 import { TreeViewport, type TreeViewportHandle } from "@/components/tree-viewport";
-import { MapMarkToggle, MapView, type MapMarks, type MapPin } from "@/components/zone-map";
+import { MapMarkToggle, MapView, PuzzleHintToggle, type MapMarks, type MapPin } from "@/components/zone-map";
 import { SiteFooter } from "@/components/site-footer";
 import { SpotMap } from "@/components/spot-map-link";
 import { SynthlineWordmark } from "@/components/synthline-wordmark";
@@ -980,6 +980,7 @@ function TimelineZoneCard({
   zoneIndex,
   progress,
   marks,
+  hints,
   rares,
   onScouted,
 }: {
@@ -987,6 +988,7 @@ function TimelineZoneCard({
   zoneIndex: number;
   progress: number;
   marks: MapMarks;
+  hints: boolean;
   rares: boolean;
   onScouted: (marks: TimelineMark[]) => void;
 }) {
@@ -1130,6 +1132,7 @@ function TimelineZoneCard({
               labels={picture.map.labels}
               pins={pins}
               marks={marks}
+              hints={hints}
               onPick={(key) => {
                 setSelectedKey(key);
                 const pin = pins.find((item) => item.key === key);
@@ -1211,6 +1214,7 @@ function ScoutTimelinePanel({
     [members, bosses, rares, reachedOnly, progress],
   );
   const [marks, setMarks] = useState<MapMarks>("portrait");
+  const [hints, setHints] = useState(true);
   return (
     <section className="rounded-2xl border-2 border-gold bg-chrome p-4 text-gold">
       <div className="flex flex-wrap items-center justify-between gap-2">
@@ -1222,7 +1226,12 @@ function ScoutTimelinePanel({
           <TimelineSwitch pressed={rares} onClick={() => setRares((on) => !on)}>
             Rare spawns
           </TimelineSwitch>
-          {timeline.zones.length ? <MapMarkToggle value={marks} onChange={setMarks} /> : null}
+          {timeline.zones.length ? (
+            <>
+              <MapMarkToggle value={marks} onChange={setMarks} />
+              <PuzzleHintToggle value={hints} onChange={setHints} />
+            </>
+          ) : null}
         </div>
       </div>
       <p className="mt-1 text-sm font-bold text-parchment">
@@ -1245,6 +1254,7 @@ function ScoutTimelinePanel({
               zoneIndex={zoneIndex}
               progress={progress}
               marks={marks}
+              hints={hints}
               rares={rares}
               onScouted={onScouted}
             />

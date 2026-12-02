@@ -1,8 +1,10 @@
+import { useState } from "react";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { HaveFlag } from "@/components/have-flag";
 import { MonsterSprite } from "@/components/monster-sprite";
 import { SiteFooter } from "@/components/site-footer";
 import { SynthlineWordmark } from "@/components/synthline-wordmark";
-import { gateById, type Gate, type GateMember } from "@/lib/gates";
+import { gateById, type Gate, type GateMember, type GateTeam } from "@/lib/gates";
 
 export const Route = createFileRoute("/gates/$gate")({
   loader: ({ params }) => {
@@ -23,20 +25,23 @@ function stepLimit(gate: Gate): number {
 }
 
 function levelLine(gate: Gate): string {
-  return `The ten teams are level ${gate.playerLevel}. That is the wild level plus the larger of five levels and ten percent of the wild level. Each monster is its default size and Professional, which changes no stat. Its own skill is maxed and it has no second skill. Stats are the species cap multiplied by that stat's growth-table step at this level, then divided by the last step of the same table.`;
+  return `The ten teams are level ${gate.playerLevel}. That is the wild level plus the larger of five levels and ten percent of the wild level. Each monster is its default size and Professional, which changes no stat. It spends ${gate.talentPoints} talent points on its own skill and has no second skill. Those points are the three-point skill growth at this level, plus 25 percent for the synthesis bonus, kept as a whole number. Stats are the species cap multiplied by that stat's growth-table step at this level, then divided by the last step of the same table.`;
 }
 
-function poolLine(gate: Gate): string {
+function poolLine(gate: Gate, pool: number, metal: boolean): string {
   const steps = stepLimit(gate);
   const reach = steps === 2 ? "in one or two steps" : `in at most ${steps} steps`;
-  return `The search uses ${gate.pool} monsters: ones you can scout in the areas below, and ones you can synthesize ${reach} from those scouts. The first teleportal stops at two steps, and each teleportal after that allows two more. A zone boss is not a scout. A four-parent result is left out. Wild metal slimes stay out of the catch list.`;
+  const metalNote = metal
+    ? " The band's Metal Slime is included, and syntheses that start from it are included."
+    : "";
+  return `The search uses ${pool} monsters: ones you can scout in the areas below, and ones you can synthesize ${reach} from those scouts.${metalNote} The first teleportal stops at two steps, and each teleportal after that allows two more. A zone boss is not a scout. A four-parent result is left out. A recipe that needs a plus total is left out. Wild metal slimes stay out of the catch list.`;
 }
 
 function ringLine(gate: Gate): string {
   if (gate.order === 1) {
     return "The band that metallicises monsters turns on when Soleil Sands is reported finished, if that downloadable content is installed. This tournament is before that report.";
   }
-  return "Soleil Sands has been reported finished, so the band that metallicises monsters is available if that downloadable content is installed. It supplies a Metal Slime, and later syntheses can use that Metal Slime.";
+  return "Soleil Sands has been reported finished, so the band that metallicises monsters is available if that downloadable content is installed. The teams leave that band out unless you include it. Including it adds a Metal Slime, and later syntheses can use that Metal Slime.";
 }
 
 function wildLine(gate: Gate): string {
@@ -73,6 +78,12 @@ function Member({ member }: { member: GateMember }) {
 
 function GatePage() {
   const gate = Route.useLoaderData();
+  const [metalFor, setMetalFor] = useState<string | null>(null);
+  const includeMetal = metalFor === gate.id;
+  const metalReady = gate.order > 1 && gate.metalTeams != null && gate.metalPool != null;
+  const showMetal = metalReady && includeMetal;
+  const teams: GateTeam[] = showMetal ? (gate.metalTeams ?? []) : gate.teams;
+  const pool = showMetal ? (gate.metalPool ?? gate.pool) : gate.pool;
   return (
     <div className="flex min-h-screen flex-col bg-chrome text-ink">
       <header className="chrome-bar flex min-h-14 flex-wrap items-center gap-3 px-3 py-2">
@@ -94,19 +105,30 @@ function GatePage() {
             <p className="mt-2">{`It opens ${gate.opens}.`}</p>
             <p className="mt-2">{wildLine(gate)}</p>
             <p className="mt-2">{levelLine(gate)}</p>
-            <p className="mt-2">{poolLine(gate)}</p>
+            <p className="mt-2">{poolLine(gate, pool, showMetal)}</p>
             <p className="mt-2">{ringLine(gate)}</p>
             <p className="mt-2">{gate.areas.join(" · ")}</p>
           </section>
 
           <section className="flex flex-col gap-3">
-            <h2 className="font-display text-xl font-extrabold text-gold">Ten teams</h2>
-            {gate.teams.length === 0 ? (
+            <div className="flex min-h-11 flex-wrap items-center justify-between gap-2">
+              <h2 className="font-display text-xl font-extrabold text-gold">Ten teams</h2>
+              {metalReady ? (
+                <span className="text-parchment">
+                  <HaveFlag
+                    checked={includeMetal}
+                    onChange={() => setMetalFor(includeMetal ? null : gate.id)}
+                    label="Include the band's Metal Slime"
+                  />
+                </span>
+              ) : null}
+            </div>
+            {teams.length === 0 ? (
               <p className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm text-chrome">
                 The team list for this gate is not in yet.
               </p>
             ) : (
-              gate.teams.map((team, index) => (
+              teams.map((team, index) => (
                 <article key={`${index}-${team.members.map((member) => member.id).join("-")}`} className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4">
                   <h3 className="font-display text-lg font-extrabold text-chrome">
                     {`${index + 1}. Wins ${Math.round(team.wins * 100)}% of the searched team fights`}

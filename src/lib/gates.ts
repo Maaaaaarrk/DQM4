@@ -55,9 +55,14 @@ export type Gate = {
   wildAreas: string[];
   wildSpots: GateWildSpot[];
   pool: number;
+  /** Talent points spent on the innate skill: three-point growth at playerLevel, plus 25 percent. */
+  talentPoints: number;
   areas: string[];
   matches: GateMatch[];
   teams: GateTeam[];
+  /** Same search with the band's Metal Slime included. Absent before that band turns on. */
+  metalPool?: number;
+  metalTeams?: GateTeam[];
 };
 
 export const GATES = gateRows as Gate[];

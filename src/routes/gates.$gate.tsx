@@ -18,6 +18,27 @@ function placeList(areas: string[]): string {
   return `${areas.slice(0, -1).join(", ")} and ${areas.at(-1)}`;
 }
 
+function stepLimit(gate: Gate): number {
+  return gate.order * 2;
+}
+
+function levelLine(gate: Gate): string {
+  return `The ten teams are level ${gate.playerLevel}. That is the wild level plus the larger of five levels and ten percent of the wild level. Each monster is its default size and Professional, which changes no stat. Its own skill is maxed and it has no second skill. Stats are the species cap multiplied by that stat's growth-table step at this level, then divided by the last step of the same table.`;
+}
+
+function poolLine(gate: Gate): string {
+  const steps = stepLimit(gate);
+  const reach = steps === 2 ? "in one or two steps" : `in at most ${steps} steps`;
+  return `The search uses ${gate.pool} monsters: ones you can scout in the areas below, and ones you can synthesize ${reach} from those scouts. The first teleportal stops at two steps, and each teleportal after that allows two more. A zone boss is not a scout. A four-parent result is left out. Wild metal slimes stay out of the catch list.`;
+}
+
+function ringLine(gate: Gate): string {
+  if (gate.order === 1) {
+    return "The band that metallicises monsters turns on when Soleil Sands is reported finished, if that downloadable content is installed. This tournament is before that report.";
+  }
+  return "Soleil Sands has been reported finished, so the band that metallicises monsters is available if that downloadable content is installed. It supplies a Metal Slime, and later syntheses can use that Metal Slime.";
+}
+
 function wildLine(gate: Gate): string {
   const groups = new Map<string, string[]>();
   for (const spot of gate.wildSpots) {
@@ -72,12 +93,9 @@ function GatePage() {
             <p className="mt-2">{gate.requirement}</p>
             <p className="mt-2">{`It opens ${gate.opens}.`}</p>
             <p className="mt-2">{wildLine(gate)}</p>
-            <p className="mt-2">
-              {`The ten teams are level ${gate.playerLevel}, ten above that wild level. Each monster is its default size and Professional, which changes no stat. Its own skill is maxed and it has no second skill. Stats are the species cap multiplied by that stat's growth-table step at this level, then divided by the last step of the same table.`}
-            </p>
-            <p className="mt-2">
-              {`The search uses ${gate.pool} monsters: ones you can scout in the areas below, and ones you can synthesize in one or two steps from those scouts. A zone boss is not a scout. A four-parent result is left out.`}
-            </p>
+            <p className="mt-2">{levelLine(gate)}</p>
+            <p className="mt-2">{poolLine(gate)}</p>
+            <p className="mt-2">{ringLine(gate)}</p>
             <p className="mt-2">{gate.areas.join(" · ")}</p>
           </section>
 

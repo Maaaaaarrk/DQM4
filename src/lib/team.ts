@@ -542,12 +542,16 @@ function pickKey(path: string, picks: Readonly<Record<string, string>>): string 
   return marks.join("|");
 }
 
-/** A finished synthesis with no missing parts, when it is ready in an earlier area than the scout. */
-function preferPlan(scout: ScoutNeed | null, synth: ScoutNeed | null): ScoutNeed | null {
+/**
+ * Use the scout when that area is already unlocked.
+ * An earlier synthesis is only the plan while the scout's own area is still ahead.
+ */
+function preferPlan(scout: ScoutNeed | null, synth: ScoutNeed | null, flags: TimelineFlags): ScoutNeed | null {
   if (!synth) return scout;
   if (!scout) return synth;
   if (synth.gaps.length > 0) return scout;
   if (synth.scouts.length === 0) return synth;
+  if (scout.area <= flags.progress) return scout;
   if (synth.area < scout.area) return synth;
   return scout;
 }
@@ -643,7 +647,7 @@ function needAt(
       : null;
   const next = new Set(seen);
   next.add(id);
-  const plan = preferPlan(scout, synthesisNeed(m, path, owned, next, memo, picks, flags));
+  const plan = preferPlan(scout, synthesisNeed(m, path, owned, next, memo, picks, flags), flags);
   if (!plan) {
     memo.set(key, "no");
     return null;

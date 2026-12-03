@@ -83,7 +83,7 @@ const GUIDES = [
     search: {},
     kicker: "Campaign",
     title: "Campaign gates",
-    body: "The four teleportals, then the battles with Thespidor and Lucifus. Each gate has its own page, with ten teams you can reach before that fight.",
+    body: "The four teleportals, then the battles with Thespidor and Lucifus, then Category B, Category A, and Category S. Each gate has its own page, with ten teams you can reach before that fight.",
     icon: false,
   },
 ] as const;

@@ -36,16 +36,30 @@ function talentLine(gate: Gate): string {
 }
 
 function levelLine(gate: Gate): string {
-  return `The ten teams are level ${gate.playerLevel}. That is the wild level plus the larger of five levels and ten percent of the wild level, kept as a whole number. Each monster is its default size and Professional, which changes no stat. ${talentLine(gate)} Stats are the species cap multiplied by that stat's growth-table step at this level, then divided by the last step of the same table.`;
+  const bonus = Math.max(5, Math.floor(gate.wildLevel / 10));
+  const uncapped = gate.wildLevel + bonus;
+  const stopped = gate.playerLevel < uncapped;
+  const basis = gate.arena
+    ? stopped
+      ? `That is the highest enemy level in this class, leaving out the unused fourth slot, plus the larger of five levels and ten percent of that level. A monster cannot go past level ${gate.playerLevel}, so the teams stop there.`
+      : `That is the highest enemy level in this class, leaving out the unused fourth slot, plus the larger of five levels and ten percent of that level, kept as a whole number.`
+    : `That is the wild level plus the larger of five levels and ten percent of the wild level, kept as a whole number.`;
+  return `The ten teams are level ${gate.playerLevel}. ${basis} Each monster is its default size and Professional, which changes no stat. ${talentLine(gate)} Stats are the species cap multiplied by that stat's growth-table step at this level, then divided by the last step of the same table.`;
 }
 
 function poolLine(gate: Gate, pool: number, metal: boolean): string {
+  if (gate.openRoster) {
+    const metalNote = metal
+      ? " The band's Metal Slime is included, and syntheses that start from it are included."
+      : " The band's Metal Slime is left out, and so are syntheses that need it.";
+    return `The search uses ${pool} monsters. Every monster is unlocked for this class.${metalNote} A monster with no innate skill is left out.`;
+  }
   const steps = stepLimit(gate);
   const reach = steps === 2 ? "in one or two steps" : `in at most ${steps} steps`;
   const metalNote = metal
     ? " The band's Metal Slime is included, and syntheses that start from it are included."
     : "";
-  const ladder = gate.story
+  const ladder = gate.arena || gate.story
     ? "The first gate stops at two steps, and each gate after that allows two more."
     : "The first teleportal stops at two steps, and each teleportal after that allows two more.";
   return `The search uses ${pool} monsters: ones you can scout in the areas below, and ones you can synthesize ${reach} from those scouts.${metalNote} ${ladder} A zone boss is not a scout. A four-parent result is left out. A recipe that needs a plus total is left out. Wild metal slimes stay out of the catch list.`;
@@ -62,6 +76,9 @@ function ringLine(gate: Gate, metal: boolean): string {
 }
 
 function wildLine(gate: Gate): string {
+  if (gate.arena) {
+    return `The highest monster in this class, leaving out the unused fourth slot, is level ${gate.wildLevel}.`;
+  }
   const groups = new Map<string, string[]>();
   for (const spot of gate.wildSpots) {
     const areas = groups.get(spot.monster) ?? [];
@@ -162,9 +179,11 @@ function GatePage() {
         <div className="mx-auto flex max-w-3xl flex-col gap-3">
           <section className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm leading-relaxed text-chrome">
             <p className="font-display text-xs font-extrabold tracking-widest text-chrome/70">
-              {gate.story
-                ? (gate.kicker ?? "Story battle")
-                : `Zone ${gate.zone} · teleportal ${gate.portal} · Category ${gate.category}`}
+              {gate.arena
+                ? (gate.kicker ?? `Category ${gate.category}`)
+                : gate.story
+                  ? (gate.kicker ?? "Story battle")
+                  : `Zone ${gate.zone} · teleportal ${gate.portal} · Category ${gate.category}`}
             </p>
             <h1 className="mt-1 font-display text-2xl font-extrabold text-chrome">{gate.title}</h1>
             {metalReady ? (
@@ -173,7 +192,7 @@ function GatePage() {
               </div>
             ) : null}
             <p className="mt-2">{gate.requirement}</p>
-            <p className="mt-2">{gate.story ? gate.opens : `It opens ${gate.opens}.`}</p>
+            <p className="mt-2">{gate.arena || gate.story ? gate.opens : `It opens ${gate.opens}.`}</p>
             <p className="mt-2">{wildLine(gate)}</p>
             <p className="mt-2">{levelLine(gate)}</p>
             <p className="mt-2">{poolLine(gate, pool, showMetal)}</p>
@@ -210,17 +229,19 @@ function GatePage() {
 
           <section className="flex flex-col gap-3">
             <h2 className="font-display text-xl font-extrabold text-gold">
-              {gate.story ? "The battle" : `Category ${gate.category} matches`}
+              {gate.arena ? `Category ${gate.category} matches` : gate.story ? "The battle" : `Category ${gate.category} matches`}
             </h2>
             <p className="text-sm leading-relaxed text-chrome">
-              {gate.story
-                ? "These are the two forms in this battle. The numbers are the stats stored for each form."
-                : "These are the three teams in the tournament. The numbers are the stats stored for that match."}
+              {gate.arena
+                ? "These are the three teams in the tournament. The numbers are the stats stored for that match. The unused fourth slot is left out."
+                : gate.story
+                  ? "These are the two forms in this battle. The numbers are the stats stored for each form."
+                  : "These are the three teams in the tournament. The numbers are the stats stored for that match."}
             </p>
             {gate.matches.map((match) => (
               <article key={match.match} className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm text-chrome">
                 <h3 className="font-display text-lg font-extrabold">
-                  {gate.story ? `Form ${match.match}` : `Match ${match.match}`}
+                  {gate.arena ? `Match ${match.match}` : gate.story ? `Form ${match.match}` : `Match ${match.match}`}
                 </h3>
                 <ul className="mt-2 flex flex-col gap-2">
                   {match.monsters.map((monster, monsterIndex) => (

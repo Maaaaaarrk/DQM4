@@ -45,6 +45,10 @@ export type Gate = {
   order: number;
   /** Set for a story battle. Teleportal pages leave this out. */
   story?: boolean;
+  /** Set for an arena class after the story. The page still uses the story card layout. */
+  arena?: boolean;
+  /** Category A and Category S can use every monster. Earlier gates stay on the synthesis ladder. */
+  openRoster?: boolean;
   /** Eyebrow for a story battle. A teleportal builds its eyebrow from zone, portal, and category. */
   kicker?: string;
   /** Short line on the gates landing. A teleportal uses `opens`. */

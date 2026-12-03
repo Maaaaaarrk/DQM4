@@ -14,3 +14,4 @@ attachments/
 .node_modules.lock
 .DS_Store
 .idea/
+automode/

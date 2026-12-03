@@ -344,6 +344,41 @@ export function fourChildIds(id: string): string[] {
   return fourChildrenByParent.get(id) ?? [];
 }
 
+export type PedigreeSpot = { id: string; path: string };
+
+export type FourPedigree = {
+  pairs: { path: string; kids: [PedigreeSpot, PedigreeSpot] }[];
+  grandparents: PedigreeSpot[];
+};
+
+/**
+ * Two any-monster parents, each with one fixed pair of grandparents.
+ * The root uses up/down. A monster already on a tree uses 0/1.
+ */
+export function fourPedigree(path: string, monsterId: number): FourPedigree | null {
+  const ids = fourParentIds(monsterId);
+  if (ids.length !== 4) return null;
+  const [slotA, slotB] = path.includes("/") ? (["0", "1"] as const) : (["up", "dn"] as const);
+  const pairA = `${path}/${slotA}:pair`;
+  const pairB = `${path}/${slotB}:pair`;
+  const [a, b, c, d] = ids;
+  const left: [PedigreeSpot, PedigreeSpot] = [
+    { id: a, path: `${pairA}/0:${a}` },
+    { id: b, path: `${pairA}/1:${b}` },
+  ];
+  const right: [PedigreeSpot, PedigreeSpot] = [
+    { id: c, path: `${pairB}/0:${c}` },
+    { id: d, path: `${pairB}/1:${d}` },
+  ];
+  return {
+    pairs: [
+      { path: pairA, kids: left },
+      { path: pairB, kids: right },
+    ],
+    grandparents: [...left, ...right],
+  };
+}
+
 function chooseParents(resultId: number): {
   specific: [ParentRef, ParentRef] | null;
   wildcard: [ParentRef, ParentRef] | null;

@@ -6,10 +6,9 @@ import { RankBadge } from "@/components/rank-badge";
 import { SiteDisclaimer } from "@/components/site-footer";
 import { SynthlineWordmark } from "@/components/synthline-wordmark";
 import { FamilyTree, type ExpandCommand, type TreeOrient } from "@/components/family-tree";
-import { FourParentPlace } from "@/components/four-parents";
 import { ScoutIcon } from "@/components/scout-icon";
 import { SynthIcon } from "@/components/synth-icon";
-import { TreeViewport, type TreeViewportHandle } from "@/components/tree-viewport";
+import { TreeViewport, TreeZoomButtons, type TreeViewportHandle } from "@/components/tree-viewport";
 import { cn } from "@/lib/utils";
 import {
   MONSTERS,
@@ -96,25 +95,28 @@ function GetGuide() {
         <Link to="/" className="shrink-0 hover:brightness-110" aria-label="Synthline home">
           <SynthlineWordmark className="h-7" />
         </Link>
-        <div
-          role="group"
-          aria-label="Tree layout"
-          className="flex shrink-0 rounded-lg border-2 border-gold p-0.5"
-        >
-          {(["horizontal", "vertical"] as const).map((mode) => (
-            <button
-              key={mode}
-              type="button"
-              aria-pressed={orient === mode}
-              onClick={() => setOrient(mode)}
-              className={cn(
-                "rounded-md px-2.5 py-1 font-display text-xs font-extrabold tracking-wide md:text-sm",
-                orient === mode ? "bg-gold text-chrome" : "text-gold hover:bg-chrome-hi",
-              )}
-            >
-              {mode === "horizontal" ? "Horizontal" : "Vertical"}
-            </button>
-          ))}
+        <div className="flex shrink-0 flex-nowrap items-center gap-2">
+          <div
+            role="group"
+            aria-label="Tree layout"
+            className="flex shrink-0 rounded-lg border-2 border-gold p-0.5"
+          >
+            {(["horizontal", "vertical"] as const).map((mode) => (
+              <button
+                key={mode}
+                type="button"
+                aria-pressed={orient === mode}
+                onClick={() => setOrient(mode)}
+                className={cn(
+                  "rounded-md px-2.5 py-1 font-display text-xs font-extrabold tracking-wide md:text-sm",
+                  orient === mode ? "bg-gold text-chrome" : "text-gold hover:bg-chrome-hi",
+                )}
+              >
+                {mode === "horizontal" ? "Horizontal" : "Vertical"}
+              </button>
+            ))}
+          </div>
+          <TreeZoomButtons viewport={viewportRef} />
         </div>
         <div
           role="group"
@@ -192,7 +194,6 @@ function GetGuide() {
       </header>
 
       <main ref={stageRef} className="stage-field relative flex min-h-0 flex-1 flex-col overflow-hidden">
-        <FourParentPlace monsterId={monster(rootId).monsterId} tone="band" />
         <div className="relative min-h-0 flex-1">
           <TreeViewport key={rootId} ref={viewportRef}>
             <FamilyTree
@@ -247,7 +248,7 @@ function GetGuide() {
           </div>
           <span className="hidden h-4 w-px bg-gold/40 sm:block" aria-hidden />
           <ul className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-sm font-bold text-gold">
-            <li>Scroll to zoom</li>
+            <li>Scroll or + / − to zoom</li>
             <li>Click and drag to move</li>
           </ul>
           <span className="hidden h-4 w-px bg-gold/40 sm:block" aria-hidden />

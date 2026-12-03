@@ -2,11 +2,10 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { FamilyIcon } from "@/components/family-icon";
 import { FamilyTree, type ExpandCommand, type TreeOrient } from "@/components/family-tree";
-import { FourParentPlace } from "@/components/four-parents";
 import { HaveFlag } from "@/components/have-flag";
 import { MonsterSprite } from "@/components/monster-sprite";
 import { RankBadge } from "@/components/rank-badge";
-import { TreeViewport, type TreeViewportHandle } from "@/components/tree-viewport";
+import { TreeViewport, TreeZoomButtons, type TreeViewportHandle } from "@/components/tree-viewport";
 import { MapMarkToggle, MapView, PuzzleHintToggle, type MapMarks, type MapPin } from "@/components/zone-map";
 import { SiteFooter } from "@/components/site-footer";
 import { SpotMap } from "@/components/spot-map-link";
@@ -42,7 +41,7 @@ import {
   type Bank,
   type Slots,
 } from "@/lib/team";
-import { fourParentIds, monster, searchSpecies, type Monster } from "@/lib/monsters";
+import { monster, searchSpecies, type Monster } from "@/lib/monsters";
 import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/team")({
@@ -756,11 +755,6 @@ function Plan({
           <SpotMap id={m.id} area={spot.area} />
         </p>
       ) : null}
-      {fourParentIds(m.monsterId).length === 4 ? (
-        <div className="border-t-2 border-gold/40 px-4 py-3">
-          <FourParentPlace monsterId={m.monsterId} />
-        </div>
-      ) : null}
       <div className="flex flex-wrap items-center justify-between gap-2 border-t-2 border-gold px-4 py-2">
         <button
           type="button"
@@ -795,21 +789,24 @@ function Plan({
             </button>
           ))}
         </div>
-        <div role="group" aria-label="Tree layout" className="ml-auto flex rounded-lg border-2 border-gold p-0.5">
-          {(["horizontal", "vertical"] as const).map((mode) => (
-            <button
-              key={mode}
-              type="button"
-              aria-pressed={orient === mode}
-              onClick={() => onOrient(mode)}
-              className={cn(
-                "rounded-md px-2.5 py-1 font-display text-xs font-extrabold tracking-wide",
-                orient === mode ? "bg-gold text-chrome" : "text-gold hover:bg-chrome-hi",
-              )}
-            >
-              {mode === "horizontal" ? "Horizontal" : "Vertical"}
-            </button>
-          ))}
+        <div className="ml-auto flex shrink-0 flex-nowrap items-center gap-2">
+          <div role="group" aria-label="Tree layout" className="flex rounded-lg border-2 border-gold p-0.5">
+            {(["horizontal", "vertical"] as const).map((mode) => (
+              <button
+                key={mode}
+                type="button"
+                aria-pressed={orient === mode}
+                onClick={() => onOrient(mode)}
+                className={cn(
+                  "rounded-md px-2.5 py-1 font-display text-xs font-extrabold tracking-wide",
+                  orient === mode ? "bg-gold text-chrome" : "text-gold hover:bg-chrome-hi",
+                )}
+              >
+                {mode === "horizontal" ? "Horizontal" : "Vertical"}
+              </button>
+            ))}
+          </div>
+          <TreeZoomButtons viewport={viewportRef} />
         </div>
       </div>
       <div className="stage-field relative h-[28rem]">

@@ -6,6 +6,7 @@ import {
   useRef,
   useState,
   type ReactNode,
+  type RefObject,
 } from "react";
 import { cn } from "@/lib/utils";
 
@@ -43,7 +44,36 @@ export type TreeViewportHandle = {
    * `path` is omitted. Zooms out only when that group does not fit.
    */
   frame: (path?: string) => void;
+  /** Zoom toward the middle of the viewport. `factor` above 1 zooms in. */
+  zoomBy: (factor: number) => void;
 };
+
+export function TreeZoomButtons({
+  viewport,
+}: {
+  viewport: RefObject<TreeViewportHandle | null>;
+}) {
+  return (
+    <div role="group" aria-label="Zoom" className="flex shrink-0 rounded-lg border-2 border-gold p-0.5">
+      <button
+        type="button"
+        aria-label="Zoom in"
+        onClick={() => viewport.current?.zoomBy(1.25)}
+        className="grid size-11 place-items-center rounded-md font-display text-xl font-extrabold leading-none text-gold hover:bg-chrome-hi"
+      >
+        +
+      </button>
+      <button
+        type="button"
+        aria-label="Zoom out"
+        onClick={() => viewport.current?.zoomBy(0.8)}
+        className="grid size-11 place-items-center rounded-md font-display text-xl font-extrabold leading-none text-gold hover:bg-chrome-hi"
+      >
+        −
+      </button>
+    </div>
+  );
+}
 
 export const TreeViewport = forwardRef<TreeViewportHandle, { children: ReactNode }>(
   function TreeViewport({ children }, ref) {
@@ -122,7 +152,22 @@ export const TreeViewport = forwardRef<TreeViewportHandle, { children: ReactNode
       setView(next);
     }, []);
 
-    useImperativeHandle(ref, () => ({ frame }), [frame]);
+    const zoomBy = useCallback((factor: number) => {
+      const viewport = viewportRef.current;
+      if (!viewport || !Number.isFinite(factor) || factor <= 0) return;
+      const v = viewRef.current;
+      const nextZ = clamp(v.z * factor, MIN_Z, MAX_Z);
+      if (nextZ === v.z) return;
+      const mx = viewport.clientWidth / 2;
+      const my = viewport.clientHeight / 2;
+      const wx = (mx - v.x) / v.z;
+      const wy = (my - v.y) / v.z;
+      const next = { z: nextZ, x: mx - wx * nextZ, y: my - wy * nextZ };
+      viewRef.current = next;
+      setView(next);
+    }, []);
+
+    useImperativeHandle(ref, () => ({ frame, zoomBy }), [frame, zoomBy]);
 
     useEffect(() => {
       const el = viewportRef.current;

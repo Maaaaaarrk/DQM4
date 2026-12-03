@@ -3,6 +3,7 @@ import { BUSH_SPOTS, bushAreaLine } from "@/lib/bush-spots";
 import {
   familyMembers,
   fourParentIds,
+  fourPedigree,
   monster,
   parentKey,
   recipeParents,
@@ -284,11 +285,15 @@ export function treeObtainable(
       );
     });
   }
-  const fours = fourParentIds(m.monsterId);
-  if (fours.length === 4) {
-    return fours.every((parentId) =>
-      canObtain(parentId, { progress, have: new Set(), reachedOnly }, new Set(seen)),
-    );
+  const fours = fourPedigree(path, m.monsterId);
+  if (fours) {
+    return fours.pairs.every((pair) => {
+      if (owned.has(pair.path)) return true;
+      return pair.kids.every((kid) => {
+        if (owned.has(kid.path)) return true;
+        return treeObtainable(kid.id, kid.path, owned, progress, new Set(seen), reachedOnly);
+      });
+    });
   }
   return false;
 }
@@ -590,23 +595,27 @@ function synthesisNeed(
     }
     return mergeNeeds(parts);
   }
-  const fours = fourParentIds(m.monsterId);
-  if (fours.length === 4) {
+  const fours = fourPedigree(path, m.monsterId);
+  if (fours) {
     const parts: ScoutNeed[] = [];
-    for (let index = 0; index < 4; index += 1) {
-      const parentId = fours[index];
-      const child = pedigreePath(path, String(index), parentId);
-      if (owned.has(child)) {
+    for (const pair of fours.pairs) {
+      if (owned.has(pair.path)) {
         parts.push(NOTHING);
         continue;
       }
-      const part = needAt(parentId, child, owned, seen, memo, picks, flags);
-      if (!part) {
-        if (!flags.reachedOnly) return null;
-        parts.push(unmetParent({ type: "species", id: parentId }));
-        continue;
+      for (const kid of pair.kids) {
+        if (owned.has(kid.path)) {
+          parts.push(NOTHING);
+          continue;
+        }
+        const part = needAt(kid.id, kid.path, owned, seen, memo, picks, flags);
+        if (!part) {
+          if (!flags.reachedOnly) return null;
+          parts.push(unmetParent({ type: "species", id: kid.id }));
+          continue;
+        }
+        parts.push(part);
       }
-      parts.push(part);
     }
     return mergeNeeds(parts);
   }

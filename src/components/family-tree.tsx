@@ -1,8 +1,11 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import { HaveFlag } from "@/components/have-flag";
 import { MonsterCard } from "@/components/monster-card";
 import { WildcardCard } from "@/components/wildcard-card";
 import {
   familyMembers,
+  fourParentIds,
+  fourPedigree,
   monster,
   parentKey,
   type Family,
@@ -18,7 +21,13 @@ type Metrics = Record<string, Size>;
 type Picks = Record<string, string>;
 
 type NodeKind =
-  { type: "species"; id: string } | { type: "family"; tokenId: string; family: Family; rank: Rank };
+  | { type: "species"; id: string }
+  | { type: "family"; tokenId: string; family: Family; rank: Rank }
+  | { type: "pair"; left: string; right: string };
+
+type Lineage =
+  | { kind: "pair"; parents: [ParentRef, ParentRef] }
+  | { kind: "four"; monsterId: number };
 
 type Box = {
   path: string;
@@ -93,17 +102,38 @@ function sz(path: string, metrics: Metrics): Size {
   return metrics[path] ?? FALLBACK;
 }
 
-/** Species pair already on the monster, or the family recipe when this tree is allowed to show it. */
-function parentsOf(id: string, recipes: boolean): [ParentRef, ParentRef] | [] {
+/** Species pair, the four grandparents, or the family recipe when this tree may show it. */
+function lineageOf(id: string, recipes: boolean): Lineage | null {
   const row = monster(id);
-  if (row.parents.length === 2) return row.parents;
-  if (!recipes) return [];
-  return synthesisPair(row);
+  if (row.parents.length === 2) return { kind: "pair", parents: row.parents };
+  if (fourParentIds(row.monsterId).length === 4) return { kind: "four", monsterId: row.monsterId };
+  if (!recipes) return null;
+  const pair = synthesisPair(row);
+  return pair.length === 2 ? { kind: "pair", parents: pair } : null;
 }
 
-function parentPair(id: string, recipes: boolean): [ParentRef, ParentRef] | null {
-  const parents = parentsOf(id, recipes);
-  return parents.length === 2 ? parents : null;
+function pairNodes(path: string, monsterId: number): [NodeKind, string, NodeKind, string] | null {
+  const ped = fourPedigree(path, monsterId);
+  if (!ped) return null;
+  return [
+    { type: "pair", left: ped.pairs[0].kids[0].id, right: ped.pairs[0].kids[1].id },
+    ped.pairs[0].path,
+    { type: "pair", left: ped.pairs[1].kids[0].id, right: ped.pairs[1].kids[1].id },
+    ped.pairs[1].path,
+  ];
+}
+
+function rootBranches(rootId: string, line: Lineage): [NodeKind, string, NodeKind, string] | null {
+  if (line.kind === "pair") {
+    const [a, b] = line.parents;
+    return [
+      fromRef(a),
+      childPath(rootId, "up", parentKey(a)),
+      fromRef(b),
+      childPath(rootId, "dn", parentKey(b)),
+    ];
+  }
+  return pairNodes(rootId, line.monsterId);
 }
 
 function canOpen(
@@ -114,9 +144,11 @@ function canOpen(
   recipes: boolean,
 ): boolean {
   const id = speciesId(node, path, picks);
-  if (!id || ancestors.has(id) || parentsOf(id, recipes).length !== 2) return false;
+  if (!id || ancestors.has(id) || !lineageOf(id, recipes)) return false;
   return true;
 }
+
+
 
 function directChildren(path: string, boxes: Box[]): Box[] {
   const prefix = `${path}/`;
@@ -165,6 +197,62 @@ type Packed = {
   ay: number;
 };
 
+function bare(card: Box): Packed {
+  return {
+    boxes: [card],
+    w: card.w,
+    h: card.h,
+    cardX: 0,
+    cardY: 0,
+    ax: card.ax,
+    ay: card.ay,
+  };
+}
+
+function placeKids(card: Box, L: Packed, R: Packed, dir: "up" | "down"): Packed {
+  const rX0 = L.w + SUBTREE_GAP;
+  const mid0 = (L.cardX + L.ax + rX0 + R.cardX + R.ax) / 2;
+  let childX = mid0 - card.ax;
+  let shift = 0;
+  if (childX < 0) {
+    shift = -childX;
+    childX = 0;
+  }
+  const lX = shift;
+  const rX = shift + rX0;
+  const mid = (lX + L.cardX + L.ax + rX + R.cardX + R.ax) / 2;
+  childX = mid - card.ax;
+  const totalW = Math.max(childX + card.w, rX + R.w);
+
+  if (dir === "down") {
+    card.x = childX;
+    card.y = 0;
+    const pY = card.h + ROW_GAP;
+    return {
+      boxes: [card, ...translate(L.boxes, lX, pY), ...translate(R.boxes, rX, pY)],
+      w: totalW,
+      h: card.h + ROW_GAP + Math.max(L.h, R.h),
+      cardX: childX,
+      cardY: 0,
+      ax: card.ax,
+      ay: card.ay,
+    };
+  }
+
+  const pH = Math.max(L.h, R.h);
+  card.x = childX;
+  card.y = pH + ROW_GAP;
+  return {
+    boxes: [...translate(L.boxes, lX, pH - L.h), ...translate(R.boxes, rX, pH - R.h), card],
+    w: totalW,
+    h: pH + ROW_GAP + card.h,
+    cardX: childX,
+    cardY: card.y,
+    ax: card.ax,
+    ay: card.ay,
+  };
+}
+
 function layoutSubtree(
   node: NodeKind,
   path: string,
@@ -177,9 +265,6 @@ function layoutSubtree(
   recipes: boolean,
 ): Packed {
   const self = sz(path, metrics);
-  const id = speciesId(node, path, picks);
-  const looping = Boolean(id && ancestors.has(id));
-  const expandable = !owned.has(path) && canOpen(node, path, picks, ancestors, recipes);
   const card: Box = {
     path,
     node,
@@ -190,100 +275,67 @@ function layoutSubtree(
     ax: self.ax,
     ay: self.ay,
     focus: false,
-    expandable,
+    expandable: false,
   };
 
-  if (looping || !open.has(path) || !expandable || !id) {
-    return {
-      boxes: [card],
-      w: self.w,
-      h: self.h,
-      cardX: 0,
-      cardY: 0,
-      ax: self.ax,
-      ay: self.ay,
-    };
+  if (node.type === "pair") {
+    if (owned.has(path)) return bare(card);
+    const next = new Set(ancestors);
+    const L = layoutSubtree(
+      { type: "species", id: node.left },
+      childPath(path, "0", node.left),
+      dir,
+      open,
+      metrics,
+      picks,
+      next,
+      owned,
+      recipes,
+    );
+    const R = layoutSubtree(
+      { type: "species", id: node.right },
+      childPath(path, "1", node.right),
+      dir,
+      open,
+      metrics,
+      picks,
+      next,
+      owned,
+      recipes,
+    );
+    return placeKids(card, L, R, dir);
   }
 
+  const id = speciesId(node, path, picks);
+  const looping = Boolean(id && ancestors.has(id));
+  const expandable = !owned.has(path) && canOpen(node, path, picks, ancestors, recipes);
+  card.expandable = expandable;
+
+  if (looping || !open.has(path) || !expandable || !id) return bare(card);
+
+  const lin = lineageOf(id, recipes);
+  if (!lin) return bare(card);
   const next = new Set(ancestors);
   next.add(id);
-  const pair = parentPair(id, recipes);
-  if (!pair) {
-    return {
-      boxes: [card],
-      w: self.w,
-      h: self.h,
-      cardX: 0,
-      cardY: 0,
-      ax: self.ax,
-      ay: self.ay,
-    };
+  const args = [dir, open, metrics, picks, next, owned, recipes] as const;
+  if (lin.kind === "pair") {
+    const [pa, pb] = lin.parents;
+    return placeKids(
+      card,
+      layoutSubtree(fromRef(pa), childPath(path, "0", parentKey(pa)), ...args),
+      layoutSubtree(fromRef(pb), childPath(path, "1", parentKey(pb)), ...args),
+      dir,
+    );
   }
-  const [pa, pb] = pair;
-  const L = layoutSubtree(
-    fromRef(pa),
-    childPath(path, "0", parentKey(pa)),
+  const pairs = pairNodes(path, lin.monsterId);
+  if (!pairs) return bare(card);
+  const [left, leftPath, right, rightPath] = pairs;
+  return placeKids(
+    card,
+    layoutSubtree(left, leftPath, ...args),
+    layoutSubtree(right, rightPath, ...args),
     dir,
-    open,
-    metrics,
-    picks,
-    next,
-    owned,
-    recipes,
   );
-  const R = layoutSubtree(
-    fromRef(pb),
-    childPath(path, "1", parentKey(pb)),
-    dir,
-    open,
-    metrics,
-    picks,
-    next,
-    owned,
-    recipes,
-  );
-
-  const rX0 = L.w + SUBTREE_GAP;
-  const mid0 = (L.cardX + L.ax + rX0 + R.cardX + R.ax) / 2;
-  let childX = mid0 - self.ax;
-  let shift = 0;
-  if (childX < 0) {
-    shift = -childX;
-    childX = 0;
-  }
-  const lX = shift;
-  const rX = shift + rX0;
-  const mid = (lX + L.cardX + L.ax + rX + R.cardX + R.ax) / 2;
-  childX = mid - self.ax;
-  const totalW = Math.max(childX + self.w, rX + R.w);
-
-  if (dir === "down") {
-    card.x = childX;
-    card.y = 0;
-    const pY = self.h + ROW_GAP;
-    return {
-      boxes: [card, ...translate(L.boxes, lX, pY), ...translate(R.boxes, rX, pY)],
-      w: totalW,
-      h: self.h + ROW_GAP + Math.max(L.h, R.h),
-      cardX: childX,
-      cardY: 0,
-      ax: self.ax,
-      ay: self.ay,
-    };
-  }
-
-  const pH = Math.max(L.h, R.h);
-  card.x = childX;
-  card.y = pH + ROW_GAP;
-  return {
-    boxes: [...translate(L.boxes, lX, pH - L.h), ...translate(R.boxes, rX, pH - R.h), card],
-    w: totalW,
-    h: pH + ROW_GAP + self.h,
-    cardX: childX,
-    cardY: card.y,
-    ax: self.ax,
-    ay: self.ay,
-  };
 }
 
 function clamp(n: number, lo: number, hi: number) {
@@ -382,9 +434,10 @@ function layout(
   const focus = sz(rootPath, metrics);
   const rootNode: NodeKind = { type: "species", id: rootId };
   const collapseRoot = gateRoot && !open.has(rootPath);
-  const rootParents = parentsOf(rootId, recipes);
+  const rootLine = owned.has(rootPath) || collapseRoot ? null : lineageOf(rootId, recipes);
+  const branches = rootLine ? rootBranches(rootId, rootLine) : null;
 
-  if (rootParents.length !== 2 || owned.has(rootPath) || collapseRoot) {
+  if (!branches) {
     boxes.push({
       path: rootPath,
       node: rootNode,
@@ -398,11 +451,7 @@ function layout(
       expandable: false,
     });
   } else {
-    const [p1, p2] = rootParents;
-    const n1 = fromRef(p1);
-    const n2 = fromRef(p2);
-    const path1 = childPath(rootPath, "up", parentKey(p1));
-    const path2 = childPath(rootPath, "dn", parentKey(p2));
+    const [n1, path1, n2, path2] = branches;
     const seen = new Set([rootId]);
     const L = layoutSubtree(
       n1,
@@ -504,12 +553,18 @@ function expandDeep(
   picks: Picks = {},
   recipes = false,
 ) {
-  const parents = parentsOf(id, recipes);
-  if (ancestors.has(id) || parents.length !== 2) return;
+  const line = lineageOf(id, recipes);
+  if (ancestors.has(id) || !line) return;
   into.add(path);
   const next = new Set(ancestors);
   next.add(id);
-  const [a, b] = parents;
+  if (line.kind === "four") {
+    const ped = fourPedigree(path, line.monsterId);
+    if (!ped) return;
+    for (const grand of ped.grandparents) expandDeep(grand.id, grand.path, into, next, picks, recipes);
+    return;
+  }
+  const [a, b] = line.parents;
   const pathA = childPath(path, "0", parentKey(a));
   const pathB = childPath(path, "1", parentKey(b));
   const idA = a.type === "species" ? a.id : picks[pathA];
@@ -526,13 +581,21 @@ function expandScoutable(
   picks: Picks = {},
   recipes = false,
 ) {
-  const parents = parentsOf(id, recipes);
-  if (ancestors.has(id) || parents.length !== 2) return;
+  const line = lineageOf(id, recipes);
+  if (ancestors.has(id) || !line) return;
   if (!monster(id).synthOnly) return;
   into.add(path);
   const next = new Set(ancestors);
   next.add(id);
-  const [a, b] = parents;
+  if (line.kind === "four") {
+    const ped = fourPedigree(path, line.monsterId);
+    if (!ped) return;
+    for (const grand of ped.grandparents) {
+      expandScoutable(grand.id, grand.path, into, next, picks, recipes);
+    }
+    return;
+  }
+  const [a, b] = line.parents;
   const pathA = childPath(path, "0", parentKey(a));
   const pathB = childPath(path, "1", parentKey(b));
   const idA = a.type === "species" ? a.id : picks[pathA];
@@ -543,12 +606,18 @@ function expandScoutable(
 
 function expandScoutablePaths(rootId: string, picks: Picks, recipes = false): Set<string> {
   const s = new Set<string>();
-  const parents = parentsOf(rootId, recipes);
-  if (parents.length !== 2) return s;
-  const [p1, p2] = parents;
+  const line = lineageOf(rootId, recipes);
+  if (!line) return s;
+  const seen = new Set([rootId]);
+  if (line.kind === "four") {
+    const ped = fourPedigree(rootId, line.monsterId);
+    if (!ped) return s;
+    for (const grand of ped.grandparents) expandScoutable(grand.id, grand.path, s, seen, picks, recipes);
+    return s;
+  }
+  const [p1, p2] = line.parents;
   const path1 = childPath(rootId, "up", parentKey(p1));
   const path2 = childPath(rootId, "dn", parentKey(p2));
-  const seen = new Set([rootId]);
   const id1 = p1.type === "species" ? p1.id : picks[path1];
   const id2 = p2.type === "species" ? p2.id : picks[path2];
   if (id1) expandScoutable(id1, path1, s, seen, picks, recipes);
@@ -574,12 +643,30 @@ function expandStopped(
   recipes: boolean,
 ) {
   const id = ref.type === "species" ? ref.id : picks[path];
-  const pair = id ? parentPair(id, recipes) : null;
-  if (!id || !pair || ancestors.has(id) || isScoutStop(id, mode, progress)) return;
+  if (!id || ancestors.has(id) || isScoutStop(id, mode, progress)) return;
+  const line = lineageOf(id, recipes);
+  if (!line) return;
   into.add(path);
   const next = new Set(ancestors);
   next.add(id);
-  const [a, b] = pair;
+  if (line.kind === "four") {
+    const ped = fourPedigree(path, line.monsterId);
+    if (!ped) return;
+    for (const grand of ped.grandparents) {
+      expandStopped(
+        { type: "species", id: grand.id },
+        grand.path,
+        into,
+        next,
+        picks,
+        mode,
+        progress,
+        recipes,
+      );
+    }
+    return;
+  }
+  const [a, b] = line.parents;
   expandStopped(a, childPath(path, "0", parentKey(a)), into, next, picks, mode, progress, recipes);
   expandStopped(b, childPath(path, "1", parentKey(b)), into, next, picks, mode, progress, recipes);
 }
@@ -593,28 +680,40 @@ function expandToScout(
   recipes = false,
 ): Set<string> {
   const s = new Set<string>();
-  const parents = parentsOf(rootId, recipes);
-  if (parents.length !== 2) return s;
+  const line = lineageOf(rootId, recipes);
+  if (!line) return s;
   if (gateRoot && isScoutStop(rootId, mode, progress) && !synthesisFirst(rootId, progress)) return s;
   if (gateRoot) s.add(rootId);
-  const [p1, p2] = parents;
-  const path1 = childPath(rootId, "up", parentKey(p1));
-  const path2 = childPath(rootId, "dn", parentKey(p2));
   const seen = new Set([rootId]);
-  expandStopped(p1, path1, s, seen, picks, mode, progress, recipes);
-  expandStopped(p2, path2, s, seen, picks, mode, progress, recipes);
+  if (line.kind === "four") {
+    const ped = fourPedigree(rootId, line.monsterId);
+    if (!ped) return s;
+    for (const grand of ped.grandparents) {
+      expandStopped({ type: "species", id: grand.id }, grand.path, s, seen, picks, mode, progress, recipes);
+    }
+    return s;
+  }
+  const [p1, p2] = line.parents;
+  expandStopped(p1, childPath(rootId, "up", parentKey(p1)), s, seen, picks, mode, progress, recipes);
+  expandStopped(p2, childPath(rootId, "dn", parentKey(p2)), s, seen, picks, mode, progress, recipes);
   return s;
 }
 
 function expandAllPaths(rootId: string, picks: Picks, includeRoot = false, recipes = false): Set<string> {
   const s = new Set<string>();
-  const parents = parentsOf(rootId, recipes);
-  if (parents.length !== 2) return s;
+  const line = lineageOf(rootId, recipes);
+  if (!line) return s;
   if (includeRoot) s.add(rootId);
-  const [p1, p2] = parents;
+  const seen = new Set([rootId]);
+  if (line.kind === "four") {
+    const ped = fourPedigree(rootId, line.monsterId);
+    if (!ped) return s;
+    for (const grand of ped.grandparents) expandDeep(grand.id, grand.path, s, seen, picks, recipes);
+    return s;
+  }
+  const [p1, p2] = line.parents;
   const path1 = childPath(rootId, "up", parentKey(p1));
   const path2 = childPath(rootId, "dn", parentKey(p2));
-  const seen = new Set([rootId]);
   const id1 = p1.type === "species" ? p1.id : picks[path1];
   const id2 = p2.type === "species" ? p2.id : picks[path2];
   if (id1) expandDeep(id1, path1, s, seen, picks, recipes);
@@ -676,6 +775,28 @@ function openForCommand(
 }
 
 const NO_OWNED: ReadonlySet<string> = new Set();
+
+function AnyParentCard({ owned = false, onHave }: { owned?: boolean; onHave?: () => void }) {
+  return (
+    <div className="flex w-max items-center gap-2 rounded-[18px] bg-parent px-2.5 py-2 pr-3 text-parent-fg ring-2 ring-parent-edge shadow-[0_4px_0_var(--color-parent-edge),inset_0_1px_0_rgb(255_255_255_/0.18)]">
+      <span
+        data-anchor
+        className="grid size-16 shrink-0 place-items-center rounded-[14px] bg-parchment font-display text-sm font-extrabold text-ink ring-[3px] ring-white shadow-[3px_4px_0_rgb(0_0_0_/0.12),0_0_0_2px_var(--color-gold-ring)]"
+      >
+        Any
+      </span>
+      <span className="flex min-w-0 flex-col items-start gap-1">
+        <span className="whitespace-nowrap font-display text-xl font-extrabold leading-none tracking-tight drop-shadow-[0_2px_0_rgb(0_0_0_/0.28)]">
+          Any monster
+        </span>
+        <span className="max-w-52 text-[11px] font-bold leading-tight">
+          Pair the two grandparents. Either pairing works.
+        </span>
+        {onHave ? <HaveFlag checked={owned} onChange={onHave} label="Have it" /> : null}
+      </span>
+    </div>
+  );
+}
 
 export function FamilyTree({
   rootId,
@@ -899,7 +1020,12 @@ export function FamilyTree({
             else nodeRefs.current.delete(b.path);
           }}
         >
-          {b.node.type === "family" ? (
+          {b.node.type === "pair" ? (
+            <AnyParentCard
+              owned={Boolean(owned?.has(b.path))}
+              onHave={onHave ? () => onHave(b.path) : undefined}
+            />
+          ) : b.node.type === "family" ? (
             <WildcardCard
               family={b.node.family}
               rank={b.node.rank}

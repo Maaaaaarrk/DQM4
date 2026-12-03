@@ -62,7 +62,11 @@ export type Gate = {
   wildAreas: string[];
   wildSpots: GateWildSpot[];
   pool: number;
-  /** Talent points spent on the innate skill: three-point growth at playerLevel, plus 25 percent. */
+  /** Talent points allowed on the innate skill.
+   *  Order 1: three-point growth at playerLevel, plus 50 percent.
+   *  Order 2: the same growth, plus 75 percent.
+   *  Later gates: enough to finish every innate skill in the pool.
+   */
   talentPoints: number;
   areas: string[];
   matches: GateMatch[];

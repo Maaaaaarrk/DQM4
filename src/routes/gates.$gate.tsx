@@ -25,8 +25,18 @@ function stepLimit(gate: Gate): number {
   return gate.order * 2;
 }
 
+function talentLine(gate: Gate): string {
+  if (gate.order === 1) {
+    return `It spends ${gate.talentPoints} talent points on its own skill and has no second skill. Those points are the three-point skill growth at this level, plus 50 percent for the synthesis bonus, kept as a whole number.`;
+  }
+  if (gate.order === 2) {
+    return `It spends ${gate.talentPoints} talent points on its own skill and has no second skill. Those points are the three-point skill growth at this level, plus 75 percent for the synthesis bonus, kept as a whole number.`;
+  }
+  return `Its own skill is fully unlocked, and it has no second skill. The search allows ${gate.talentPoints} talent points, which reaches the last row of every innate skill in this pool.`;
+}
+
 function levelLine(gate: Gate): string {
-  return `The ten teams are level ${gate.playerLevel}. That is the wild level plus the larger of five levels and ten percent of the wild level, kept as a whole number. Each monster is its default size and Professional, which changes no stat. It spends ${gate.talentPoints} talent points on its own skill and has no second skill. Those points are the three-point skill growth at this level, plus 25 percent for the synthesis bonus, kept as a whole number. Stats are the species cap multiplied by that stat's growth-table step at this level, then divided by the last step of the same table.`;
+  return `The ten teams are level ${gate.playerLevel}. That is the wild level plus the larger of five levels and ten percent of the wild level, kept as a whole number. Each monster is its default size and Professional, which changes no stat. ${talentLine(gate)} Stats are the species cap multiplied by that stat's growth-table step at this level, then divided by the last step of the same table.`;
 }
 
 function poolLine(gate: Gate, pool: number, metal: boolean): string {

@@ -39,6 +39,7 @@ function markLabel(mark: PuzzleMark): string {
   if (mark.kind === "key") return "Locked door";
   if (mark.kind === "stairs") return "Stairs";
   if (mark.kind === "battle") return "Switch that starts a battle";
+  if (mark.kind === "block") return (mark.colors ?? []).includes("red") ? "Watermelon" : "Ivy growth";
   if (mark.kind === "door" && !(mark.colors ?? []).length) return "Door";
   if (mark.step === null) return "Switch with no stored number";
   if (typeof mark.step === "number") return `Step ${mark.step}`;
@@ -53,7 +54,7 @@ export function PuzzleNote({ puzzle }: { puzzle: Puzzle }) {
       {puzzle.note}{" "}
       {puzzle.path?.length || puzzle.trails?.length ? "The line is one way through." : null}{" "}
       {puzzle.mode === "flip"
-        ? "Circles are switches and squares are doors. A number is the press order. Select one to see the marks that share its colors."
+        ? "Circles are switches and squares are doors. A number is the press order. A door that is already open closes when its color is pressed again. Select one to see the marks that share its colors."
         : puzzle.mode === "order"
           ? "Press the numbered switches in that order."
           : null}
@@ -90,16 +91,26 @@ export function PuzzleMarks({
       {lines.length ? (
         <svg className="pointer-events-none absolute inset-0 z-40 h-full w-full" viewBox="0 0 100 100" preserveAspectRatio="none">
           {lines.map((points, index) => (
-            <polyline
-              key={index}
-              points={points}
-              fill="none"
-              className="stroke-gold"
-              strokeWidth={2.5}
-              strokeLinejoin="round"
-              strokeLinecap="round"
-              vectorEffect="non-scaling-stroke"
-            />
+            <g key={index}>
+              <polyline
+                points={points}
+                fill="none"
+                className="stroke-chrome"
+                strokeWidth={6}
+                strokeLinejoin="round"
+                strokeLinecap="round"
+                vectorEffect="non-scaling-stroke"
+              />
+              <polyline
+                points={points}
+                fill="none"
+                className="stroke-gold"
+                strokeWidth={2.5}
+                strokeLinejoin="round"
+                strokeLinecap="round"
+                vectorEffect="non-scaling-stroke"
+              />
+            </g>
           ))}
         </svg>
       ) : null}

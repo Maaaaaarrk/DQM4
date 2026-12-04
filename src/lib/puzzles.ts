@@ -4,7 +4,7 @@ export type PuzzleColor = "blue" | "red" | "yellow" | "white" | "green" | "all";
 
 export type PuzzleMark = {
   id: string;
-  kind: "switch" | "door" | "chest" | "key" | "stairs" | "battle";
+  kind: "switch" | "door" | "chest" | "key" | "stairs" | "battle" | "block";
   colors?: PuzzleColor[];
   step?: number | null;
   x: number;

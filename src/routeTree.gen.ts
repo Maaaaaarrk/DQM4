@@ -14,6 +14,7 @@ import { Route as AccessoriesRouteImport } from './routes/accessories'
 import { Route as BuildRouteImport } from './routes/build'
 import { Route as GatesRouteImport } from './routes/gates'
 import { Route as GetRouteImport } from './routes/get'
+import { Route as JointRouteImport } from './routes/joint'
 import { Route as MapsRouteImport } from './routes/maps'
 import { Route as MonsterRouteImport } from './routes/monster'
 import { Route as MonstersRouteImport } from './routes/monsters'
@@ -46,6 +47,11 @@ const GatesRoute = GatesRouteImport.update({
 const GetRoute = GetRouteImport.update({
   id: '/get',
   path: '/get',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const JointRoute = JointRouteImport.update({
+  id: '/joint',
+  path: '/joint',
   getParentRoute: () => rootRouteImport,
 } as any)
 const MapsRoute = MapsRouteImport.update({
@@ -95,6 +101,7 @@ export interface FileRoutesByFullPath {
   '/build': typeof BuildRoute
   '/gates': typeof GatesRouteWithChildren
   '/get': typeof GetRoute
+  '/joint': typeof JointRoute
   '/maps': typeof MapsRoute
   '/monster': typeof MonsterRoute
   '/monsters': typeof MonstersRoute
@@ -109,6 +116,7 @@ export interface FileRoutesByTo {
   '/accessories': typeof AccessoriesRoute
   '/build': typeof BuildRoute
   '/get': typeof GetRoute
+  '/joint': typeof JointRoute
   '/maps': typeof MapsRoute
   '/monster': typeof MonsterRoute
   '/monsters': typeof MonstersRoute
@@ -125,6 +133,7 @@ export interface FileRoutesById {
   '/build': typeof BuildRoute
   '/gates': typeof GatesRouteWithChildren
   '/get': typeof GetRoute
+  '/joint': typeof JointRoute
   '/maps': typeof MapsRoute
   '/monster': typeof MonsterRoute
   '/monsters': typeof MonstersRoute
@@ -142,6 +151,7 @@ export interface FileRouteTypes {
     | '/build'
     | '/gates'
     | '/get'
+    | '/joint'
     | '/maps'
     | '/monster'
     | '/monsters'
@@ -156,6 +166,7 @@ export interface FileRouteTypes {
     | '/accessories'
     | '/build'
     | '/get'
+    | '/joint'
     | '/maps'
     | '/monster'
     | '/monsters'
@@ -171,6 +182,7 @@ export interface FileRouteTypes {
     | '/build'
     | '/gates'
     | '/get'
+    | '/joint'
     | '/maps'
     | '/monster'
     | '/monsters'
@@ -187,6 +199,7 @@ export interface RootRouteChildren {
   BuildRoute: typeof BuildRoute
   GatesRoute: typeof GatesRouteWithChildren
   GetRoute: typeof GetRoute
+  JointRoute: typeof JointRoute
   MapsRoute: typeof MapsRoute
   MonsterRoute: typeof MonsterRoute
   MonstersRoute: typeof MonstersRoute
@@ -230,6 +243,13 @@ declare module '@tanstack/react-router' {
       path: '/get'
       fullPath: '/get'
       preLoaderRoute: typeof GetRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/joint': {
+      id: '/joint'
+      path: '/joint'
+      fullPath: '/joint'
+      preLoaderRoute: typeof JointRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/maps': {
@@ -309,6 +329,7 @@ const rootRouteChildren: RootRouteChildren = {
   BuildRoute: BuildRoute,
   GatesRoute: GatesRouteWithChildren,
   GetRoute: GetRoute,
+  JointRoute: JointRoute,
   MapsRoute: MapsRoute,
   MonsterRoute: MonsterRoute,
   MonstersRoute: MonstersRoute,

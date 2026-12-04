@@ -20,6 +20,7 @@ English names are from [MetalKid Databases](https://github.com/MetalKid/Database
 - **Personalities** shows how each personality raises or lowers growth.
 - **Accessories** lists each accessory, its upgrade bonuses, where to find it, and the traits the Accessory Workshop can add.
 - **Team planner** holds four main slots and four reserve slots. A large monster fills two slots. The lineup stays in this browser. A share link carries only the party.
+- **Joint battle duo** gives the large Michelos and Attacker builds for the online joint battle, with an Attacker for each boss family and a team planner link.
 - **Maps** opens each field, dungeon, and town map.
 
 ## Develop

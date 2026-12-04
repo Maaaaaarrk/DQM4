@@ -71,6 +71,14 @@ const GUIDES = [
     icon: false,
   },
   {
+    to: "/joint",
+    search: { family: "unknown" },
+    kicker: "Online",
+    title: "Joint battle duo",
+    body: "Two large monsters for the online joint battle. Michelos supports, and the Attacker changes with the boss's family. Open either duo in the team planner.",
+    icon: false,
+  },
+  {
     to: "/maps",
     search: { map: "", area: "", monsters: "" },
     kicker: "Places",

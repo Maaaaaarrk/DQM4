@@ -8,6 +8,9 @@
       "label": "???",
       "bane": "超ハテナキラー",
       "attacker": "skeleton-swordsman",
+      "attackers": [
+        "skeleton-swordsman"
+      ],
       "options": [
         {
           "popular": false,
@@ -15,6 +18,8 @@
           "error": 87801,
           "bonus": 6.75,
           "wipes": 0.007,
+          "hpLost": 3417,
+          "partyHp": 3348,
           "support": [
             {
               "id": "slionheart",
@@ -56,6 +61,8 @@
           "error": 86532,
           "bonus": 6.96,
           "wipes": 0,
+          "hpLost": 3772,
+          "partyHp": 3094,
           "support": [
             {
               "id": "booga",
@@ -97,6 +104,8 @@
           "error": 94676,
           "bonus": 6.69,
           "wipes": 0.007,
+          "hpLost": 3683,
+          "partyHp": 3306,
           "support": [
             {
               "id": "bloodbonnets",
@@ -137,6 +146,8 @@
           "error": 74476,
           "bonus": 6.81,
           "wipes": 0.02,
+          "hpLost": 3784,
+          "partyHp": 3141,
           "support": [
             {
               "id": "the-archeagle-michelos",
@@ -178,6 +189,9 @@
       "label": "Slime",
       "bane": "超スライムキラー",
       "attacker": "chihuawyrm",
+      "attackers": [
+        "chihuawyrm"
+      ],
       "options": [
         {
           "popular": false,
@@ -185,6 +199,8 @@
           "error": 104789,
           "bonus": 6.26,
           "wipes": 0.013,
+          "hpLost": 3565,
+          "partyHp": 3536,
           "support": [
             {
               "id": "chihuawyrm",
@@ -225,6 +241,8 @@
           "error": 88470,
           "bonus": 7.12,
           "wipes": 0,
+          "hpLost": 3254,
+          "partyHp": 4442,
           "support": [
             {
               "id": "tyriant",
@@ -279,6 +297,8 @@
           "error": 100113,
           "bonus": 7.11,
           "wipes": 0,
+          "hpLost": 3384,
+          "partyHp": 4457,
           "support": [
             {
               "id": "nokturnus",
@@ -331,6 +351,8 @@
           "error": 90212,
           "bonus": 6.9,
           "wipes": 0.02,
+          "hpLost": 3447,
+          "partyHp": 3201,
           "support": [
             {
               "id": "the-archeagle-michelos",
@@ -372,13 +394,132 @@
       "label": "Dragon",
       "bane": "超ドラゴンキラー",
       "attacker": "soy-soldier",
+      "attackers": [
+        "soy-soldier",
+        "tyrannoceratops"
+      ],
       "options": [
+        {
+          "popular": false,
+          "damage": 10120538,
+          "error": 103004,
+          "bonus": 7.52,
+          "wipes": 0,
+          "hpLost": 3010,
+          "partyHp": 4428,
+          "support": [
+            {
+              "id": "dark-sabrecat",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "ハーゴン",
+                "賢者"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "ピンチで呪文会心"
+              ]
+            },
+            {
+              "id": "gracos",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "慈愛",
+                "カーニバル"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "ドラゴンキラー",
+                "ドラゴンキラー"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "tyrannoceratops",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "ドラゴンキラー",
+              "ドラゴンキラー"
+            ]
+          }
+        },
+        {
+          "popular": false,
+          "damage": 9960603,
+          "error": 93761,
+          "bonus": 6.93,
+          "wipes": 0,
+          "hpLost": 1561,
+          "partyHp": 4393,
+          "support": [
+            {
+              "id": "gracos",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "プロテクト",
+                "ピピぼう"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-agility",
+              "accessoryTraits": [
+                "ドラゴンキラー",
+                "ドラゴンキラー"
+              ]
+            },
+            {
+              "id": "tyriant",
+              "size": "S",
+              "innate": false,
+              "skills": [
+                "わたぼう",
+                "慈愛",
+                "アンチブレス"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "地のコツ"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "tyrannoceratops",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "ドラゴンキラー",
+              "ドラゴンキラー"
+            ]
+          }
+        },
         {
           "popular": false,
           "damage": 9850517,
           "error": 99385,
           "bonus": 7.23,
           "wipes": 0,
+          "hpLost": 3358,
+          "partyHp": 4391,
           "support": [
             {
               "id": "dark-sabrecat",
@@ -433,6 +574,8 @@
           "error": 101993,
           "bonus": 6.55,
           "wipes": 0,
+          "hpLost": 1604,
+          "partyHp": 4356,
           "support": [
             {
               "id": "gracos",
@@ -488,6 +631,8 @@
           "error": 94574,
           "bonus": 6.44,
           "wipes": 0,
+          "hpLost": 3457,
+          "partyHp": 3299,
           "support": [
             {
               "id": "wooper-trooper",
@@ -523,11 +668,55 @@
           }
         },
         {
+          "popular": false,
+          "damage": 8979979,
+          "error": 84060,
+          "bonus": 6.68,
+          "wipes": 0,
+          "hpLost": 2914,
+          "partyHp": 3336,
+          "support": [
+            {
+              "id": "wooper-trooper",
+              "size": "L",
+              "innate": true,
+              "skills": [
+                "慈愛",
+                "賢者"
+              ],
+              "personality": "Hotspur",
+              "accessory": "crown-of-erudition",
+              "accessoryTraits": [
+                "ドラゴンキラー",
+                "ドラゴンキラー"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "tyrannoceratops",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "ドラゴンキラー",
+              "ドラゴンキラー"
+            ]
+          }
+        },
+        {
           "popular": true,
           "damage": 8664024,
           "error": 82497,
           "bonus": 5.55,
           "wipes": 0,
+          "hpLost": 3991,
+          "partyHp": 3154,
           "support": [
             {
               "id": "the-archeagle-michelos",
@@ -561,6 +750,48 @@
               "ドラゴンキラー"
             ]
           }
+        },
+        {
+          "popular": true,
+          "damage": 8627548,
+          "error": 99244,
+          "bonus": 5.95,
+          "wipes": 0,
+          "hpLost": 3572,
+          "partyHp": 3191,
+          "support": [
+            {
+              "id": "the-archeagle-michelos",
+              "size": "L",
+              "innate": true,
+              "skills": [
+                "わたぼう",
+                "神秘"
+              ],
+              "personality": "Daredevil",
+              "accessory": "crown-of-greatness",
+              "accessoryTraits": [
+                "ドラゴンキラー",
+                "ドラゴンキラー"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "tyrannoceratops",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "ドラゴンキラー",
+              "ドラゴンキラー"
+            ]
+          }
         }
       ]
     },
@@ -569,6 +800,9 @@
       "label": "Nature",
       "bane": "超自然キラー",
       "attacker": "fat-rat",
+      "attackers": [
+        "fat-rat"
+      ],
       "options": [
         {
           "popular": false,
@@ -576,6 +810,8 @@
           "error": 86953,
           "bonus": 7.38,
           "wipes": 0,
+          "hpLost": 2973,
+          "partyHp": 4144,
           "support": [
             {
               "id": "tyriant",
@@ -631,6 +867,8 @@
           "error": 95440,
           "bonus": 6.87,
           "wipes": 0,
+          "hpLost": 3334,
+          "partyHp": 4276,
           "support": [
             {
               "id": "gracos",
@@ -685,6 +923,8 @@
           "error": 100700,
           "bonus": 7.24,
           "wipes": 0.007,
+          "hpLost": 3191,
+          "partyHp": 4150,
           "support": [
             {
               "id": "gracos",
@@ -739,6 +979,8 @@
           "error": 94416,
           "bonus": 6.78,
           "wipes": 0.013,
+          "hpLost": 3542,
+          "partyHp": 3028,
           "support": [
             {
               "id": "the-archeagle-michelos",
@@ -780,6 +1022,9 @@
       "label": "Beast",
       "bane": "超魔獣キラー",
       "attacker": "dragonthorn",
+      "attackers": [
+        "dragonthorn"
+      ],
       "options": [
         {
           "popular": false,
@@ -787,6 +1032,8 @@
           "error": 88952,
           "bonus": 6.37,
           "wipes": 0.007,
+          "hpLost": 3365,
+          "partyHp": 3013,
           "support": [
             {
               "id": "gize-the-red",
@@ -827,6 +1074,8 @@
           "error": 79170,
           "bonus": 6.33,
           "wipes": 0,
+          "hpLost": 2240,
+          "partyHp": 2917,
           "support": [
             {
               "id": "nelgel-the-netherfiend",
@@ -868,6 +1117,8 @@
           "error": 92189,
           "bonus": 6.48,
           "wipes": 0.013,
+          "hpLost": 3280,
+          "partyHp": 2940,
           "support": [
             {
               "id": "the-archeagle-michelos",
@@ -908,6 +1159,8 @@
           "error": 99643,
           "bonus": 6.56,
           "wipes": 0.007,
+          "hpLost": 3242,
+          "partyHp": 3351,
           "support": [
             {
               "id": "chiron",
@@ -949,6 +1202,9 @@
       "label": "Material",
       "bane": "超物質キラー",
       "attacker": "cosmic-chimaera",
+      "attackers": [
+        "cosmic-chimaera"
+      ],
       "options": [
         {
           "popular": false,
@@ -956,6 +1212,8 @@
           "error": 75504,
           "bonus": 6.35,
           "wipes": 0,
+          "hpLost": 2489,
+          "partyHp": 3121,
           "support": [
             {
               "id": "nelgel-the-netherfiend",
@@ -997,6 +1255,8 @@
           "error": 79183,
           "bonus": 7.39,
           "wipes": 0,
+          "hpLost": 2793,
+          "partyHp": 4540,
           "support": [
             {
               "id": "nokturnus",
@@ -1053,6 +1313,8 @@
           "error": 77128,
           "bonus": 7.25,
           "wipes": 0,
+          "hpLost": 3334,
+          "partyHp": 4448,
           "support": [
             {
               "id": "nokturnus",
@@ -1108,6 +1370,8 @@
           "error": 72154,
           "bonus": 6.62,
           "wipes": 0.02,
+          "hpLost": 3458,
+          "partyHp": 3124,
           "support": [
             {
               "id": "the-archeagle-michelos",
@@ -1149,6 +1413,9 @@
       "label": "Demon",
       "bane": "超悪魔キラー",
       "attacker": "great-argon-lizard",
+      "attackers": [
+        "great-argon-lizard"
+      ],
       "options": [
         {
           "popular": false,
@@ -1156,6 +1423,8 @@
           "error": 89462,
           "bonus": 6.44,
           "wipes": 0,
+          "hpLost": 3178,
+          "partyHp": 2965,
           "support": [
             {
               "id": "swarmtroop",
@@ -1197,6 +1466,8 @@
           "error": 98807,
           "bonus": 6.96,
           "wipes": 0,
+          "hpLost": 2622,
+          "partyHp": 4385,
           "support": [
             {
               "id": "bunny-slime",
@@ -1251,6 +1522,8 @@
           "error": 93348,
           "bonus": 6.23,
           "wipes": 0.013,
+          "hpLost": 3143,
+          "partyHp": 3262,
           "support": [
             {
               "id": "chiron",
@@ -1292,6 +1565,8 @@
           "error": 98934,
           "bonus": 6.69,
           "wipes": 0.02,
+          "hpLost": 3474,
+          "partyHp": 3151,
           "support": [
             {
               "id": "the-archeagle-michelos",
@@ -1333,6 +1608,9 @@
       "label": "Undead",
       "bane": "超ゾンビキラー",
       "attacker": "fandangow",
+      "attackers": [
+        "fandangow"
+      ],
       "options": [
         {
           "popular": false,
@@ -1340,6 +1618,8 @@
           "error": 97883,
           "bonus": 6.2,
           "wipes": 0.013,
+          "hpLost": 3333,
+          "partyHp": 3064,
           "support": [
             {
               "id": "gize-the-red",
@@ -1381,6 +1661,8 @@
           "error": 82466,
           "bonus": 6.29,
           "wipes": 0.007,
+          "hpLost": 3538,
+          "partyHp": 3050,
           "support": [
             {
               "id": "lucifus-eagle-of-death",
@@ -1422,6 +1704,8 @@
           "error": 74419,
           "bonus": 7.23,
           "wipes": 0,
+          "hpLost": 3290,
+          "partyHp": 4445,
           "support": [
             {
               "id": "dark-sabrecat",
@@ -1477,6 +1761,8 @@
           "error": 81566,
           "bonus": 6.51,
           "wipes": 0,
+          "hpLost": 3208,
+          "partyHp": 2951,
           "support": [
             {
               "id": "the-archeagle-michelos",

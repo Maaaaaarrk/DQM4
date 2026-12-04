@@ -30,6 +30,10 @@ type SupportOption = {
   error: number;
   bonus: number;
   wipes: number;
+  /** Mean HP the party lost per run, revives refilling the gauge in between. */
+  hpLost: number;
+  /** The party's full HP gauge. */
+  partyHp: number;
   support: Member[];
   attacker: Member;
 };
@@ -40,6 +44,8 @@ type FamilyRow = {
   /** Über bane trait key of the Attacker. */
   bane: string;
   attacker: string;
+  /** Every large monster with that Über bane, each replayed on the same supports. */
+  attackers: string[];
   options: SupportOption[];
 };
 
@@ -219,10 +225,23 @@ function SupportName({ option }: { option: SupportOption }) {
   ));
 }
 
+/** The Attacker of the family's top option. */
+function defaultAttacker(row: FamilyRow) {
+  return row.options[0]?.attacker.id ?? row.attacker;
+}
+
+function optionsFor(row: FamilyRow, attacker: string) {
+  return row.options.filter((option) => option.attacker.id === attacker);
+}
+
 /** The best option and the popular pick, so the page opens on the comparison people ask about. */
-function defaultPlaces(row: FamilyRow) {
-  const popular = row.options.findIndex((option) => option.popular);
+function defaultPlaces(options: SupportOption[]) {
+  const popular = options.findIndex((option) => option.popular);
   return [...new Set([0, ...(popular >= 0 ? [popular] : [])])].sort();
+}
+
+function hpLost(option: SupportOption) {
+  return `${option.hpLost.toLocaleString("en-US")} HP lost`;
 }
 
 function PopularTag() {
@@ -245,7 +264,7 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
             {option.popular ? <PopularTag /> : null}
           </h3>
           <p className="text-sm font-bold text-chrome">
-            {`${millions(option.damage)} room damage · Team Bonus ×${option.bonus.toFixed(1)}`}
+            {`${millions(option.damage)} room damage · ${hpLost(option)} of ${option.partyHp.toLocaleString("en-US")} · Team Bonus ×${option.bonus.toFixed(1)}`}
           </p>
           {option.support.some((m) => m.id === option.attacker.id) ? (
             <p className="mt-1 text-xs font-bold text-chrome">
@@ -276,16 +295,24 @@ function JointBattle() {
   const { family } = Route.useSearch();
   const navigate = useNavigate({ from: "/joint" });
   const current = FAMILIES.find((row) => row.key === family) ?? FAMILIES[0];
-  const [picked, setPicked] = useState<{ family: string; places: number[] }>({ family: current.key, places: defaultPlaces(current) });
-  const places = picked.family === current.key ? picked.places : defaultPlaces(current);
+  const fresh = (row: FamilyRow, attacker = defaultAttacker(row)) => ({
+    family: row.key,
+    attacker,
+    places: defaultPlaces(optionsFor(row, attacker)),
+  });
+  const [picked, setPicked] = useState(() => fresh(current));
+  const state = picked.family === current.key ? picked : fresh(current);
+  const { attacker, places } = state;
+  const options = optionsFor(current, attacker);
   const pick = (key: string) => {
     const row = FAMILIES.find((item) => item.key === key) ?? current;
-    setPicked({ family: key, places: defaultPlaces(row) });
+    setPicked(fresh(row));
     void navigate({ search: { family: key }, replace: true, resetScroll: false });
   };
+  const pickAttacker = (id: string) => setPicked(fresh(current, id));
   const toggle = (place: number) => {
     const next = places.includes(place) ? places.filter((p) => p !== place) : [...places, place].sort();
-    setPicked({ family: current.key, places: next });
+    setPicked({ ...state, places: next });
   };
 
   return (
@@ -305,9 +332,9 @@ function JointBattle() {
             <h1 className="mt-1 font-display text-2xl font-extrabold text-chrome md:text-3xl">Joint battle: Support + Attacker</h1>
             <p className="mt-2">
               Two monsters fill the four party slots: a large Attacker, and one large support or two small ones. The
-              Attacker is the large monster whose Über …bane trait matches the boss's family. Pick the boss's family, then
-              pick one or more supports to compare them: the three best the simulator found, and Archeagle Michelos, the
-              support most players use, tuned the same way.
+              Attacker is the large monster whose Über …bane trait matches the boss's family. When two monsters carry
+              that bane, pick either one. Pick the boss's family, then pick one or more supports to compare them: the
+              three best the simulator found, and Archeagle Michelos, the support most players use, tuned the same way.
             </p>
             <h2 className="mt-3 font-display text-xs font-extrabold tracking-widest text-chrome/70">Boss family</h2>
             <div role="group" aria-label="Boss family" className="mt-1.5 flex flex-wrap gap-1.5">
@@ -330,11 +357,50 @@ function JointBattle() {
                 );
               })}
             </div>
+            {current.attackers.length > 1 ? (
+              <>
+                <h2 className="mt-3 font-display text-xs font-extrabold tracking-widest text-chrome/70">Attacker</h2>
+                <div role="group" aria-label="Attacker" className="mt-1.5 grid gap-1.5 sm:grid-cols-2">
+                  {current.attackers.map((id) => {
+                    const on = id === attacker;
+                    const row = monster(id);
+                    const best = optionsFor(current, id)[0];
+                    return (
+                      <button
+                        key={id}
+                        type="button"
+                        aria-pressed={on}
+                        onClick={() => pickAttacker(id)}
+                        className={cn(
+                          "flex min-h-11 items-center gap-2 rounded-lg border-2 px-3 py-2 text-left transition",
+                          on ? "border-chrome bg-chrome text-gold" : "border-chrome/40 bg-parchment text-chrome hover:border-chrome",
+                        )}
+                      >
+                        <MonsterSprite id={row.id} family={row.family} size={36} alt="" />
+                        <span className="min-w-0">
+                          <span className="block font-display text-sm font-extrabold leading-tight">
+                            <MonsterName id={row.id} />
+                          </span>
+                          <span className="block text-xs font-bold opacity-80">
+                            {`Defence ${row.maxDef ?? "?"} · Agility ${row.maxAgi ?? "?"} · best ${best ? millions(best.damage) : "—"}, ${best ? hpLost(best) : ""}`}
+                          </span>
+                        </span>
+                      </button>
+                    );
+                  })}
+                </div>
+                <p className="mt-1.5 text-xs">
+                  {`The supports were searched with ${monster(current.attackers[0]).name} and replayed with the other on the same seeds. `}
+                  HP lost is the party's mean over the run. Higher defence loses less of it, and lower agility lets the
+                  Attacker swing after the buffs land.
+                </p>
+              </>
+            ) : null}
             <h2 className="mt-3 font-display text-xs font-extrabold tracking-widest text-chrome/70">
               Supports to show (pick any)
             </h2>
             <div role="group" aria-label="Supports to show" className="mt-1.5 grid gap-1.5 sm:grid-cols-2 lg:grid-cols-4">
-              {current.options.map((option, place) => {
+              {options.map((option, place) => {
                 const on = places.includes(place);
                 return (
                   <button
@@ -362,7 +428,7 @@ function JointBattle() {
                         <SupportName option={option} />
                         {option.popular ? <PopularTag /> : null}
                       </span>
-                      <span className="block text-xs font-bold opacity-80">{`${millions(option.damage)} room damage`}</span>
+                      <span className="block text-xs font-bold opacity-80">{`${millions(option.damage)} room damage · ${hpLost(option)}`}</span>
                     </span>
                   </button>
                 );
@@ -375,7 +441,9 @@ function JointBattle() {
               Pick a support above to see its build.
             </p>
           ) : (
-            places.map((place) => <OptionPanel key={`${current.key}-${place}`} option={current.options[place]} place={place + 1} family={current} />)
+            places
+              .filter((place) => options[place])
+              .map((place) => <OptionPanel key={`${current.key}-${attacker}-${place}`} option={options[place]} place={place + 1} family={current} />)
           )}
 
           <section className="grid gap-3 sm:grid-cols-3">
@@ -406,12 +474,12 @@ function JointBattle() {
           <section className="flex flex-col gap-3">
             <h2 className="font-display text-xl font-extrabold text-chrome">Every boss family</h2>
             <ul className="grid gap-2">
-              {FAMILIES.map((row) => {
-                const on = row.key === current.key;
-                const attacker = monster(row.attacker);
+              {FAMILIES.flatMap((row) => row.attackers.map((id) => ({ row, id }))).map(({ row, id }) => {
+                const on = row.key === current.key && id === attacker;
+                const attackerRow = monster(id);
                 return (
                   <li
-                    key={row.key}
+                    key={`${row.key}-${id}`}
                     className={cn(
                       "rounded-2xl border-2 p-3 text-sm text-chrome",
                       on ? "border-chrome bg-gold/70" : "border-gold/40 bg-parchment-deep/40",
@@ -420,23 +488,26 @@ function JointBattle() {
                     <div className="flex flex-wrap items-center gap-3">
                       <button
                         type="button"
-                        onClick={() => pick(row.key)}
+                        onClick={() => {
+                          pick(row.key);
+                          setPicked(fresh(row, id));
+                        }}
                         className="inline-flex w-28 shrink-0 items-center gap-2 text-left font-display text-base font-extrabold hover:underline"
                         aria-label={`Show the ${row.label} teams`}
                       >
                         <FamilyIcon family={familyOf(row)} size="sm" />
                         {row.label}
                       </button>
-                      <Link to="/monster" search={{ monster: attacker.id }} className="flex min-w-48 flex-1 items-center gap-2 hover:underline">
-                        <MonsterSprite id={attacker.id} family={attacker.family} size={40} alt="" />
+                      <Link to="/monster" search={{ monster: attackerRow.id }} className="flex min-w-48 flex-1 items-center gap-2 hover:underline">
+                        <MonsterSprite id={attackerRow.id} family={attackerRow.family} size={40} alt="" />
                         <span className="min-w-0">
-                          <span className="block font-display font-extrabold leading-tight"><MonsterName id={attacker.id} /></span>
-                          <span className="block text-xs">{`Rank ${attacker.rank} · ${TRAITS[row.bane]?.name ?? ""}`}</span>
+                          <span className="block font-display font-extrabold leading-tight"><MonsterName id={attackerRow.id} /></span>
+                          <span className="block text-xs">{`Rank ${attackerRow.rank} · ${TRAITS[row.bane]?.name ?? ""}`}</span>
                         </span>
                       </Link>
                     </div>
                     <ol className="mt-2 grid gap-1 text-xs sm:grid-cols-2 sm:pl-[7.75rem] lg:grid-cols-4">
-                      {row.options.map((option, place) => (
+                      {optionsFor(row, id).map((option, place) => (
                         <li key={place}>
                           <span className="font-display font-extrabold">{`${place + 1}. `}
                         <SupportName option={option} /></span>

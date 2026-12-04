@@ -1,171 +1,92 @@
+import { useState } from "react";
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
-import { Swords, Users } from "lucide-react";
+import { Check, Swords, Users } from "lucide-react";
+import jointData from "@/data/dqm4/JointBattle.json";
+import { FamilyIcon } from "@/components/family-icon";
 import { MonsterSprite } from "@/components/monster-sprite";
 import { SiteFooter } from "@/components/site-footer";
 import { SynthlineWordmark } from "@/components/synthline-wordmark";
-import { monster } from "@/lib/monsters";
+import { ACCESSORIES, CRAFT_TRAITS } from "@/lib/accessories";
+import { monster, SKILLS, TRAITS, type Family } from "@/lib/monsters";
 import { PERSONALITIES, PERSONALITY_STATS, personalityBias } from "@/lib/personalities";
 import { cn } from "@/lib/utils";
 
-type BossFamily = {
-  key: string;
-  family: string;
-  attacker: string;
-  bane: string;
-  damage: number;
-  runnerUp: string;
-  runnerUpDamage: number;
-  note: string;
-};
-
-const SUPPORT = "the-archeagle-michelos";
-
-/** Room damage is four duos over ten rounds against the stand-in boss, averaged over 24 runs. */
-const FAMILIES: BossFamily[] = [
-  {
-    key: "unknown",
-    family: "???",
-    attacker: "skeleton-swordsman",
-    bane: "Über Bossesbane",
-    damage: 2.62,
-    runnerUp: "sugarstar-slime",
-    runnerUpDamage: 2.44,
-    note: "The meta pick for Robbin' 'Ood.",
-  },
-  {
-    key: "slime",
-    family: "Slime",
-    attacker: "chihuawyrm",
-    bane: "Über Slimesbane",
-    damage: 2.65,
-    runnerUp: "wyrtle",
-    runnerUpDamage: 2.44,
-    note: "The bane unlocks at level 60.",
-  },
-  {
-    key: "dragon",
-    family: "Dragon",
-    attacker: "soy-soldier",
-    bane: "Über Dragonsbane",
-    damage: 2.52,
-    runnerUp: "tyrannoceratops",
-    runnerUpDamage: 2.25,
-    note: "The party wiped in about 1 run in 6. Tyrannoceratops never wiped.",
-  },
-  {
-    key: "nature",
-    family: "Nature",
-    attacker: "fat-rat",
-    bane: "Über Naturesbane",
-    damage: 2.56,
-    runnerUp: "drygon",
-    runnerUpDamage: 2.35,
-    note: "Rank G, so it is cheap to make.",
-  },
-  {
-    key: "beast",
-    family: "Beast",
-    attacker: "dragonthorn",
-    bane: "Über Beastsbane",
-    damage: 2.4,
-    runnerUp: "chimaera",
-    runnerUpDamage: 2.34,
-    note: "Rank G, so it is cheap to make.",
-  },
-  {
-    key: "material",
-    family: "Material",
-    attacker: "cosmic-chimaera",
-    bane: "Über Matterbane",
-    damage: 2.56,
-    runnerUp: "king-bubble-slime",
-    runnerUpDamage: 2.38,
-    note: "",
-  },
-  {
-    key: "demon",
-    family: "Demon",
-    attacker: "great-argon-lizard",
-    bane: "Über Demonsbane",
-    damage: 2.64,
-    runnerUp: "treeface",
-    runnerUpDamage: 2.28,
-    note: "The bane unlocks at level 60.",
-  },
-  {
-    key: "undead",
-    family: "Undead",
-    attacker: "fandangow",
-    bane: "Über Zombiesbane",
-    damage: 2.53,
-    runnerUp: "abyss-diver",
-    runnerUpDamage: 2.55,
-    note: "Abyss Diver ties on damage but wiped in about 1 run in 5. The bane unlocks at level 60.",
-  },
-];
-
-type SkillLine = { key: string; name: string; teaches: string; or?: { key: string; name: string; teaches: string } };
-
-type Build = {
-  role: string;
+type Member = {
+  id: string;
+  size: string;
+  /** False when the innate skill is replaced by the listed skills. */
+  innate: boolean;
+  skills: string[];
   personality: string;
-  skills: SkillLine[];
-  accessory: { id: string; name: string };
-  tip: string;
+  accessory: string | null;
+  accessoryTraits: string[];
 };
 
-const SUPPORT_BUILD: Build = {
-  role: "Support",
-  personality: "Daredevil",
-  skills: [
-    {
-      key: "聖鳥エルロ",
-      name: "Archeagle Michelos",
-      teaches: "Its own skill: Hand of God, Kazapple, Big Banga, Prezing, and Moreheal.",
-    },
-    {
-      key: "わたぼう",
-      name: "Fluffy",
-      teaches:
-        "Oomphle, Kabuff, Kasap, and Acceleratle. Each one helps every party at once, which builds the Team Bonus early.",
-    },
-    {
-      key: "全体回復",
-      name: "Cure-All",
-      teaches: "Insulatle, Zing, Omniheal, and Hustle Dance.",
-      or: { key: "神秘", name: "Mystic", teaches: "Kazing, a revive that never fails." },
-    },
-  ],
-  accessory: { id: "crown-of-animation", name: "Crown of Animation" },
-  tip: "It stays the same in every fight.",
+type SupportOption = {
+  /** The support most players use (Archeagle Michelos), tuned the same way as the search's picks. */
+  popular: boolean;
+  damage: number;
+  error: number;
+  bonus: number;
+  wipes: number;
+  support: Member[];
+  attacker: Member;
 };
 
-const ATTACKER_BUILD: Build = {
-  role: "Attacker",
-  personality: "Trailblazer",
-  skills: [
-    { key: "クラッシャー", name: "Wrecker", teaches: "Critical Gambit at 85 points, plus attack." },
-    { key: "攻撃力アップ４", name: "Attack Booster IV", teaches: "Attack +200 in total." },
-    {
-      key: "攻撃力アップ３",
-      name: "Attack Booster III",
-      teaches: "Attack +112 in total. A monster can carry it next to Attack Booster IV.",
-    },
-  ],
-  accessory: { id: "crown-of-strength", name: "Crown of Strength" },
-  tip: "Use Critical Gambit every turn. Never use Frenzy.",
+type FamilyRow = {
+  key: string;
+  label: string;
+  /** Über bane trait key of the Attacker. */
+  bane: string;
+  attacker: string;
+  options: SupportOption[];
 };
+
+const DATA = jointData as { rule: string; rounds: number; seeds: number; families: FamilyRow[] };
+const FAMILIES = DATA.families;
 
 export const Route = createFileRoute("/joint")({
   validateSearch: (search: Record<string, unknown>) => {
     const requested = typeof search.family === "string" ? search.family : "";
-    return { family: FAMILIES.some((row) => row.key === requested) ? requested : "unknown" };
+    return { family: FAMILIES.some((row) => row.key === requested) ? requested : (FAMILIES[0]?.key ?? "unknown") };
   },
   component: JointBattle,
 });
 
-function plannerSearch(attacker: string) {
-  return { main: `${SUPPORT}*,*,${attacker}*,*`, reserve: "" };
+/** Team planner lineup: the support (one large or two small), then the large Attacker. */
+function plannerSearch(option: SupportOption) {
+  const slots = option.support.map((m) => (m.size === "L" ? `${m.id}*,*` : `${m.id}~`));
+  slots.push(`${option.attacker.id}*,*`);
+  return { main: slots.join(","), reserve: "" };
+}
+
+/** The boss family's icon key: the page calls ??? "unknown" in its address. */
+function familyOf(row: FamilyRow): Family {
+  return (row.key === "unknown" ? "boss" : row.key) as Family;
+}
+
+function millions(value: number) {
+  return `${(value / 1e6).toFixed(2)}M`;
+}
+
+function lastUpgrade(key: string) {
+  let current = key;
+  const seen = new Set<string>();
+  while (SKILLS[current]?.evolution && !seen.has(current)) {
+    seen.add(current);
+    current = SKILLS[current].evolution as string;
+  }
+  return current;
+}
+
+/** Skills in the order the build learns them: the innate skill (at its last upgrade) first when it is kept. */
+function skillKeys(member: Member) {
+  const own = monster(member.id).skill;
+  return member.innate && own ? [lastUpgrade(own), ...member.skills] : member.skills;
+}
+
+function moves(key: string) {
+  return (SKILLS[key]?.learns ?? []).filter((item) => item.kind === "action").map((item) => item.name);
 }
 
 function personalityChips(name: string) {
@@ -178,22 +99,12 @@ function personalityChips(name: string) {
   return { slug: personality.slug, chips };
 }
 
-function SkillName({ skillKey, name }: { skillKey: string; name: string }) {
-  return (
-    <Link
-      to="/skills"
-      search={{ skill: skillKey }}
-      className="font-display font-extrabold text-chrome underline decoration-gold decoration-2 underline-offset-2 hover:decoration-chrome"
-    >
-      {name}
-    </Link>
-  );
-}
+const underline = "underline decoration-gold decoration-2 underline-offset-2 hover:decoration-chrome";
 
-function Plate({ id, build, subtitle }: { id: string; build: Build; subtitle: string }) {
-  const row = monster(id);
-  const { slug, chips } = personalityChips(build.personality);
-  const attacker = build.role === "Attacker";
+function MemberCard({ member, role, attacker }: { member: Member; role: string; attacker?: boolean }) {
+  const row = monster(member.id);
+  const { slug, chips } = personalityChips(member.personality);
+  const accessory = ACCESSORIES.find((item) => item.id === member.accessory);
   return (
     <article
       className={cn(
@@ -206,9 +117,7 @@ function Plate({ id, build, subtitle }: { id: string; build: Build; subtitle: st
           <MonsterSprite id={row.id} family={row.family} size={56} alt="" />
         </span>
         <div className="min-w-0">
-          <span className="font-display text-xs font-extrabold tracking-widest text-gold/80">
-            {build.role}
-          </span>
+          <span className="font-display text-xs font-extrabold tracking-widest text-gold/80">{role}</span>
           <Link
             to="/monster"
             search={{ monster: row.id }}
@@ -216,18 +125,16 @@ function Plate({ id, build, subtitle }: { id: string; build: Build; subtitle: st
           >
             {row.name}
           </Link>
-          <span className="block text-xs font-bold text-parchment">{subtitle}</span>
+          <span className="block text-xs font-bold text-parchment">
+            {`${member.size === "L" ? "Large" : "Small"} · rank ${row.rank}`}
+          </span>
         </div>
       </div>
 
       <div className="flex flex-1 flex-col gap-3 p-4 text-sm text-chrome">
         <div className="flex flex-wrap items-center gap-2">
-          <Link
-            to="/personalities"
-            search={{ personality: slug }}
-            className="font-display text-base font-extrabold text-chrome underline decoration-gold decoration-2 underline-offset-2 hover:decoration-chrome"
-          >
-            {build.personality}
+          <Link to="/personalities" search={{ personality: slug }} className={cn("font-display text-base font-extrabold", underline)}>
+            {member.personality}
           </Link>
           {chips.map((chip) => (
             <span
@@ -243,57 +150,119 @@ function Plate({ id, build, subtitle }: { id: string; build: Build; subtitle: st
         </div>
 
         <ol className="flex flex-col gap-2">
-          {build.skills.map((skill, index) => (
-            <li key={skill.key} className="flex gap-3 rounded-xl border-2 border-gold/40 bg-parchment-deep/30 px-3 py-2">
-              <span className="flex size-7 shrink-0 items-center justify-center rounded-full bg-chrome font-display text-sm font-extrabold text-gold">
-                {index + 1}
-              </span>
-              <div className="min-w-0 leading-snug">
-                <p>
-                  <SkillName skillKey={skill.key} name={skill.name} />
-                  {skill.or ? (
-                    <>
-                      <span className="mx-1.5 rounded bg-gold px-1.5 py-0.5 font-display text-xs font-extrabold text-chrome">
-                        or
-                      </span>
-                      <SkillName skillKey={skill.or.key} name={skill.or.name} />
-                    </>
-                  ) : null}
-                </p>
-                <p className="mt-0.5 text-xs">
-                  {skill.or ? `${skill.name}: ${skill.teaches} ${skill.or.name}: ${skill.or.teaches}` : skill.teaches}
-                </p>
-              </div>
-            </li>
-          ))}
+          {skillKeys(member).map((key, index) => {
+            const list = moves(key);
+            const isOwn = member.innate && index === 0;
+            return (
+              <li key={`${key}-${index}`} className="flex gap-3 rounded-xl border-2 border-gold/40 bg-parchment-deep/30 px-3 py-2">
+                <span className="flex size-7 shrink-0 items-center justify-center rounded-full bg-chrome font-display text-sm font-extrabold text-gold">
+                  {index + 1}
+                </span>
+                <div className="min-w-0 leading-snug">
+                  <p>
+                    <Link to="/skills" search={{ skill: key }} className={cn("font-display font-extrabold", underline)}>
+                      {SKILLS[key]?.name ?? key}
+                    </Link>
+                    {isOwn ? <span className="ml-1.5 text-xs font-bold">(its own skill)</span> : null}
+                  </p>
+                  <p className="mt-0.5 text-xs">{list.length ? list.join(", ") : "Stats only"}</p>
+                </div>
+              </li>
+            );
+          })}
         </ol>
 
-        <p className="mt-auto">
-          <span className="font-display font-extrabold">Accessory: </span>
-          <Link
-            to="/accessories"
-            search={{ item: build.accessory.id }}
-            className="font-bold underline decoration-gold decoration-2 underline-offset-2 hover:decoration-chrome"
-          >
-            {build.accessory.name}
-          </Link>
-        </p>
-        <p className="text-xs font-bold">{build.tip}</p>
+        <div className="mt-auto flex flex-col gap-1.5">
+          <p>
+            <span className="font-display font-extrabold">Accessory: </span>
+            {accessory ? (
+              <Link to="/accessories" search={{ item: accessory.id }} className={cn("font-bold", underline)}>
+                {accessory.name}
+              </Link>
+            ) : (
+              "None"
+            )}
+          </p>
+          <div className="flex flex-wrap items-center gap-1.5">
+            <span className="font-display font-extrabold">Workshop traits: </span>
+            {member.accessoryTraits.length ? (
+              member.accessoryTraits.map((key, index) => {
+                const craft = CRAFT_TRAITS.find((row) => row.key === key);
+                return (
+                  <Link
+                    key={`${key}-${index}`}
+                    to="/accessories"
+                    search={{ item: craft?.id ?? "" }}
+                    className="rounded-md bg-chrome px-2 py-0.5 font-display text-xs font-extrabold text-gold hover:bg-chrome-hi"
+                  >
+                    {craft?.name ?? TRAITS[key]?.name ?? key}
+                  </Link>
+                );
+              })
+            ) : (
+              <span>None needed</span>
+            )}
+          </div>
+        </div>
       </div>
     </article>
   );
 }
 
-function PlannerButton({ attacker, label }: { attacker: string; label: string }) {
+function supportName(option: SupportOption) {
+  return option.support.map((m) => monster(m.id).name).join(" + ");
+}
+
+/** The best option and the popular pick, so the page opens on the comparison people ask about. */
+function defaultPlaces(row: FamilyRow) {
+  const popular = row.options.findIndex((option) => option.popular);
+  return [...new Set([0, ...(popular >= 0 ? [popular] : [])])].sort();
+}
+
+function PopularTag() {
   return (
-    <Link
-      to="/team"
-      search={plannerSearch(attacker)}
-      className="inline-flex min-h-11 items-center gap-2 rounded-lg border-2 border-gold bg-chrome px-4 font-display text-sm font-extrabold text-gold shadow-[0_4px_0_rgb(0_0_0_/0.25)] transition hover:-translate-y-0.5 hover:bg-chrome-hi"
-    >
-      <Users className="size-4" strokeWidth={3} aria-hidden />
-      {label}
-    </Link>
+    <span className="ml-1.5 inline-block rounded-md bg-red-800 px-1.5 py-0.5 align-middle font-display text-[11px] font-extrabold leading-none text-parchment">
+      Popular pick
+    </span>
+  );
+}
+
+function OptionPanel({ option, place, family }: { option: SupportOption; place: number; family: FamilyRow }) {
+  const two = option.support.length > 1;
+  return (
+    <section className="flex flex-col gap-3 rounded-3xl border-2 border-gold/50 bg-parchment-deep/30 p-3 sm:p-4">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <p className="font-display text-xs font-extrabold tracking-widest text-chrome/70">{`Support option ${place}`}</p>
+          <h3 className="font-display text-xl font-extrabold text-chrome">
+            {supportName(option)}
+            {option.popular ? <PopularTag /> : null}
+          </h3>
+          <p className="text-sm font-bold text-chrome">
+            {`${millions(option.damage)} room damage · Team Bonus ×${option.bonus.toFixed(1)}`}
+          </p>
+          {option.support.some((m) => m.id === option.attacker.id) ? (
+            <p className="mt-1 text-xs font-bold text-chrome">
+              The support is a second copy of the Attacker. It carries the same Über bane, so this is really two attackers.
+            </p>
+          ) : null}
+        </div>
+        <Link
+          to="/team"
+          search={plannerSearch(option)}
+          className="inline-flex min-h-11 items-center gap-2 rounded-lg border-2 border-gold bg-chrome px-4 font-display text-sm font-extrabold text-gold shadow-[0_4px_0_rgb(0_0_0_/0.25)] transition hover:-translate-y-0.5 hover:bg-chrome-hi"
+        >
+          <Users className="size-4" strokeWidth={3} aria-hidden />
+          Open in team planner
+        </Link>
+      </div>
+      <div className={cn("grid gap-4", two ? "lg:grid-cols-3" : "md:grid-cols-2")}>
+        {option.support.map((member, index) => (
+          <MemberCard key={`${member.id}-${index}`} member={member} role={two ? `Support ${index + 1}` : "Support"} />
+        ))}
+        <MemberCard member={option.attacker} role={`Attacker · ${TRAITS[family.bane]?.name ?? ""}`} attacker />
+      </div>
+    </section>
   );
 }
 
@@ -301,7 +270,17 @@ function JointBattle() {
   const { family } = Route.useSearch();
   const navigate = useNavigate({ from: "/joint" });
   const current = FAMILIES.find((row) => row.key === family) ?? FAMILIES[0];
-  const pick = (key: string) => void navigate({ search: { family: key }, replace: true, resetScroll: false });
+  const [picked, setPicked] = useState<{ family: string; places: number[] }>({ family: current.key, places: defaultPlaces(current) });
+  const places = picked.family === current.key ? picked.places : defaultPlaces(current);
+  const pick = (key: string) => {
+    const row = FAMILIES.find((item) => item.key === key) ?? current;
+    setPicked({ family: key, places: defaultPlaces(row) });
+    void navigate({ search: { family: key }, replace: true, resetScroll: false });
+  };
+  const toggle = (place: number) => {
+    const next = places.includes(place) ? places.filter((p) => p !== place) : [...places, place].sort();
+    setPicked({ family: current.key, places: next });
+  };
 
   return (
     <div className="flex min-h-screen flex-col bg-chrome text-ink">
@@ -314,18 +293,18 @@ function JointBattle() {
         </Link>
       </header>
       <main className="stage-field min-h-0 flex-1 overflow-auto px-4 py-4">
-        <div className="mx-auto flex max-w-4xl flex-col gap-4">
+        <div className="mx-auto flex max-w-5xl flex-col gap-4">
           <section className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm leading-relaxed text-chrome">
             <p className="font-display text-xs font-extrabold tracking-widest text-chrome/70">Online · joint battle</p>
-            <h1 className="mt-1 font-display text-2xl font-extrabold text-chrome md:text-3xl">
-              Joint battle duo: Michelos + Attacker
-            </h1>
+            <h1 className="mt-1 font-display text-2xl font-extrabold text-chrome md:text-3xl">Joint battle: Support + Attacker</h1>
             <p className="mt-2">
-              Two large monsters fill all four party slots. Michelos stays the same in every fight. Pick the boss's
-              family, and the Attacker changes to the monster whose Über …bane trait matches it. That trait gives three
-              times the damage to that family, and only a large monster has it.
+              Two monsters fill the four party slots: a large Attacker, and one large support or two small ones. The
+              Attacker is the large monster whose Über …bane trait matches the boss's family. Pick the boss's family, then
+              pick one or more supports to compare them: the three best the simulator found, and Archeagle Michelos, the
+              support most players use, tuned the same way.
             </p>
-            <div role="group" aria-label="Boss family" className="mt-3 flex flex-wrap gap-1.5">
+            <h2 className="mt-3 font-display text-xs font-extrabold tracking-widest text-chrome/70">Boss family</h2>
+            <div role="group" aria-label="Boss family" className="mt-1.5 flex flex-wrap gap-1.5">
               {FAMILIES.map((row) => {
                 const on = row.key === current.key;
                 return (
@@ -335,45 +314,76 @@ function JointBattle() {
                     aria-pressed={on}
                     onClick={() => pick(row.key)}
                     className={cn(
-                      "min-h-11 rounded-lg border-2 px-3 font-display text-sm font-extrabold transition",
+                      "inline-flex min-h-11 items-center gap-2 rounded-lg border-2 px-3 font-display text-sm font-extrabold transition",
                       on ? "border-chrome bg-chrome text-gold" : "border-chrome/40 bg-parchment text-chrome hover:border-chrome",
                     )}
                   >
-                    {row.family}
+                    <FamilyIcon family={familyOf(row)} size="sm" />
+                    {row.label}
+                  </button>
+                );
+              })}
+            </div>
+            <h2 className="mt-3 font-display text-xs font-extrabold tracking-widest text-chrome/70">
+              Supports to show (pick any)
+            </h2>
+            <div role="group" aria-label="Supports to show" className="mt-1.5 grid gap-1.5 sm:grid-cols-2 lg:grid-cols-4">
+              {current.options.map((option, place) => {
+                const on = places.includes(place);
+                return (
+                  <button
+                    key={place}
+                    type="button"
+                    aria-pressed={on}
+                    onClick={() => toggle(place)}
+                    className={cn(
+                      "flex min-h-11 items-center gap-2 rounded-lg border-2 px-3 py-2 text-left transition",
+                      on ? "border-chrome bg-chrome text-gold" : "border-chrome/40 bg-parchment text-chrome hover:border-chrome",
+                    )}
+                  >
+                    <span
+                      className={cn(
+                        "flex size-5 shrink-0 items-center justify-center rounded border-2",
+                        on ? "border-gold bg-gold text-chrome" : "border-chrome/50",
+                      )}
+                      aria-hidden
+                    >
+                      {on ? <Check className="size-3.5" strokeWidth={4} /> : null}
+                    </span>
+                    <span className="min-w-0">
+                      <span className="block font-display text-sm font-extrabold leading-tight">
+                        {`${place + 1}. ${supportName(option)}`}
+                        {option.popular ? <PopularTag /> : null}
+                      </span>
+                      <span className="block text-xs font-bold opacity-80">{`${millions(option.damage)} room damage`}</span>
+                    </span>
                   </button>
                 );
               })}
             </div>
           </section>
 
-          <section className="flex flex-col gap-3">
-            <div className="flex min-h-11 flex-wrap items-center justify-between gap-2">
-              <h2 className="font-display text-xl font-extrabold text-chrome">{`Vs ${current.family} bosses`}</h2>
-              <PlannerButton attacker={current.attacker} label="Open in team planner" />
-            </div>
-            <div className="grid gap-4 md:grid-cols-2">
-              <Plate id={SUPPORT} build={SUPPORT_BUILD} subtitle="Large · same in every fight" />
-              <Plate
-                id={current.attacker}
-                build={ATTACKER_BUILD}
-                subtitle={`Large · rank ${monster(current.attacker).rank} · ${current.bane}`}
-              />
-            </div>
-          </section>
+          {places.length === 0 ? (
+            <p className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-center font-display font-extrabold text-chrome">
+              Pick a support above to see its build.
+            </p>
+          ) : (
+            places.map((place) => <OptionPanel key={`${current.key}-${place}`} option={current.options[place]} place={place + 1} family={current} />)
+          )}
 
           <section className="grid gap-3 sm:grid-cols-3">
             {[
               {
                 title: "Spam Critical Gambit",
-                body: "Never Frenzy. Frenzy can hit your own Michelos, and in a two-monster party it often does.",
+                body: "Never Frenzy. It can hit your own support, and in a two-monster party it often does.",
               },
               {
-                title: "Attacker moves second",
-                body: "Keep agility off the Attacker. When it swings after Oomphle and Kabuff land, every hit gets the buffs.",
+                title: "Bane on the accessory",
+                body: "Two of the plain bane for the boss's family on the Attacker's accessory gave the biggest jump in damage. The supports' accessories take two as well.",
               },
               {
-                title: "Match the bane",
-                body: "An Attacker with the wrong family's bane does about 1.0M, against 2.4M to 2.65M with the right one.",
+                title: "Attacker moves last",
+                body: "Keep agility off the Attacker, so it swings after the support's attack and defence buffs land.",
               },
             ].map((tip) => (
               <div key={tip.title} className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm leading-relaxed text-chrome">
@@ -387,16 +397,11 @@ function JointBattle() {
           </section>
 
           <section className="flex flex-col gap-3">
-            <h2 className="font-display text-xl font-extrabold text-chrome">Attacker for every boss family</h2>
-            <p className="text-sm leading-relaxed text-chrome">
-              Every Attacker uses the same build: Wrecker, Attack Booster IV, and Attack Booster III, with Trailblazer and
-              the Crown of Strength. Room damage is four of these duos over the 10-round limit, averaged over 24 runs.
-            </p>
+            <h2 className="font-display text-xl font-extrabold text-chrome">Every boss family</h2>
             <ul className="grid gap-2">
               {FAMILIES.map((row) => {
                 const on = row.key === current.key;
                 const attacker = monster(row.attacker);
-                const runner = monster(row.runnerUp);
                 return (
                   <li
                     key={row.key}
@@ -405,41 +410,33 @@ function JointBattle() {
                       on ? "border-chrome bg-gold/70" : "border-gold/40 bg-parchment-deep/40",
                     )}
                   >
-                    <div className="flex items-center gap-3">
+                    <div className="flex flex-wrap items-center gap-3">
                       <button
                         type="button"
                         onClick={() => pick(row.key)}
-                        className="w-16 shrink-0 text-left font-display text-base font-extrabold hover:underline sm:w-20"
-                        aria-label={`Show the ${row.family} duo`}
+                        className="inline-flex w-28 shrink-0 items-center gap-2 text-left font-display text-base font-extrabold hover:underline"
+                        aria-label={`Show the ${row.label} teams`}
                       >
-                        {row.family}
+                        <FamilyIcon family={familyOf(row)} size="sm" />
+                        {row.label}
                       </button>
-                      <Link
-                        to="/monster"
-                        search={{ monster: attacker.id }}
-                        className="flex min-w-0 flex-1 items-center gap-2 hover:underline"
-                      >
+                      <Link to="/monster" search={{ monster: attacker.id }} className="flex min-w-48 flex-1 items-center gap-2 hover:underline">
                         <MonsterSprite id={attacker.id} family={attacker.family} size={40} alt="" />
                         <span className="min-w-0">
                           <span className="block font-display font-extrabold leading-tight">{attacker.name}</span>
-                          <span className="block text-xs">{`Rank ${attacker.rank} · ${row.bane}`}</span>
+                          <span className="block text-xs">{`Rank ${attacker.rank} · ${TRAITS[row.bane]?.name ?? ""}`}</span>
                         </span>
                       </Link>
-                      <span className="shrink-0 font-display text-lg font-extrabold">{`${row.damage.toFixed(2)}M`}</span>
-                      <Link
-                        to="/team"
-                        search={plannerSearch(row.attacker)}
-                        aria-label={`Open the ${row.family} duo in the team planner`}
-                        className="inline-flex min-h-11 shrink-0 items-center gap-1.5 rounded-lg border-2 border-chrome/50 px-3 font-display text-xs font-extrabold hover:border-chrome hover:bg-parchment"
-                      >
-                        <Users className="size-4" strokeWidth={3} aria-hidden />
-                        <span className="hidden sm:inline">Planner</span>
-                      </Link>
                     </div>
-                    <p className="mt-2 text-xs leading-snug sm:pl-[5.75rem]">
-                      {`Runner-up: ${runner.name} (${runner.rank}) ${row.runnerUpDamage.toFixed(2)}M.`}
-                      {row.note ? ` ${row.note}` : ""}
-                    </p>
+                    <ol className="mt-2 grid gap-1 text-xs sm:grid-cols-2 sm:pl-[7.75rem] lg:grid-cols-4">
+                      {row.options.map((option, place) => (
+                        <li key={place}>
+                          <span className="font-display font-extrabold">{`${place + 1}. ${supportName(option)}`}</span>
+                          {` ${millions(option.damage)}`}
+                          {option.popular ? " (popular pick)" : ""}
+                        </li>
+                      ))}
+                    </ol>
                   </li>
                 );
               })}
@@ -447,9 +444,12 @@ function JointBattle() {
           </section>
 
           <p className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-xs leading-relaxed text-chrome">
-            These numbers come from the battle simulator. The online bosses are not in the game files, so the stand-in is
-            the Category S arena boss with its family changed and Robbin' 'Ood's resistances. A monster can carry Attack
-            Booster III and Attack Booster IV at the same time, and both add their attack.
+            {`These come from the battle simulator: a room of four copies of the party over ${DATA.rounds} rounds, ${DATA.seeds} runs each. `}
+            The online bosses are not in the game files, so each family uses a stand-in: the Category S arena boss with that
+            family and Robbin' 'Ood's resistances. The game's trait table marks banes as not merged, so the simulator
+            multiplies them: Über ×3 and two plain banes at ×2 each make ×12. If they only add up in game, the plain banes
+            are worth less. A monster can carry Attack Booster III and Attack Booster IV at the same time, and an accessory
+            can carry the same trait twice.
           </p>
         </div>
       </main>

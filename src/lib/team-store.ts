@@ -1,7 +1,11 @@
 import { encodeLineup, emptySlots, parseLineup, type Slots } from "@/lib/team";
 
+/** Campaign follows the areas reached. Endgame assumes the Mole Hole can hand over any discovered monster. */
+export type PlannerMode = "campaign" | "endgame";
+
 export type TeamSave = {
   progress: number;
+  mode: PlannerMode;
   /** @deprecated Species ids from older saves. Ignored so one flag does not mark every copy. */
   have: string[];
   /** Have-it paths keyed by party slot (`main:0`). Each tree keeps its own flags. */
@@ -64,6 +68,7 @@ export async function loadTeam(): Promise<TeamSave | null> {
       }
       resolve({
         progress: typeof raw.progress === "number" ? raw.progress : 0,
+        mode: raw.mode === "endgame" ? "endgame" : "campaign",
         have: [],
         trees: readTrees(raw.trees),
         picks: readPicks(raw.picks),

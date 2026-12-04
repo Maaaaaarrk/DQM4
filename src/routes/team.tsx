@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { FamilyIcon } from "@/components/family-icon";
-import { FamilyTree, type ExpandCommand, type TreeOrient } from "@/components/family-tree";
+import { FamilyTree, treeDepth, type ExpandCommand, type TreeOrient } from "@/components/family-tree";
 import { HaveFlag } from "@/components/have-flag";
 import { MonsterSprite } from "@/components/monster-sprite";
 import { RankBadge } from "@/components/rank-badge";
@@ -14,7 +14,7 @@ import { BUSH_SPOTS, bushGroupLine } from "@/lib/bush-spots";
 import { mapById, mapForArea, type GameMap } from "@/lib/game-maps";
 import { anchorDetail, followerDetail, pointLine, SCOUT_POINTS, type ScoutPoint } from "@/lib/scout-points";
 import { renderTeamImage } from "@/lib/team-image";
-import { loadTeam, saveTeam } from "@/lib/team-store";
+import { loadTeam, saveTeam, type PlannerMode } from "@/lib/team-store";
 import {
   CAMPAIGN_AREAS,
   clearSlot,
@@ -59,6 +59,7 @@ function TeamPlanner() {
   const search = Route.useSearch();
   const navigate = Route.useNavigate();
   const [progress, setProgress] = useState(0);
+  const [mode, setMode] = useState<PlannerMode>("campaign");
   const [trees, setTrees] = useState<Record<string, string[]>>({});
   const [picksBySlot, setPicksBySlot] = useState<Record<string, Record<string, string>>>({});
   const [main, setMain] = useState<Slots>(emptySlots);
@@ -85,6 +86,7 @@ function TeamPlanner() {
         if (cancel) return;
         if (saved) {
           setProgress(Math.min(saved.progress, CAMPAIGN_AREAS.length - 1));
+          setMode(saved.mode);
           setTrees(saved.trees);
           setPicksBySlot(saved.picks);
           if (!search.main && !search.reserve) {
@@ -110,13 +112,14 @@ function TeamPlanner() {
     if (!ready) return;
     void saveTeam({
       progress,
+      mode,
       have: [],
       trees,
       picks: picksBySlot,
       main: encodeLineup(main),
       reserve: encodeLineup(reserve),
     });
-  }, [ready, progress, trees, picksBySlot, main, reserve]);
+  }, [ready, progress, mode, trees, picksBySlot, main, reserve]);
 
   useEffect(() => {
     if (!confirmReset) return;
@@ -225,6 +228,11 @@ function TeamPlanner() {
     return list;
   }, [main, reserve, trees, picksBySlot]);
 
+  // Endgame: every area counts as reached, and the area filter is off.
+  const endgame = mode === "endgame";
+  const shownProgress = endgame ? CAMPAIGN_AREAS.length - 1 : progress;
+  const shownReachedOnly = endgame ? false : reachedOnly;
+
   const focusedSlots = focus ? (focus.bank === "main" ? main : reserve) : null;
   const focusedId = focusedSlots ? slotMonsterId(focusedSlots, focus!.index) : null;
   const focused = focusedId ? monster(focusedId) : null;
@@ -262,6 +270,48 @@ function TeamPlanner() {
       <main className="stage-field min-h-0 flex-1 overflow-auto px-4 py-4">
         <div className="mx-auto flex w-full max-w-5xl flex-col gap-4">
           <section className="rounded-2xl border-2 border-gold/30 bg-parchment-deep/40 p-3">
+            <div className="mb-3 flex flex-wrap items-center gap-3">
+              <div role="group" aria-label="Planner mode" className="flex rounded-lg border-2 border-chrome p-0.5">
+                {(
+                  [
+                    ["campaign", "Campaign"],
+                    ["endgame", "Endgame"],
+                  ] as const
+                ).map(([value, label]) => (
+                  <button
+                    key={value}
+                    type="button"
+                    aria-pressed={mode === value}
+                    onClick={() => {
+                      setMode(value);
+                      if (value === "endgame") setTimelineOpen(false);
+                    }}
+                    className={cn(
+                      "min-h-9 rounded-md px-3 font-display text-sm font-extrabold",
+                      mode === value ? "bg-chrome text-gold" : "text-chrome hover:bg-chrome/10",
+                    )}
+                  >
+                    {label}
+                  </button>
+                ))}
+              </div>
+              <p className="min-w-0 flex-1 text-sm font-bold text-chrome">
+                {endgame
+                  ? "The Mole Hole hands over any monster you have discovered, so areas and scouting no longer matter. Trees open on the monster and its parents; add one generation at a time."
+                  : "Set the furthest area you have reached. Trees stop at monsters you can scout there."}
+              </p>
+              {endgame ? (
+                <Link
+                  to="/maps"
+                  search={{ map: "", area: "", monsters: "" }}
+                  className="rounded-lg border-2 border-gold bg-chrome px-3 py-1 font-display text-sm font-extrabold text-gold"
+                >
+                  Maps
+                </Link>
+              ) : null}
+            </div>
+            {endgame ? null : (
+            <>
             <div className="flex flex-wrap items-center justify-between gap-2">
               <h2 className="font-display text-xs font-extrabold tracking-widest text-chrome">
                 Furthest area reached
@@ -313,9 +363,11 @@ function TeamPlanner() {
                 </button>
               ))}
             </div>
+            </>
+            )}
           </section>
 
-          {timelineOpen ? (
+          {timelineOpen && !endgame ? (
             <ScoutTimelinePanel
               members={timelineMembers}
               progress={progress}
@@ -329,8 +381,8 @@ function TeamPlanner() {
               key={bank}
               bank={bank}
               slots={bank === "main" ? main : reserve}
-              progress={progress}
-              reachedOnly={reachedOnly}
+              progress={shownProgress}
+              reachedOnly={shownReachedOnly}
               trees={trees}
               focus={focus}
               onFocus={(index) => {
@@ -355,8 +407,8 @@ function TeamPlanner() {
               index={picking.index}
               query={query}
               onQuery={setQuery}
-              progress={progress}
-              reachedOnly={reachedOnly}
+              progress={shownProgress}
+              reachedOnly={shownReachedOnly}
               onPick={addMonster}
             />
           ) : null}
@@ -365,8 +417,9 @@ function TeamPlanner() {
             <Plan
               id={focused.id}
               treeKey={focusKey}
-              progress={progress}
-              reachedOnly={reachedOnly}
+              progress={shownProgress}
+              reachedOnly={shownReachedOnly}
+              endgame={endgame}
               large={slotIsLarge(focus.bank === "main" ? main : reserve, focus.index)}
               canGrow={
                 focus.index < 3 && !(focus.bank === "main" ? main : reserve)[focus.index + 1]
@@ -649,6 +702,7 @@ function Plan({
   treeKey,
   progress,
   reachedOnly,
+  endgame,
   large,
   canGrow,
   paths,
@@ -665,6 +719,8 @@ function Plan({
   treeKey: string;
   progress: number;
   reachedOnly: boolean;
+  /** Endgame: open one generation at a time, starting at the parents. */
+  endgame: boolean;
   large: boolean;
   canGrow: boolean;
   paths: ReadonlySet<string>;
@@ -691,14 +747,33 @@ function Plan({
     (!reachedOnly || scoutNow);
   const viewportRef = useRef<TreeViewportHandle>(null);
   const [expandMode, setExpandMode] = useState<"all" | "now" | "scouts">("now");
-  const [expandCommand, setExpandCommand] = useState<ExpandCommand>({
-    action: "now",
-    seq: 1,
-    progress,
-  });
+  const [depth, setDepth] = useState(1);
+  const [expandCommand, setExpandCommand] = useState<ExpandCommand>(() =>
+    endgame ? { action: "depth", seq: 1, depth: 1 } : { action: "now", seq: 1, progress },
+  );
+  // Generations this tree can show, so the step buttons know where to stop. Only endgame needs it.
+  const maxDepth = useMemo(() => (endgame ? treeDepth(id, picks, true) : 1), [endgame, id, picks]);
+  const showDepth = (next: number) => {
+    const level = Math.max(1, Math.min(maxDepth, next));
+    setDepth(level);
+    setExpandCommand((current) => ({ action: "depth", seq: current.seq + 1, depth: level }));
+  };
+  // Switching mode, or opening another monster, starts again: endgame from the parents, campaign at the scouts.
+  // This runs during render so the remounted tree starts with the new command and frames the right size.
+  const [seen, setSeen] = useState({ endgame, id });
+  if (seen.endgame !== endgame || seen.id !== id) {
+    setSeen({ endgame, id });
+    if (endgame) {
+      setDepth(1);
+      setExpandCommand((current) => ({ action: "depth", seq: current.seq + 1, depth: 1 }));
+    } else if (seen.endgame !== endgame) {
+      setExpandMode("now");
+      setExpandCommand((current) => ({ action: "now", seq: current.seq + 1, progress }));
+    }
+  }
   const progressWatch = useRef(progress);
   useEffect(() => {
-    if (expandMode !== "now" || progressWatch.current === progress) {
+    if (endgame || expandMode !== "now" || progressWatch.current === progress) {
       progressWatch.current = progress;
       return;
     }
@@ -763,6 +838,37 @@ function Plan({
         >
           Hide
         </button>
+        {endgame ? (
+          <div role="group" aria-label="Generations shown" className="flex flex-wrap items-center gap-1 rounded-lg border-2 border-gold p-0.5">
+            <button
+              type="button"
+              disabled={depth <= 1}
+              onClick={() => showDepth(depth - 1)}
+              className="rounded-md px-2.5 py-1 font-display text-xs font-extrabold tracking-wide text-gold hover:bg-chrome-hi disabled:opacity-40"
+            >
+              One step back
+            </button>
+            <span className="px-1.5 font-display text-xs font-extrabold text-parchment">
+              {depth === 1 ? "Parents" : depth === 2 ? "Grandparents" : `${depth} generations`}
+            </span>
+            <button
+              type="button"
+              disabled={depth >= maxDepth}
+              onClick={() => showDepth(depth + 1)}
+              className="rounded-md bg-gold px-2.5 py-1 font-display text-xs font-extrabold tracking-wide text-chrome disabled:opacity-40"
+            >
+              One more step
+            </button>
+            <button
+              type="button"
+              disabled={depth >= maxDepth}
+              onClick={() => showDepth(maxDepth)}
+              className="rounded-md px-2.5 py-1 font-display text-xs font-extrabold tracking-wide text-gold hover:bg-chrome-hi disabled:opacity-40"
+            >
+              Expand all
+            </button>
+          </div>
+        ) : (
         <div role="group" aria-label="Expand tree" className="flex flex-wrap rounded-lg border-2 border-gold p-0.5">
           {(
             [
@@ -789,6 +895,7 @@ function Plan({
             </button>
           ))}
         </div>
+        )}
         <div className="ml-auto flex shrink-0 flex-nowrap items-center gap-2">
           <div role="group" aria-label="Tree layout" className="flex rounded-lg border-2 border-gold p-0.5">
             {(["horizontal", "vertical"] as const).map((mode) => (
@@ -810,7 +917,7 @@ function Plan({
         </div>
       </div>
       <div className="stage-field relative h-[28rem]">
-        <TreeViewport ref={viewportRef} key={treeKey}>
+        <TreeViewport ref={viewportRef} key={`${treeKey}-${endgame ? "endgame" : "campaign"}`}>
           <FamilyTree
             key={treeKey}
             rootId={id}

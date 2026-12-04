@@ -19,8 +19,8 @@ English names are from [MetalKid Databases](https://github.com/MetalKid/Database
 - **Skills** lists each skill, its talent-point costs, and the traits and abilities it teaches.
 - **Personalities** shows how each personality raises or lowers growth.
 - **Accessories** lists each accessory, its upgrade bonuses, where to find it, and the traits the Accessory Workshop can add.
-- **Team planner** holds four main slots and four reserve slots. A large monster fills two slots. The lineup stays in this browser. A share link carries only the party.
-- **Joint battle duo** gives the large Michelos and Attacker builds for the online joint battle, with an Attacker for each boss family and a team planner link.
+- **Team planner** holds four main slots and four reserve slots. A large monster fills two slots. The lineup stays in this browser. A share link carries only the party. Campaign mode follows the furthest area reached and has the scout timeline. Endgame mode assumes the Mole Hole can hand over any discovered monster: it drops the areas and the timeline, and trees open on the monster and its parents, one more generation per step.
+- **Joint battle** gives, for each boss family, the large Attacker with the matching Über bane and the three best supports from the battle simulator next to Archeagle Michelos, the popular pick. Pick one or more supports to compare full builds, accessory traits included, and open any of them in the team planner.
 - **Maps** opens each field, dungeon, and town map.
 
 ## Develop

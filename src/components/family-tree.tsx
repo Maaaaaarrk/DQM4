@@ -18,7 +18,7 @@ export type TreeOrient = "horizontal" | "vertical";
 
 type Size = { w: number; h: number; ax: number; ay: number };
 type Metrics = Record<string, Size>;
-type Picks = Record<string, string>;
+export type Picks = Record<string, string>;
 
 type NodeKind =
   | { type: "species"; id: string }
@@ -573,6 +573,111 @@ function expandDeep(
   if (idB) expandDeep(idB, pathB, into, next, picks, recipes);
 }
 
+/** Like expandDeep, but stops after `depth` more generations. */
+function expandDepth(
+  id: string,
+  path: string,
+  into: Set<string>,
+  depth: number,
+  ancestors: Set<string>,
+  picks: Picks,
+  recipes: boolean,
+) {
+  if (depth <= 0) return;
+  const line = lineageOf(id, recipes);
+  if (ancestors.has(id) || !line) return;
+  into.add(path);
+  const next = new Set(ancestors);
+  next.add(id);
+  if (line.kind === "four") {
+    const ped = fourPedigree(path, line.monsterId);
+    if (!ped) return;
+    for (const grand of ped.grandparents) expandDepth(grand.id, grand.path, into, depth - 1, next, picks, recipes);
+    return;
+  }
+  const [a, b] = line.parents;
+  const pathA = childPath(path, "0", parentKey(a));
+  const pathB = childPath(path, "1", parentKey(b));
+  const idA = a.type === "species" ? a.id : picks[pathA];
+  const idB = b.type === "species" ? b.id : picks[pathB];
+  if (idA) expandDepth(idA, pathA, into, depth - 1, next, picks, recipes);
+  if (idB) expandDepth(idB, pathB, into, depth - 1, next, picks, recipes);
+}
+
+/**
+ * Open paths that show `depth` generations above the root: 1 is the monster and its parents,
+ * 2 adds the grandparents, and so on. A four-parent synthesis counts its four grandparents as one generation.
+ */
+export function expandToDepth(rootId: string, picks: Picks, depth: number, gateRoot: boolean, recipes = false): Set<string> {
+  const s = new Set<string>();
+  const line = lineageOf(rootId, recipes);
+  if (!line || depth <= 0) return s;
+  if (gateRoot) s.add(rootId);
+  const seen = new Set([rootId]);
+  if (line.kind === "four") {
+    const ped = fourPedigree(rootId, line.monsterId);
+    if (!ped) return s;
+    for (const grand of ped.grandparents) expandDepth(grand.id, grand.path, s, depth - 1, seen, picks, recipes);
+    return s;
+  }
+  const [p1, p2] = line.parents;
+  const path1 = childPath(rootId, "up", parentKey(p1));
+  const path2 = childPath(rootId, "dn", parentKey(p2));
+  const id1 = p1.type === "species" ? p1.id : picks[path1];
+  const id2 = p2.type === "species" ? p2.id : picks[path2];
+  if (id1) expandDepth(id1, path1, s, depth - 1, seen, picks, recipes);
+  if (id2) expandDepth(id2, path2, s, depth - 1, seen, picks, recipes);
+  return s;
+}
+
+/** Generations expandToDepth can open for this root before nothing new appears (at least 1). */
+export function treeDepth(rootId: string, picks: Picks, recipes = false): number {
+  const memo = new Map<string, number>();
+  const below = (id: string, path: string, ancestors: Set<string>): number => {
+    const line = lineageOf(id, recipes);
+    if (ancestors.has(id) || !line) return 0;
+    // A species with no family picks below it has the same depth wherever it sits, unless an ancestor cuts it short.
+    const cacheKey = `${id}|${[...ancestors].sort().join(",")}`;
+    const known = memo.get(cacheKey);
+    if (known !== undefined) return known;
+    const next = new Set(ancestors);
+    next.add(id);
+    let deepest = 0;
+    if (line.kind === "four") {
+      const ped = fourPedigree(path, line.monsterId);
+      for (const grand of ped?.grandparents ?? []) deepest = Math.max(deepest, below(grand.id, grand.path, next));
+    } else {
+      const [a, b] = line.parents;
+      const pathA = childPath(path, "0", parentKey(a));
+      const pathB = childPath(path, "1", parentKey(b));
+      const idA = a.type === "species" ? a.id : picks[pathA];
+      const idB = b.type === "species" ? b.id : picks[pathB];
+      if (idA) deepest = Math.max(deepest, below(idA, pathA, next));
+      if (idB) deepest = Math.max(deepest, below(idB, pathB, next));
+    }
+    const depth = deepest + 1;
+    if (!Object.keys(picks).length) memo.set(cacheKey, depth);
+    return depth;
+  };
+  const line = lineageOf(rootId, recipes);
+  if (!line) return 1;
+  const seen = new Set([rootId]);
+  let deepest = 0;
+  if (line.kind === "four") {
+    const ped = fourPedigree(rootId, line.monsterId);
+    for (const grand of ped?.grandparents ?? []) deepest = Math.max(deepest, below(grand.id, grand.path, seen));
+  } else {
+    const [p1, p2] = line.parents;
+    const path1 = childPath(rootId, "up", parentKey(p1));
+    const path2 = childPath(rootId, "dn", parentKey(p2));
+    const id1 = p1.type === "species" ? p1.id : picks[path1];
+    const id2 = p2.type === "species" ? p2.id : picks[path2];
+    if (id1) deepest = Math.max(deepest, below(id1, path1, seen));
+    if (id2) deepest = Math.max(deepest, below(id2, path2, seen));
+  }
+  return Math.max(1, deepest + 1);
+}
+
 function expandScoutable(
   id: string,
   path: string,
@@ -745,9 +850,11 @@ function sameSize(a: Size | undefined, b: Size): boolean {
 }
 
 export type ExpandCommand = {
-  action: "all" | "scoutable" | "now" | "scouts" | "none";
+  action: "all" | "scoutable" | "now" | "scouts" | "none" | "depth";
   seq: number;
   progress?: number;
+  /** Generations to show above the root, for "depth". */
+  depth?: number;
 };
 
 function openForCommand(
@@ -760,6 +867,7 @@ function openForCommand(
   if (!command || command.seq === 0) return null;
   const progress = command.progress ?? 0;
   if (command.action === "none") return new Set();
+  if (command.action === "depth") return expandToDepth(rootId, picks, command.depth ?? 1, gateRoot, recipes);
   if (command.action === "scoutable") return expandScoutablePaths(rootId, picks, recipes);
   if (command.action === "now" || command.action === "scouts") {
     return expandToScout(
@@ -875,7 +983,9 @@ export function FamilyTree({
     if (!expandCommand || expandCommand.seq === 0) return;
     const progress = expandCommand.progress ?? 0;
     if (expandCommand.action === "none") setOpen(new Set());
-    else if (expandCommand.action === "scoutable") {
+    else if (expandCommand.action === "depth") {
+      setOpen(expandToDepth(rootId, picks, expandCommand.depth ?? 1, gateRoot, recipes));
+    } else if (expandCommand.action === "scoutable") {
       setOpen(expandScoutablePaths(rootId, picks, recipes));
     } else if (expandCommand.action === "now" || expandCommand.action === "scouts") {
       setOpen(

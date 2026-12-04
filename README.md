@@ -21,6 +21,7 @@ English names are from [MetalKid Databases](https://github.com/MetalKid/Database
 - **Accessories** lists each accessory, its upgrade bonuses, where to find it, and the traits the Accessory Workshop can add.
 - **Team planner** holds four main slots and four reserve slots. A large monster fills two slots. The lineup stays in this browser. A share link carries only the party. Campaign mode follows the furthest area reached and has the scout timeline. Endgame mode assumes the Mole Hole can hand over any discovered monster: it drops the areas and the timeline, and trees open on the monster and its parents, one more generation per step.
 - **Joint battle** gives, for each boss family, the large Attacker with the matching Über bane and the three best supports from the battle simulator next to Archeagle Michelos, the popular pick. Pick one or more supports to compare full builds, accessory traits included, and open any of them in the team planner.
+- **Four-way synthesis** lists every monster with a four-grandparent recipe, easiest first by the fewest syntheses from scratch. Each one links to How to get, and the made marks stay in this browser with a reset.
 - **Maps** opens each field, dungeon, and town map.
 
 ## Develop

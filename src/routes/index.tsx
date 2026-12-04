@@ -23,6 +23,14 @@ const GUIDES = [
     icon: false,
   },
   {
+    to: "/four-way",
+    search: {},
+    kicker: "Grandparents",
+    title: "Four-way synthesis",
+    body: "Every monster that needs four named grandparents, easiest first. Tick off the ones you have made.",
+    icon: false,
+  },
+  {
     to: "/monsters",
     search: {},
     kicker: "Index",

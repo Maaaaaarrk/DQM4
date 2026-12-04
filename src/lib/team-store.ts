@@ -98,3 +98,27 @@ export function slotsFromSave(value: string | undefined): Slots {
 export function saveFromSlots(slots: Slots): string {
   return encodeLineup(slots);
 }
+
+/** Four-parent results the player has marked as made. Kept in the planner's store under its own key. */
+export async function loadFourMade(): Promise<string[]> {
+  if (typeof indexedDB === "undefined") return [];
+  const db = await openDb();
+  return new Promise((resolve, reject) => {
+    const request = db.transaction(STORE).objectStore(STORE).get("fourMade");
+    request.onsuccess = () => {
+      const raw: unknown = request.result;
+      resolve(Array.isArray(raw) ? raw.filter((item): item is string => typeof item === "string") : []);
+    };
+    request.onerror = () => reject(request.error);
+  });
+}
+
+export async function saveFourMade(ids: string[]): Promise<void> {
+  if (typeof indexedDB === "undefined") return;
+  const db = await openDb();
+  await new Promise<void>((resolve, reject) => {
+    const request = db.transaction(STORE, "readwrite").objectStore(STORE).put(ids, "fourMade");
+    request.onsuccess = () => resolve();
+    request.onerror = () => reject(request.error);
+  });
+}

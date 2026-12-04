@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AccessoriesRouteImport } from './routes/accessories'
 import { Route as BuildRouteImport } from './routes/build'
+import { Route as FourWayRouteImport } from './routes/four-way'
 import { Route as GatesRouteImport } from './routes/gates'
 import { Route as GetRouteImport } from './routes/get'
 import { Route as JointRouteImport } from './routes/joint'
@@ -37,6 +38,11 @@ const AccessoriesRoute = AccessoriesRouteImport.update({
 const BuildRoute = BuildRouteImport.update({
   id: '/build',
   path: '/build',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FourWayRoute = FourWayRouteImport.update({
+  id: '/four-way',
+  path: '/four-way',
   getParentRoute: () => rootRouteImport,
 } as any)
 const GatesRoute = GatesRouteImport.update({
@@ -99,6 +105,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/accessories': typeof AccessoriesRoute
   '/build': typeof BuildRoute
+  '/four-way': typeof FourWayRoute
   '/gates': typeof GatesRouteWithChildren
   '/get': typeof GetRoute
   '/joint': typeof JointRoute
@@ -115,6 +122,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/accessories': typeof AccessoriesRoute
   '/build': typeof BuildRoute
+  '/four-way': typeof FourWayRoute
   '/get': typeof GetRoute
   '/joint': typeof JointRoute
   '/maps': typeof MapsRoute
@@ -131,6 +139,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/accessories': typeof AccessoriesRoute
   '/build': typeof BuildRoute
+  '/four-way': typeof FourWayRoute
   '/gates': typeof GatesRouteWithChildren
   '/get': typeof GetRoute
   '/joint': typeof JointRoute
@@ -149,6 +158,7 @@ export interface FileRouteTypes {
     | '/'
     | '/accessories'
     | '/build'
+    | '/four-way'
     | '/gates'
     | '/get'
     | '/joint'
@@ -165,6 +175,7 @@ export interface FileRouteTypes {
     | '/'
     | '/accessories'
     | '/build'
+    | '/four-way'
     | '/get'
     | '/joint'
     | '/maps'
@@ -180,6 +191,7 @@ export interface FileRouteTypes {
     | '/'
     | '/accessories'
     | '/build'
+    | '/four-way'
     | '/gates'
     | '/get'
     | '/joint'
@@ -197,6 +209,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AccessoriesRoute: typeof AccessoriesRoute
   BuildRoute: typeof BuildRoute
+  FourWayRoute: typeof FourWayRoute
   GatesRoute: typeof GatesRouteWithChildren
   GetRoute: typeof GetRoute
   JointRoute: typeof JointRoute
@@ -229,6 +242,13 @@ declare module '@tanstack/react-router' {
       path: '/build'
       fullPath: '/build'
       preLoaderRoute: typeof BuildRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/four-way': {
+      id: '/four-way'
+      path: '/four-way'
+      fullPath: '/four-way'
+      preLoaderRoute: typeof FourWayRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/gates': {
@@ -327,6 +347,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AccessoriesRoute: AccessoriesRoute,
   BuildRoute: BuildRoute,
+  FourWayRoute: FourWayRoute,
   GatesRoute: GatesRouteWithChildren,
   GetRoute: GetRoute,
   JointRoute: JointRoute,

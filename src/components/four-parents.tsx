@@ -6,6 +6,7 @@ import { ScoutIcon } from "@/components/scout-icon";
 import { SynthIcon } from "@/components/synth-icon";
 import { fourParentIds, monster } from "@/lib/monsters";
 import { cn } from "@/lib/utils";
+import { MonsterName } from "@/components/monster-name";
 
 function Grandparent({ id }: { id: string }) {
   const parent = monster(id);
@@ -20,7 +21,7 @@ function Grandparent({ id }: { id: string }) {
           <MonsterSprite id={parent.id} family={parent.family} size={36} alt="" />
         </span>
         <span className="min-w-0">
-          <span className="block truncate font-display text-sm font-extrabold text-gold">{parent.name}</span>
+          <span className="block truncate font-display text-sm font-extrabold text-gold"><MonsterName id={parent.id} /></span>
           <span className="mt-1 flex items-center gap-1">
             <RankBadge rank={parent.rank} />
             <FamilyIcon family={parent.family} size="sm" />

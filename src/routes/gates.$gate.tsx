@@ -6,6 +6,7 @@ import { SynthlineWordmark } from "@/components/synthline-wordmark";
 import { gateById, gateRoster, type Gate, type GateMember, type GateTeam } from "@/lib/gates";
 import { monster, RANK_ORDER, type Monster, type Rank } from "@/lib/monsters";
 import { cn } from "@/lib/utils";
+import { MonsterName } from "@/components/monster-name";
 
 export const Route = createFileRoute("/gates/$gate")({
   loader: ({ params }) => {
@@ -145,7 +146,7 @@ function Member({ member }: { member: GateMember }) {
     >
       <MonsterSprite id={member.id} family={member.family} size={40} alt="" />
       <span className="min-w-0">
-        <span className="block font-display text-sm font-extrabold leading-tight">{member.name}</span>
+        <span className="block font-display text-sm font-extrabold leading-tight"><MonsterName id={member.id} name={member.name} /></span>
         <span className="block text-xs leading-tight">
           {`${member.rank} rank${member.size === "L" ? " · large, two slots" : ""}`}
         </span>
@@ -248,7 +249,7 @@ function GatePage() {
                     <li key={`${match.match}-${monsterIndex}-${monster.id ?? monster.name}`} className="leading-relaxed">
                       {monster.id ? (
                         <Link to="/monster" search={{ monster: monster.id }} className="font-display font-extrabold hover:underline">
-                          {monster.name}
+                          <MonsterName id={monster.id} name={monster.name} />
                         </Link>
                       ) : (
                         <span className="font-display font-extrabold">{monster.name}</span>

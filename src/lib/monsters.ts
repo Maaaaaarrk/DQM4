@@ -114,6 +114,8 @@ export type ScoutSpot = {
 export type Monster = {
   id: string;
   monsterId: number;
+  /** Monster Library number, as MetalKid's Monsterpedia lists it. Null for a monster that has none. */
+  number: number | null;
   name: string;
   family: Family;
   rank: Rank;
@@ -416,6 +418,7 @@ function toMonster(raw: RawMonster): Monster {
   return {
     id: raw.Identifier,
     monsterId: raw.MonsterId,
+    number: raw.Number ?? null,
     name: raw.Name,
     family: asFamily(raw.FamilyId),
     rank: asRank(raw.RankId),

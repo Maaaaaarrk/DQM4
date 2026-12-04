@@ -8,7 +8,7 @@ Live site: [https://maaaaaarrk.github.io/DQM4/](https://maaaaaarrk.github.io/DQM
 
 Dragon Quest and Dragon Quest Monsters are trademarks of Square Enix. Synthline is an unofficial fan database and is not affiliated with or endorsed by Square Enix.
 
-English names are from [MetalKid Databases](https://github.com/MetalKid/Databases).
+English names are from [MetalKid Databases](https://github.com/MetalKid/Databases). Monster numbers are from MetalKid's [Monsterpedia](https://dev.metalkid.info/DQM4/Monsterpedia). They match the game's own library numbers for the monsters the game file still numbers, which it counts from 0.
 
 ## Guides
 

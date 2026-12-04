@@ -43,6 +43,7 @@ import {
 } from "@/lib/team";
 import { monster, searchSpecies, type Monster } from "@/lib/monsters";
 import { cn } from "@/lib/utils";
+import { MonsterName } from "@/components/monster-name";
 
 export const Route = createFileRoute("/team")({
   validateSearch: (search: Record<string, unknown>) => ({
@@ -579,7 +580,7 @@ function PartyBank({
             onClick={() => onFocus(slotIndex)}
             className="block w-full truncate text-left font-display text-sm font-extrabold"
           >
-            {m.name}
+            <MonsterName id={m.id} />
           </button>
           <span className="mt-1 flex flex-wrap items-center gap-1">
             <RankBadge rank={m.rank} />
@@ -679,7 +680,7 @@ function Picker({
             >
               <Portrait id={candidate.id} family={candidate.family} />
               <span className="min-w-0">
-                <span className="block truncate font-display font-extrabold">{candidate.name}</span>
+                <span className="block truncate font-display font-extrabold"><MonsterName id={candidate.id} /></span>
                 <span className="text-xs font-bold text-parchment">
                   {monsterStatus(candidate.id, { progress, have: NO_HAVE, reachedOnly }).line}
                 </span>
@@ -791,7 +792,7 @@ function Plan({
       <div className="flex flex-wrap items-center gap-3 p-4">
         <Portrait id={m.id} family={m.family} />
         <div className="min-w-0">
-          <h2 className="font-display text-2xl font-extrabold">{m.name}</h2>
+          <h2 className="font-display text-2xl font-extrabold"><MonsterName id={m.id} /></h2>
           <p className="mt-1 flex flex-wrap items-center gap-2 text-sm font-bold text-gold">
             <span>
               {boss ? "Zone boss. Not a scout target." : showHabitat && spot ? spotLine(spot) : status.line}
@@ -1146,7 +1147,7 @@ function TimelineZoneCard({
                 <Portrait id={scout.id} family={scout.family} wildcard={scout.wildcard} />
                 <span className="min-w-0">
                   <span className="flex min-w-0 items-baseline gap-1.5">
-                    <span className="truncate font-display font-extrabold">{scout.name}</span>
+                    <span className="truncate font-display font-extrabold"><MonsterName id={scout.id} name={scout.name} /></span>
                     {count > 1 ? (
                       <span className="shrink-0 font-display text-sm font-extrabold text-parchment">
                         ×{count}

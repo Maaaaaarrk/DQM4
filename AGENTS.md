@@ -7,7 +7,8 @@ Read [README.md](README.md) for the guides and how to run the app.
 ## Data
 
 - Roster, recipes, skills, traits, personalities, growth, and scout spots live in `src/data/dqm4/`.
-- Credit English names to MetalKid Databases. The How to get footer links that credit.
+- Credit English names to MetalKid Databases, and monster numbers to MetalKid's Monsterpedia. The How to get footer links that credit.
+- Show a monster's name through `MonsterName` (or `monsterLabel` where markup cannot go), so its library number follows it.
 - The UI shows English. Japanese stays in the JSON.
 - `synthOnly` is true when that species has no row in `ScoutSpot.json`.
 - `pickParents` prefers a species-specific pair. A scoutable result with no specific pair keeps `parents` empty. The How to get and team trees still show that family recipe. Any other result stores the family-and-rank wildcard pair. A four-parent recipe is the grandparent generation: the four species can be paired either way, and each parent can be any monster.

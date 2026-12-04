@@ -18,6 +18,7 @@ import {
   SPECIES,
   type Family,
 } from "@/lib/monsters";
+import { monsterLabel } from "@/lib/monster-label";
 
 export const Route = createFileRoute("/get")({
   validateSearch: (search: Record<string, unknown>) => {
@@ -186,7 +187,7 @@ function GetGuide() {
           >
             {options.map((m) => (
               <option key={m.id} value={m.id}>
-                {m.name} · {m.synthOnly ? "Synthesis only" : "Scoutable"}
+                {monsterLabel(m.id)} · {m.synthOnly ? "Synthesis only" : "Scoutable"}
               </option>
             ))}
           </select>
@@ -256,7 +257,7 @@ function GetGuide() {
             href={METALKID_REPO}
             className="font-display text-xs font-bold text-gold underline decoration-gold/50 underline-offset-2 hover:text-parchment"
           >
-            English names from MetalKid Databases
+            English names and monster numbers from MetalKid
           </a>
           <span className="hidden h-4 w-px bg-gold/40 sm:block" aria-hidden />
           <span className="font-display text-xs font-extrabold tracking-[0.18em] text-gold">

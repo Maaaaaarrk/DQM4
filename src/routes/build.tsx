@@ -23,6 +23,8 @@ import {
   type BuildOption,
   type ParentRef,
 } from "@/lib/monsters";
+import { MonsterName } from "@/components/monster-name";
+import { monsterLabel } from "@/lib/monster-label";
 
 export const Route = createFileRoute("/build")({
   validateSearch: (search: Record<string, unknown>) => {
@@ -154,7 +156,7 @@ function BuildGuide() {
           >
             {options.map((m) => (
               <option key={m.id} value={m.id}>
-                {m.name} · {m.synthOnly ? "Synthesis only" : "Scoutable"}
+                {monsterLabel(m.id)} · {m.synthOnly ? "Synthesis only" : "Scoutable"}
               </option>
             ))}
           </select>
@@ -470,7 +472,7 @@ function ChoiceCard({
       </PortraitFrame>
       <span className="min-w-0">
         <span className="block truncate font-display text-base font-extrabold leading-tight">
-          {result.name}
+          <MonsterName id={result.id} />
         </span>
         <span className="mt-1 flex items-center gap-1">
           <RankBadge rank={result.rank} />
@@ -523,7 +525,7 @@ function ClimbTile({
       </PortraitFrame>
       <span className="min-w-0 flex-1">
         <span className="block truncate font-display text-lg font-extrabold leading-none">
-          {current.name}
+          <MonsterName id={current.id} />
         </span>
         <span className="mt-1 flex items-center gap-1.5 text-xs font-bold">
           <RankBadge rank={current.rank} />
@@ -603,7 +605,7 @@ function PartnerCard({
             <option value="">Pick one...</option>
             {members.map((member) => (
               <option key={member.id} value={member.id}>
-                {member.name}
+                {monsterLabel(member.id)}
               </option>
             ))}
           </select>

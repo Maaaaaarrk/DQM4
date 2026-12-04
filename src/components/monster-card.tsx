@@ -8,6 +8,7 @@ import { HaveFlag } from "@/components/have-flag";
 import { SynthIcon } from "@/components/synth-icon";
 import type { Monster } from "@/lib/monsters";
 import { cn } from "@/lib/utils";
+import { MonsterName } from "@/components/monster-name";
 
 type Variant = "focus" | "parent";
 
@@ -61,7 +62,7 @@ export function MonsterCard({
           onClick={interactive ? onToggle : undefined}
           className="whitespace-nowrap text-left font-display text-xl font-extrabold leading-none tracking-tight drop-shadow-[0_2px_0_rgb(0_0_0_/0.28)]"
         >
-          {monster.name}
+          <MonsterName id={monster.id} name={monster.name} />
         </button>
         {detail ? (
           <span className="max-w-52 text-[11px] font-bold leading-tight">{detail}</span>

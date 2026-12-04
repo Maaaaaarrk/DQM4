@@ -8,6 +8,7 @@ import { HaveFlag } from "@/components/have-flag";
 import { SynthIcon } from "@/components/synth-icon";
 import type { Family, Monster, Rank } from "@/lib/monsters";
 import { cn } from "@/lib/utils";
+import { monsterLabel } from "@/lib/monster-label";
 
 export function WildcardCard({
   family,
@@ -79,7 +80,7 @@ export function WildcardCard({
             <option value="">Pick one…</option>
             {members.map((m) => (
               <option key={m.id} value={m.id}>
-                {m.name} · {m.synthOnly ? "Synthesis only" : "Scoutable"}
+                {monsterLabel(m.id)} · {m.synthOnly ? "Synthesis only" : "Scoutable"}
               </option>
             ))}
           </select>

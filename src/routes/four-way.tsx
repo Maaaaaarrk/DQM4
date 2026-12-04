@@ -9,6 +9,7 @@ import { SynthlineWordmark } from "@/components/synthline-wordmark";
 import { fourLadder, type LadderParent, type LadderRow } from "@/lib/four-ladder";
 import { loadFourMade, saveFourMade } from "@/lib/team-store";
 import { cn } from "@/lib/utils";
+import { MonsterName } from "@/components/monster-name";
 
 export const Route = createFileRoute("/four-way")({ component: FourWay });
 
@@ -48,7 +49,7 @@ function Parent({ parent }: { parent: LadderParent }) {
       </span>
       <span className="min-w-0 text-xs leading-snug">
         <Link to="/monster" search={{ monster: m.id }} className="block font-display text-sm font-extrabold text-chrome hover:underline">
-          {m.name}
+          <MonsterName id={m.id} />
         </Link>
         <span className="block text-chrome/70">{`Rank ${m.rank} · ${familyLabel(m.family)}${m.large ? " · Large" : ""}`}</span>
         {parent.synths === 0 ? (
@@ -84,7 +85,7 @@ function Card({ row, place, made, onToggle }: { row: LadderRow; place: number; m
         </span>
         <div className="min-w-0 flex-1">
           <Link to="/monster" search={{ monster: m.id }} className="block font-display text-xl font-extrabold leading-tight text-gold hover:underline">
-            {m.name}
+            <MonsterName id={m.id} />
           </Link>
           <span className="mt-1 flex flex-wrap items-center gap-1.5 text-xs font-bold text-parchment">
             <RankBadge rank={m.rank} />
@@ -268,7 +269,8 @@ function FourWay() {
                       <MonsterSprite id={row.monster.id} family={row.monster.family} size={40} alt="" />
                       <span className="min-w-0 leading-tight">
                         <span className={cn("block truncate font-display text-sm font-extrabold", done && "text-emerald-800")}>
-                          {done ? `✓ ${row.monster.name}` : row.monster.name}
+                          {done ? "✓ " : null}
+                          <MonsterName id={row.monster.id} />
                         </span>
                         <span className="block text-xs text-chrome/70">{`Rank ${row.monster.rank} · ${familyLabel(row.monster.family)}`}</span>
                       </span>

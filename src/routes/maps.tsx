@@ -10,6 +10,7 @@ import { MONSTERS } from "@/lib/monsters";
 import { BUSH_SPOTS, bushGroupLine, type BushSpot } from "@/lib/bush-spots";
 import { anchorDetail, followerDetail, pointInvolves, SCOUT_POINTS, type ScoutFollower, type ScoutPoint } from "@/lib/scout-points";
 import { cn } from "@/lib/utils";
+import { MonsterName } from "@/components/monster-name";
 
 const AREAS = new Set(SCOUT_POINTS.map((point) => point.area));
 const MAPS_WITH_SPAWNS = new Set(SCOUT_POINTS.map((point) => point.map));
@@ -511,7 +512,7 @@ function MapsPage() {
                           !inSet && "opacity-50",
                         )}
                       >
-                        {monster.name}
+                        <MonsterName id={monster.id} />
                       </button>
                     );
                   })}
@@ -540,7 +541,7 @@ function MapsPage() {
                               ) : null}
                               {members.map((member) => (
                                 <span key={member.id} className="font-display text-xs font-extrabold text-gold">
-                                  {member.name} <span className="text-parchment">{member.share}</span>
+                                  <MonsterName id={member.id} /> <span className="text-parchment">{member.share}</span>
                                 </span>
                               ))}
                             </li>

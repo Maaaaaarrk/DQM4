@@ -26,6 +26,8 @@ import {
   type ParentRef,
   type Resistances,
 } from "@/lib/monsters";
+import { MonsterName } from "@/components/monster-name";
+import { monsterLabel } from "@/lib/monster-label";
 
 export const Route = createFileRoute("/monster")({
   validateSearch: (search: Record<string, unknown>) => {
@@ -120,7 +122,7 @@ function MonsterDetails() {
           >
             {options.map((m) => (
               <option key={m.id} value={m.id}>
-                {m.name} · {m.synthOnly ? "Synthesis only" : "Scoutable"}
+                {monsterLabel(m.id)} · {m.synthOnly ? "Synthesis only" : "Scoutable"}
               </option>
             ))}
           </select>
@@ -157,7 +159,7 @@ function DetailSheet({ id }: { id: string }) {
           <MonsterSprite id={m.id} family={m.family} size={128} alt="" />
         </span>
         <div className="min-w-0 flex-1">
-          <h1 className="font-display text-3xl font-extrabold leading-none">{m.name}</h1>
+          <h1 className="font-display text-3xl font-extrabold leading-none"><MonsterName id={m.id} /></h1>
           <div className="mt-3 flex flex-wrap items-center gap-1.5">
             <RankBadge rank={m.rank} />
             <FamilyIcon family={m.family} size="sm" />
@@ -449,7 +451,7 @@ function Builds({ id }: { id: string }) {
                 search={{ monster: result.id }}
                 className="block truncate font-display text-lg font-extrabold text-gold hover:text-parchment"
               >
-                {result.name}
+                <MonsterName id={result.id} />
               </Link>
               <span className="mt-1 flex flex-wrap items-center gap-1.5">
                 <RankBadge rank={result.rank} />
@@ -480,7 +482,7 @@ function Builds({ id }: { id: string }) {
                 search={{ monster: result.id }}
                 className="block truncate font-display text-lg font-extrabold text-gold hover:text-parchment"
               >
-                {result.name}
+                <MonsterName id={result.id} />
               </Link>
               <span className="mt-1 flex flex-wrap items-center gap-1.5">
                 <RankBadge rank={result.rank} />

@@ -4,6 +4,7 @@ import { SkillUnlocks } from "@/components/skill-unlocks";
 import { SiteFooter } from "@/components/site-footer";
 import { SynthlineWordmark } from "@/components/synthline-wordmark";
 import { SKILL_LIST, SKILLS, SPECIES, type SkillInfo } from "@/lib/monsters";
+import { MonsterName } from "@/components/monster-name";
 
 export const Route = createFileRoute("/skills")({
   validateSearch: (search: Record<string, unknown>) => {
@@ -66,7 +67,7 @@ function SkillCard({ skill, focused }: { skill: SkillInfo; focused: boolean }) {
                 search={{ monster: monster.id }}
                 className="underline decoration-chrome/40 underline-offset-2 hover:text-gold"
               >
-                {monster.name}
+                <MonsterName id={monster.id} />
               </Link>
             </span>
           ))}

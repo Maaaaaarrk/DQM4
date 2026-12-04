@@ -10,6 +10,7 @@ import { ACCESSORIES, CRAFT_TRAITS } from "@/lib/accessories";
 import { monster, SKILLS, TRAITS, type Family } from "@/lib/monsters";
 import { PERSONALITIES, PERSONALITY_STATS, personalityBias } from "@/lib/personalities";
 import { cn } from "@/lib/utils";
+import { MonsterName } from "@/components/monster-name";
 
 type Member = {
   id: string;
@@ -123,7 +124,7 @@ function MemberCard({ member, role, attacker }: { member: Member; role: string; 
             search={{ monster: row.id }}
             className="block font-display text-xl font-extrabold leading-tight text-gold hover:underline"
           >
-            {row.name}
+            <MonsterName id={row.id} />
           </Link>
           <span className="block text-xs font-bold text-parchment">
             {`${member.size === "L" ? "Large" : "Small"} · rank ${row.rank}`}
@@ -209,8 +210,13 @@ function MemberCard({ member, role, attacker }: { member: Member; role: string; 
   );
 }
 
-function supportName(option: SupportOption) {
-  return option.support.map((m) => monster(m.id).name).join(" + ");
+function SupportName({ option }: { option: SupportOption }) {
+  return option.support.map((m, index) => (
+    <span key={`${m.id}-${index}`}>
+      {index > 0 ? " + " : null}
+      <MonsterName id={m.id} />
+    </span>
+  ));
 }
 
 /** The best option and the popular pick, so the page opens on the comparison people ask about. */
@@ -235,7 +241,7 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
         <div>
           <p className="font-display text-xs font-extrabold tracking-widest text-chrome/70">{`Support option ${place}`}</p>
           <h3 className="font-display text-xl font-extrabold text-chrome">
-            {supportName(option)}
+            <SupportName option={option} />
             {option.popular ? <PopularTag /> : null}
           </h3>
           <p className="text-sm font-bold text-chrome">
@@ -352,7 +358,8 @@ function JointBattle() {
                     </span>
                     <span className="min-w-0">
                       <span className="block font-display text-sm font-extrabold leading-tight">
-                        {`${place + 1}. ${supportName(option)}`}
+                        {`${place + 1}. `}
+                        <SupportName option={option} />
                         {option.popular ? <PopularTag /> : null}
                       </span>
                       <span className="block text-xs font-bold opacity-80">{`${millions(option.damage)} room damage`}</span>
@@ -423,7 +430,7 @@ function JointBattle() {
                       <Link to="/monster" search={{ monster: attacker.id }} className="flex min-w-48 flex-1 items-center gap-2 hover:underline">
                         <MonsterSprite id={attacker.id} family={attacker.family} size={40} alt="" />
                         <span className="min-w-0">
-                          <span className="block font-display font-extrabold leading-tight">{attacker.name}</span>
+                          <span className="block font-display font-extrabold leading-tight"><MonsterName id={attacker.id} /></span>
                           <span className="block text-xs">{`Rank ${attacker.rank} · ${TRAITS[row.bane]?.name ?? ""}`}</span>
                         </span>
                       </Link>
@@ -431,7 +438,8 @@ function JointBattle() {
                     <ol className="mt-2 grid gap-1 text-xs sm:grid-cols-2 sm:pl-[7.75rem] lg:grid-cols-4">
                       {row.options.map((option, place) => (
                         <li key={place}>
-                          <span className="font-display font-extrabold">{`${place + 1}. ${supportName(option)}`}</span>
+                          <span className="font-display font-extrabold">{`${place + 1}. `}
+                        <SupportName option={option} /></span>
                           {` ${millions(option.damage)}`}
                           {option.popular ? " (popular pick)" : ""}
                         </li>

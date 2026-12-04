@@ -17,6 +17,7 @@ import {
   type Family,
   type Rank,
 } from "@/lib/monsters";
+import { MonsterName } from "@/components/monster-name";
 
 export const Route = createFileRoute("/monsters")({ component: MonsterList });
 
@@ -119,7 +120,7 @@ function MonsterList() {
                   </span>
                   <span className="min-w-0 flex-1">
                     <span className="block truncate font-display text-lg font-extrabold leading-tight">
-                      {m.name}
+                      <MonsterName id={m.id} />
                     </span>
                     <span className="mt-1 flex items-center gap-1.5">
                       <RankBadge rank={m.rank} />

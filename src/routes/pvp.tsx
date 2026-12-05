@@ -12,25 +12,53 @@ import { monster, SKILLS } from "@/lib/monsters";
 import { cn } from "@/lib/utils";
 
 type Role = "attack" | "heal" | "support" | "selfless";
-type Stats = { hp: number; mp: number; attack: number; defence: number; agility: number; wisdom: number };
+type Stats = {
+  hp: number;
+  mp: number;
+  attack: number;
+  defence: number;
+  agility: number;
+  wisdom: number;
+};
 type PvpMember = {
   id: string;
   size: string;
   defaultSize: string;
   variant: string | null;
   role: Role;
+  /** Every skill tree by name, the first being the own skill unless ownSkill is false (full builds only). */
+  skills?: string[] | null;
+  ownSkill?: boolean;
   boosters: string[];
+  personality?: string | null;
   accessory: string | null;
+  accessoryTraits?: string[];
   stats: Stats;
   actionsPerTurn: { min: number; max: number };
   traits: string[];
   topActions: { name: string; share: number }[];
 };
 type WinRecord = { rate: number; wins: number | null; draws: number | null; games: number };
-type PvpTeam = { rank: number; score: number; robin: WinRecord & { rounds: number }; field: WinRecord | null; members: PvpMember[] };
+type PvpTeam = {
+  rank: number;
+  score: number;
+  robin: WinRecord & { rounds: number };
+  field: WinRecord | null;
+  members: PvpMember[];
+};
 type Pvp = {
   generated: string | null;
+  /** own: each monster plays its own skill only. full: any skills, personality, crown, and workshop traits. */
+  mode?: "own" | "full";
+  title?: string;
   eligible: number | null;
+  process?: {
+    name: string;
+    battles: number | null;
+    seconds: number | null;
+    changed?: number | null;
+    teams?: number | null;
+  }[];
   stages: {
     builds: number | null;
     searches: number;
@@ -47,14 +75,16 @@ type Pvp = {
   teams: PvpTeam[];
   finalCounts: { id: string; selfless: boolean; n: number }[];
 };
-const PVP = pvpData as Pvp;
+const PVP = pvpData as unknown as Pvp;
+const FULL = PVP.mode === "full";
 
 /** Not linked from the home page: the simulator's PvP ranking is still experimental. */
 export const Route = createFileRoute("/pvp")({
   component: PvpGuide,
 });
 
-const num = (value: number | null | undefined) => (value == null ? "—" : value.toLocaleString("en-US"));
+const num = (value: number | null | undefined) =>
+  value == null ? "—" : value.toLocaleString("en-US");
 const pct = (value: number) => `${Math.round(value * 100)}%`;
 
 const ROLE_TAG: { [key in Role]: { label: string; className: string } } = {
@@ -82,7 +112,16 @@ function familyColor(family: string) {
 
 function RoleTag({ role }: { role: Role }) {
   const tag = ROLE_TAG[role];
-  return <span className={cn("rounded px-1 py-px font-display text-[10px] font-extrabold tracking-wide", tag.className)}>{tag.label}</span>;
+  return (
+    <span
+      className={cn(
+        "rounded px-1 py-px font-display text-[10px] font-extrabold tracking-wide",
+        tag.className,
+      )}
+    >
+      {tag.label}
+    </span>
+  );
 }
 
 function hasSelfless(team: PvpTeam) {
@@ -91,8 +130,15 @@ function hasSelfless(team: PvpTeam) {
 
 function Tile({ value, label, wide }: { value: React.ReactNode; label: string; wide?: boolean }) {
   return (
-    <div className={cn("rounded-xl border-2 border-gold/40 bg-chrome-hi/60 px-3 py-2.5", wide && "col-span-2")}>
-      <p className="font-display text-xl font-extrabold leading-tight text-gold md:text-2xl">{value}</p>
+    <div
+      className={cn(
+        "rounded-xl border-2 border-gold/40 bg-chrome-hi/60 px-3 py-2.5",
+        wide && "col-span-2",
+      )}
+    >
+      <p className="font-display text-xl font-extrabold leading-tight text-gold md:text-2xl">
+        {value}
+      </p>
       <p className="mt-0.5 text-xs font-bold text-parchment/80">{label}</p>
     </div>
   );
@@ -104,13 +150,20 @@ function RateBar({ record, tone }: { record: WinRecord; tone: "robin" | "field" 
   return (
     <div className="flex items-center gap-2">
       <div className="relative h-2.5 flex-1 overflow-hidden rounded-full bg-parchment-deep">
-        <div className={cn("absolute inset-y-0 left-0", tone === "robin" ? "bg-focus" : "bg-gold-ring")} style={{ width: `${win * 100}%` }} />
+        <div
+          className={cn(
+            "absolute inset-y-0 left-0",
+            tone === "robin" ? "bg-focus" : "bg-gold-ring",
+          )}
+          style={{ width: `${win * 100}%` }}
+        />
         <div
           className="absolute inset-y-0 opacity-60"
           style={{
             left: `${win * 100}%`,
             width: `${draw * 100}%`,
-            backgroundImage: "repeating-linear-gradient(135deg, var(--color-muted) 0 3px, transparent 3px 6px)",
+            backgroundImage:
+              "repeating-linear-gradient(135deg, var(--color-muted) 0 3px, transparent 3px 6px)",
           }}
         />
       </div>
@@ -135,7 +188,10 @@ function MemberChip({ member }: { member: PvpMember }) {
           <RoleTag role={member.role} />
         </p>
         <p className="mt-1 flex items-center gap-1.5 text-xs font-bold text-muted">
-          <span className="rounded bg-size-badge px-1 font-display text-[10px] font-extrabold text-white" title={member.size === "L" ? "Large" : "Small"}>
+          <span
+            className="rounded bg-size-badge px-1 font-display text-[10px] font-extrabold text-white"
+            title={member.size === "L" ? "Large" : "Small"}
+          >
             {member.size}
           </span>
           <FamilyIcon family={m.family} size="sm" />
@@ -151,16 +207,26 @@ function MemberDetail({ member }: { member: PvpMember }) {
   const m = monster(member.id);
   const s = member.stats;
   const acts = member.actionsPerTurn;
-  const accessory = member.accessory ? ACCESSORIES.find((a) => a.id === member.accessory)?.name : null;
+  const accessory = member.accessory
+    ? ACCESSORIES.find((a) => a.id === member.accessory)?.name
+    : null;
   return (
     <div className="rounded-xl border-2 border-gold/40 bg-parchment/70 p-3 text-xs leading-relaxed">
-      <Link to="/monster" search={{ monster: m.id }} className="font-display text-sm font-extrabold hover:underline">
+      <Link
+        to="/monster"
+        search={{ monster: m.id }}
+        className="font-display text-sm font-extrabold hover:underline"
+      >
         <MonsterName id={m.id} />
       </Link>
       <p className="text-muted">
         {member.size === "L" ? "Large" : "Small"}
-        {member.size !== member.defaultSize ? " (not its default)" : ""} · {familyLabel(m.family)} rank {m.rank} ·{" "}
-        {acts.min === acts.max ? `${acts.max} action${acts.max > 1 ? "s" : ""}` : `${acts.min}–${acts.max} actions`} a turn
+        {member.size !== member.defaultSize ? " (not its default)" : ""} · {familyLabel(m.family)}{" "}
+        rank {m.rank} ·{" "}
+        {acts.min === acts.max
+          ? `${acts.max} action${acts.max > 1 ? "s" : ""}`
+          : `${acts.min}–${acts.max} actions`}{" "}
+        a turn
       </p>
       <dl className="mt-1 grid grid-cols-6 gap-x-2 tabular-nums">
         {(
@@ -179,17 +245,48 @@ function MemberDetail({ member }: { member: PvpMember }) {
           </div>
         ))}
       </dl>
-      <p className="mt-1.5 font-display font-extrabold">Skills</p>
-      <p>
-        {member.variant === "selfless"
-          ? "Selflessness only"
-          : [(m.skill ? SKILLS[m.skill]?.name : null) ?? "Own skill", ...member.boosters.map((b) => SKILLS[b]?.name ?? b)].join(", ")}
-        {accessory ? ` · ${accessory}` : ""}
-      </p>
+      <p className="mt-1.5 font-display font-extrabold">Build</p>
+      {member.skills?.length ? (
+        <ol className="list-decimal pl-4">
+          {member.skills.map((skill, index) => (
+            <li key={`${skill}-${index}`}>
+              {skill}
+              {index === 0 && member.ownSkill !== false ? (
+                <span className="text-muted"> · own skill</span>
+              ) : null}
+            </li>
+          ))}
+        </ol>
+      ) : (
+        <p>
+          {member.variant === "selfless"
+            ? "Selflessness only"
+            : [
+                (m.skill ? SKILLS[m.skill]?.name : null) ?? "Own skill",
+                ...member.boosters.map((b) => SKILLS[b]?.name ?? b),
+              ].join(", ")}
+        </p>
+      )}
+      {member.ownSkill === false ? (
+        <p className="text-muted">Own skill dropped for a third skill.</p>
+      ) : null}
+      {member.variant === "selfless" && member.skills?.length ? (
+        <p className="text-muted">Casts only Selflessness.</p>
+      ) : null}
+      {member.personality || accessory ? (
+        <p>
+          {member.personality ? `${member.personality}` : ""}
+          {member.personality && accessory ? " · " : ""}
+          {accessory ?? ""}
+          {member.accessoryTraits?.length ? ` {${member.accessoryTraits.join(", ")}}` : ""}
+        </p>
+      ) : null}
       {member.topActions.length ? (
         <>
           <p className="mt-1.5 font-display font-extrabold">Most used</p>
-          <p>{member.topActions.map((a) => `${a.name} ${Math.round(a.share * 100)}%`).join(" · ")}</p>
+          <p>
+            {member.topActions.map((a) => `${a.name} ${Math.round(a.share * 100)}%`).join(" · ")}
+          </p>
         </>
       ) : null}
       {member.traits.length ? (
@@ -205,7 +302,12 @@ function MemberDetail({ member }: { member: PvpMember }) {
 function TeamRow({ team }: { team: PvpTeam }) {
   const [open, setOpen] = useState(false);
   return (
-    <li className={cn("rounded-2xl border-2 bg-parchment-deep/30 p-2.5 sm:p-3", team.rank === 1 ? "border-gold" : "border-gold/40")}>
+    <li
+      className={cn(
+        "rounded-2xl border-2 bg-parchment-deep/30 p-2.5 sm:p-3",
+        team.rank === 1 ? "border-gold" : "border-gold/40",
+      )}
+    >
       <button
         type="button"
         aria-expanded={open}
@@ -222,7 +324,8 @@ function TeamRow({ team }: { team: PvpTeam }) {
           <RateBar record={team.robin} tone="robin" />
           {team.field ? <RateBar record={team.field} tone="field" /> : null}
           <span className="text-[11px] font-bold text-muted">
-            vs finalists · vs field · {team.robin.rounds} rounds avg · score {pct(team.score)} · {open ? "hide" : "show"} builds
+            vs finalists · vs field · {team.robin.rounds} rounds avg · score {pct(team.score)} ·{" "}
+            {open ? "hide" : "show"} builds
           </span>
         </span>
       </button>
@@ -244,11 +347,17 @@ function Bars({ rows }: { rows: { id: string; label: string; n: number }[] }) {
       {rows.map((r) => {
         const m = monster(r.id);
         return (
-          <div key={r.label} className="grid grid-cols-[2.25rem_minmax(7rem,12rem)_1fr_2rem] items-center gap-2 text-sm">
+          <div
+            key={r.label}
+            className="grid grid-cols-[2.25rem_minmax(7rem,12rem)_1fr_2rem] items-center gap-2 text-sm"
+          >
             <MonsterSprite id={m.id} family={m.family} size={32} alt="" />
             <span className="font-bold leading-tight">{r.label}</span>
             <span className="h-2.5 overflow-hidden rounded-full bg-parchment-deep">
-              <span className="block h-full rounded-full" style={{ width: `${(r.n / max) * 100}%`, background: familyColor(m.family) }} />
+              <span
+                className="block h-full rounded-full"
+                style={{ width: `${(r.n / max) * 100}%`, background: familyColor(m.family) }}
+              />
             </span>
             <span className="text-right font-display font-extrabold tabular-nums">{r.n}</span>
           </div>
@@ -263,7 +372,10 @@ type Filter = "all" | "selfless" | "plain";
 function PvpGuide() {
   const [filter, setFilter] = useState<Filter>("all");
   const shown = useMemo(
-    () => PVP.teams.filter((t) => (filter === "all" ? true : filter === "selfless" ? hasSelfless(t) : !hasSelfless(t))),
+    () =>
+      PVP.teams.filter((t) =>
+        filter === "all" ? true : filter === "selfless" ? hasSelfless(t) : !hasSelfless(t),
+      ),
     [filter],
   );
   const best = PVP.teams[0];
@@ -279,11 +391,23 @@ function PvpGuide() {
       }
     return [...counts.values()].sort((a, b) => b.n - a.n).slice(0, 10);
   }, []);
-  const finalRows = PVP.finalCounts.map((c) => ({ id: c.id, label: `${monster(c.id).name}${c.selfless ? " (Selfless only)" : ""}`, n: c.n }));
+  const finalRows = PVP.finalCounts.map((c) => ({
+    id: c.id,
+    label: `${monster(c.id).name}${c.selfless ? " (Selfless only)" : ""}`,
+    n: c.n,
+  }));
   const filters: { key: Filter; label: string; count: number }[] = [
     { key: "all", label: "All teams", count: PVP.teams.length },
-    { key: "selfless", label: "With a Selfless slime", count: PVP.teams.filter(hasSelfless).length },
-    { key: "plain", label: "Without Selfless", count: PVP.teams.filter((t) => !hasSelfless(t)).length },
+    {
+      key: "selfless",
+      label: "With a Selfless slime",
+      count: PVP.teams.filter(hasSelfless).length,
+    },
+    {
+      key: "plain",
+      label: "Without Selfless",
+      count: PVP.teams.filter((t) => !hasSelfless(t)).length,
+    },
   ];
 
   return (
@@ -297,16 +421,44 @@ function PvpGuide() {
       <section className="border-b-4 border-gold bg-chrome px-4 py-6 text-parchment md:py-8">
         <div className="mx-auto grid max-w-6xl gap-5 lg:grid-cols-[1fr_28rem]">
           <div>
-            <p className="font-display text-xs font-extrabold tracking-widest text-gold/80">Experimental · battle simulator</p>
-            <h1 className="mt-1 font-display text-3xl font-extrabold leading-tight text-gold md:text-5xl">Top PvP teams, every monster allowed</h1>
+            <p className="font-display text-xs font-extrabold tracking-widest text-gold/80">
+              Experimental · battle simulator
+            </p>
+            <h1 className="mt-1 font-display text-3xl font-extrabold leading-tight text-gold md:text-5xl">
+              {PVP.title ?? "Top PvP teams"}
+            </h1>
             <p className="mt-3 max-w-2xl text-sm leading-relaxed">
-              {`All ${num(PVP.eligible)} species are in: rank S and X, the ??? family, and four-parent monsters. `}
-              Each monster fights with its own skill at its last upgrade, no extra skills and no accessory, at level 100.
-              These come from the battle simulator, not real matches, so treat them as a starting point.
+              {FULL
+                ? `A tuning run before the all-monster one: the ${num(PVP.eligible)} species of rank A and up, the ??? family and four-parent monsters included. Every monster gets a full build: any three skills (its own kept or dropped), a personality, a crown, and two Accessory Workshop traits, each chosen in battles. `
+                : `All ${num(PVP.eligible)} species are in: rank S and X, the ??? family, and four-parent monsters. Each monster fights with its own skill at its last upgrade, no extra skills and no accessory. `}
+              These come from the battle simulator, not real matches, so treat them as a starting
+              point.
             </p>
             <div className="mt-3 flex flex-wrap gap-1.5">
-              {["Level 100", "Own skill, maxed", "No extra skills or accessory", "No instant-KO skills", "No team layout", "10-round limit"].map((chip) => (
-                <span key={chip} className="rounded-full border border-gold/60 px-2.5 py-0.5 text-xs font-bold text-gold">
+              {(FULL
+                ? [
+                    "Level 100",
+                    "Rank A and up",
+                    "Any 3 skills",
+                    "Personality and crown",
+                    "2 workshop traits",
+                    "No instant-KO skills",
+                    "No team layout",
+                    "10-round limit",
+                  ]
+                : [
+                    "Level 100",
+                    "Own skill, maxed",
+                    "No extra skills or accessory",
+                    "No instant-KO skills",
+                    "No team layout",
+                    "10-round limit",
+                  ]
+              ).map((chip) => (
+                <span
+                  key={chip}
+                  className="rounded-full border border-gold/60 px-2.5 py-0.5 text-xs font-bold text-gold"
+                >
                   {chip}
                 </span>
               ))}
@@ -314,10 +466,26 @@ function PvpGuide() {
           </div>
           <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-2">
             <Tile value={num(PVP.eligible)} label="eligible species" />
-            <Tile value={num(st.builds)} label="builds screened, every build vs every build" />
-            <Tile value={num(st.teamsTried)} label={`teams tried in ${st.searches} searches of ${num(st.generations)} generations × ${num(st.population)}`} />
-            <Tile value={st.finalistsPerSearch.map(num).join(" + ")} label="finalists from each search" />
-            <Tile value={num(st.finalTeams)} label={`teams in the final round, ${num(st.seeds)} games a pairing + ${num(st.field)} random teams`} />
+            <Tile
+              value={num(st.builds)}
+              label={
+                FULL
+                  ? "starting builds screened (own skill and Booster pairs)"
+                  : "builds screened, every build vs every build"
+              }
+            />
+            <Tile
+              value={num(st.teamsTried)}
+              label={`teams tried in ${st.searches} searches of ${num(st.generations)} generations × ${num(st.population)}`}
+            />
+            <Tile
+              value={st.finalistsPerSearch.map(num).join(" + ")}
+              label="finalists from each search"
+            />
+            <Tile
+              value={num(st.finalTeams)}
+              label={`teams in the final round, ${num(st.seeds)} games a pairing + ${num(st.field)} random teams`}
+            />
             <Tile value={num(st.battles)} label="battles simulated" />
             <Tile
               wide
@@ -342,20 +510,30 @@ function PvpGuide() {
           <section className="rounded-2xl border-2 border-gold/50 bg-parchment-deep/40 p-4 text-sm leading-relaxed">
             <h2 className="font-display text-xl font-extrabold">How to read it</h2>
             <p className="mt-1">
-              Green is the win rate against the other finalists, gold against random teams built from the finalists'
-              monsters; the hatched part is draws. The score is 70% the first and 30% the second, with a draw counted as
-              a loss. Tap a team for each monster's stats, skills, traits, and most-used moves.
+              Green is the win rate against the other finalists, gold against random teams built
+              from the finalists' monsters; the hatched part is draws. The score is 70% the first
+              and 30% the second, with a draw counted as a loss. Tap a team for each monster's
+              stats, skills, traits, and most-used moves.
             </p>
             <p className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1">
-              <span className="flex items-center gap-1"><RoleTag role="attack" /> deals damage</span>
-              <span className="flex items-center gap-1"><RoleTag role="heal" /> heals more than it buffs</span>
-              <span className="flex items-center gap-1"><RoleTag role="support" /> buffs or debuffs</span>
-              <span className="flex items-center gap-1"><RoleTag role="selfless" /> casts only Selflessness</span>
+              <span className="flex items-center gap-1">
+                <RoleTag role="attack" /> deals damage
+              </span>
+              <span className="flex items-center gap-1">
+                <RoleTag role="heal" /> heals more than it buffs
+              </span>
+              <span className="flex items-center gap-1">
+                <RoleTag role="support" /> buffs or debuffs
+              </span>
+              <span className="flex items-center gap-1">
+                <RoleTag role="selfless" /> casts only Selflessness
+              </span>
             </p>
             <p className="mt-2">
-              <b className="font-extrabold">Chiron is likely overrated.</b> The simulator rolls Weedy Touch (steal a stat stage) on every hit of every
-              target, and Chiron hits every enemy up to six times, two or three times a turn. If the game rolls it once an
-              action, the teams with Chiron drop.
+              <b className="font-extrabold">Chiron is likely overrated.</b> The simulator rolls
+              Weedy Touch (steal a stat stage) on every hit of every target, and Chiron hits every
+              enemy up to six times, two or three times a turn. If the game rolls it once an action,
+              the teams with Chiron drop.
             </p>
           </section>
 
@@ -368,7 +546,9 @@ function PvpGuide() {
                 onClick={() => setFilter(f.key)}
                 className={cn(
                   "rounded-lg border-2 px-3 py-1.5 font-display text-sm font-extrabold",
-                  filter === f.key ? "border-chrome bg-chrome text-gold" : "border-gold bg-parchment text-chrome hover:bg-parchment-deep",
+                  filter === f.key
+                    ? "border-chrome bg-chrome text-gold"
+                    : "border-gold bg-parchment text-chrome hover:bg-parchment-deep",
                 )}
               >
                 {f.label} <span className="opacity-70">{f.count}</span>
@@ -397,26 +577,98 @@ function PvpGuide() {
             </div>
           </section>
 
+          {FULL && PVP.process?.length ? (
+            <section className="rounded-2xl border-2 border-gold/50 bg-parchment/80 p-4 text-sm leading-relaxed">
+              <h2 className="font-display text-2xl font-extrabold">
+                How the builds and teams were found
+              </h2>
+              <ul className="mt-2 list-disc space-y-1.5 pl-5">
+                <li>
+                  <b className="font-extrabold">Screen.</b>{" "}
+                  {`Each species at both sizes, on its own skill and with each pair of Booster IV skills, as a full team of copies: ${num(st.builds)} builds. Each is tagged attacker, healer, or buffer by what it casts most.`}
+                </li>
+                <li>
+                  <b className="font-extrabold">Skill pools.</b> A few of the best species of each
+                  role try every skill tree, and the best trees for that role become its pool.
+                </li>
+                <li>
+                  <b className="font-extrabold">Build tuning, twice over.</b> Each species tries its
+                  own skill with pairs from its pool, or three pool skills with its own dropped;
+                  then every personality, every crown, every workshop trait alone, and the best
+                  pairs of traits. A build only changes when the new one wins clearly on the same
+                  battles.
+                </li>
+                <li>
+                  <b className="font-extrabold">Team search.</b>{" "}
+                  {`A genetic search over four-slot teams of the tuned builds, ${num(st.generations)} generations of ${num(st.population)} teams, run ${st.searches} times. A team can also move a member's whole build to another species.`}
+                </li>
+                <li>
+                  <b className="font-extrabold">Final.</b>{" "}
+                  {`The best teams of both searches, ${num(st.finalTeams)} once repeats are merged, retune their skills and builds inside the team, then play each other both ways, ${num(st.seeds)} times a pairing, plus ${num(st.field)} random teams.`}
+                </li>
+              </ul>
+              <div className="mt-3 overflow-x-auto">
+                <table className="w-full min-w-[30rem] border-collapse text-left text-xs">
+                  <thead className="font-display font-extrabold text-muted">
+                    <tr>
+                      <th className="py-1 pr-2">Stage</th>
+                      <th className="py-1 pr-2 text-right">Battles</th>
+                      <th className="py-1 pr-2 text-right">Minutes</th>
+                      <th className="py-1 text-right">Teams changed</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {PVP.process.map((step) => (
+                      <tr key={step.name} className="border-t border-gold/40">
+                        <td className="py-1 pr-2 font-bold">
+                          {step.name.replace(/^./, (c) => c.toUpperCase())}
+                        </td>
+                        <td className="py-1 pr-2 text-right tabular-nums">{num(step.battles)}</td>
+                        <td className="py-1 pr-2 text-right tabular-nums">
+                          {step.seconds == null ? "—" : (step.seconds / 60).toFixed(1)}
+                        </td>
+                        <td className="py-1 text-right tabular-nums">
+                          {step.changed == null ? "" : `${step.changed} of ${step.teams}`}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          ) : null}
+
           <section className="rounded-2xl border-2 border-gold/50 bg-parchment/80 p-4 text-sm leading-relaxed">
-            <h2 className="font-display text-2xl font-extrabold">How this list was made</h2>
+            <h2 className="font-display text-2xl font-extrabold">
+              {FULL ? "Rules and limits" : "How this list was made"}
+            </h2>
             <ul className="mt-2 list-disc space-y-1.5 pl-5">
+              {!FULL ? (
+                <>
+                  <li>
+                    <b className="font-extrabold">Every build against every build.</b>{" "}
+                    {`${num(st.builds)} builds (each species at both sizes) fought as full teams of copies, four small or two large. An off-size build replaced the default only when it won at least 10 points more often.`}
+                  </li>
+                  <li>
+                    <b className="font-extrabold">Search.</b>{" "}
+                    {`A genetic search over four-slot teams (a large monster fills two slots, no repeated species): ${num(st.generations)} generations of ${num(st.population)} teams, run ${st.searches} times with different seeds, ${num(st.teamsTried)} teams in all.`}
+                  </li>
+                  <li>
+                    <b className="font-extrabold">Final.</b>{" "}
+                    {`The best ${st.finalistsPerSearch.map(num).join(" and ")} teams of the searches, ${num(st.finalTeams)} once repeats are merged, played each other both ways, ${num(st.seeds)} times a pairing, plus ${num(st.field)} random teams. A battle still going after round 10 is a draw.`}
+                  </li>
+                </>
+              ) : null}
               <li>
-                <b className="font-extrabold">Every build against every build.</b> {`${num(st.builds)} builds (each species at both sizes) fought as full teams of copies, four small or two large. An off-size build replaced the default only when it won at least 10 points more often.`}
+                <b className="font-extrabold">Selfless-only builds.</b> Gem Slime and Metal King
+                Slime (small) also enter as a build that only casts Selflessness: every enemy move
+                aimed at an ally hits it instead until the round ends.
               </li>
               <li>
-                <b className="font-extrabold">Search.</b> {`A genetic search over four-slot teams (a large monster fills two slots, no repeated species): ${num(st.generations)} generations of ${num(st.population)} teams, run ${st.searches} times with different seeds, ${num(st.teamsTried)} teams in all.`}
-              </li>
-              <li>
-                <b className="font-extrabold">Final.</b> {`The best ${st.finalistsPerSearch.map(num).join(" and ")} teams of the searches, ${num(st.finalTeams)} once repeats are merged, played each other both ways, ${num(st.seeds)} times a pairing, plus ${num(st.field)} random teams. A battle still going after round 10 is a draw.`}
-              </li>
-              <li>
-                <b className="font-extrabold">Selfless-only builds.</b> Gem Slime and Metal King Slime (small) also enter as a build that only casts
-                Selflessness: every enemy move aimed at an ally hits it instead until the round ends.
-              </li>
-              <li>
-                <b className="font-extrabold">Simulator.</b> Every trait with a figure in the game files is modeled, and copies of a trait stack.
-                Figures the files do not hold are flat assumptions: crit and dodge 1/64, and the AI picks the best expected
-                move, not perfect play. Treat a few points of win rate as a tie.
+                <b className="font-extrabold">Simulator.</b> Every trait with a figure in the game
+                files is modeled, and copies of a trait stack. Figures the files do not hold are
+                flat assumptions: crit and dodge 1/64, and the AI picks the best expected move, not
+                perfect play. Treat a few points of win rate as a tie.
               </li>
             </ul>
           </section>

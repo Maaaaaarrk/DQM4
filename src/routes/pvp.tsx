@@ -1,7 +1,8 @@
 import { useMemo, useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import pvpData from "@/data/dqm4/PvpTeams.json";
-import { familyLabel } from "@/components/family-icon";
+import { FamilyIcon, familyLabel } from "@/components/family-icon";
+import { RankBadge } from "@/components/rank-badge";
 import { MonsterName } from "@/components/monster-name";
 import { MonsterSprite } from "@/components/monster-sprite";
 import { SiteFooter } from "@/components/site-footer";
@@ -133,10 +134,13 @@ function MemberChip({ member }: { member: PvpMember }) {
           <MonsterName id={m.id} />
           <RoleTag role={member.role} />
         </p>
-        <p className="mt-0.5 flex items-center gap-1 text-xs font-bold text-muted">
-          <span className="rounded bg-size-badge px-1 font-display text-[10px] font-extrabold text-white">{member.size}</span>
-          {familyLabel(m.family)} · {m.rank}
-          {member.variant === "selfless" ? " · Selfless only" : ""}
+        <p className="mt-1 flex items-center gap-1.5 text-xs font-bold text-muted">
+          <span className="rounded bg-size-badge px-1 font-display text-[10px] font-extrabold text-white" title={member.size === "L" ? "Large" : "Small"}>
+            {member.size}
+          </span>
+          <FamilyIcon family={m.family} size="sm" />
+          <RankBadge rank={m.rank} />
+          {member.variant === "selfless" ? <span>Selfless only</span> : null}
         </p>
       </div>
     </div>

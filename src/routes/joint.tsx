@@ -68,6 +68,8 @@ const FARM = farmData as {
   ranking: FarmRanked[];
   /** One burster per boss family, with that family's plain bane twice, scored on that family's stand-in boss. */
   families: { family: Family; burster: FarmMember; burst: number; universal: number; runnersUp: { id: string; burst: number }[] }[];
+  /** Support skills grouped by the move a support casts with them before the burst; any skill in a bucket works the same. */
+  skillBuckets?: { move: string; kind: "buff" | "debuff"; trees: string[]; burst: number; recommended: boolean }[];
 };
 
 /** Challenge battles: the support + Attacker duo for long fights. Farming battles: one Magic Burst on round 1. */
@@ -351,6 +353,54 @@ function BursterSwitch({ pick, onPick }: { pick: BursterPick; onPick: (pick: Bur
   );
 }
 
+/** Support skills by the move they cast before the burst. Skills in one bucket give the same result. */
+function SkillBuckets({ buckets }: { buckets: NonNullable<typeof FARM.skillBuckets> }) {
+  const shown = buckets.slice(0, 12);
+  return (
+    <section className="flex flex-col gap-3 rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm text-chrome">
+      <div>
+        <h2 className="font-display text-xl font-extrabold">Support skills, grouped by the buff they cast</h2>
+        <p className="mt-1 text-xs leading-relaxed">
+          Each support casts one move before the burst, and that move is what earns Team Bonus. Skills that teach the
+          same move cast the same buff, so any skill in a bucket gives the same burst: pick whichever your monster
+          already has. Give the three supports three different buckets; the recommended team uses the highlighted ones.
+          The number is the burst with that buff on one of the recommended supports, in place of its own.
+        </p>
+      </div>
+      <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+        {shown.map((b) => (
+          <div
+            key={b.move}
+            className={cn(
+              "rounded-xl border-2 p-3",
+              b.recommended ? "border-chrome bg-gold/40" : "border-gold/40 bg-parchment/60",
+            )}
+          >
+            <div className="flex items-baseline justify-between gap-2">
+              <p className="font-display text-base font-extrabold">
+                {b.move}
+                <span className="ml-1.5 text-xs font-bold text-chrome/70">{b.kind === "debuff" ? "debuff" : "buff"}</span>
+              </p>
+              <p className="font-display text-sm font-extrabold tabular-nums">{thousands(b.burst)}</p>
+            </div>
+            {b.recommended ? <p className="text-xs font-extrabold text-focus">In the recommended team</p> : null}
+            <p className="mt-1 text-xs leading-relaxed">
+              {b.trees.map((tree, index) => (
+                <span key={tree}>
+                  {index > 0 ? ", " : null}
+                  <Link to="/skills" search={{ skill: tree }} className={cn("font-bold", underline)}>
+                    {SKILLS[tree]?.name ?? tree}
+                  </Link>
+                </span>
+              ))}
+            </p>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
+
 function FarmingBattle() {
   const [pick, setPick] = useState<BursterPick>("universal");
   const familyRow = pick === "universal" ? null : FARM.families.find((row) => row.family === pick);
@@ -359,7 +409,6 @@ function FarmingBattle() {
   const bane = familyRow ? (TRAITS[familyRow.burster.accessoryTraits[0]]?.name ?? "") : "";
   const supports = FARM.supports;
   const ranking = FARM.ranking;
-  const traitName = (key: string) => TRAITS[key]?.name ?? key;
   return (
     <>
       <section className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm leading-relaxed text-chrome">
@@ -459,21 +508,21 @@ function FarmingBattle() {
         ))}
       </section>
 
+      {FARM.skillBuckets?.length ? <SkillBuckets buckets={FARM.skillBuckets} /> : null}
+
       <section className="flex flex-col gap-2 rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm text-chrome">
-        <h2 className="font-display text-xl font-extrabold">Top 10 supports</h2>
+        <h2 className="font-display text-xl font-extrabold">Top supports</h2>
         <p className="text-xs">
-          Each monster takes one slot of the recommended team in turn, with that slot's skills, personality, crown, and
-          traits, and its best burst with the Universal burster is listed. Skills move with the slot, so this compares
-          the monsters alone.
+          Each monster takes one slot of the recommended team in turn and keeps that slot's build (skill, personality,
+          crown, and traits), so this compares the monsters alone. Its best burst with the Universal burster is listed.
+          The list runs until every recommended support is shown.
         </p>
         <div className="overflow-x-auto">
-          <table className="w-full min-w-[36rem] border-collapse text-left">
+          <table className="w-full min-w-[24rem] border-collapse text-left">
             <thead className="font-display text-xs font-extrabold tracking-wide text-chrome/70">
               <tr>
                 <th className="py-1.5 pr-2">#</th>
                 <th className="py-1.5 pr-2">Support</th>
-                <th className="py-1.5 pr-2">Skill</th>
-                <th className="py-1.5 pr-2">Personality · accessory traits</th>
                 <th className="py-1.5 pr-2 text-right">HP</th>
                 <th className="py-1.5 pr-2 text-right">MP</th>
                 <th className="py-1.5 text-right">Burst</th>
@@ -494,15 +543,6 @@ function FarmingBattle() {
                         </span>
                       </Link>
                     </td>
-                    <td className="py-1.5 pr-2">
-                      <Link to="/skills" search={{ skill: row.skills[0] }} className={cn("font-bold", underline)}>
-                        {SKILLS[row.skills[0]]?.name ?? row.skills[0]}
-                      </Link>
-                    </td>
-                    <td className="py-1.5 pr-2">
-                      {row.personality}
-                      {row.accessoryTraits.length ? <span className="block text-xs text-chrome/70">{row.accessoryTraits.map(traitName).join(" + ")}</span> : null}
-                    </td>
                     <td className="py-1.5 pr-2 text-right tabular-nums">{thousands(row.hp)}</td>
                     <td className="py-1.5 pr-2 text-right tabular-nums">{thousands(row.mp)}</td>
                     <td className="py-1.5 text-right tabular-nums">{thousands(row.burst)}</td>
@@ -513,9 +553,8 @@ function FarmingBattle() {
           </table>
         </div>
         <p className="text-xs">
-          The highlighted rows are the recommended team: the three small supports with the most MP. Metal Slime and Gem
-          Slime have Metal Skin, which doubles what their buff costs from the shared gauge, so a few monsters with a
-          little less MP edge them out here, by about 1%.
+          The highlighted rows are the recommended team: the three small supports with the most MP. The Time Being scores a
+          little higher because it can act twice in a turn and cast a second buff, even with less MP.
         </p>
       </section>
 

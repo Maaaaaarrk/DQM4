@@ -1,11 +1,11 @@
 {
   "rule": "no cap",
   "rounds": 1,
-  "seeds": 160,
+  "seeds": 200,
   "fixedSupports": true,
-  "burst": 52316,
-  "error": 534,
-  "bonus": 1.99,
+  "burst": 53507,
+  "error": 276,
+  "bonus": 1.91,
   "partyMp": 6204,
   "burster": {
     "id": "gangleclaw",
@@ -31,7 +31,7 @@
       "size": "S",
       "innate": false,
       "skills": [
-        "電撃の極意",
+        "電撃の心",
         "MPアップ４",
         "MPアップ３"
       ],
@@ -49,7 +49,7 @@
       "size": "S",
       "innate": false,
       "skills": [
-        "爆発の極意",
+        "風の加護",
         "MPアップ４",
         "MPアップ３"
       ],
@@ -60,14 +60,14 @@
         "自動MP回復"
       ],
       "hp": 1364,
-      "mp": 1625
+      "mp": 1585
     },
     {
       "id": "gem-slime",
       "size": "S",
       "innate": false,
       "skills": [
-        "慈愛",
+        "光の心",
         "MPアップ４",
         "MPアップ３"
       ],
@@ -78,7 +78,7 @@
         "自動MP回復"
       ],
       "hp": 835,
-      "mp": 1617
+      "mp": 1657
     }
   ],
   "ranking": [
@@ -87,7 +87,7 @@
       "size": "S",
       "innate": false,
       "skills": [
-        "電撃の極意",
+        "電撃の心",
         "MPアップ４",
         "MPアップ３"
       ],
@@ -99,147 +99,14 @@
       ],
       "hp": 1275,
       "mp": 1545,
-      "burst": 53804
-    },
-    {
-      "id": "snipevine",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "爆発の極意",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "自動MP回復"
-      ],
-      "hp": 1522,
-      "mp": 1593,
-      "burst": 53606
-    },
-    {
-      "id": "lips",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "慈愛",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "自動MP回復"
-      ],
-      "hp": 1437,
-      "mp": 1525,
-      "burst": 53604
-    },
-    {
-      "id": "the-darkling",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "電撃の極意",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "自動MP回復"
-      ],
-      "hp": 1410,
-      "mp": 1604,
-      "burst": 53371
-    },
-    {
-      "id": "wight-prince",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "電撃の極意",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "自動MP回復"
-      ],
-      "hp": 1347,
-      "mp": 1601,
-      "burst": 53343
-    },
-    {
-      "id": "gracos",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "慈愛",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "自動MP回復"
-      ],
-      "hp": 1314,
-      "mp": 1307,
-      "burst": 53302
-    },
-    {
-      "id": "wight-king",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "電撃の極意",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "自動MP回復"
-      ],
-      "hp": 1424,
-      "mp": 1596,
-      "burst": 53185
-    },
-    {
-      "id": "cureslime",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "電撃の極意",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "自動MP回復"
-      ],
-      "hp": 1448,
-      "mp": 1572,
-      "burst": 53135
+      "burst": 54365
     },
     {
       "id": "metal-slime",
       "size": "S",
       "innate": false,
       "skills": [
-        "電撃の極意",
+        "電撃の心",
         "MPアップ４",
         "MPアップ３"
       ],
@@ -251,14 +118,14 @@
       ],
       "hp": 720,
       "mp": 1642,
-      "burst": 53058
+      "burst": 53547
     },
     {
       "id": "jester-slime",
       "size": "S",
       "innate": false,
       "skills": [
-        "爆発の極意",
+        "風の加護",
         "MPアップ４",
         "MPアップ３"
       ],
@@ -269,8 +136,141 @@
         "自動MP回復"
       ],
       "hp": 1364,
-      "mp": 1625,
-      "burst": 53058
+      "mp": 1585,
+      "burst": 53547
+    },
+    {
+      "id": "gem-slime",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "光の心",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "自動MP回復"
+      ],
+      "hp": 835,
+      "mp": 1657,
+      "burst": 53547
+    },
+    {
+      "id": "the-darkling",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "電撃の心",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "自動MP回復"
+      ],
+      "hp": 1410,
+      "mp": 1604,
+      "burst": 53381
+    },
+    {
+      "id": "wight-prince",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "電撃の心",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "自動MP回復"
+      ],
+      "hp": 1347,
+      "mp": 1601,
+      "burst": 53370
+    },
+    {
+      "id": "jasper-unbound",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "電撃の心",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "自動MP回復"
+      ],
+      "hp": 1350,
+      "mp": 1416,
+      "burst": 53313
+    },
+    {
+      "id": "leafy-larrikin",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "風の加護",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "自動MP回復"
+      ],
+      "hp": 1360,
+      "mp": 1557,
+      "burst": 53301
+    },
+    {
+      "id": "liquid-metal-slime",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "風の加護",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "自動MP回復"
+      ],
+      "hp": 819,
+      "mp": 1543,
+      "burst": 53275
+    },
+    {
+      "id": "scruffy",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "風の加護",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "自動MP回復"
+      ],
+      "hp": 1478,
+      "mp": 1553,
+      "burst": 53270
     }
   ],
   "families": [
@@ -294,16 +294,16 @@
         "hp": 1456,
         "mp": 1320
       },
-      "burst": 155495,
-      "universal": 48269,
+      "burst": 153823,
+      "universal": 46348,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 136356
+          "burst": 135793
         },
         {
           "id": "bomboulder",
-          "burst": 127371
+          "burst": 135633
         }
       ]
     },
@@ -327,16 +327,16 @@
         "hp": 1456,
         "mp": 1320
       },
-      "burst": 155495,
-      "universal": 48269,
+      "burst": 153823,
+      "universal": 46348,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 136356
+          "burst": 135793
         },
         {
           "id": "bomboulder",
-          "burst": 127371
+          "burst": 135633
         }
       ]
     },
@@ -360,16 +360,16 @@
         "hp": 1456,
         "mp": 1320
       },
-      "burst": 155495,
-      "universal": 48269,
+      "burst": 153823,
+      "universal": 46348,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 136356
+          "burst": 135793
         },
         {
           "id": "bomboulder",
-          "burst": 127371
+          "burst": 135633
         }
       ]
     },
@@ -393,16 +393,16 @@
         "hp": 1456,
         "mp": 1320
       },
-      "burst": 155495,
-      "universal": 48269,
+      "burst": 153823,
+      "universal": 46348,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 136356
+          "burst": 135793
         },
         {
           "id": "bomboulder",
-          "burst": 127371
+          "burst": 135633
         }
       ]
     },
@@ -426,16 +426,16 @@
         "hp": 1456,
         "mp": 1320
       },
-      "burst": 155495,
-      "universal": 48269,
+      "burst": 153823,
+      "universal": 46348,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 136356
+          "burst": 135793
         },
         {
           "id": "bomboulder",
-          "burst": 127371
+          "burst": 135633
         }
       ]
     },
@@ -459,16 +459,16 @@
         "hp": 1456,
         "mp": 1320
       },
-      "burst": 155495,
-      "universal": 48269,
+      "burst": 153823,
+      "universal": 46348,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 136356
+          "burst": 135793
         },
         {
           "id": "bomboulder",
-          "burst": 127371
+          "burst": 135633
         }
       ]
     },
@@ -492,16 +492,16 @@
         "hp": 1456,
         "mp": 1320
       },
-      "burst": 155495,
-      "universal": 48269,
+      "burst": 153823,
+      "universal": 46348,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 136356
+          "burst": 135793
         },
         {
           "id": "bomboulder",
-          "burst": 127371
+          "burst": 135633
         }
       ]
     },
@@ -525,18 +525,313 @@
         "hp": 1456,
         "mp": 1320
       },
-      "burst": 155495,
-      "universal": 48269,
+      "burst": 153823,
+      "universal": 46348,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 136356
+          "burst": 135793
         },
         {
           "id": "bomboulder",
-          "burst": 127371
+          "burst": 135633
         }
       ]
+    }
+  ],
+  "skillBuckets": [
+    {
+      "move": "Kaping",
+      "kind": "buff",
+      "trees": [
+        "光の心",
+        "光の極意"
+      ],
+      "burst": 53512,
+      "recommended": true
+    },
+    {
+      "move": "Acceleratle",
+      "kind": "buff",
+      "trees": [
+        "電撃の心",
+        "電撃の極意",
+        "つむじ風",
+        "しんそく",
+        "ダークホース",
+        "鉄鬼軍王キラゴルド"
+      ],
+      "burst": 53398,
+      "recommended": true
+    },
+    {
+      "move": "Mist Me",
+      "kind": "buff",
+      "trees": [
+        "風の加護",
+        "ワイルド",
+        "護身術",
+        "守護神",
+        "神獣カシャル"
+      ],
+      "burst": 53398,
+      "recommended": true
+    },
+    {
+      "move": "Oomphle",
+      "kind": "buff",
+      "trees": [
+        "火の心",
+        "火の極意",
+        "爆発の心",
+        "爆発の極意",
+        "アッパー",
+        "サムライ",
+        "ジェネラル",
+        "バーニング",
+        "ヒーロー",
+        "賢者",
+        "わたぼう",
+        "コロコロソウル"
+      ],
+      "burst": 52978,
+      "recommended": false
+    },
+    {
+      "move": "Kabuff",
+      "kind": "buff",
+      "trees": [
+        "地の心",
+        "地の極意",
+        "いしあたま",
+        "プリンセス",
+        "ぼうぎょ",
+        "てっぺき",
+        "かたぶつ",
+        "ソーサラー",
+        "インテリ",
+        "神の使い",
+        "王道",
+        "水の安らぎ",
+        "全体回復",
+        "てつじん",
+        "ガーディアン",
+        "シドー",
+        "デスピサロ",
+        "黒騎士",
+        "おたすけヒーロー"
+      ],
+      "burst": 52945,
+      "recommended": false
+    },
+    {
+      "move": "Insulatle",
+      "kind": "buff",
+      "trees": [
+        "風の心",
+        "風の極意",
+        "アンチブレス",
+        "暴風",
+        "慈愛",
+        "プロテクト",
+        "聖鳥テペル",
+        "竜神王"
+      ],
+      "burst": 52575,
+      "recommended": false
+    },
+    {
+      "move": "Bounce",
+      "kind": "buff",
+      "trees": [
+        "まどう",
+        "イブール",
+        "ゾーマ"
+      ],
+      "burst": 52230,
+      "recommended": false
+    },
+    {
+      "move": "Buff",
+      "kind": "buff",
+      "trees": [
+        "ダンサー",
+        "むしのしらせ",
+        "キューピット",
+        "スイート",
+        "ロックスター"
+      ],
+      "burst": 51185,
+      "recommended": false
+    },
+    {
+      "move": "Accelerate",
+      "kind": "buff",
+      "trees": [
+        "スラフォース",
+        "ぬすっと",
+        "一番槍",
+        "きりきり舞",
+        "フリースタイル"
+      ],
+      "burst": 51004,
+      "recommended": false
+    },
+    {
+      "move": "Oomph",
+      "kind": "buff",
+      "trees": [
+        "ちからもち",
+        "魔術",
+        "騎士道",
+        "和心",
+        "プリンス",
+        "サポーター",
+        "パワぷる",
+        "烈火",
+        "ゆうき",
+        "ヘビー級",
+        "くせもの",
+        "屍騎軍王ゾルデ",
+        "デスタムーア",
+        "冥獣王ネルゲル",
+        "ダークドレアム",
+        "混沌術士",
+        "Ｖパワー"
+      ],
+      "burst": 50969,
+      "recommended": false
+    },
+    {
+      "move": "Insulate",
+      "kind": "buff",
+      "trees": [
+        "風の舞",
+        "HP回復",
+        "妖精",
+        "のぼり竜"
+      ],
+      "burst": 50599,
+      "recommended": false
+    },
+    {
+      "move": "Dodgy Dance",
+      "kind": "buff",
+      "trees": [
+        "トリッキー",
+        "マッスル",
+        "カーニバル",
+        "かく乱",
+        "妖魔軍王ブギー",
+        "サージタウス",
+        "超回復SP"
+      ],
+      "burst": 50532,
+      "recommended": false
+    },
+    {
+      "move": "Ping",
+      "kind": "buff",
+      "trees": [
+        "かけだし術士",
+        "アンチスペル",
+        "ジャスティス"
+      ],
+      "burst": 50524,
+      "recommended": false
+    },
+    {
+      "move": "Prezing",
+      "kind": "buff",
+      "trees": [
+        "神聖",
+        "てんのめぐみ",
+        "仙術",
+        "聖鳥エルロ",
+        "神さま",
+        "ラーミア",
+        "剣聖"
+      ],
+      "burst": 49723,
+      "recommended": false
+    },
+    {
+      "move": "Decelerate",
+      "kind": "debuff",
+      "trees": [
+        "アンデッド"
+      ],
+      "burst": 49474,
+      "recommended": false
+    },
+    {
+      "move": "Dazzleflash",
+      "kind": "debuff",
+      "trees": [
+        "エンターテイナー",
+        "ヌメヌメ",
+        "アイドル",
+        "スパークル",
+        "ストーム",
+        "ゴッドブレス",
+        "ムドー"
+      ],
+      "burst": 49398,
+      "recommended": false
+    },
+    {
+      "move": "Sandstorm",
+      "kind": "debuff",
+      "trees": [
+        "ドラゴンソウル",
+        "けもの道",
+        "ヘドロ",
+        "アサシン",
+        "破天荒",
+        "デビルスマイル",
+        "死の誘い"
+      ],
+      "burst": 49392,
+      "recommended": false
+    },
+    {
+      "move": "Dazzle",
+      "kind": "debuff",
+      "trees": [
+        "ナチュラル",
+        "いたずら",
+        "睡魔",
+        "パニック",
+        "みわく",
+        "闇戦士",
+        "ヴェノム",
+        "おじゃま虫",
+        "絶望",
+        "ワルぼう"
+      ],
+      "burst": 49269,
+      "recommended": false
+    },
+    {
+      "move": "Blunt",
+      "kind": "debuff",
+      "trees": [
+        "カース",
+        "ダウナー",
+        "ミステリアス",
+        "誘惑の香り"
+      ],
+      "burst": 49231,
+      "recommended": false
+    },
+    {
+      "move": "Wave of Panic",
+      "kind": "debuff",
+      "trees": [
+        "エスターク"
+      ],
+      "burst": 49143,
+      "recommended": false
     }
   ]
 }

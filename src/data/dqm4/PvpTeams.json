@@ -1,0 +1,3247 @@
+{
+  "generated": "2026-12-05T18:14:17.369Z",
+  "eligible": 580,
+  "seeds": 8,
+  "teams": [
+    {
+      "rank": 1,
+      "score": 0.7416,
+      "robin": {
+        "rate": 0.6987,
+        "games": 936,
+        "rounds": 6
+      },
+      "field": {
+        "rate": 0.8417,
+        "games": 1200
+      },
+      "members": [
+        {
+          "id": "damniuni",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1713,
+            "mp": 501,
+            "attack": 435,
+            "defence": 599,
+            "agility": 541,
+            "wisdom": 754
+          },
+          "actionsPerTurn": {
+            "min": 2,
+            "max": 2
+          },
+          "topActions": [
+            {
+              "name": "Right as Rain",
+              "share": 0.337
+            },
+            {
+              "name": "Prezing",
+              "share": 0.278
+            },
+            {
+              "name": "Blessed Breath",
+              "share": 0.178
+            }
+          ]
+        },
+        {
+          "id": "zoma",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1683,
+            "mp": 794,
+            "attack": 582,
+            "defence": 632,
+            "agility": 542,
+            "wisdom": 849
+          },
+          "actionsPerTurn": {
+            "min": 2,
+            "max": 2
+          },
+          "topActions": [
+            {
+              "name": "Kacrackle",
+              "share": 0.81
+            },
+            {
+              "name": "Ice Age",
+              "share": 0.068
+            },
+            {
+              "name": "Disruptive Wave",
+              "share": 0.058
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "score": 0.7277,
+      "robin": {
+        "rate": 0.6603,
+        "games": 936,
+        "rounds": 6.1
+      },
+      "field": {
+        "rate": 0.885,
+        "games": 1200
+      },
+      "members": [
+        {
+          "id": "liquid-metal-slime",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 831,
+            "mp": 651,
+            "attack": 661,
+            "defence": 1259,
+            "agility": 1049,
+            "wisdom": 882
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Kaboomle",
+              "share": 0.724
+            },
+            {
+              "name": "Attack",
+              "share": 0.102
+            },
+            {
+              "name": "Dazzleflash",
+              "share": 0.051
+            }
+          ]
+        },
+        {
+          "id": "fluffy",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1556,
+            "mp": 616,
+            "attack": 571,
+            "defence": 415,
+            "agility": 616,
+            "wisdom": 448
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Right as Rain",
+              "share": 0.514
+            },
+            {
+              "name": "Oomphle",
+              "share": 0.406
+            },
+            {
+              "name": "Wave of Relief",
+              "share": 0.039
+            }
+          ]
+        },
+        {
+          "id": "calasmos",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1624,
+            "mp": 395,
+            "attack": 649,
+            "defence": 570,
+            "agility": 360,
+            "wisdom": 579
+          },
+          "actionsPerTurn": {
+            "min": 2,
+            "max": 3
+          },
+          "topActions": [
+            {
+              "name": "Hold Fire",
+              "share": 0.549
+            },
+            {
+              "name": "Paralysing Punch",
+              "share": 0.136
+            },
+            {
+              "name": "Poison Attack",
+              "share": 0.085
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "score": 0.6781,
+      "robin": {
+        "rate": 0.5972,
+        "games": 936,
+        "rounds": 6
+      },
+      "field": {
+        "rate": 0.8667,
+        "games": 1200
+      },
+      "members": [
+        {
+          "id": "fluffy",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1556,
+            "mp": 616,
+            "attack": 571,
+            "defence": 415,
+            "agility": 616,
+            "wisdom": 448
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Oomphle",
+              "share": 0.484
+            },
+            {
+              "name": "Right as Rain",
+              "share": 0.432
+            },
+            {
+              "name": "Wave of Relief",
+              "share": 0.048
+            }
+          ]
+        },
+        {
+          "id": "liquid-metal-slime",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 831,
+            "mp": 651,
+            "attack": 661,
+            "defence": 1259,
+            "agility": 1049,
+            "wisdom": 882
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Kaboomle",
+              "share": 0.742
+            },
+            {
+              "name": "Attack",
+              "share": 0.091
+            },
+            {
+              "name": "Dazzleflash",
+              "share": 0.05
+            }
+          ]
+        },
+        {
+          "id": "gracos",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1972,
+            "mp": 623,
+            "attack": 685,
+            "defence": 554,
+            "agility": 511,
+            "wisdom": 597
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 2
+          },
+          "topActions": [
+            {
+              "name": "Seasplitter",
+              "share": 0.541
+            },
+            {
+              "name": "Kasplashle",
+              "share": 0.218
+            },
+            {
+              "name": "Maelstrom",
+              "share": 0.127
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "score": 0.6676,
+      "robin": {
+        "rate": 0.5769,
+        "games": 936,
+        "rounds": 6.8
+      },
+      "field": {
+        "rate": 0.8792,
+        "games": 1200
+      },
+      "members": [
+        {
+          "id": "fluffy",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1556,
+            "mp": 616,
+            "attack": 571,
+            "defence": 415,
+            "agility": 616,
+            "wisdom": 448
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Right as Rain",
+              "share": 0.629
+            },
+            {
+              "name": "Oomphle",
+              "share": 0.248
+            },
+            {
+              "name": "Kabuff",
+              "share": 0.048
+            }
+          ]
+        },
+        {
+          "id": "xenlon",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1724,
+            "mp": 467,
+            "attack": 553,
+            "defence": 516,
+            "agility": 404,
+            "wisdom": 535
+          },
+          "actionsPerTurn": {
+            "min": 2,
+            "max": 3
+          },
+          "topActions": [
+            {
+              "name": "Kazapple",
+              "share": 0.467
+            },
+            {
+              "name": "Attack",
+              "share": 0.334
+            },
+            {
+              "name": "Hellitosis",
+              "share": 0.047
+            }
+          ]
+        },
+        {
+          "id": "liquid-metal-slime",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 831,
+            "mp": 651,
+            "attack": 661,
+            "defence": 1259,
+            "agility": 1049,
+            "wisdom": 882
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Kaboomle",
+              "share": 0.717
+            },
+            {
+              "name": "Attack",
+              "share": 0.109
+            },
+            {
+              "name": "Dazzleflash",
+              "share": 0.065
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "score": 0.6656,
+      "robin": {
+        "rate": 0.5812,
+        "games": 936,
+        "rounds": 5.8
+      },
+      "field": {
+        "rate": 0.8625,
+        "games": 1200
+      },
+      "members": [
+        {
+          "id": "damselfly",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1326,
+            "mp": 452,
+            "attack": 462,
+            "defence": 252,
+            "agility": 804,
+            "wisdom": 503
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Right as Rain",
+              "share": 0.604
+            },
+            {
+              "name": "Insulate",
+              "share": 0.286
+            },
+            {
+              "name": "Buff",
+              "share": 0.049
+            }
+          ]
+        },
+        {
+          "id": "xenlon",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1724,
+            "mp": 467,
+            "attack": 553,
+            "defence": 516,
+            "agility": 404,
+            "wisdom": 535
+          },
+          "actionsPerTurn": {
+            "min": 2,
+            "max": 3
+          },
+          "topActions": [
+            {
+              "name": "Kazapple",
+              "share": 0.504
+            },
+            {
+              "name": "Attack",
+              "share": 0.306
+            },
+            {
+              "name": "Hellitosis",
+              "share": 0.055
+            }
+          ]
+        },
+        {
+          "id": "liquid-metal-slime",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 831,
+            "mp": 651,
+            "attack": 661,
+            "defence": 1259,
+            "agility": 1049,
+            "wisdom": 882
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Kaboomle",
+              "share": 0.767
+            },
+            {
+              "name": "Attack",
+              "share": 0.101
+            },
+            {
+              "name": "Dazzleflash",
+              "share": 0.047
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "score": 0.6631,
+      "robin": {
+        "rate": 0.5705,
+        "games": 936,
+        "rounds": 4.6
+      },
+      "field": {
+        "rate": 0.8792,
+        "games": 1200
+      },
+      "members": [
+        {
+          "id": "fluffy",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1556,
+            "mp": 616,
+            "attack": 571,
+            "defence": 415,
+            "agility": 616,
+            "wisdom": 448
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Right as Rain",
+              "share": 0.517
+            },
+            {
+              "name": "Oomphle",
+              "share": 0.436
+            },
+            {
+              "name": "Wave of Relief",
+              "share": 0.018
+            }
+          ]
+        },
+        {
+          "id": "jasper-unbound",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1350,
+            "mp": 484,
+            "attack": 513,
+            "defence": 544,
+            "agility": 484,
+            "wisdom": 669
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 2
+          },
+          "topActions": [
+            {
+              "name": "Grim Breath",
+              "share": 0.602
+            },
+            {
+              "name": "Blightsplitter",
+              "share": 0.128
+            },
+            {
+              "name": "Power Surge",
+              "share": 0.088
+            }
+          ]
+        },
+        {
+          "id": "estark",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1808,
+            "mp": 347,
+            "attack": 544,
+            "defence": 526,
+            "agility": 386,
+            "wisdom": 395
+          },
+          "actionsPerTurn": {
+            "min": 2,
+            "max": 3
+          },
+          "topActions": [
+            {
+              "name": "Blightsplitter",
+              "share": 0.22
+            },
+            {
+              "name": "Armour Harmer",
+              "share": 0.181
+            },
+            {
+              "name": "Critical Gambit",
+              "share": 0.155
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "score": 0.6579,
+      "robin": {
+        "rate": 0.5524,
+        "games": 936,
+        "rounds": 6.9
+      },
+      "field": {
+        "rate": 0.9042,
+        "games": 1200
+      },
+      "members": [
+        {
+          "id": "liquid-metal-slime",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 831,
+            "mp": 651,
+            "attack": 661,
+            "defence": 1259,
+            "agility": 1049,
+            "wisdom": 882
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Kaboomle",
+              "share": 0.736
+            },
+            {
+              "name": "Attack",
+              "share": 0.101
+            },
+            {
+              "name": "Thin Air",
+              "share": 0.042
+            }
+          ]
+        },
+        {
+          "id": "zoma",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1683,
+            "mp": 794,
+            "attack": 582,
+            "defence": 632,
+            "agility": 542,
+            "wisdom": 849
+          },
+          "actionsPerTurn": {
+            "min": 2,
+            "max": 2
+          },
+          "topActions": [
+            {
+              "name": "Kacrackle",
+              "share": 0.772
+            },
+            {
+              "name": "Ice Age",
+              "share": 0.091
+            },
+            {
+              "name": "Disruptive Wave",
+              "share": 0.077
+            }
+          ]
+        },
+        {
+          "id": "fluffy",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1556,
+            "mp": 616,
+            "attack": 571,
+            "defence": 415,
+            "agility": 616,
+            "wisdom": 448
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Right as Rain",
+              "share": 0.5
+            },
+            {
+              "name": "Oomphle",
+              "share": 0.434
+            },
+            {
+              "name": "Wave of Relief",
+              "share": 0.04
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "score": 0.6569,
+      "robin": {
+        "rate": 0.5588,
+        "games": 936,
+        "rounds": 4.8
+      },
+      "field": {
+        "rate": 0.8858,
+        "games": 1200
+      },
+      "members": [
+        {
+          "id": "the-archeagle-michelos",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1457,
+            "mp": 564,
+            "attack": 508,
+            "defence": 405,
+            "agility": 517,
+            "wisdom": 612
+          },
+          "actionsPerTurn": {
+            "min": 2,
+            "max": 3
+          },
+          "topActions": [
+            {
+              "name": "Big Banga",
+              "share": 0.69
+            },
+            {
+              "name": "Moreheal",
+              "share": 0.133
+            },
+            {
+              "name": "Prezing",
+              "share": 0.082
+            }
+          ]
+        },
+        {
+          "id": "zoma",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1683,
+            "mp": 794,
+            "attack": 582,
+            "defence": 632,
+            "agility": 542,
+            "wisdom": 849
+          },
+          "actionsPerTurn": {
+            "min": 2,
+            "max": 2
+          },
+          "topActions": [
+            {
+              "name": "Kacrackle",
+              "share": 0.766
+            },
+            {
+              "name": "Ice Age",
+              "share": 0.12
+            },
+            {
+              "name": "Disruptive Wave",
+              "share": 0.061
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "score": 0.6541,
+      "robin": {
+        "rate": 0.5502,
+        "games": 936,
+        "rounds": 4.4
+      },
+      "field": {
+        "rate": 0.8967,
+        "games": 1200
+      },
+      "members": [
+        {
+          "id": "fluffy",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1556,
+            "mp": 616,
+            "attack": 571,
+            "defence": 415,
+            "agility": 616,
+            "wisdom": 448
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Right as Rain",
+              "share": 0.493
+            },
+            {
+              "name": "Oomphle",
+              "share": 0.296
+            },
+            {
+              "name": "Kabuff",
+              "share": 0.127
+            }
+          ]
+        },
+        {
+          "id": "chiron",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1508,
+            "mp": 478,
+            "attack": 623,
+            "defence": 518,
+            "agility": 509,
+            "wisdom": 605
+          },
+          "actionsPerTurn": {
+            "min": 2,
+            "max": 3
+          },
+          "topActions": [
+            {
+              "name": "Attack",
+              "share": 0.669
+            },
+            {
+              "name": "Lightning Storm",
+              "share": 0.143
+            },
+            {
+              "name": "Frost Fangs",
+              "share": 0.101
+            }
+          ]
+        },
+        {
+          "id": "gem-slime",
+          "size": "S",
+          "variant": "selfless",
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 835,
+            "mp": 725,
+            "attack": 539,
+            "defence": 1318,
+            "agility": 1153,
+            "wisdom": 1120
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Selflessness",
+              "share": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "score": 0.6399,
+      "robin": {
+        "rate": 0.5331,
+        "games": 936,
+        "rounds": 3.8
+      },
+      "field": {
+        "rate": 0.8892,
+        "games": 1200
+      },
+      "members": [
+        {
+          "id": "linlin-mushi",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1310,
+            "mp": 444,
+            "attack": 504,
+            "defence": 413,
+            "agility": 685,
+            "wisdom": 595
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Oomph",
+              "share": 0.467
+            },
+            {
+              "name": "Insulate",
+              "share": 0.359
+            },
+            {
+              "name": "Midheal",
+              "share": 0.108
+            }
+          ]
+        },
+        {
+          "id": "chiron",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1508,
+            "mp": 478,
+            "attack": 623,
+            "defence": 518,
+            "agility": 509,
+            "wisdom": 605
+          },
+          "actionsPerTurn": {
+            "min": 2,
+            "max": 3
+          },
+          "topActions": [
+            {
+              "name": "Attack",
+              "share": 0.695
+            },
+            {
+              "name": "Lightning Storm",
+              "share": 0.106
+            },
+            {
+              "name": "Frost Fangs",
+              "share": 0.099
+            }
+          ]
+        },
+        {
+          "id": "metal-king-slime",
+          "size": "S",
+          "variant": "selfless",
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 878,
+            "mp": 653,
+            "attack": 455,
+            "defence": 1284,
+            "agility": 1274,
+            "wisdom": 760
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Selflessness",
+              "share": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "score": 0.6381,
+      "robin": {
+        "rate": 0.5577,
+        "games": 936,
+        "rounds": 4.2
+      },
+      "field": {
+        "rate": 0.8258,
+        "games": 1200
+      },
+      "members": [
+        {
+          "id": "fluffy",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1556,
+            "mp": 616,
+            "attack": 571,
+            "defence": 415,
+            "agility": 616,
+            "wisdom": 448
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Right as Rain",
+              "share": 0.505
+            },
+            {
+              "name": "Oomphle",
+              "share": 0.413
+            },
+            {
+              "name": "Kabuff",
+              "share": 0.025
+            }
+          ]
+        },
+        {
+          "id": "gracos",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1972,
+            "mp": 623,
+            "attack": 685,
+            "defence": 554,
+            "agility": 511,
+            "wisdom": 597
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 2
+          },
+          "topActions": [
+            {
+              "name": "Seasplitter",
+              "share": 0.51
+            },
+            {
+              "name": "Kasplashle",
+              "share": 0.214
+            },
+            {
+              "name": "Maelstrom",
+              "share": 0.162
+            }
+          ]
+        },
+        {
+          "id": "jasper-unbound",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1350,
+            "mp": 484,
+            "attack": 513,
+            "defence": 544,
+            "agility": 484,
+            "wisdom": 669
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 2
+          },
+          "topActions": [
+            {
+              "name": "Grim Breath",
+              "share": 0.494
+            },
+            {
+              "name": "Knuckle Sandwich",
+              "share": 0.154
+            },
+            {
+              "name": "Power Surge",
+              "share": 0.101
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "score": 0.6337,
+      "robin": {
+        "rate": 0.5395,
+        "games": 936,
+        "rounds": 6.5
+      },
+      "field": {
+        "rate": 0.8533,
+        "games": 1200
+      },
+      "members": [
+        {
+          "id": "chiron",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1508,
+            "mp": 478,
+            "attack": 623,
+            "defence": 518,
+            "agility": 509,
+            "wisdom": 605
+          },
+          "actionsPerTurn": {
+            "min": 2,
+            "max": 3
+          },
+          "topActions": [
+            {
+              "name": "Attack",
+              "share": 0.797
+            },
+            {
+              "name": "Lightning Storm",
+              "share": 0.071
+            },
+            {
+              "name": "Frost Fangs",
+              "share": 0.063
+            }
+          ]
+        },
+        {
+          "id": "liquid-metal-slime",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 831,
+            "mp": 651,
+            "attack": 661,
+            "defence": 1259,
+            "agility": 1049,
+            "wisdom": 882
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Kaboomle",
+              "share": 0.688
+            },
+            {
+              "name": "Attack",
+              "share": 0.099
+            },
+            {
+              "name": "Dazzleflash",
+              "share": 0.057
+            }
+          ]
+        },
+        {
+          "id": "fluffy",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1556,
+            "mp": 616,
+            "attack": 571,
+            "defence": 415,
+            "agility": 616,
+            "wisdom": 448
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Oomphle",
+              "share": 0.493
+            },
+            {
+              "name": "Right as Rain",
+              "share": 0.433
+            },
+            {
+              "name": "Wave of Relief",
+              "share": 0.04
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "score": 0.6322,
+      "robin": {
+        "rate": 0.5288,
+        "games": 936,
+        "rounds": 5.1
+      },
+      "field": {
+        "rate": 0.8733,
+        "games": 1200
+      },
+      "members": [
+        {
+          "id": "hellspawn",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1391,
+            "mp": 514,
+            "attack": 461,
+            "defence": 739,
+            "agility": 578,
+            "wisdom": 739
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Burning Breath",
+              "share": 0.662
+            },
+            {
+              "name": "Withering Look",
+              "share": 0.157
+            },
+            {
+              "name": "Sleep Attack",
+              "share": 0.064
+            }
+          ]
+        },
+        {
+          "id": "nokturnus",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 2000,
+            "mp": 569,
+            "attack": 846,
+            "defence": 564,
+            "agility": 632,
+            "wisdom": 576
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 2
+          },
+          "topActions": [
+            {
+              "name": "Armour Harmer",
+              "share": 0.629
+            },
+            {
+              "name": "Falcon Slash",
+              "share": 0.119
+            },
+            {
+              "name": "Parallax",
+              "share": 0.104
+            }
+          ]
+        },
+        {
+          "id": "fluffy",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1556,
+            "mp": 616,
+            "attack": 571,
+            "defence": 415,
+            "agility": 616,
+            "wisdom": 448
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Right as Rain",
+              "share": 0.488
+            },
+            {
+              "name": "Oomphle",
+              "share": 0.292
+            },
+            {
+              "name": "Kabuff",
+              "share": 0.13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "score": 0.6314,
+      "robin": {
+        "rate": 0.5353,
+        "games": 936,
+        "rounds": 5.4
+      },
+      "field": {
+        "rate": 0.8558,
+        "games": 1200
+      },
+      "members": [
+        {
+          "id": "calasmos",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1624,
+            "mp": 395,
+            "attack": 649,
+            "defence": 570,
+            "agility": 360,
+            "wisdom": 579
+          },
+          "actionsPerTurn": {
+            "min": 2,
+            "max": 3
+          },
+          "topActions": [
+            {
+              "name": "Hold Fire",
+              "share": 0.5
+            },
+            {
+              "name": "Paralysing Punch",
+              "share": 0.169
+            },
+            {
+              "name": "Attack",
+              "share": 0.099
+            }
+          ]
+        },
+        {
+          "id": "the-archeagle-michelos",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1457,
+            "mp": 564,
+            "attack": 508,
+            "defence": 405,
+            "agility": 517,
+            "wisdom": 612
+          },
+          "actionsPerTurn": {
+            "min": 2,
+            "max": 3
+          },
+          "topActions": [
+            {
+              "name": "Big Banga",
+              "share": 0.782
+            },
+            {
+              "name": "Moreheal",
+              "share": 0.105
+            },
+            {
+              "name": "Prezing",
+              "share": 0.043
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "score": 0.6307,
+      "robin": {
+        "rate": 0.5299,
+        "games": 936,
+        "rounds": 5.2
+      },
+      "field": {
+        "rate": 0.8658,
+        "games": 1200
+      },
+      "members": [
+        {
+          "id": "king-jester-slime",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1381,
+            "mp": 546,
+            "attack": 568,
+            "defence": 461,
+            "agility": 621,
+            "wisdom": 728
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Kasizzle",
+              "share": 0.615
+            },
+            {
+              "name": "Black Breath",
+              "share": 0.166
+            },
+            {
+              "name": "Power Surge",
+              "share": 0.125
+            }
+          ]
+        },
+        {
+          "id": "fluffy",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1556,
+            "mp": 616,
+            "attack": 571,
+            "defence": 415,
+            "agility": 616,
+            "wisdom": 448
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Right as Rain",
+              "share": 0.601
+            },
+            {
+              "name": "Oomphle",
+              "share": 0.224
+            },
+            {
+              "name": "Kabuff",
+              "share": 0.128
+            }
+          ]
+        },
+        {
+          "id": "zoma",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1683,
+            "mp": 794,
+            "attack": 582,
+            "defence": 632,
+            "agility": 542,
+            "wisdom": 849
+          },
+          "actionsPerTurn": {
+            "min": 2,
+            "max": 2
+          },
+          "topActions": [
+            {
+              "name": "Kacrackle",
+              "share": 0.773
+            },
+            {
+              "name": "Ice Age",
+              "share": 0.114
+            },
+            {
+              "name": "Disruptive Wave",
+              "share": 0.041
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "score": 0.6289,
+      "robin": {
+        "rate": 0.5395,
+        "games": 936,
+        "rounds": 5.1
+      },
+      "field": {
+        "rate": 0.8375,
+        "games": 1200
+      },
+      "members": [
+        {
+          "id": "hellspawn",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1391,
+            "mp": 514,
+            "attack": 461,
+            "defence": 739,
+            "agility": 578,
+            "wisdom": 739
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Burning Breath",
+              "share": 0.644
+            },
+            {
+              "name": "Withering Look",
+              "share": 0.174
+            },
+            {
+              "name": "Sleep Attack",
+              "share": 0.085
+            }
+          ]
+        },
+        {
+          "id": "fluffy",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1556,
+            "mp": 616,
+            "attack": 571,
+            "defence": 415,
+            "agility": 616,
+            "wisdom": 448
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Right as Rain",
+              "share": 0.427
+            },
+            {
+              "name": "Oomphle",
+              "share": 0.334
+            },
+            {
+              "name": "Kabuff",
+              "share": 0.15
+            }
+          ]
+        },
+        {
+          "id": "gracos",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1972,
+            "mp": 623,
+            "attack": 685,
+            "defence": 554,
+            "agility": 511,
+            "wisdom": 597
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 2
+          },
+          "topActions": [
+            {
+              "name": "Seasplitter",
+              "share": 0.452
+            },
+            {
+              "name": "Kasplashle",
+              "share": 0.246
+            },
+            {
+              "name": "Maelstrom",
+              "share": 0.164
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "score": 0.628,
+      "robin": {
+        "rate": 0.5182,
+        "games": 936,
+        "rounds": 4.8
+      },
+      "field": {
+        "rate": 0.8842,
+        "games": 1200
+      },
+      "members": [
+        {
+          "id": "chiron",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1508,
+            "mp": 478,
+            "attack": 623,
+            "defence": 518,
+            "agility": 509,
+            "wisdom": 605
+          },
+          "actionsPerTurn": {
+            "min": 2,
+            "max": 3
+          },
+          "topActions": [
+            {
+              "name": "Attack",
+              "share": 0.751
+            },
+            {
+              "name": "Lightning Storm",
+              "share": 0.131
+            },
+            {
+              "name": "Frost Fangs",
+              "share": 0.055
+            }
+          ]
+        },
+        {
+          "id": "liquid-metal-slime",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 831,
+            "mp": 651,
+            "attack": 661,
+            "defence": 1259,
+            "agility": 1049,
+            "wisdom": 882
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Kaboomle",
+              "share": 0.77
+            },
+            {
+              "name": "Thin Air",
+              "share": 0.065
+            },
+            {
+              "name": "Dazzleflash",
+              "share": 0.055
+            }
+          ]
+        },
+        {
+          "id": "gem-slime",
+          "size": "S",
+          "variant": "selfless",
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 835,
+            "mp": 725,
+            "attack": 539,
+            "defence": 1318,
+            "agility": 1153,
+            "wisdom": 1120
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Selflessness",
+              "share": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "score": 0.6275,
+      "robin": {
+        "rate": 0.5224,
+        "games": 936,
+        "rounds": 3.7
+      },
+      "field": {
+        "rate": 0.8725,
+        "games": 1200
+      },
+      "members": [
+        {
+          "id": "linlin-mushi",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1310,
+            "mp": 444,
+            "attack": 504,
+            "defence": 413,
+            "agility": 685,
+            "wisdom": 595
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Oomph",
+              "share": 0.491
+            },
+            {
+              "name": "Insulate",
+              "share": 0.346
+            },
+            {
+              "name": "Midheal",
+              "share": 0.106
+            }
+          ]
+        },
+        {
+          "id": "gem-slime",
+          "size": "S",
+          "variant": "selfless",
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 835,
+            "mp": 725,
+            "attack": 539,
+            "defence": 1318,
+            "agility": 1153,
+            "wisdom": 1120
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Selflessness",
+              "share": 1
+            }
+          ]
+        },
+        {
+          "id": "chiron",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1508,
+            "mp": 478,
+            "attack": 623,
+            "defence": 518,
+            "agility": 509,
+            "wisdom": 605
+          },
+          "actionsPerTurn": {
+            "min": 2,
+            "max": 3
+          },
+          "topActions": [
+            {
+              "name": "Attack",
+              "share": 0.699
+            },
+            {
+              "name": "Lightning Storm",
+              "share": 0.109
+            },
+            {
+              "name": "Frost Fangs",
+              "share": 0.094
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "score": 0.6267,
+      "robin": {
+        "rate": 0.5321,
+        "games": 936,
+        "rounds": 5
+      },
+      "field": {
+        "rate": 0.8475,
+        "games": 1200
+      },
+      "members": [
+        {
+          "id": "nokturnus",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 2000,
+            "mp": 569,
+            "attack": 846,
+            "defence": 564,
+            "agility": 632,
+            "wisdom": 576
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 2
+          },
+          "topActions": [
+            {
+              "name": "Armour Harmer",
+              "share": 0.641
+            },
+            {
+              "name": "Falcon Slash",
+              "share": 0.12
+            },
+            {
+              "name": "Parallax",
+              "share": 0.107
+            }
+          ]
+        },
+        {
+          "id": "fluffy",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1556,
+            "mp": 616,
+            "attack": 571,
+            "defence": 415,
+            "agility": 616,
+            "wisdom": 448
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Right as Rain",
+              "share": 0.48
+            },
+            {
+              "name": "Oomphle",
+              "share": 0.341
+            },
+            {
+              "name": "Kabuff",
+              "share": 0.098
+            }
+          ]
+        },
+        {
+          "id": "rashaverak",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1483,
+            "mp": 385,
+            "attack": 648,
+            "defence": 582,
+            "agility": 560,
+            "wisdom": 571
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Burning Breath",
+              "share": 0.625
+            },
+            {
+              "name": "Hellitosis",
+              "share": 0.123
+            },
+            {
+              "name": "Grim Breath",
+              "share": 0.092
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "score": 0.6244,
+      "robin": {
+        "rate": 0.5321,
+        "games": 936,
+        "rounds": 5.4
+      },
+      "field": {
+        "rate": 0.84,
+        "games": 1200
+      },
+      "members": [
+        {
+          "id": "fluffy",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1556,
+            "mp": 616,
+            "attack": 571,
+            "defence": 415,
+            "agility": 616,
+            "wisdom": 448
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Right as Rain",
+              "share": 0.528
+            },
+            {
+              "name": "Oomphle",
+              "share": 0.255
+            },
+            {
+              "name": "Kabuff",
+              "share": 0.124
+            }
+          ]
+        },
+        {
+          "id": "xenlon",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1724,
+            "mp": 467,
+            "attack": 553,
+            "defence": 516,
+            "agility": 404,
+            "wisdom": 535
+          },
+          "actionsPerTurn": {
+            "min": 2,
+            "max": 3
+          },
+          "topActions": [
+            {
+              "name": "Kazapple",
+              "share": 0.413
+            },
+            {
+              "name": "Attack",
+              "share": 0.409
+            },
+            {
+              "name": "Hellitosis",
+              "share": 0.059
+            }
+          ]
+        },
+        {
+          "id": "rashaverak",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1483,
+            "mp": 385,
+            "attack": 648,
+            "defence": 582,
+            "agility": 560,
+            "wisdom": 571
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Burning Breath",
+              "share": 0.549
+            },
+            {
+              "name": "Hellitosis",
+              "share": 0.127
+            },
+            {
+              "name": "Grim Breath",
+              "share": 0.121
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "score": 0.6237,
+      "robin": {
+        "rate": 0.515,
+        "games": 936,
+        "rounds": 5
+      },
+      "field": {
+        "rate": 0.8775,
+        "games": 1200
+      },
+      "members": [
+        {
+          "id": "liquid-metal-slime",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 831,
+            "mp": 651,
+            "attack": 661,
+            "defence": 1259,
+            "agility": 1049,
+            "wisdom": 882
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Kaboomle",
+              "share": 0.775
+            },
+            {
+              "name": "Thin Air",
+              "share": 0.075
+            },
+            {
+              "name": "Dazzleflash",
+              "share": 0.055
+            }
+          ]
+        },
+        {
+          "id": "chiron",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1508,
+            "mp": 478,
+            "attack": 623,
+            "defence": 518,
+            "agility": 509,
+            "wisdom": 605
+          },
+          "actionsPerTurn": {
+            "min": 2,
+            "max": 3
+          },
+          "topActions": [
+            {
+              "name": "Attack",
+              "share": 0.76
+            },
+            {
+              "name": "Lightning Storm",
+              "share": 0.124
+            },
+            {
+              "name": "Frost Fangs",
+              "share": 0.053
+            }
+          ]
+        },
+        {
+          "id": "metal-king-slime",
+          "size": "S",
+          "variant": "selfless",
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 878,
+            "mp": 653,
+            "attack": 455,
+            "defence": 1284,
+            "agility": 1274,
+            "wisdom": 760
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Selflessness",
+              "share": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "score": 0.618,
+      "robin": {
+        "rate": 0.5032,
+        "games": 936,
+        "rounds": 3.8
+      },
+      "field": {
+        "rate": 0.8858,
+        "games": 1200
+      },
+      "members": [
+        {
+          "id": "chiron",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1508,
+            "mp": 478,
+            "attack": 623,
+            "defence": 518,
+            "agility": 509,
+            "wisdom": 605
+          },
+          "actionsPerTurn": {
+            "min": 2,
+            "max": 3
+          },
+          "topActions": [
+            {
+              "name": "Attack",
+              "share": 0.56
+            },
+            {
+              "name": "Lightning Storm",
+              "share": 0.199
+            },
+            {
+              "name": "Frost Fangs",
+              "share": 0.134
+            }
+          ]
+        },
+        {
+          "id": "the-archeagle-michelos",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1457,
+            "mp": 564,
+            "attack": 508,
+            "defence": 405,
+            "agility": 517,
+            "wisdom": 612
+          },
+          "actionsPerTurn": {
+            "min": 2,
+            "max": 3
+          },
+          "topActions": [
+            {
+              "name": "Big Banga",
+              "share": 0.638
+            },
+            {
+              "name": "Moreheal",
+              "share": 0.194
+            },
+            {
+              "name": "Prezing",
+              "share": 0.07
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 23,
+      "score": 0.6152,
+      "robin": {
+        "rate": 0.5021,
+        "games": 936,
+        "rounds": 4.6
+      },
+      "field": {
+        "rate": 0.8792,
+        "games": 1200
+      },
+      "members": [
+        {
+          "id": "fluffy",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1556,
+            "mp": 616,
+            "attack": 571,
+            "defence": 415,
+            "agility": 616,
+            "wisdom": 448
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Right as Rain",
+              "share": 0.563
+            },
+            {
+              "name": "Oomphle",
+              "share": 0.378
+            },
+            {
+              "name": "Kabuff",
+              "share": 0.021
+            }
+          ]
+        },
+        {
+          "id": "nokturnus",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 2000,
+            "mp": 569,
+            "attack": 846,
+            "defence": 564,
+            "agility": 632,
+            "wisdom": 576
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 2
+          },
+          "topActions": [
+            {
+              "name": "Armour Harmer",
+              "share": 0.644
+            },
+            {
+              "name": "Parallax",
+              "share": 0.147
+            },
+            {
+              "name": "Falcon Slash",
+              "share": 0.106
+            }
+          ]
+        },
+        {
+          "id": "jasper-unbound",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1350,
+            "mp": 484,
+            "attack": 513,
+            "defence": 544,
+            "agility": 484,
+            "wisdom": 669
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 2
+          },
+          "topActions": [
+            {
+              "name": "Grim Breath",
+              "share": 0.446
+            },
+            {
+              "name": "Blightsplitter",
+              "share": 0.227
+            },
+            {
+              "name": "Knuckle Sandwich",
+              "share": 0.126
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 24,
+      "score": 0.6145,
+      "robin": {
+        "rate": 0.4989,
+        "games": 936,
+        "rounds": 4.8
+      },
+      "field": {
+        "rate": 0.8842,
+        "games": 1200
+      },
+      "members": [
+        {
+          "id": "fluffy",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1556,
+            "mp": 616,
+            "attack": 571,
+            "defence": 415,
+            "agility": 616,
+            "wisdom": 448
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Right as Rain",
+              "share": 0.542
+            },
+            {
+              "name": "Oomphle",
+              "share": 0.378
+            },
+            {
+              "name": "Kabuff",
+              "share": 0.033
+            }
+          ]
+        },
+        {
+          "id": "calasmos",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1624,
+            "mp": 395,
+            "attack": 649,
+            "defence": 570,
+            "agility": 360,
+            "wisdom": 579
+          },
+          "actionsPerTurn": {
+            "min": 2,
+            "max": 3
+          },
+          "topActions": [
+            {
+              "name": "Hold Fire",
+              "share": 0.49
+            },
+            {
+              "name": "Paralysing Punch",
+              "share": 0.177
+            },
+            {
+              "name": "Attack",
+              "share": 0.088
+            }
+          ]
+        },
+        {
+          "id": "jasper-unbound",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1350,
+            "mp": 484,
+            "attack": 513,
+            "defence": 544,
+            "agility": 484,
+            "wisdom": 669
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 2
+          },
+          "topActions": [
+            {
+              "name": "Grim Breath",
+              "share": 0.473
+            },
+            {
+              "name": "Knuckle Sandwich",
+              "share": 0.154
+            },
+            {
+              "name": "Blightsplitter",
+              "share": 0.111
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 25,
+      "score": 0.6142,
+      "robin": {
+        "rate": 0.5224,
+        "games": 936,
+        "rounds": 5.7
+      },
+      "field": {
+        "rate": 0.8283,
+        "games": 1200
+      },
+      "members": [
+        {
+          "id": "fluffy",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1556,
+            "mp": 616,
+            "attack": 571,
+            "defence": 415,
+            "agility": 616,
+            "wisdom": 448
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Right as Rain",
+              "share": 0.511
+            },
+            {
+              "name": "Kabuff",
+              "share": 0.234
+            },
+            {
+              "name": "Oomphle",
+              "share": 0.151
+            }
+          ]
+        },
+        {
+          "id": "hellspawn",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1391,
+            "mp": 514,
+            "attack": 461,
+            "defence": 739,
+            "agility": 578,
+            "wisdom": 739
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Burning Breath",
+              "share": 0.578
+            },
+            {
+              "name": "Withering Look",
+              "share": 0.208
+            },
+            {
+              "name": "Blightsplitter",
+              "share": 0.075
+            }
+          ]
+        },
+        {
+          "id": "xenlon",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1724,
+            "mp": 467,
+            "attack": 553,
+            "defence": 516,
+            "agility": 404,
+            "wisdom": 535
+          },
+          "actionsPerTurn": {
+            "min": 2,
+            "max": 3
+          },
+          "topActions": [
+            {
+              "name": "Attack",
+              "share": 0.405
+            },
+            {
+              "name": "Kazapple",
+              "share": 0.392
+            },
+            {
+              "name": "Hellitosis",
+              "share": 0.066
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 26,
+      "score": 0.612,
+      "robin": {
+        "rate": 0.516,
+        "games": 936,
+        "rounds": 5.1
+      },
+      "field": {
+        "rate": 0.8358,
+        "games": 1200
+      },
+      "members": [
+        {
+          "id": "zoma",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1683,
+            "mp": 794,
+            "attack": 582,
+            "defence": 632,
+            "agility": 542,
+            "wisdom": 849
+          },
+          "actionsPerTurn": {
+            "min": 2,
+            "max": 2
+          },
+          "topActions": [
+            {
+              "name": "Kacrackle",
+              "share": 0.705
+            },
+            {
+              "name": "Ice Age",
+              "share": 0.131
+            },
+            {
+              "name": "Disruptive Wave",
+              "share": 0.069
+            }
+          ]
+        },
+        {
+          "id": "fluffy",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1556,
+            "mp": 616,
+            "attack": 571,
+            "defence": 415,
+            "agility": 616,
+            "wisdom": 448
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Right as Rain",
+              "share": 0.484
+            },
+            {
+              "name": "Oomphle",
+              "share": 0.334
+            },
+            {
+              "name": "Kabuff",
+              "share": 0.084
+            }
+          ]
+        },
+        {
+          "id": "hellspawn",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1391,
+            "mp": 514,
+            "attack": 461,
+            "defence": 739,
+            "agility": 578,
+            "wisdom": 739
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Burning Breath",
+              "share": 0.682
+            },
+            {
+              "name": "Withering Look",
+              "share": 0.146
+            },
+            {
+              "name": "Sleep Attack",
+              "share": 0.087
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 27,
+      "score": 0.6117,
+      "robin": {
+        "rate": 0.5128,
+        "games": 936,
+        "rounds": 4.7
+      },
+      "field": {
+        "rate": 0.8425,
+        "games": 1200
+      },
+      "members": [
+        {
+          "id": "jasper-unbound",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1350,
+            "mp": 484,
+            "attack": 513,
+            "defence": 544,
+            "agility": 484,
+            "wisdom": 669
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 2
+          },
+          "topActions": [
+            {
+              "name": "Grim Breath",
+              "share": 0.507
+            },
+            {
+              "name": "Blightsplitter",
+              "share": 0.181
+            },
+            {
+              "name": "Knuckle Sandwich",
+              "share": 0.123
+            }
+          ]
+        },
+        {
+          "id": "fluffy",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1556,
+            "mp": 616,
+            "attack": 571,
+            "defence": 415,
+            "agility": 616,
+            "wisdom": 448
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Right as Rain",
+              "share": 0.626
+            },
+            {
+              "name": "Oomphle",
+              "share": 0.303
+            },
+            {
+              "name": "Kabuff",
+              "share": 0.031
+            }
+          ]
+        },
+        {
+          "id": "xenlon",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1724,
+            "mp": 467,
+            "attack": 553,
+            "defence": 516,
+            "agility": 404,
+            "wisdom": 535
+          },
+          "actionsPerTurn": {
+            "min": 2,
+            "max": 3
+          },
+          "topActions": [
+            {
+              "name": "Kazapple",
+              "share": 0.487
+            },
+            {
+              "name": "Attack",
+              "share": 0.336
+            },
+            {
+              "name": "Hellitosis",
+              "share": 0.066
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 28,
+      "score": 0.6093,
+      "robin": {
+        "rate": 0.4893,
+        "games": 936,
+        "rounds": 6.7
+      },
+      "field": {
+        "rate": 0.8892,
+        "games": 1200
+      },
+      "members": [
+        {
+          "id": "liquid-metal-slime",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 831,
+            "mp": 651,
+            "attack": 661,
+            "defence": 1259,
+            "agility": 1049,
+            "wisdom": 882
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Kaboomle",
+              "share": 0.771
+            },
+            {
+              "name": "Attack",
+              "share": 0.087
+            },
+            {
+              "name": "Thin Air",
+              "share": 0.039
+            }
+          ]
+        },
+        {
+          "id": "fluffy",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1556,
+            "mp": 616,
+            "attack": 571,
+            "defence": 415,
+            "agility": 616,
+            "wisdom": 448
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Right as Rain",
+              "share": 0.482
+            },
+            {
+              "name": "Oomphle",
+              "share": 0.462
+            },
+            {
+              "name": "Wave of Relief",
+              "share": 0.037
+            }
+          ]
+        },
+        {
+          "id": "estark",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1808,
+            "mp": 347,
+            "attack": 544,
+            "defence": 526,
+            "agility": 386,
+            "wisdom": 395
+          },
+          "actionsPerTurn": {
+            "min": 2,
+            "max": 3
+          },
+          "topActions": [
+            {
+              "name": "Blightsplitter",
+              "share": 0.22
+            },
+            {
+              "name": "Gigagash",
+              "share": 0.192
+            },
+            {
+              "name": "Attack",
+              "share": 0.155
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 29,
+      "score": 0.6073,
+      "robin": {
+        "rate": 0.4936,
+        "games": 936,
+        "rounds": 3.8
+      },
+      "field": {
+        "rate": 0.8725,
+        "games": 1200
+      },
+      "members": [
+        {
+          "id": "hellspawn",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1391,
+            "mp": 514,
+            "attack": 461,
+            "defence": 739,
+            "agility": 578,
+            "wisdom": 739
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Burning Breath",
+              "share": 0.694
+            },
+            {
+              "name": "Withering Look",
+              "share": 0.149
+            },
+            {
+              "name": "Sleep Attack",
+              "share": 0.064
+            }
+          ]
+        },
+        {
+          "id": "fluffy",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1556,
+            "mp": 616,
+            "attack": 571,
+            "defence": 415,
+            "agility": 616,
+            "wisdom": 448
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Right as Rain",
+              "share": 0.433
+            },
+            {
+              "name": "Oomphle",
+              "share": 0.392
+            },
+            {
+              "name": "Kabuff",
+              "share": 0.101
+            }
+          ]
+        },
+        {
+          "id": "chiron",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1508,
+            "mp": 478,
+            "attack": 623,
+            "defence": 518,
+            "agility": 509,
+            "wisdom": 605
+          },
+          "actionsPerTurn": {
+            "min": 2,
+            "max": 3
+          },
+          "topActions": [
+            {
+              "name": "Attack",
+              "share": 0.661
+            },
+            {
+              "name": "Frost Fangs",
+              "share": 0.147
+            },
+            {
+              "name": "Lightning Storm",
+              "share": 0.1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 30,
+      "score": 0.6055,
+      "robin": {
+        "rate": 0.4936,
+        "games": 936,
+        "rounds": 5.6
+      },
+      "field": {
+        "rate": 0.8667,
+        "games": 1200
+      },
+      "members": [
+        {
+          "id": "metal-king-slime",
+          "size": "S",
+          "variant": "selfless",
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 878,
+            "mp": 653,
+            "attack": 455,
+            "defence": 1284,
+            "agility": 1274,
+            "wisdom": 760
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Selflessness",
+              "share": 1
+            }
+          ]
+        },
+        {
+          "id": "lucifus-eagle-of-death",
+          "size": "L",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 1556,
+            "mp": 538,
+            "attack": 535,
+            "defence": 378,
+            "agility": 570,
+            "wisdom": 526
+          },
+          "actionsPerTurn": {
+            "min": 2,
+            "max": 3
+          },
+          "topActions": [
+            {
+              "name": "Hold Fire",
+              "share": 0.742
+            },
+            {
+              "name": "Disruptive Wave",
+              "share": 0.057
+            },
+            {
+              "name": "Burning Breath",
+              "share": 0.043
+            }
+          ]
+        },
+        {
+          "id": "liquid-metal-slime",
+          "size": "S",
+          "variant": null,
+          "boosters": [],
+          "accessory": null,
+          "stats": {
+            "hp": 831,
+            "mp": 651,
+            "attack": 661,
+            "defence": 1259,
+            "agility": 1049,
+            "wisdom": 882
+          },
+          "actionsPerTurn": {
+            "min": 1,
+            "max": 1
+          },
+          "topActions": [
+            {
+              "name": "Kaboomle",
+              "share": 0.775
+            },
+            {
+              "name": "Attack",
+              "share": 0.081
+            },
+            {
+              "name": "Thin Air",
+              "share": 0.051
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -20,6 +20,7 @@ import { Route as MapsRouteImport } from './routes/maps'
 import { Route as MonsterRouteImport } from './routes/monster'
 import { Route as MonstersRouteImport } from './routes/monsters'
 import { Route as PersonalitiesRouteImport } from './routes/personalities'
+import { Route as PvpRouteImport } from './routes/pvp'
 import { Route as SkillsRouteImport } from './routes/skills'
 import { Route as TeamRouteImport } from './routes/team'
 import { Route as GatesIndexRouteImport } from './routes/gates.index'
@@ -80,6 +81,11 @@ const PersonalitiesRoute = PersonalitiesRouteImport.update({
   path: '/personalities',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PvpRoute = PvpRouteImport.update({
+  id: '/pvp',
+  path: '/pvp',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SkillsRoute = SkillsRouteImport.update({
   id: '/skills',
   path: '/skills',
@@ -113,6 +119,7 @@ export interface FileRoutesByFullPath {
   '/monster': typeof MonsterRoute
   '/monsters': typeof MonstersRoute
   '/personalities': typeof PersonalitiesRoute
+  '/pvp': typeof PvpRoute
   '/skills': typeof SkillsRoute
   '/team': typeof TeamRoute
   '/gates/$gate': typeof GatesGateRoute
@@ -129,6 +136,7 @@ export interface FileRoutesByTo {
   '/monster': typeof MonsterRoute
   '/monsters': typeof MonstersRoute
   '/personalities': typeof PersonalitiesRoute
+  '/pvp': typeof PvpRoute
   '/skills': typeof SkillsRoute
   '/team': typeof TeamRoute
   '/gates/$gate': typeof GatesGateRoute
@@ -147,6 +155,7 @@ export interface FileRoutesById {
   '/monster': typeof MonsterRoute
   '/monsters': typeof MonstersRoute
   '/personalities': typeof PersonalitiesRoute
+  '/pvp': typeof PvpRoute
   '/skills': typeof SkillsRoute
   '/team': typeof TeamRoute
   '/gates/$gate': typeof GatesGateRoute
@@ -166,6 +175,7 @@ export interface FileRouteTypes {
     | '/monster'
     | '/monsters'
     | '/personalities'
+    | '/pvp'
     | '/skills'
     | '/team'
     | '/gates/$gate'
@@ -182,6 +192,7 @@ export interface FileRouteTypes {
     | '/monster'
     | '/monsters'
     | '/personalities'
+    | '/pvp'
     | '/skills'
     | '/team'
     | '/gates/$gate'
@@ -199,6 +210,7 @@ export interface FileRouteTypes {
     | '/monster'
     | '/monsters'
     | '/personalities'
+    | '/pvp'
     | '/skills'
     | '/team'
     | '/gates/$gate'
@@ -217,6 +229,7 @@ export interface RootRouteChildren {
   MonsterRoute: typeof MonsterRoute
   MonstersRoute: typeof MonstersRoute
   PersonalitiesRoute: typeof PersonalitiesRoute
+  PvpRoute: typeof PvpRoute
   SkillsRoute: typeof SkillsRoute
   TeamRoute: typeof TeamRoute
 }
@@ -300,6 +313,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PersonalitiesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/pvp': {
+      id: '/pvp'
+      path: '/pvp'
+      fullPath: '/pvp'
+      preLoaderRoute: typeof PvpRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/skills': {
       id: '/skills'
       path: '/skills'
@@ -355,6 +375,7 @@ const rootRouteChildren: RootRouteChildren = {
   MonsterRoute: MonsterRoute,
   MonstersRoute: MonstersRoute,
   PersonalitiesRoute: PersonalitiesRoute,
+  PvpRoute: PvpRoute,
   SkillsRoute: SkillsRoute,
   TeamRoute: TeamRoute,
 }

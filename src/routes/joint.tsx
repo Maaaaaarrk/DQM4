@@ -422,8 +422,8 @@ function FarmingBattle() {
             body: "Give it the lowest agility in the party, so every buff lands first. It casts nothing but Magic Burst.",
           },
           {
-            title: "Why Black Dragon",
-            body: "Rocket Start (×1.2 early in the fight) and Ultra Crafty Sizzer, which lowers the boss's light resistance. Small monsters have no Über bane, so Black Dragon stays the burster for every family and only its accessory changes. Skip Sizzmeister and the other MP savers: they cut what Magic Burst spends.",
+            title: "Why Gangleclaw",
+            body: "Magic Burst is a light spell. Gangleclaw has Sizzmeister (×1.15 light damage; Magic Burst still spends every MP), Ultra Crafty Sizzer for more light damage, and Big Bully (×1.2 on large bosses). Small monsters have no Über bane, so Gangleclaw stays the burster for every family and only its accessory changes.",
           },
           {
             title: "One skill each",

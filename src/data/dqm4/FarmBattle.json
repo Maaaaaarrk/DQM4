@@ -3,12 +3,12 @@
   "rounds": 1,
   "seeds": 96,
   "fragileHp": 1000,
-  "burst": 29501,
-  "error": 328,
+  "burst": 34561,
+  "error": 383,
   "bonus": 2.05,
-  "partyMp": 5978,
+  "partyMp": 6095,
   "burster": {
-    "id": "black-dragon",
+    "id": "gangleclaw",
     "size": "S",
     "innate": false,
     "skills": [
@@ -19,14 +19,14 @@
     "personality": "Visionary",
     "accessory": "crown-of-magic",
     "accessoryTraits": [],
-    "hp": 1552,
-    "mp": 1203
+    "hp": 1456,
+    "mp": 1320
   },
   "families": [
     {
       "family": "boss",
       "burster": {
-        "id": "black-dragon",
+        "id": "gangleclaw",
         "size": "S",
         "innate": false,
         "skills": [
@@ -40,16 +40,16 @@
           "ハテナキラー",
           "ハテナキラー"
         ],
-        "hp": 1552,
-        "mp": 1203
+        "hp": 1456,
+        "mp": 1320
       },
-      "burst": 115101,
-      "universal": 27385
+      "burst": 131212,
+      "universal": 30972
     },
     {
       "family": "slime",
       "burster": {
-        "id": "black-dragon",
+        "id": "gangleclaw",
         "size": "S",
         "innate": false,
         "skills": [
@@ -63,16 +63,16 @@
           "スライムキラー",
           "スライムキラー"
         ],
-        "hp": 1552,
-        "mp": 1203
+        "hp": 1456,
+        "mp": 1320
       },
-      "burst": 115101,
-      "universal": 27385
+      "burst": 131212,
+      "universal": 30972
     },
     {
       "family": "dragon",
       "burster": {
-        "id": "black-dragon",
+        "id": "gangleclaw",
         "size": "S",
         "innate": false,
         "skills": [
@@ -86,16 +86,16 @@
           "ドラゴンキラー",
           "ドラゴンキラー"
         ],
-        "hp": 1552,
-        "mp": 1203
+        "hp": 1456,
+        "mp": 1320
       },
-      "burst": 115101,
-      "universal": 27385
+      "burst": 131212,
+      "universal": 30972
     },
     {
       "family": "nature",
       "burster": {
-        "id": "black-dragon",
+        "id": "gangleclaw",
         "size": "S",
         "innate": false,
         "skills": [
@@ -109,16 +109,16 @@
           "自然キラー",
           "自然キラー"
         ],
-        "hp": 1552,
-        "mp": 1203
+        "hp": 1456,
+        "mp": 1320
       },
-      "burst": 115101,
-      "universal": 27385
+      "burst": 131212,
+      "universal": 30972
     },
     {
       "family": "beast",
       "burster": {
-        "id": "black-dragon",
+        "id": "gangleclaw",
         "size": "S",
         "innate": false,
         "skills": [
@@ -132,16 +132,16 @@
           "魔獣キラー",
           "魔獣キラー"
         ],
-        "hp": 1552,
-        "mp": 1203
+        "hp": 1456,
+        "mp": 1320
       },
-      "burst": 115101,
-      "universal": 27385
+      "burst": 131212,
+      "universal": 30972
     },
     {
       "family": "material",
       "burster": {
-        "id": "black-dragon",
+        "id": "gangleclaw",
         "size": "S",
         "innate": false,
         "skills": [
@@ -155,16 +155,16 @@
           "物質キラー",
           "物質キラー"
         ],
-        "hp": 1552,
-        "mp": 1203
+        "hp": 1456,
+        "mp": 1320
       },
-      "burst": 115101,
-      "universal": 27385
+      "burst": 131212,
+      "universal": 30972
     },
     {
       "family": "demon",
       "burster": {
-        "id": "black-dragon",
+        "id": "gangleclaw",
         "size": "S",
         "innate": false,
         "skills": [
@@ -178,16 +178,16 @@
           "悪魔キラー",
           "悪魔キラー"
         ],
-        "hp": 1552,
-        "mp": 1203
+        "hp": 1456,
+        "mp": 1320
       },
-      "burst": 115101,
-      "universal": 27385
+      "burst": 131212,
+      "universal": 30972
     },
     {
       "family": "undead",
       "burster": {
-        "id": "black-dragon",
+        "id": "gangleclaw",
         "size": "S",
         "innate": false,
         "skills": [
@@ -201,11 +201,11 @@
           "ゾンビキラー",
           "ゾンビキラー"
         ],
-        "hp": 1552,
-        "mp": 1203
+        "hp": 1456,
+        "mp": 1320
       },
-      "burst": 115101,
-      "universal": 27385
+      "burst": 131212,
+      "universal": 30972
     }
   ],
   "supports": [
@@ -271,7 +271,7 @@
       "hp": 1522,
       "mp": 1613,
       "fragile": false,
-      "burst": 29501
+      "burst": 34561
     },
     {
       "id": "jester-slime",
@@ -288,7 +288,7 @@
       "hp": 1364,
       "mp": 1617,
       "fragile": false,
-      "burst": 29501
+      "burst": 34561
     },
     {
       "id": "the-time-being",
@@ -305,78 +305,44 @@
       "hp": 1275,
       "mp": 1545,
       "fragile": false,
-      "burst": 29501
-    },
-    {
-      "id": "bubble-slime",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "インテリ",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [],
-      "hp": 1447,
-      "mp": 1555,
-      "fragile": false,
-      "burst": 29460
-    },
-    {
-      "id": "woebergine",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "インテリ",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [],
-      "hp": 1366,
-      "mp": 1505,
-      "fragile": false,
-      "burst": 29275
-    },
-    {
-      "id": "odd-cob",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "インテリ",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [],
-      "hp": 1310,
-      "mp": 1446,
-      "fragile": false,
-      "burst": 29026
-    },
-    {
-      "id": "lump-wizard",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "ソーサラー",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [],
-      "hp": 1346,
-      "mp": 1465,
-      "fragile": false,
-      "burst": 28976
+      "burst": 34561
     },
     {
       "id": "metal-slime",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "わたぼう",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [],
+      "hp": 720,
+      "mp": 1602,
+      "fragile": true,
+      "burst": 34427
+    },
+    {
+      "id": "skellyfish",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "全体回復",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [],
+      "hp": 1438,
+      "mp": 1575,
+      "fragile": false,
+      "burst": 34348
+    },
+    {
+      "id": "jasper-unbound",
       "size": "S",
       "innate": false,
       "skills": [
@@ -387,10 +353,44 @@
       "personality": "Visionary",
       "accessory": "crown-of-magic",
       "accessoryTraits": [],
-      "hp": 720,
-      "mp": 1642,
-      "fragile": true,
-      "burst": 28889
+      "hp": 1350,
+      "mp": 1416,
+      "fragile": false,
+      "burst": 33886
+    },
+    {
+      "id": "professaurus",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "インテリ",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [],
+      "hp": 1427,
+      "mp": 1407,
+      "fragile": false,
+      "burst": 33882
+    },
+    {
+      "id": "lump-wizard",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "インテリ",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [],
+      "hp": 1346,
+      "mp": 1405,
+      "fragile": false,
+      "burst": 33879
     },
     {
       "id": "gem-slime",
@@ -407,7 +407,7 @@
       "hp": 835,
       "mp": 1657,
       "fragile": true,
-      "burst": 28859
+      "burst": 33572
     },
     {
       "id": "box-slime",
@@ -424,22 +424,22 @@
       "hp": 1430,
       "mp": 1577,
       "fragile": false,
-      "burst": 28858
+      "burst": 33547
     }
   ],
   "best": {
-    "burst": 29634,
+    "burst": 34561,
     "supports": [
       {
-        "id": "gem-slime",
-        "fragile": true
-      },
-      {
-        "id": "metal-slime",
-        "fragile": true
+        "id": "snipevine",
+        "fragile": false
       },
       {
         "id": "jester-slime",
+        "fragile": false
+      },
+      {
+        "id": "the-time-being",
         "fragile": false
       }
     ]

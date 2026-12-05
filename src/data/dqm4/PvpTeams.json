@@ -1,25 +1,46 @@
 {
   "generated": "2026-12-05T18:14:17.369Z",
   "eligible": 580,
-  "seeds": 8,
+  "stages": {
+    "builds": 593,
+    "searches": 2,
+    "population": 800,
+    "generations": 30,
+    "teamsTried": 33680,
+    "finalistsPerSearch": [
+      300,
+      300
+    ],
+    "finalTeams": 118,
+    "field": 150,
+    "seeds": 8,
+    "battles": 10770000,
+    "finalBattles": 252032
+  },
   "teams": [
     {
       "rank": 1,
       "score": 0.7416,
       "robin": {
         "rate": 0.6987,
+        "wins": 654,
+        "draws": 80,
         "games": 936,
         "rounds": 6
       },
       "field": {
         "rate": 0.8417,
+        "wins": 1010,
+        "draws": 42,
         "games": 1200
       },
       "members": [
         {
           "id": "damniuni",
           "size": "L",
+          "defaultSize": "S",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -34,6 +55,14 @@
             "min": 2,
             "max": 2
           },
+          "traits": [
+            "Ultra Crafty Banger",
+            "Tactical Commander",
+            "Decontaminate",
+            "Rando-Buff",
+            "Critical Theorist",
+            "Random Act of Kindness"
+          ],
           "topActions": [
             {
               "name": "Right as Rain",
@@ -46,13 +75,19 @@
             {
               "name": "Blessed Breath",
               "share": 0.178
+            },
+            {
+              "name": "Defend",
+              "share": 0.059
             }
           ]
         },
         {
           "id": "zoma",
           "size": "L",
+          "defaultSize": "L",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -67,6 +102,15 @@
             "min": 2,
             "max": 2
           },
+          "traits": [
+            "Rando-Disrupt",
+            "Tactical Commander",
+            "Late Bloomer",
+            "Ultra Crafty Cracker",
+            "Ultra Crafty Zammer",
+            "Crackmeister",
+            "Auto-Restora"
+          ],
           "topActions": [
             {
               "name": "Kacrackle",
@@ -79,6 +123,10 @@
             {
               "name": "Disruptive Wave",
               "share": 0.058
+            },
+            {
+              "name": "Slowstorm",
+              "share": 0.025
             }
           ]
         }
@@ -89,18 +137,24 @@
       "score": 0.7277,
       "robin": {
         "rate": 0.6603,
+        "wins": 618,
+        "draws": 184,
         "games": 936,
         "rounds": 6.1
       },
       "field": {
         "rate": 0.885,
+        "wins": 1062,
+        "draws": 98,
         "games": 1200
       },
       "members": [
         {
           "id": "liquid-metal-slime",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -115,6 +169,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Metal Skin",
+            "Rando-Accel",
+            "Ultra Crafty Banger"
+          ],
           "topActions": [
             {
               "name": "Kaboomle",
@@ -127,13 +186,19 @@
             {
               "name": "Dazzleflash",
               "share": 0.051
+            },
+            {
+              "name": "Thin Air",
+              "share": 0.047
             }
           ]
         },
         {
           "id": "fluffy",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "heal",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -148,6 +213,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Strangely Alluring",
+            "Zinger Zongwriter",
+            "Benefaction"
+          ],
           "topActions": [
             {
               "name": "Right as Rain",
@@ -160,13 +230,19 @@
             {
               "name": "Wave of Relief",
               "share": 0.039
+            },
+            {
+              "name": "Kabuff",
+              "share": 0.021
             }
           ]
         },
         {
           "id": "calasmos",
           "size": "L",
+          "defaultSize": "L",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -181,6 +257,14 @@
             "min": 2,
             "max": 3
           },
+          "traits": [
+            "Desperate Measures",
+            "Tactical Titan",
+            "Slick Skin",
+            "Ultra Crafty Zammer",
+            "Rando-Panic",
+            "Crafty Devil"
+          ],
           "topActions": [
             {
               "name": "Hold Fire",
@@ -193,6 +277,10 @@
             {
               "name": "Poison Attack",
               "share": 0.085
+            },
+            {
+              "name": "Kaboomle",
+              "share": 0.073
             }
           ]
         }
@@ -203,18 +291,24 @@
       "score": 0.6781,
       "robin": {
         "rate": 0.5972,
+        "wins": 559,
+        "draws": 176,
         "games": 936,
         "rounds": 6
       },
       "field": {
         "rate": 0.8667,
+        "wins": 1040,
+        "draws": 96,
         "games": 1200
       },
       "members": [
         {
           "id": "fluffy",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "heal",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -229,6 +323,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Strangely Alluring",
+            "Zinger Zongwriter",
+            "Benefaction"
+          ],
           "topActions": [
             {
               "name": "Oomphle",
@@ -241,13 +340,19 @@
             {
               "name": "Wave of Relief",
               "share": 0.048
+            },
+            {
+              "name": "Kabuff",
+              "share": 0.017
             }
           ]
         },
         {
           "id": "liquid-metal-slime",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -262,6 +367,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Metal Skin",
+            "Rando-Accel",
+            "Ultra Crafty Banger"
+          ],
           "topActions": [
             {
               "name": "Kaboomle",
@@ -274,13 +384,19 @@
             {
               "name": "Dazzleflash",
               "share": 0.05
+            },
+            {
+              "name": "Thin Air",
+              "share": 0.041
             }
           ]
         },
         {
           "id": "gracos",
           "size": "L",
+          "defaultSize": "S",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -295,6 +411,14 @@
             "min": 1,
             "max": 2
           },
+          "traits": [
+            "Tactical Trooper",
+            "Splishmeister",
+            "Unhealthy Advantage",
+            "Ultra Crafty Splasher",
+            "Rando-Mister",
+            "Strong Starter"
+          ],
           "topActions": [
             {
               "name": "Seasplitter",
@@ -307,6 +431,10 @@
             {
               "name": "Maelstrom",
               "share": 0.127
+            },
+            {
+              "name": "Tidal Wave",
+              "share": 0.049
             }
           ]
         }
@@ -317,18 +445,24 @@
       "score": 0.6676,
       "robin": {
         "rate": 0.5769,
+        "wins": 540,
+        "draws": 292,
         "games": 936,
         "rounds": 6.8
       },
       "field": {
         "rate": 0.8792,
+        "wins": 1055,
+        "draws": 105,
         "games": 1200
       },
       "members": [
         {
           "id": "fluffy",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "heal",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -343,6 +477,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Strangely Alluring",
+            "Zinger Zongwriter",
+            "Benefaction"
+          ],
           "topActions": [
             {
               "name": "Right as Rain",
@@ -355,13 +494,19 @@
             {
               "name": "Kabuff",
               "share": 0.048
+            },
+            {
+              "name": "Wave of Relief",
+              "share": 0.042
             }
           ]
         },
         {
           "id": "xenlon",
           "size": "L",
+          "defaultSize": "L",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -376,6 +521,14 @@
             "min": 2,
             "max": 3
           },
+          "traits": [
+            "Last Gasp",
+            "Tactical Titan",
+            "Instavincibility",
+            "Ultra Crafty Zapper",
+            "Late Bloomer",
+            "Rando-Disrupt"
+          ],
           "topActions": [
             {
               "name": "Kazapple",
@@ -388,13 +541,19 @@
             {
               "name": "Hellitosis",
               "share": 0.047
+            },
+            {
+              "name": "Wave of Relief",
+              "share": 0.045
             }
           ]
         },
         {
           "id": "liquid-metal-slime",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -409,6 +568,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Metal Skin",
+            "Rando-Accel",
+            "Ultra Crafty Banger"
+          ],
           "topActions": [
             {
               "name": "Kaboomle",
@@ -421,6 +585,10 @@
             {
               "name": "Dazzleflash",
               "share": 0.065
+            },
+            {
+              "name": "Thin Air",
+              "share": 0.042
             }
           ]
         }
@@ -431,18 +599,24 @@
       "score": 0.6656,
       "robin": {
         "rate": 0.5812,
+        "wins": 544,
+        "draws": 156,
         "games": 936,
         "rounds": 5.8
       },
       "field": {
         "rate": 0.8625,
+        "wins": 1035,
+        "draws": 83,
         "games": 1200
       },
       "members": [
         {
           "id": "damselfly",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "support",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -457,6 +631,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Ultra Crafty Dazzler",
+            "Benefaction",
+            "Stunning Skin"
+          ],
           "topActions": [
             {
               "name": "Right as Rain",
@@ -469,13 +648,19 @@
             {
               "name": "Buff",
               "share": 0.049
+            },
+            {
+              "name": "War Cry",
+              "share": 0.047
             }
           ]
         },
         {
           "id": "xenlon",
           "size": "L",
+          "defaultSize": "L",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -490,6 +675,14 @@
             "min": 2,
             "max": 3
           },
+          "traits": [
+            "Last Gasp",
+            "Tactical Titan",
+            "Instavincibility",
+            "Ultra Crafty Zapper",
+            "Late Bloomer",
+            "Rando-Disrupt"
+          ],
           "topActions": [
             {
               "name": "Kazapple",
@@ -502,13 +695,19 @@
             {
               "name": "Hellitosis",
               "share": 0.055
+            },
+            {
+              "name": "Wave of Relief",
+              "share": 0.045
             }
           ]
         },
         {
           "id": "liquid-metal-slime",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -523,6 +722,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Metal Skin",
+            "Rando-Accel",
+            "Ultra Crafty Banger"
+          ],
           "topActions": [
             {
               "name": "Kaboomle",
@@ -535,6 +739,10 @@
             {
               "name": "Dazzleflash",
               "share": 0.047
+            },
+            {
+              "name": "Thin Air",
+              "share": 0.035
             }
           ]
         }
@@ -545,18 +753,24 @@
       "score": 0.6631,
       "robin": {
         "rate": 0.5705,
+        "wins": 534,
+        "draws": 46,
         "games": 936,
         "rounds": 4.6
       },
       "field": {
         "rate": 0.8792,
+        "wins": 1055,
+        "draws": 45,
         "games": 1200
       },
       "members": [
         {
           "id": "fluffy",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "heal",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -571,6 +785,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Strangely Alluring",
+            "Zinger Zongwriter",
+            "Benefaction"
+          ],
           "topActions": [
             {
               "name": "Right as Rain",
@@ -583,13 +802,19 @@
             {
               "name": "Wave of Relief",
               "share": 0.018
+            },
+            {
+              "name": "Attack",
+              "share": 0.017
             }
           ]
         },
         {
           "id": "jasper-unbound",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -604,6 +829,11 @@
             "min": 1,
             "max": 2
           },
+          "traits": [
+            "Tactical Trooper",
+            "Ultra Crafty Zammer",
+            "Personal Grudge"
+          ],
           "topActions": [
             {
               "name": "Grim Breath",
@@ -616,13 +846,19 @@
             {
               "name": "Power Surge",
               "share": 0.088
+            },
+            {
+              "name": "Knuckle Sandwich",
+              "share": 0.079
             }
           ]
         },
         {
           "id": "estark",
           "size": "L",
+          "defaultSize": "L",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -637,6 +873,15 @@
             "min": 2,
             "max": 3
           },
+          "traits": [
+            "Crafty Devil",
+            "Tactical Titan",
+            "Critical Sensation",
+            "Sleep Twitch",
+            "Rando-Disrupt",
+            "Late Bloomer",
+            "Auto-Restora"
+          ],
           "topActions": [
             {
               "name": "Blightsplitter",
@@ -649,6 +894,10 @@
             {
               "name": "Critical Gambit",
               "share": 0.155
+            },
+            {
+              "name": "Attack",
+              "share": 0.147
             }
           ]
         }
@@ -659,18 +908,24 @@
       "score": 0.6579,
       "robin": {
         "rate": 0.5524,
+        "wins": 517,
+        "draws": 240,
         "games": 936,
         "rounds": 6.9
       },
       "field": {
         "rate": 0.9042,
+        "wins": 1085,
+        "draws": 71,
         "games": 1200
       },
       "members": [
         {
           "id": "liquid-metal-slime",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -685,6 +940,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Metal Skin",
+            "Rando-Accel",
+            "Ultra Crafty Banger"
+          ],
           "topActions": [
             {
               "name": "Kaboomle",
@@ -697,13 +957,19 @@
             {
               "name": "Thin Air",
               "share": 0.042
+            },
+            {
+              "name": "Skysplitter",
+              "share": 0.04
             }
           ]
         },
         {
           "id": "zoma",
           "size": "L",
+          "defaultSize": "L",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -718,6 +984,15 @@
             "min": 2,
             "max": 2
           },
+          "traits": [
+            "Rando-Disrupt",
+            "Tactical Commander",
+            "Late Bloomer",
+            "Ultra Crafty Cracker",
+            "Ultra Crafty Zammer",
+            "Crackmeister",
+            "Auto-Restora"
+          ],
           "topActions": [
             {
               "name": "Kacrackle",
@@ -730,13 +1005,19 @@
             {
               "name": "Disruptive Wave",
               "share": 0.077
+            },
+            {
+              "name": "Slowstorm",
+              "share": 0.024
             }
           ]
         },
         {
           "id": "fluffy",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "heal",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -751,6 +1032,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Strangely Alluring",
+            "Zinger Zongwriter",
+            "Benefaction"
+          ],
           "topActions": [
             {
               "name": "Right as Rain",
@@ -763,6 +1049,10 @@
             {
               "name": "Wave of Relief",
               "share": 0.04
+            },
+            {
+              "name": "Attack",
+              "share": 0.01
             }
           ]
         }
@@ -773,18 +1063,24 @@
       "score": 0.6569,
       "robin": {
         "rate": 0.5588,
+        "wins": 523,
+        "draws": 19,
         "games": 936,
         "rounds": 4.8
       },
       "field": {
         "rate": 0.8858,
+        "wins": 1063,
+        "draws": 50,
         "games": 1200
       },
       "members": [
         {
           "id": "the-archeagle-michelos",
           "size": "L",
+          "defaultSize": "L",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -799,6 +1095,14 @@
             "min": 2,
             "max": 3
           },
+          "traits": [
+            "Random Act of Kindness",
+            "Tactical Titan",
+            "Decontaminate",
+            "Health Professional",
+            "Zinger Zongwriter",
+            "Last Gasp"
+          ],
           "topActions": [
             {
               "name": "Big Banga",
@@ -811,13 +1115,19 @@
             {
               "name": "Prezing",
               "share": 0.082
+            },
+            {
+              "name": "Kazapple",
+              "share": 0.034
             }
           ]
         },
         {
           "id": "zoma",
           "size": "L",
+          "defaultSize": "L",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -832,6 +1142,15 @@
             "min": 2,
             "max": 2
           },
+          "traits": [
+            "Rando-Disrupt",
+            "Tactical Commander",
+            "Late Bloomer",
+            "Ultra Crafty Cracker",
+            "Ultra Crafty Zammer",
+            "Crackmeister",
+            "Auto-Restora"
+          ],
           "topActions": [
             {
               "name": "Kacrackle",
@@ -844,6 +1163,10 @@
             {
               "name": "Disruptive Wave",
               "share": 0.061
+            },
+            {
+              "name": "Slowstorm",
+              "share": 0.023
             }
           ]
         }
@@ -854,18 +1177,24 @@
       "score": 0.6541,
       "robin": {
         "rate": 0.5502,
+        "wins": 515,
+        "draws": 70,
         "games": 936,
         "rounds": 4.4
       },
       "field": {
         "rate": 0.8967,
+        "wins": 1076,
+        "draws": 38,
         "games": 1200
       },
       "members": [
         {
           "id": "fluffy",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "heal",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -880,6 +1209,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Strangely Alluring",
+            "Zinger Zongwriter",
+            "Benefaction"
+          ],
           "topActions": [
             {
               "name": "Right as Rain",
@@ -892,13 +1226,19 @@
             {
               "name": "Kabuff",
               "share": 0.127
+            },
+            {
+              "name": "Attack",
+              "share": 0.072
             }
           ]
         },
         {
           "id": "chiron",
           "size": "L",
+          "defaultSize": "L",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -913,6 +1253,16 @@
             "min": 2,
             "max": 3
           },
+          "traits": [
+            "Hit Squad x6",
+            "Tactical Titan",
+            "Ultra Crafty Debilitator",
+            "Weedy Touch",
+            "Decontaminate",
+            "Collective Punishment",
+            "Ultra Antitoxidant",
+            "Ultra Clear Thinker"
+          ],
           "topActions": [
             {
               "name": "Attack",
@@ -925,13 +1275,19 @@
             {
               "name": "Frost Fangs",
               "share": 0.101
+            },
+            {
+              "name": "Paralysing Punch",
+              "share": 0.078
             }
           ]
         },
         {
           "id": "gem-slime",
           "size": "S",
+          "defaultSize": "S",
           "variant": "selfless",
+          "role": "selfless",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -946,6 +1302,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Metal Skin",
+            "Glowing Skin",
+            "Close Scraper"
+          ],
           "topActions": [
             {
               "name": "Selflessness",
@@ -960,18 +1321,24 @@
       "score": 0.6399,
       "robin": {
         "rate": 0.5331,
+        "wins": 499,
+        "draws": 62,
         "games": 936,
         "rounds": 3.8
       },
       "field": {
         "rate": 0.8892,
+        "wins": 1067,
+        "draws": 30,
         "games": 1200
       },
       "members": [
         {
           "id": "linlin-mushi",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "heal",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -986,6 +1353,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Zinger Zongwriter",
+            "Evasive Impulse",
+            "Detox"
+          ],
           "topActions": [
             {
               "name": "Oomph",
@@ -998,13 +1370,19 @@
             {
               "name": "Midheal",
               "share": 0.108
+            },
+            {
+              "name": "Attack",
+              "share": 0.034
             }
           ]
         },
         {
           "id": "chiron",
           "size": "L",
+          "defaultSize": "L",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -1019,6 +1397,16 @@
             "min": 2,
             "max": 3
           },
+          "traits": [
+            "Hit Squad x6",
+            "Tactical Titan",
+            "Ultra Crafty Debilitator",
+            "Weedy Touch",
+            "Decontaminate",
+            "Collective Punishment",
+            "Ultra Antitoxidant",
+            "Ultra Clear Thinker"
+          ],
           "topActions": [
             {
               "name": "Attack",
@@ -1031,13 +1419,19 @@
             {
               "name": "Frost Fangs",
               "share": 0.099
+            },
+            {
+              "name": "Paralysing Punch",
+              "share": 0.081
             }
           ]
         },
         {
           "id": "metal-king-slime",
           "size": "S",
+          "defaultSize": "S",
           "variant": "selfless",
+          "role": "selfless",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -1052,6 +1446,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Metal Skin",
+            "Ultra Crafty Spellbinder",
+            "Ultra Crafty Debilitator"
+          ],
           "topActions": [
             {
               "name": "Selflessness",
@@ -1066,18 +1465,24 @@
       "score": 0.6381,
       "robin": {
         "rate": 0.5577,
+        "wins": 522,
+        "draws": 30,
         "games": 936,
         "rounds": 4.2
       },
       "field": {
         "rate": 0.8258,
+        "wins": 991,
+        "draws": 50,
         "games": 1200
       },
       "members": [
         {
           "id": "fluffy",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "heal",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -1092,6 +1497,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Strangely Alluring",
+            "Zinger Zongwriter",
+            "Benefaction"
+          ],
           "topActions": [
             {
               "name": "Right as Rain",
@@ -1104,13 +1514,19 @@
             {
               "name": "Kabuff",
               "share": 0.025
+            },
+            {
+              "name": "Tingle",
+              "share": 0.023
             }
           ]
         },
         {
           "id": "gracos",
           "size": "L",
+          "defaultSize": "S",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -1125,6 +1541,14 @@
             "min": 1,
             "max": 2
           },
+          "traits": [
+            "Tactical Trooper",
+            "Splishmeister",
+            "Unhealthy Advantage",
+            "Ultra Crafty Splasher",
+            "Rando-Mister",
+            "Strong Starter"
+          ],
           "topActions": [
             {
               "name": "Seasplitter",
@@ -1137,13 +1561,19 @@
             {
               "name": "Maelstrom",
               "share": 0.162
+            },
+            {
+              "name": "Tidal Wave",
+              "share": 0.037
             }
           ]
         },
         {
           "id": "jasper-unbound",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -1158,6 +1588,11 @@
             "min": 1,
             "max": 2
           },
+          "traits": [
+            "Tactical Trooper",
+            "Ultra Crafty Zammer",
+            "Personal Grudge"
+          ],
           "topActions": [
             {
               "name": "Grim Breath",
@@ -1170,6 +1605,10 @@
             {
               "name": "Power Surge",
               "share": 0.101
+            },
+            {
+              "name": "Fizzle",
+              "share": 0.082
             }
           ]
         }
@@ -1180,18 +1619,24 @@
       "score": 0.6337,
       "robin": {
         "rate": 0.5395,
+        "wins": 505,
+        "draws": 237,
         "games": 936,
         "rounds": 6.5
       },
       "field": {
         "rate": 0.8533,
+        "wins": 1024,
+        "draws": 83,
         "games": 1200
       },
       "members": [
         {
           "id": "chiron",
           "size": "L",
+          "defaultSize": "L",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -1206,6 +1651,16 @@
             "min": 2,
             "max": 3
           },
+          "traits": [
+            "Hit Squad x6",
+            "Tactical Titan",
+            "Ultra Crafty Debilitator",
+            "Weedy Touch",
+            "Decontaminate",
+            "Collective Punishment",
+            "Ultra Antitoxidant",
+            "Ultra Clear Thinker"
+          ],
           "topActions": [
             {
               "name": "Attack",
@@ -1218,13 +1673,19 @@
             {
               "name": "Frost Fangs",
               "share": 0.063
+            },
+            {
+              "name": "Paralysing Punch",
+              "share": 0.062
             }
           ]
         },
         {
           "id": "liquid-metal-slime",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -1239,6 +1700,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Metal Skin",
+            "Rando-Accel",
+            "Ultra Crafty Banger"
+          ],
           "topActions": [
             {
               "name": "Kaboomle",
@@ -1251,13 +1717,19 @@
             {
               "name": "Dazzleflash",
               "share": 0.057
+            },
+            {
+              "name": "Thin Air",
+              "share": 0.056
             }
           ]
         },
         {
           "id": "fluffy",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "heal",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -1272,6 +1744,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Strangely Alluring",
+            "Zinger Zongwriter",
+            "Benefaction"
+          ],
           "topActions": [
             {
               "name": "Oomphle",
@@ -1284,6 +1761,10 @@
             {
               "name": "Wave of Relief",
               "share": 0.04
+            },
+            {
+              "name": "Kabuff",
+              "share": 0.015
             }
           ]
         }
@@ -1294,18 +1775,24 @@
       "score": 0.6322,
       "robin": {
         "rate": 0.5288,
+        "wins": 495,
+        "draws": 28,
         "games": 936,
         "rounds": 5.1
       },
       "field": {
         "rate": 0.8733,
+        "wins": 1048,
+        "draws": 37,
         "games": 1200
       },
       "members": [
         {
           "id": "hellspawn",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -1320,6 +1807,12 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Ultra Crafty Paralyser",
+            "Ultra Crafty Frizzer",
+            "Ultra Crafty Sleeper",
+            "Ultra Fidget"
+          ],
           "topActions": [
             {
               "name": "Burning Breath",
@@ -1332,13 +1825,19 @@
             {
               "name": "Sleep Attack",
               "share": 0.064
+            },
+            {
+              "name": "Blightsplitter",
+              "share": 0.063
             }
           ]
         },
         {
           "id": "nokturnus",
           "size": "L",
+          "defaultSize": "L",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -1353,6 +1852,14 @@
             "min": 1,
             "max": 2
           },
+          "traits": [
+            "Tactical Trooper",
+            "Ultra Crafty Sizzer",
+            "Late Bloomer",
+            "Bloodlust",
+            "Rando-Disrupt",
+            "Indefensibly Ignorant"
+          ],
           "topActions": [
             {
               "name": "Armour Harmer",
@@ -1365,13 +1872,19 @@
             {
               "name": "Parallax",
               "share": 0.104
+            },
+            {
+              "name": "Disruptive Wave",
+              "share": 0.07
             }
           ]
         },
         {
           "id": "fluffy",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "heal",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -1386,6 +1899,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Strangely Alluring",
+            "Zinger Zongwriter",
+            "Benefaction"
+          ],
           "topActions": [
             {
               "name": "Right as Rain",
@@ -1398,6 +1916,10 @@
             {
               "name": "Kabuff",
               "share": 0.13
+            },
+            {
+              "name": "Attack",
+              "share": 0.059
             }
           ]
         }
@@ -1408,18 +1930,24 @@
       "score": 0.6314,
       "robin": {
         "rate": 0.5353,
+        "wins": 501,
+        "draws": 67,
         "games": 936,
         "rounds": 5.4
       },
       "field": {
         "rate": 0.8558,
+        "wins": 1027,
+        "draws": 95,
         "games": 1200
       },
       "members": [
         {
           "id": "calasmos",
           "size": "L",
+          "defaultSize": "L",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -1434,6 +1962,14 @@
             "min": 2,
             "max": 3
           },
+          "traits": [
+            "Desperate Measures",
+            "Tactical Titan",
+            "Slick Skin",
+            "Ultra Crafty Zammer",
+            "Rando-Panic",
+            "Crafty Devil"
+          ],
           "topActions": [
             {
               "name": "Hold Fire",
@@ -1446,13 +1982,19 @@
             {
               "name": "Attack",
               "share": 0.099
+            },
+            {
+              "name": "Poison Attack",
+              "share": 0.094
             }
           ]
         },
         {
           "id": "the-archeagle-michelos",
           "size": "L",
+          "defaultSize": "L",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -1467,6 +2009,14 @@
             "min": 2,
             "max": 3
           },
+          "traits": [
+            "Random Act of Kindness",
+            "Tactical Titan",
+            "Decontaminate",
+            "Health Professional",
+            "Zinger Zongwriter",
+            "Last Gasp"
+          ],
           "topActions": [
             {
               "name": "Big Banga",
@@ -1479,6 +2029,10 @@
             {
               "name": "Prezing",
               "share": 0.043
+            },
+            {
+              "name": "Wave of Relief",
+              "share": 0.024
             }
           ]
         }
@@ -1489,18 +2043,24 @@
       "score": 0.6307,
       "robin": {
         "rate": 0.5299,
+        "wins": 496,
+        "draws": 34,
         "games": 936,
         "rounds": 5.2
       },
       "field": {
         "rate": 0.8658,
+        "wins": 1039,
+        "draws": 55,
         "games": 1200
       },
       "members": [
         {
           "id": "king-jester-slime",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -1515,6 +2075,12 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Sobering Slap",
+            "Personal Grudge",
+            "Absorbent Touch",
+            "Ultra Clear Thinker"
+          ],
           "topActions": [
             {
               "name": "Kasizzle",
@@ -1527,13 +2093,19 @@
             {
               "name": "Power Surge",
               "share": 0.125
+            },
+            {
+              "name": "Multiheal",
+              "share": 0.027
             }
           ]
         },
         {
           "id": "fluffy",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "heal",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -1548,6 +2120,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Strangely Alluring",
+            "Zinger Zongwriter",
+            "Benefaction"
+          ],
           "topActions": [
             {
               "name": "Right as Rain",
@@ -1560,13 +2137,19 @@
             {
               "name": "Kabuff",
               "share": 0.128
+            },
+            {
+              "name": "Attack",
+              "share": 0.028
             }
           ]
         },
         {
           "id": "zoma",
           "size": "L",
+          "defaultSize": "L",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -1581,6 +2164,15 @@
             "min": 2,
             "max": 2
           },
+          "traits": [
+            "Rando-Disrupt",
+            "Tactical Commander",
+            "Late Bloomer",
+            "Ultra Crafty Cracker",
+            "Ultra Crafty Zammer",
+            "Crackmeister",
+            "Auto-Restora"
+          ],
           "topActions": [
             {
               "name": "Kacrackle",
@@ -1593,6 +2185,10 @@
             {
               "name": "Disruptive Wave",
               "share": 0.041
+            },
+            {
+              "name": "Attack",
+              "share": 0.034
             }
           ]
         }
@@ -1603,18 +2199,24 @@
       "score": 0.6289,
       "robin": {
         "rate": 0.5395,
+        "wins": 505,
+        "draws": 63,
         "games": 936,
         "rounds": 5.1
       },
       "field": {
         "rate": 0.8375,
+        "wins": 1005,
+        "draws": 76,
         "games": 1200
       },
       "members": [
         {
           "id": "hellspawn",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -1629,6 +2231,12 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Ultra Crafty Paralyser",
+            "Ultra Crafty Frizzer",
+            "Ultra Crafty Sleeper",
+            "Ultra Fidget"
+          ],
           "topActions": [
             {
               "name": "Burning Breath",
@@ -1641,13 +2249,19 @@
             {
               "name": "Sleep Attack",
               "share": 0.085
+            },
+            {
+              "name": "Sandstorm",
+              "share": 0.029
             }
           ]
         },
         {
           "id": "fluffy",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "heal",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -1662,6 +2276,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Strangely Alluring",
+            "Zinger Zongwriter",
+            "Benefaction"
+          ],
           "topActions": [
             {
               "name": "Right as Rain",
@@ -1674,13 +2293,19 @@
             {
               "name": "Kabuff",
               "share": 0.15
+            },
+            {
+              "name": "Attack",
+              "share": 0.051
             }
           ]
         },
         {
           "id": "gracos",
           "size": "L",
+          "defaultSize": "S",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -1695,6 +2320,14 @@
             "min": 1,
             "max": 2
           },
+          "traits": [
+            "Tactical Trooper",
+            "Splishmeister",
+            "Unhealthy Advantage",
+            "Ultra Crafty Splasher",
+            "Rando-Mister",
+            "Strong Starter"
+          ],
           "topActions": [
             {
               "name": "Seasplitter",
@@ -1707,6 +2340,10 @@
             {
               "name": "Maelstrom",
               "share": 0.164
+            },
+            {
+              "name": "Tidal Wave",
+              "share": 0.059
             }
           ]
         }
@@ -1717,18 +2354,24 @@
       "score": 0.628,
       "robin": {
         "rate": 0.5182,
+        "wins": 485,
+        "draws": 74,
         "games": 936,
         "rounds": 4.8
       },
       "field": {
         "rate": 0.8842,
+        "wins": 1061,
+        "draws": 35,
         "games": 1200
       },
       "members": [
         {
           "id": "chiron",
           "size": "L",
+          "defaultSize": "L",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -1743,6 +2386,16 @@
             "min": 2,
             "max": 3
           },
+          "traits": [
+            "Hit Squad x6",
+            "Tactical Titan",
+            "Ultra Crafty Debilitator",
+            "Weedy Touch",
+            "Decontaminate",
+            "Collective Punishment",
+            "Ultra Antitoxidant",
+            "Ultra Clear Thinker"
+          ],
           "topActions": [
             {
               "name": "Attack",
@@ -1755,13 +2408,19 @@
             {
               "name": "Frost Fangs",
               "share": 0.055
+            },
+            {
+              "name": "Paralysing Punch",
+              "share": 0.049
             }
           ]
         },
         {
           "id": "liquid-metal-slime",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -1776,6 +2435,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Metal Skin",
+            "Rando-Accel",
+            "Ultra Crafty Banger"
+          ],
           "topActions": [
             {
               "name": "Kaboomle",
@@ -1788,13 +2452,19 @@
             {
               "name": "Dazzleflash",
               "share": 0.055
+            },
+            {
+              "name": "Attack",
+              "share": 0.05
             }
           ]
         },
         {
           "id": "gem-slime",
           "size": "S",
+          "defaultSize": "S",
           "variant": "selfless",
+          "role": "selfless",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -1809,6 +2479,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Metal Skin",
+            "Glowing Skin",
+            "Close Scraper"
+          ],
           "topActions": [
             {
               "name": "Selflessness",
@@ -1823,18 +2498,24 @@
       "score": 0.6275,
       "robin": {
         "rate": 0.5224,
+        "wins": 489,
+        "draws": 49,
         "games": 936,
         "rounds": 3.7
       },
       "field": {
         "rate": 0.8725,
+        "wins": 1047,
+        "draws": 36,
         "games": 1200
       },
       "members": [
         {
           "id": "linlin-mushi",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "heal",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -1849,6 +2530,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Zinger Zongwriter",
+            "Evasive Impulse",
+            "Detox"
+          ],
           "topActions": [
             {
               "name": "Oomph",
@@ -1861,13 +2547,19 @@
             {
               "name": "Midheal",
               "share": 0.106
+            },
+            {
+              "name": "Attack",
+              "share": 0.031
             }
           ]
         },
         {
           "id": "gem-slime",
           "size": "S",
+          "defaultSize": "S",
           "variant": "selfless",
+          "role": "selfless",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -1882,6 +2574,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Metal Skin",
+            "Glowing Skin",
+            "Close Scraper"
+          ],
           "topActions": [
             {
               "name": "Selflessness",
@@ -1892,7 +2589,9 @@
         {
           "id": "chiron",
           "size": "L",
+          "defaultSize": "L",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -1907,6 +2606,16 @@
             "min": 2,
             "max": 3
           },
+          "traits": [
+            "Hit Squad x6",
+            "Tactical Titan",
+            "Ultra Crafty Debilitator",
+            "Weedy Touch",
+            "Decontaminate",
+            "Collective Punishment",
+            "Ultra Antitoxidant",
+            "Ultra Clear Thinker"
+          ],
           "topActions": [
             {
               "name": "Attack",
@@ -1919,6 +2628,10 @@
             {
               "name": "Frost Fangs",
               "share": 0.094
+            },
+            {
+              "name": "Paralysing Punch",
+              "share": 0.077
             }
           ]
         }
@@ -1929,18 +2642,24 @@
       "score": 0.6267,
       "robin": {
         "rate": 0.5321,
+        "wins": 498,
+        "draws": 27,
         "games": 936,
         "rounds": 5
       },
       "field": {
         "rate": 0.8475,
+        "wins": 1017,
+        "draws": 43,
         "games": 1200
       },
       "members": [
         {
           "id": "nokturnus",
           "size": "L",
+          "defaultSize": "L",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -1955,6 +2674,14 @@
             "min": 1,
             "max": 2
           },
+          "traits": [
+            "Tactical Trooper",
+            "Ultra Crafty Sizzer",
+            "Late Bloomer",
+            "Bloodlust",
+            "Rando-Disrupt",
+            "Indefensibly Ignorant"
+          ],
           "topActions": [
             {
               "name": "Armour Harmer",
@@ -1967,13 +2694,19 @@
             {
               "name": "Parallax",
               "share": 0.107
+            },
+            {
+              "name": "Disruptive Wave",
+              "share": 0.076
             }
           ]
         },
         {
           "id": "fluffy",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "heal",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -1988,6 +2721,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Strangely Alluring",
+            "Zinger Zongwriter",
+            "Benefaction"
+          ],
           "topActions": [
             {
               "name": "Right as Rain",
@@ -2000,13 +2738,19 @@
             {
               "name": "Kabuff",
               "share": 0.098
+            },
+            {
+              "name": "Attack",
+              "share": 0.052
             }
           ]
         },
         {
           "id": "rashaverak",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -2021,6 +2765,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Ultra Crafty Paralyser",
+            "Close Scraper",
+            "Rando-Accel"
+          ],
           "topActions": [
             {
               "name": "Burning Breath",
@@ -2033,6 +2782,10 @@
             {
               "name": "Grim Breath",
               "share": 0.092
+            },
+            {
+              "name": "Attack",
+              "share": 0.074
             }
           ]
         }
@@ -2043,18 +2796,24 @@
       "score": 0.6244,
       "robin": {
         "rate": 0.5321,
+        "wins": 498,
+        "draws": 114,
         "games": 936,
         "rounds": 5.4
       },
       "field": {
         "rate": 0.84,
+        "wins": 1008,
+        "draws": 75,
         "games": 1200
       },
       "members": [
         {
           "id": "fluffy",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "heal",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -2069,6 +2828,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Strangely Alluring",
+            "Zinger Zongwriter",
+            "Benefaction"
+          ],
           "topActions": [
             {
               "name": "Right as Rain",
@@ -2081,13 +2845,19 @@
             {
               "name": "Kabuff",
               "share": 0.124
+            },
+            {
+              "name": "Attack",
+              "share": 0.067
             }
           ]
         },
         {
           "id": "xenlon",
           "size": "L",
+          "defaultSize": "L",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -2102,6 +2872,14 @@
             "min": 2,
             "max": 3
           },
+          "traits": [
+            "Last Gasp",
+            "Tactical Titan",
+            "Instavincibility",
+            "Ultra Crafty Zapper",
+            "Late Bloomer",
+            "Rando-Disrupt"
+          ],
           "topActions": [
             {
               "name": "Kazapple",
@@ -2114,13 +2892,19 @@
             {
               "name": "Hellitosis",
               "share": 0.059
+            },
+            {
+              "name": "Defend",
+              "share": 0.046
             }
           ]
         },
         {
           "id": "rashaverak",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -2135,6 +2919,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Ultra Crafty Paralyser",
+            "Close Scraper",
+            "Rando-Accel"
+          ],
           "topActions": [
             {
               "name": "Burning Breath",
@@ -2147,6 +2936,10 @@
             {
               "name": "Grim Breath",
               "share": 0.121
+            },
+            {
+              "name": "Attack",
+              "share": 0.081
             }
           ]
         }
@@ -2157,18 +2950,24 @@
       "score": 0.6237,
       "robin": {
         "rate": 0.515,
+        "wins": 482,
+        "draws": 77,
         "games": 936,
         "rounds": 5
       },
       "field": {
         "rate": 0.8775,
+        "wins": 1053,
+        "draws": 34,
         "games": 1200
       },
       "members": [
         {
           "id": "liquid-metal-slime",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -2183,6 +2982,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Metal Skin",
+            "Rando-Accel",
+            "Ultra Crafty Banger"
+          ],
           "topActions": [
             {
               "name": "Kaboomle",
@@ -2195,13 +2999,19 @@
             {
               "name": "Dazzleflash",
               "share": 0.055
+            },
+            {
+              "name": "Attack",
+              "share": 0.042
             }
           ]
         },
         {
           "id": "chiron",
           "size": "L",
+          "defaultSize": "L",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -2216,6 +3026,16 @@
             "min": 2,
             "max": 3
           },
+          "traits": [
+            "Hit Squad x6",
+            "Tactical Titan",
+            "Ultra Crafty Debilitator",
+            "Weedy Touch",
+            "Decontaminate",
+            "Collective Punishment",
+            "Ultra Antitoxidant",
+            "Ultra Clear Thinker"
+          ],
           "topActions": [
             {
               "name": "Attack",
@@ -2228,13 +3048,19 @@
             {
               "name": "Frost Fangs",
               "share": 0.053
+            },
+            {
+              "name": "Paralysing Punch",
+              "share": 0.051
             }
           ]
         },
         {
           "id": "metal-king-slime",
           "size": "S",
+          "defaultSize": "S",
           "variant": "selfless",
+          "role": "selfless",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -2249,6 +3075,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Metal Skin",
+            "Ultra Crafty Spellbinder",
+            "Ultra Crafty Debilitator"
+          ],
           "topActions": [
             {
               "name": "Selflessness",
@@ -2263,18 +3094,24 @@
       "score": 0.618,
       "robin": {
         "rate": 0.5032,
+        "wins": 471,
+        "draws": 53,
         "games": 936,
         "rounds": 3.8
       },
       "field": {
         "rate": 0.8858,
+        "wins": 1063,
+        "draws": 51,
         "games": 1200
       },
       "members": [
         {
           "id": "chiron",
           "size": "L",
+          "defaultSize": "L",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -2289,6 +3126,16 @@
             "min": 2,
             "max": 3
           },
+          "traits": [
+            "Hit Squad x6",
+            "Tactical Titan",
+            "Ultra Crafty Debilitator",
+            "Weedy Touch",
+            "Decontaminate",
+            "Collective Punishment",
+            "Ultra Antitoxidant",
+            "Ultra Clear Thinker"
+          ],
           "topActions": [
             {
               "name": "Attack",
@@ -2301,13 +3148,19 @@
             {
               "name": "Frost Fangs",
               "share": 0.134
+            },
+            {
+              "name": "Paralysing Punch",
+              "share": 0.07
             }
           ]
         },
         {
           "id": "the-archeagle-michelos",
           "size": "L",
+          "defaultSize": "L",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -2322,6 +3175,14 @@
             "min": 2,
             "max": 3
           },
+          "traits": [
+            "Random Act of Kindness",
+            "Tactical Titan",
+            "Decontaminate",
+            "Health Professional",
+            "Zinger Zongwriter",
+            "Last Gasp"
+          ],
           "topActions": [
             {
               "name": "Big Banga",
@@ -2334,6 +3195,10 @@
             {
               "name": "Prezing",
               "share": 0.07
+            },
+            {
+              "name": "Defend",
+              "share": 0.036
             }
           ]
         }
@@ -2344,18 +3209,24 @@
       "score": 0.6152,
       "robin": {
         "rate": 0.5021,
+        "wins": 470,
+        "draws": 15,
         "games": 936,
         "rounds": 4.6
       },
       "field": {
         "rate": 0.8792,
+        "wins": 1055,
+        "draws": 23,
         "games": 1200
       },
       "members": [
         {
           "id": "fluffy",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "heal",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -2370,6 +3241,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Strangely Alluring",
+            "Zinger Zongwriter",
+            "Benefaction"
+          ],
           "topActions": [
             {
               "name": "Right as Rain",
@@ -2382,13 +3258,19 @@
             {
               "name": "Kabuff",
               "share": 0.021
+            },
+            {
+              "name": "Wave of Relief",
+              "share": 0.017
             }
           ]
         },
         {
           "id": "nokturnus",
           "size": "L",
+          "defaultSize": "L",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -2403,6 +3285,14 @@
             "min": 1,
             "max": 2
           },
+          "traits": [
+            "Tactical Trooper",
+            "Ultra Crafty Sizzer",
+            "Late Bloomer",
+            "Bloodlust",
+            "Rando-Disrupt",
+            "Indefensibly Ignorant"
+          ],
           "topActions": [
             {
               "name": "Armour Harmer",
@@ -2415,13 +3305,19 @@
             {
               "name": "Falcon Slash",
               "share": 0.106
+            },
+            {
+              "name": "Disruptive Wave",
+              "share": 0.052
             }
           ]
         },
         {
           "id": "jasper-unbound",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -2436,6 +3332,11 @@
             "min": 1,
             "max": 2
           },
+          "traits": [
+            "Tactical Trooper",
+            "Ultra Crafty Zammer",
+            "Personal Grudge"
+          ],
           "topActions": [
             {
               "name": "Grim Breath",
@@ -2448,6 +3349,10 @@
             {
               "name": "Knuckle Sandwich",
               "share": 0.126
+            },
+            {
+              "name": "Power Surge",
+              "share": 0.08
             }
           ]
         }
@@ -2458,18 +3363,24 @@
       "score": 0.6145,
       "robin": {
         "rate": 0.4989,
+        "wins": 467,
+        "draws": 59,
         "games": 936,
         "rounds": 4.8
       },
       "field": {
         "rate": 0.8842,
+        "wins": 1061,
+        "draws": 28,
         "games": 1200
       },
       "members": [
         {
           "id": "fluffy",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "heal",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -2484,6 +3395,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Strangely Alluring",
+            "Zinger Zongwriter",
+            "Benefaction"
+          ],
           "topActions": [
             {
               "name": "Right as Rain",
@@ -2496,13 +3412,19 @@
             {
               "name": "Kabuff",
               "share": 0.033
+            },
+            {
+              "name": "Attack",
+              "share": 0.021
             }
           ]
         },
         {
           "id": "calasmos",
           "size": "L",
+          "defaultSize": "L",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -2517,6 +3439,14 @@
             "min": 2,
             "max": 3
           },
+          "traits": [
+            "Desperate Measures",
+            "Tactical Titan",
+            "Slick Skin",
+            "Ultra Crafty Zammer",
+            "Rando-Panic",
+            "Crafty Devil"
+          ],
           "topActions": [
             {
               "name": "Hold Fire",
@@ -2529,13 +3459,19 @@
             {
               "name": "Attack",
               "share": 0.088
+            },
+            {
+              "name": "Poison Attack",
+              "share": 0.079
             }
           ]
         },
         {
           "id": "jasper-unbound",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -2550,6 +3486,11 @@
             "min": 1,
             "max": 2
           },
+          "traits": [
+            "Tactical Trooper",
+            "Ultra Crafty Zammer",
+            "Personal Grudge"
+          ],
           "topActions": [
             {
               "name": "Grim Breath",
@@ -2562,6 +3503,10 @@
             {
               "name": "Blightsplitter",
               "share": 0.111
+            },
+            {
+              "name": "Power Surge",
+              "share": 0.094
             }
           ]
         }
@@ -2572,18 +3517,24 @@
       "score": 0.6142,
       "robin": {
         "rate": 0.5224,
+        "wins": 489,
+        "draws": 146,
         "games": 936,
         "rounds": 5.7
       },
       "field": {
         "rate": 0.8283,
+        "wins": 994,
+        "draws": 88,
         "games": 1200
       },
       "members": [
         {
           "id": "fluffy",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "heal",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -2598,6 +3549,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Strangely Alluring",
+            "Zinger Zongwriter",
+            "Benefaction"
+          ],
           "topActions": [
             {
               "name": "Right as Rain",
@@ -2610,13 +3566,19 @@
             {
               "name": "Oomphle",
               "share": 0.151
+            },
+            {
+              "name": "Attack",
+              "share": 0.072
             }
           ]
         },
         {
           "id": "hellspawn",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -2631,6 +3593,12 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Ultra Crafty Paralyser",
+            "Ultra Crafty Frizzer",
+            "Ultra Crafty Sleeper",
+            "Ultra Fidget"
+          ],
           "topActions": [
             {
               "name": "Burning Breath",
@@ -2643,13 +3611,19 @@
             {
               "name": "Blightsplitter",
               "share": 0.075
+            },
+            {
+              "name": "Poison Breath",
+              "share": 0.044
             }
           ]
         },
         {
           "id": "xenlon",
           "size": "L",
+          "defaultSize": "L",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -2664,6 +3638,14 @@
             "min": 2,
             "max": 3
           },
+          "traits": [
+            "Last Gasp",
+            "Tactical Titan",
+            "Instavincibility",
+            "Ultra Crafty Zapper",
+            "Late Bloomer",
+            "Rando-Disrupt"
+          ],
           "topActions": [
             {
               "name": "Attack",
@@ -2676,6 +3658,10 @@
             {
               "name": "Hellitosis",
               "share": 0.066
+            },
+            {
+              "name": "Defend",
+              "share": 0.063
             }
           ]
         }
@@ -2686,18 +3672,24 @@
       "score": 0.612,
       "robin": {
         "rate": 0.516,
+        "wins": 483,
+        "draws": 36,
         "games": 936,
         "rounds": 5.1
       },
       "field": {
         "rate": 0.8358,
+        "wins": 1003,
+        "draws": 46,
         "games": 1200
       },
       "members": [
         {
           "id": "zoma",
           "size": "L",
+          "defaultSize": "L",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -2712,6 +3704,15 @@
             "min": 2,
             "max": 2
           },
+          "traits": [
+            "Rando-Disrupt",
+            "Tactical Commander",
+            "Late Bloomer",
+            "Ultra Crafty Cracker",
+            "Ultra Crafty Zammer",
+            "Crackmeister",
+            "Auto-Restora"
+          ],
           "topActions": [
             {
               "name": "Kacrackle",
@@ -2724,13 +3725,19 @@
             {
               "name": "Disruptive Wave",
               "share": 0.069
+            },
+            {
+              "name": "Attack",
+              "share": 0.037
             }
           ]
         },
         {
           "id": "fluffy",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "heal",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -2745,6 +3752,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Strangely Alluring",
+            "Zinger Zongwriter",
+            "Benefaction"
+          ],
           "topActions": [
             {
               "name": "Right as Rain",
@@ -2757,13 +3769,19 @@
             {
               "name": "Kabuff",
               "share": 0.084
+            },
+            {
+              "name": "Attack",
+              "share": 0.063
             }
           ]
         },
         {
           "id": "hellspawn",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -2778,6 +3796,12 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Ultra Crafty Paralyser",
+            "Ultra Crafty Frizzer",
+            "Ultra Crafty Sleeper",
+            "Ultra Fidget"
+          ],
           "topActions": [
             {
               "name": "Burning Breath",
@@ -2790,6 +3814,10 @@
             {
               "name": "Sleep Attack",
               "share": 0.087
+            },
+            {
+              "name": "Sandstorm",
+              "share": 0.022
             }
           ]
         }
@@ -2800,18 +3828,24 @@
       "score": 0.6117,
       "robin": {
         "rate": 0.5128,
+        "wins": 480,
+        "draws": 52,
         "games": 936,
         "rounds": 4.7
       },
       "field": {
         "rate": 0.8425,
+        "wins": 1011,
+        "draws": 66,
         "games": 1200
       },
       "members": [
         {
           "id": "jasper-unbound",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -2826,6 +3860,11 @@
             "min": 1,
             "max": 2
           },
+          "traits": [
+            "Tactical Trooper",
+            "Ultra Crafty Zammer",
+            "Personal Grudge"
+          ],
           "topActions": [
             {
               "name": "Grim Breath",
@@ -2838,13 +3877,19 @@
             {
               "name": "Knuckle Sandwich",
               "share": 0.123
+            },
+            {
+              "name": "Fizzle",
+              "share": 0.051
             }
           ]
         },
         {
           "id": "fluffy",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "heal",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -2859,6 +3904,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Strangely Alluring",
+            "Zinger Zongwriter",
+            "Benefaction"
+          ],
           "topActions": [
             {
               "name": "Right as Rain",
@@ -2871,13 +3921,19 @@
             {
               "name": "Kabuff",
               "share": 0.031
+            },
+            {
+              "name": "Attack",
+              "share": 0.016
             }
           ]
         },
         {
           "id": "xenlon",
           "size": "L",
+          "defaultSize": "L",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -2892,6 +3948,14 @@
             "min": 2,
             "max": 3
           },
+          "traits": [
+            "Last Gasp",
+            "Tactical Titan",
+            "Instavincibility",
+            "Ultra Crafty Zapper",
+            "Late Bloomer",
+            "Rando-Disrupt"
+          ],
           "topActions": [
             {
               "name": "Kazapple",
@@ -2904,6 +3968,10 @@
             {
               "name": "Hellitosis",
               "share": 0.066
+            },
+            {
+              "name": "Ice Age",
+              "share": 0.036
             }
           ]
         }
@@ -2914,18 +3982,24 @@
       "score": 0.6093,
       "robin": {
         "rate": 0.4893,
+        "wins": 458,
+        "draws": 238,
         "games": 936,
         "rounds": 6.7
       },
       "field": {
         "rate": 0.8892,
+        "wins": 1067,
+        "draws": 82,
         "games": 1200
       },
       "members": [
         {
           "id": "liquid-metal-slime",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -2940,6 +4014,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Metal Skin",
+            "Rando-Accel",
+            "Ultra Crafty Banger"
+          ],
           "topActions": [
             {
               "name": "Kaboomle",
@@ -2952,13 +4031,19 @@
             {
               "name": "Thin Air",
               "share": 0.039
+            },
+            {
+              "name": "Skysplitter",
+              "share": 0.037
             }
           ]
         },
         {
           "id": "fluffy",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "heal",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -2973,6 +4058,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Strangely Alluring",
+            "Zinger Zongwriter",
+            "Benefaction"
+          ],
           "topActions": [
             {
               "name": "Right as Rain",
@@ -2985,13 +4075,19 @@
             {
               "name": "Wave of Relief",
               "share": 0.037
+            },
+            {
+              "name": "Tingle",
+              "share": 0.01
             }
           ]
         },
         {
           "id": "estark",
           "size": "L",
+          "defaultSize": "L",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -3006,6 +4102,15 @@
             "min": 2,
             "max": 3
           },
+          "traits": [
+            "Crafty Devil",
+            "Tactical Titan",
+            "Critical Sensation",
+            "Sleep Twitch",
+            "Rando-Disrupt",
+            "Late Bloomer",
+            "Auto-Restora"
+          ],
           "topActions": [
             {
               "name": "Blightsplitter",
@@ -3018,6 +4123,10 @@
             {
               "name": "Attack",
               "share": 0.155
+            },
+            {
+              "name": "Armour Harmer",
+              "share": 0.154
             }
           ]
         }
@@ -3028,18 +4137,24 @@
       "score": 0.6073,
       "robin": {
         "rate": 0.4936,
+        "wins": 462,
+        "draws": 47,
         "games": 936,
         "rounds": 3.8
       },
       "field": {
         "rate": 0.8725,
+        "wins": 1047,
+        "draws": 40,
         "games": 1200
       },
       "members": [
         {
           "id": "hellspawn",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -3054,6 +4169,12 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Ultra Crafty Paralyser",
+            "Ultra Crafty Frizzer",
+            "Ultra Crafty Sleeper",
+            "Ultra Fidget"
+          ],
           "topActions": [
             {
               "name": "Burning Breath",
@@ -3066,13 +4187,19 @@
             {
               "name": "Sleep Attack",
               "share": 0.064
+            },
+            {
+              "name": "Sandstorm",
+              "share": 0.034
             }
           ]
         },
         {
           "id": "fluffy",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "heal",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -3087,6 +4214,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Strangely Alluring",
+            "Zinger Zongwriter",
+            "Benefaction"
+          ],
           "topActions": [
             {
               "name": "Right as Rain",
@@ -3099,13 +4231,19 @@
             {
               "name": "Kabuff",
               "share": 0.101
+            },
+            {
+              "name": "Attack",
+              "share": 0.034
             }
           ]
         },
         {
           "id": "chiron",
           "size": "L",
+          "defaultSize": "L",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -3120,6 +4258,16 @@
             "min": 2,
             "max": 3
           },
+          "traits": [
+            "Hit Squad x6",
+            "Tactical Titan",
+            "Ultra Crafty Debilitator",
+            "Weedy Touch",
+            "Decontaminate",
+            "Collective Punishment",
+            "Ultra Antitoxidant",
+            "Ultra Clear Thinker"
+          ],
           "topActions": [
             {
               "name": "Attack",
@@ -3132,6 +4280,10 @@
             {
               "name": "Lightning Storm",
               "share": 0.1
+            },
+            {
+              "name": "Paralysing Punch",
+              "share": 0.062
             }
           ]
         }
@@ -3142,18 +4294,24 @@
       "score": 0.6055,
       "robin": {
         "rate": 0.4936,
+        "wins": 462,
+        "draws": 99,
         "games": 936,
         "rounds": 5.6
       },
       "field": {
         "rate": 0.8667,
+        "wins": 1040,
+        "draws": 79,
         "games": 1200
       },
       "members": [
         {
           "id": "metal-king-slime",
           "size": "S",
+          "defaultSize": "S",
           "variant": "selfless",
+          "role": "selfless",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -3168,6 +4326,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Metal Skin",
+            "Ultra Crafty Spellbinder",
+            "Ultra Crafty Debilitator"
+          ],
           "topActions": [
             {
               "name": "Selflessness",
@@ -3178,7 +4341,9 @@
         {
           "id": "lucifus-eagle-of-death",
           "size": "L",
+          "defaultSize": "L",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -3193,6 +4358,14 @@
             "min": 2,
             "max": 3
           },
+          "traits": [
+            "Stench of Death",
+            "Tactical Titan",
+            "Indefensibly Ignorant",
+            "Ultra Crafty Poisoner",
+            "Ultra Crafty Whacker",
+            "Crafty Devil"
+          ],
           "topActions": [
             {
               "name": "Hold Fire",
@@ -3205,13 +4378,19 @@
             {
               "name": "Burning Breath",
               "share": 0.043
+            },
+            {
+              "name": "Ice Age",
+              "share": 0.04
             }
           ]
         },
         {
           "id": "liquid-metal-slime",
           "size": "S",
+          "defaultSize": "S",
           "variant": null,
+          "role": "attack",
           "boosters": [],
           "accessory": null,
           "stats": {
@@ -3226,6 +4405,11 @@
             "min": 1,
             "max": 1
           },
+          "traits": [
+            "Metal Skin",
+            "Rando-Accel",
+            "Ultra Crafty Banger"
+          ],
           "topActions": [
             {
               "name": "Kaboomle",
@@ -3238,10 +4422,91 @@
             {
               "name": "Thin Air",
               "share": 0.051
+            },
+            {
+              "name": "Dazzleflash",
+              "share": 0.035
             }
           ]
         }
       ]
+    }
+  ],
+  "finalCounts": [
+    {
+      "id": "fluffy",
+      "selfless": false,
+      "n": 84
+    },
+    {
+      "id": "gracos",
+      "selfless": false,
+      "n": 24
+    },
+    {
+      "id": "zoma",
+      "selfless": false,
+      "n": 22
+    },
+    {
+      "id": "calasmos",
+      "selfless": false,
+      "n": 22
+    },
+    {
+      "id": "liquid-metal-slime",
+      "selfless": false,
+      "n": 20
+    },
+    {
+      "id": "chiron",
+      "selfless": false,
+      "n": 20
+    },
+    {
+      "id": "xenlon",
+      "selfless": false,
+      "n": 18
+    },
+    {
+      "id": "jasper-unbound",
+      "selfless": false,
+      "n": 12
+    },
+    {
+      "id": "damselfly",
+      "selfless": false,
+      "n": 11
+    },
+    {
+      "id": "gem-slime",
+      "selfless": true,
+      "n": 10
+    },
+    {
+      "id": "metal-king-slime",
+      "selfless": true,
+      "n": 9
+    },
+    {
+      "id": "hellspawn",
+      "selfless": false,
+      "n": 8
+    },
+    {
+      "id": "rashaverak",
+      "selfless": false,
+      "n": 8
+    },
+    {
+      "id": "lucifus-eagle-of-death",
+      "selfless": false,
+      "n": 6
+    },
+    {
+      "id": "linlin-mushi",
+      "selfless": false,
+      "n": 5
     }
   ]
 }

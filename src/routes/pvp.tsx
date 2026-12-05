@@ -1,70 +1,287 @@
+import { useMemo, useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import pvpData from "@/data/dqm4/PvpTeams.json";
+import { familyLabel } from "@/components/family-icon";
 import { MonsterName } from "@/components/monster-name";
 import { MonsterSprite } from "@/components/monster-sprite";
 import { SiteFooter } from "@/components/site-footer";
 import { SynthlineWordmark } from "@/components/synthline-wordmark";
 import { ACCESSORIES } from "@/lib/accessories";
 import { monster, SKILLS } from "@/lib/monsters";
+import { cn } from "@/lib/utils";
 
+type Role = "attack" | "heal" | "support" | "selfless";
+type Stats = { hp: number; mp: number; attack: number; defence: number; agility: number; wisdom: number };
 type PvpMember = {
   id: string;
   size: string;
+  defaultSize: string;
   variant: string | null;
+  role: Role;
   boosters: string[];
   accessory: string | null;
-  stats: { hp: number; mp: number; attack: number; defence: number; agility: number; wisdom: number };
+  stats: Stats;
   actionsPerTurn: { min: number; max: number };
+  traits: string[];
   topActions: { name: string; share: number }[];
 };
-type PvpTeam = {
-  rank: number;
-  score: number;
-  robin: { rate: number; games: number; rounds: number };
-  field: { rate: number; games: number } | null;
-  members: PvpMember[];
+type WinRecord = { rate: number; wins: number | null; draws: number | null; games: number };
+type PvpTeam = { rank: number; score: number; robin: WinRecord & { rounds: number }; field: WinRecord | null; members: PvpMember[] };
+type Pvp = {
+  generated: string | null;
+  eligible: number | null;
+  stages: {
+    builds: number | null;
+    searches: number;
+    population: number | null;
+    generations: number | null;
+    teamsTried: number;
+    finalistsPerSearch: (number | null)[];
+    finalTeams: number;
+    field: number | null;
+    seeds: number | null;
+    battles: number | null;
+    finalBattles: number | null;
+  };
+  teams: PvpTeam[];
+  finalCounts: { id: string; selfless: boolean; n: number }[];
 };
-const PVP = pvpData as { generated: string | null; eligible: number | null; seeds: number | null; teams: PvpTeam[] };
+const PVP = pvpData as Pvp;
 
 /** Not linked from the home page: the simulator's PvP ranking is still experimental. */
 export const Route = createFileRoute("/pvp")({
   component: PvpGuide,
 });
 
-const percent = (value: number) => `${(value * 100).toFixed(1)}%`;
+const num = (value: number | null | undefined) => (value == null ? "—" : value.toLocaleString("en-US"));
+const pct = (value: number) => `${Math.round(value * 100)}%`;
 
-function MemberLine({ member }: { member: PvpMember }) {
+const ROLE_TAG: { [key in Role]: { label: string; className: string } } = {
+  attack: { label: "ATK", className: "bg-red-700 text-parchment" },
+  heal: { label: "HEAL", className: "bg-emerald-700 text-parchment" },
+  support: { label: "BUFF", className: "bg-violet-700 text-parchment" },
+  selfless: { label: "SELF", className: "bg-sky-700 text-parchment" },
+};
+
+/** The family colors from styles.css, inline: a theme variable no class uses is not in the built CSS. */
+const FAMILY_COLOR: { [family: string]: string } = {
+  slime: "#2f9e6a",
+  dragon: "#c94b3c",
+  nature: "#5a9c32",
+  beast: "#c4842a",
+  material: "#6a7b8c",
+  demon: "#8b4cb0",
+  undead: "#4a8a8a",
+  boss: "#6a4218",
+};
+
+function familyColor(family: string) {
+  return FAMILY_COLOR[family] ?? FAMILY_COLOR.boss;
+}
+
+function RoleTag({ role }: { role: Role }) {
+  const tag = ROLE_TAG[role];
+  return <span className={cn("rounded px-1 py-px font-display text-[10px] font-extrabold tracking-wide", tag.className)}>{tag.label}</span>;
+}
+
+function hasSelfless(team: PvpTeam) {
+  return team.members.some((m) => m.variant === "selfless");
+}
+
+function Tile({ value, label, wide }: { value: React.ReactNode; label: string; wide?: boolean }) {
+  return (
+    <div className={cn("rounded-xl border-2 border-gold/40 bg-chrome-hi/60 px-3 py-2.5", wide && "col-span-2")}>
+      <p className="font-display text-xl font-extrabold leading-tight text-gold md:text-2xl">{value}</p>
+      <p className="mt-0.5 text-xs font-bold text-parchment/80">{label}</p>
+    </div>
+  );
+}
+
+function RateBar({ record, tone }: { record: WinRecord; tone: "robin" | "field" }) {
+  const win = record.wins != null ? record.wins / record.games : record.rate;
+  const draw = record.draws != null ? record.draws / record.games : 0;
+  return (
+    <div className="flex items-center gap-2">
+      <div className="relative h-2.5 flex-1 overflow-hidden rounded-full bg-parchment-deep">
+        <div className={cn("absolute inset-y-0 left-0", tone === "robin" ? "bg-focus" : "bg-gold-ring")} style={{ width: `${win * 100}%` }} />
+        <div
+          className="absolute inset-y-0 opacity-60"
+          style={{
+            left: `${win * 100}%`,
+            width: `${draw * 100}%`,
+            backgroundImage: "repeating-linear-gradient(135deg, var(--color-muted) 0 3px, transparent 3px 6px)",
+          }}
+        />
+      </div>
+      <span className="w-24 shrink-0 text-right font-display text-xs font-extrabold tabular-nums">
+        {pct(win)} W{draw ? <span className="font-bold text-muted"> · {pct(draw)} D</span> : null}
+      </span>
+    </div>
+  );
+}
+
+function MemberChip({ member }: { member: PvpMember }) {
   const m = monster(member.id);
+  return (
+    <div
+      className="flex min-w-0 items-center gap-2 rounded-lg border-l-4 bg-parchment-deep/70 py-1.5 pl-1.5 pr-2"
+      style={{ borderLeftColor: familyColor(m.family) }}
+    >
+      <MonsterSprite id={m.id} family={m.family} size={44} alt="" />
+      <div className="min-w-0">
+        <p className="flex flex-wrap items-center gap-1 font-display text-sm font-extrabold leading-tight">
+          <MonsterName id={m.id} />
+          <RoleTag role={member.role} />
+        </p>
+        <p className="mt-0.5 flex items-center gap-1 text-xs font-bold text-muted">
+          <span className="rounded bg-size-badge px-1 font-display text-[10px] font-extrabold text-white">{member.size}</span>
+          {familyLabel(m.family)} · {m.rank}
+          {member.variant === "selfless" ? " · Selfless only" : ""}
+        </p>
+      </div>
+    </div>
+  );
+}
+
+function MemberDetail({ member }: { member: PvpMember }) {
+  const m = monster(member.id);
+  const s = member.stats;
+  const acts = member.actionsPerTurn;
   const accessory = member.accessory ? ACCESSORIES.find((a) => a.id === member.accessory)?.name : null;
   return (
-    <li className="flex items-start gap-2">
-      <MonsterSprite id={m.id} family={m.family} size={40} alt="" />
-      <div className="min-w-0">
-        <Link to="/monster" search={{ monster: m.id }} className="font-display font-extrabold hover:underline">
-          <MonsterName id={m.id} />
-        </Link>
-        <span className="ml-1 text-xs font-bold text-chrome/70">
-          {member.size === "L" ? "Large" : "Small"}
-          {member.actionsPerTurn.max > 1
-            ? ` · ${member.actionsPerTurn.min === member.actionsPerTurn.max ? member.actionsPerTurn.max : `${member.actionsPerTurn.min}–${member.actionsPerTurn.max}`} actions`
-            : ""}
-          {member.variant === "selfless" ? " · Selfless only" : member.variant ? ` · ${member.variant}` : ""}
+    <div className="rounded-xl border-2 border-gold/40 bg-parchment/70 p-3 text-xs leading-relaxed">
+      <Link to="/monster" search={{ monster: m.id }} className="font-display text-sm font-extrabold hover:underline">
+        <MonsterName id={m.id} />
+      </Link>
+      <p className="text-muted">
+        {member.size === "L" ? "Large" : "Small"}
+        {member.size !== member.defaultSize ? " (not its default)" : ""} · {familyLabel(m.family)} rank {m.rank} ·{" "}
+        {acts.min === acts.max ? `${acts.max} action${acts.max > 1 ? "s" : ""}` : `${acts.min}–${acts.max} actions`} a turn
+      </p>
+      <dl className="mt-1 grid grid-cols-6 gap-x-2 tabular-nums">
+        {(
+          [
+            ["HP", s.hp],
+            ["MP", s.mp],
+            ["Atk", s.attack],
+            ["Def", s.defence],
+            ["Agi", s.agility],
+            ["Wis", s.wisdom],
+          ] as const
+        ).map(([label, value]) => (
+          <div key={label} className="contents">
+            <dt className="text-muted">{label}</dt>
+            <dd className="text-right font-bold">{value}</dd>
+          </div>
+        ))}
+      </dl>
+      <p className="mt-1.5 font-display font-extrabold">Skills</p>
+      <p>
+        {member.variant === "selfless"
+          ? "Selflessness only"
+          : [(m.skill ? SKILLS[m.skill]?.name : null) ?? "Own skill", ...member.boosters.map((b) => SKILLS[b]?.name ?? b)].join(", ")}
+        {accessory ? ` · ${accessory}` : ""}
+      </p>
+      {member.topActions.length ? (
+        <>
+          <p className="mt-1.5 font-display font-extrabold">Most used</p>
+          <p>{member.topActions.map((a) => `${a.name} ${Math.round(a.share * 100)}%`).join(" · ")}</p>
+        </>
+      ) : null}
+      {member.traits.length ? (
+        <>
+          <p className="mt-1.5 font-display font-extrabold">Traits</p>
+          <p className="text-muted">{member.traits.join(", ")}</p>
+        </>
+      ) : null}
+    </div>
+  );
+}
+
+function TeamRow({ team }: { team: PvpTeam }) {
+  const [open, setOpen] = useState(false);
+  return (
+    <li className={cn("rounded-2xl border-2 bg-parchment-deep/30 p-2.5 sm:p-3", team.rank === 1 ? "border-gold" : "border-gold/40")}>
+      <button
+        type="button"
+        aria-expanded={open}
+        onClick={() => setOpen((v) => !v)}
+        className="grid w-full grid-cols-[2.5rem_1fr] items-center gap-2 text-left lg:grid-cols-[2.5rem_1fr_16rem]"
+      >
+        <span className="font-display text-2xl font-extrabold text-rank">{team.rank}</span>
+        <span className="grid gap-1.5 sm:grid-cols-2 xl:grid-cols-4">
+          {team.members.map((m, index) => (
+            <MemberChip key={`${m.id}-${index}`} member={m} />
+          ))}
         </span>
-        <p className="text-xs">
-          {member.boosters.length ? member.boosters.map((b) => SKILLS[b]?.name ?? b).join(", ") : "Own skill only"}
-          {accessory ? ` · ${accessory}` : ""}
-        </p>
-        {member.topActions.length ? (
-          <p className="text-xs text-chrome/70">
-            Uses most: {member.topActions.map((a) => `${a.name} ${Math.round(a.share * 100)}%`).join(", ")}
-          </p>
-        ) : null}
-      </div>
+        <span className="col-span-2 flex flex-col gap-1 lg:col-span-1">
+          <RateBar record={team.robin} tone="robin" />
+          {team.field ? <RateBar record={team.field} tone="field" /> : null}
+          <span className="text-[11px] font-bold text-muted">
+            vs finalists · vs field · {team.robin.rounds} rounds avg · score {pct(team.score)} · {open ? "hide" : "show"} builds
+          </span>
+        </span>
+      </button>
+      {open ? (
+        <div className="mt-2 grid gap-2 sm:grid-cols-2 xl:grid-cols-4">
+          {team.members.map((m, index) => (
+            <MemberDetail key={`${m.id}-${index}`} member={m} />
+          ))}
+        </div>
+      ) : null}
     </li>
   );
 }
 
+function Bars({ rows }: { rows: { id: string; label: string; n: number }[] }) {
+  const max = Math.max(1, ...rows.map((r) => r.n));
+  return (
+    <div className="flex flex-col gap-1.5">
+      {rows.map((r) => {
+        const m = monster(r.id);
+        return (
+          <div key={r.label} className="grid grid-cols-[2.25rem_minmax(7rem,12rem)_1fr_2rem] items-center gap-2 text-sm">
+            <MonsterSprite id={m.id} family={m.family} size={32} alt="" />
+            <span className="font-bold leading-tight">{r.label}</span>
+            <span className="h-2.5 overflow-hidden rounded-full bg-parchment-deep">
+              <span className="block h-full rounded-full" style={{ width: `${(r.n / max) * 100}%`, background: familyColor(m.family) }} />
+            </span>
+            <span className="text-right font-display font-extrabold tabular-nums">{r.n}</span>
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
+type Filter = "all" | "selfless" | "plain";
+
 function PvpGuide() {
+  const [filter, setFilter] = useState<Filter>("all");
+  const shown = useMemo(
+    () => PVP.teams.filter((t) => (filter === "all" ? true : filter === "selfless" ? hasSelfless(t) : !hasSelfless(t))),
+    [filter],
+  );
+  const best = PVP.teams[0];
+  const st = PVP.stages;
+  const popular = useMemo(() => {
+    const counts = new Map<string, { id: string; label: string; n: number }>();
+    for (const t of PVP.teams)
+      for (const m of t.members) {
+        const label = `${monster(m.id).name}${m.variant === "selfless" ? " (Selfless only)" : ""}`;
+        const row = counts.get(label) ?? { id: m.id, label, n: 0 };
+        row.n += 1;
+        counts.set(label, row);
+      }
+    return [...counts.values()].sort((a, b) => b.n - a.n).slice(0, 10);
+  }, []);
+  const finalRows = PVP.finalCounts.map((c) => ({ id: c.id, label: `${monster(c.id).name}${c.selfless ? " (Selfless only)" : ""}`, n: c.n }));
+  const filters: { key: Filter; label: string; count: number }[] = [
+    { key: "all", label: "All teams", count: PVP.teams.length },
+    { key: "selfless", label: "With a Selfless slime", count: PVP.teams.filter(hasSelfless).length },
+    { key: "plain", label: "Without Selfless", count: PVP.teams.filter((t) => !hasSelfless(t)).length },
+  ];
+
   return (
     <div className="flex min-h-screen flex-col bg-chrome text-ink">
       <header className="chrome-bar flex min-h-14 flex-wrap items-center gap-2 px-3 py-2">
@@ -72,53 +289,133 @@ function PvpGuide() {
           <SynthlineWordmark className="h-7" />
         </Link>
       </header>
-      <main className="stage-field min-h-0 flex-1 overflow-auto px-4 py-4">
-        <div className="mx-auto flex max-w-5xl flex-col gap-3 text-chrome">
-          <section className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm leading-relaxed">
-            <p className="font-display text-xs font-extrabold tracking-widest text-chrome/70">Experimental</p>
-            <h1 className="mt-1 font-display text-2xl font-extrabold md:text-3xl">PvP teams from the battle simulator</h1>
-            <p className="mt-2">
-              Every team here came out of the battle simulator, not from real matches, so treat it as a starting point.
-              {` Every monster was eligible${PVP.eligible ? ` (${PVP.eligible} species)` : ""}. `}
-              Teams are ranked by a score: 70% their win rate in a round robin against the other finalists
-              {PVP.seeds ? ` (${PVP.seeds} games a pairing)` : ""} and 30% their win rate against a wider field.
-              {PVP.teams.some((t) => t.members.some((m) => m.accessory))
-                ? " Accessories count as fully upgraded."
-                : " Each monster plays its own skill at level 100, with no extra skills or accessory."}
+
+      <section className="border-b-4 border-gold bg-chrome px-4 py-6 text-parchment md:py-8">
+        <div className="mx-auto grid max-w-6xl gap-5 lg:grid-cols-[1fr_28rem]">
+          <div>
+            <p className="font-display text-xs font-extrabold tracking-widest text-gold/80">Experimental · battle simulator</p>
+            <h1 className="mt-1 font-display text-3xl font-extrabold leading-tight text-gold md:text-5xl">Top PvP teams, every monster allowed</h1>
+            <p className="mt-3 max-w-2xl text-sm leading-relaxed">
+              {`All ${num(PVP.eligible)} species are in: rank S and X, the ??? family, and four-parent monsters. `}
+              Each monster fights with its own skill at its last upgrade, no extra skills and no accessory, at level 100.
+              These come from the battle simulator, not real matches, so treat them as a starting point.
+            </p>
+            <div className="mt-3 flex flex-wrap gap-1.5">
+              {["Level 100", "Own skill, maxed", "No extra skills or accessory", "No instant-KO skills", "No team layout", "10-round limit"].map((chip) => (
+                <span key={chip} className="rounded-full border border-gold/60 px-2.5 py-0.5 text-xs font-bold text-gold">
+                  {chip}
+                </span>
+              ))}
+            </div>
+          </div>
+          <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-2">
+            <Tile value={num(PVP.eligible)} label="eligible species" />
+            <Tile value={num(st.builds)} label="builds screened, every build vs every build" />
+            <Tile value={num(st.teamsTried)} label={`teams tried in ${st.searches} searches of ${num(st.generations)} generations × ${num(st.population)}`} />
+            <Tile value={st.finalistsPerSearch.map(num).join(" + ")} label="finalists from each search" />
+            <Tile value={num(st.finalTeams)} label={`teams in the final round, ${num(st.seeds)} games a pairing + ${num(st.field)} random teams`} />
+            <Tile value={num(st.battles)} label="battles simulated" />
+            <Tile
+              wide
+              value={
+                <span className="text-lg md:text-xl">
+                  {best.members.map((m, index) => (
+                    <span key={`${m.id}-${index}`}>
+                      {index > 0 ? " + " : null}
+                      <MonsterName id={m.id} />
+                    </span>
+                  ))}
+                </span>
+              }
+              label={`#1: ${pct(best.robin.wins != null ? best.robin.wins / best.robin.games : best.robin.rate)} wins against the finalists`}
+            />
+          </div>
+        </div>
+      </section>
+
+      <main className="stage-field min-h-0 flex-1 px-4 py-5">
+        <div className="mx-auto flex max-w-6xl flex-col gap-4 text-chrome">
+          <section className="rounded-2xl border-2 border-gold/50 bg-parchment-deep/40 p-4 text-sm leading-relaxed">
+            <h2 className="font-display text-xl font-extrabold">How to read it</h2>
+            <p className="mt-1">
+              Green is the win rate against the other finalists, gold against random teams built from the finalists'
+              monsters; the hatched part is draws. The score is 70% the first and 30% the second, with a draw counted as
+              a loss. Tap a team for each monster's stats, skills, traits, and most-used moves.
+            </p>
+            <p className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1">
+              <span className="flex items-center gap-1"><RoleTag role="attack" /> deals damage</span>
+              <span className="flex items-center gap-1"><RoleTag role="heal" /> heals more than it buffs</span>
+              <span className="flex items-center gap-1"><RoleTag role="support" /> buffs or debuffs</span>
+              <span className="flex items-center gap-1"><RoleTag role="selfless" /> casts only Selflessness</span>
             </p>
             <p className="mt-2">
-              Chiron is likely overrated. The simulator rolls Weedy Touch (steal a stat stage) on every hit of every
-              target, and Chiron hits every enemy up to six times, two or three times a turn. If the game rolls it once
-              an action, the teams with Chiron drop.
+              <b className="font-extrabold">Chiron is likely overrated.</b> The simulator rolls Weedy Touch (steal a stat stage) on every hit of every
+              target, and Chiron hits every enemy up to six times, two or three times a turn. If the game rolls it once an
+              action, the teams with Chiron drop.
             </p>
           </section>
-          <ol className="flex flex-col gap-3">
-            {PVP.teams.map((team) => (
-              <li key={team.rank} className="rounded-2xl border-2 border-gold/50 bg-parchment-deep/30 p-3 sm:p-4">
-                <div className="flex flex-wrap items-baseline justify-between gap-2">
-                  <h2 className="font-display text-lg font-extrabold">
-                    #{team.rank}{" "}
-                    {team.members.map((m, index) => (
-                      <span key={`${m.id}-${index}`}>
-                        {index > 0 ? " + " : null}
-                        <MonsterName id={m.id} />
-                      </span>
-                    ))}
-                  </h2>
-                  <p className="font-display text-sm font-extrabold">
-                    Score {percent(team.score)} · round robin {percent(team.robin.rate)}
-                    {team.field ? ` · field ${percent(team.field.rate)}` : ""}
-                    {` · ${team.robin.rounds} rounds a game`}
-                  </p>
-                </div>
-                <ul className="mt-2 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-                  {team.members.map((m, index) => (
-                    <MemberLine key={`${m.id}-${index}`} member={m} />
-                  ))}
-                </ul>
-              </li>
+
+          <div role="group" aria-label="Filter teams" className="flex flex-wrap gap-2">
+            {filters.map((f) => (
+              <button
+                key={f.key}
+                type="button"
+                aria-pressed={filter === f.key}
+                onClick={() => setFilter(f.key)}
+                className={cn(
+                  "rounded-lg border-2 px-3 py-1.5 font-display text-sm font-extrabold",
+                  filter === f.key ? "border-chrome bg-chrome text-gold" : "border-gold bg-parchment text-chrome hover:bg-parchment-deep",
+                )}
+              >
+                {f.label} <span className="opacity-70">{f.count}</span>
+              </button>
+            ))}
+          </div>
+
+          <ol className="flex flex-col gap-2.5">
+            {shown.map((team) => (
+              <TeamRow key={team.rank} team={team} />
             ))}
           </ol>
+
+          <section className="grid gap-6 rounded-2xl border-2 border-gold/50 bg-parchment-deep/30 p-4 lg:grid-cols-2">
+            <div>
+              <h2 className="font-display text-2xl font-extrabold">Who keeps showing up</h2>
+              <p className="mb-3 text-sm text-muted">{`Appearances across these ${PVP.teams.length} teams.`}</p>
+              <Bars rows={popular} />
+            </div>
+            <div>
+              <h2 className="font-display text-2xl font-extrabold">Final round appearances</h2>
+              <p className="mb-3 text-sm text-muted">
+                {`Appearances across all ${num(st.finalTeams)} teams in the final round. The search tries far more teams than reach the top, so this shows who the strong teams lean on.`}
+              </p>
+              <Bars rows={finalRows} />
+            </div>
+          </section>
+
+          <section className="rounded-2xl border-2 border-gold/50 bg-parchment/80 p-4 text-sm leading-relaxed">
+            <h2 className="font-display text-2xl font-extrabold">How this list was made</h2>
+            <ul className="mt-2 list-disc space-y-1.5 pl-5">
+              <li>
+                <b className="font-extrabold">Every build against every build.</b> {`${num(st.builds)} builds (each species at both sizes) fought as full teams of copies, four small or two large. An off-size build replaced the default only when it won at least 10 points more often.`}
+              </li>
+              <li>
+                <b className="font-extrabold">Search.</b> {`A genetic search over four-slot teams (a large monster fills two slots, no repeated species): ${num(st.generations)} generations of ${num(st.population)} teams, run ${st.searches} times with different seeds, ${num(st.teamsTried)} teams in all.`}
+              </li>
+              <li>
+                <b className="font-extrabold">Final.</b> {`The best ${st.finalistsPerSearch.map(num).join(" and ")} teams of the searches, ${num(st.finalTeams)} once repeats are merged, played each other both ways, ${num(st.seeds)} times a pairing, plus ${num(st.field)} random teams. A battle still going after round 10 is a draw.`}
+              </li>
+              <li>
+                <b className="font-extrabold">Selfless-only builds.</b> Gem Slime and Metal King Slime (small) also enter as a build that only casts
+                Selflessness: every enemy move aimed at an ally hits it instead until the round ends.
+              </li>
+              <li>
+                <b className="font-extrabold">Simulator.</b> Every trait with a figure in the game files is modeled, and copies of a trait stack.
+                Figures the files do not hold are flat assumptions: crit and dodge 1/64, and the AI picks the best expected
+                move, not perfect play. Treat a few points of win rate as a tie.
+              </li>
+            </ul>
+          </section>
         </div>
       </main>
       <SiteFooter />

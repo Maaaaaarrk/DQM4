@@ -69,7 +69,19 @@ const FARM = farmData as {
   ranking: FarmRanked[];
   best: { burst: number; supports: { id: string; fragile: boolean }[] };
   /** One burster per boss family, with that family's plain bane twice, scored on that family's stand-in boss. */
-  families: { family: Family; burster: FarmMember; burst: number; universal: number }[];
+  families: { family: Family; burster: FarmMember; burst: number; universal: number; team?: FarmTeam }[];
+};
+/** A family's own team from the updated simulator: duplicate traits stack and accessories upgrade with each trait. */
+type FarmTeam = {
+  arenaClass: string;
+  burst: number;
+  error: number;
+  bonus: number;
+  partyMp: number;
+  universalBurster: FarmMember;
+  supports: FarmMember[];
+  ranking: FarmRanked[];
+  runnersUp: { id: string; burst: number }[];
 };
 
 /** Challenge battles: the support + Attacker duo for long fights. Farming battles: one Magic Burst on round 1. */
@@ -315,8 +327,8 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
   );
 }
 
-function farmPlanner() {
-  return { main: [...FARM.supports, FARM.burster].map((m) => `${m.id}~`).join(","), reserve: "" };
+function farmPlanner(supports: FarmMember[], burster: FarmMember) {
+  return { main: [...supports, burster].map((m) => `${m.id}~`).join(","), reserve: "" };
 }
 
 function thousands(value: number) {
@@ -359,6 +371,10 @@ function FarmingBattle() {
   const bursterMember = familyRow?.burster ?? FARM.burster;
   const burster = monster(bursterMember.id);
   const bane = familyRow ? (TRAITS[familyRow.burster.accessoryTraits[0]]?.name ?? "") : "";
+  const team = familyRow?.team ?? null;
+  const supports = team?.supports ?? FARM.supports;
+  const ranking = team?.ranking ?? FARM.ranking;
+  const traitName = (key: string) => TRAITS[key]?.name ?? key;
   return (
     <>
       <section className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm leading-relaxed text-chrome">
@@ -377,6 +393,18 @@ function FarmingBattle() {
             ? `${thousands(familyRow.burst)} Magic Burst damage on a ${familyLabel(familyRow.family)} boss · Universal does ${thousands(familyRow.universal)} on the same boss · ${bane} ×2 on the accessory`
             : `${thousands(FARM.burst)} Magic Burst damage on average · ${thousands(FARM.partyMp)} MP in the gauge · Team Bonus ×${FARM.bonus.toFixed(1)}`}
         </p>
+        {team ? (
+          <p className="mt-1 text-sm">
+            {`On the arena's ${familyLabel(familyRow!.family)} class (${team.arenaClass}), this team with the Universal burster (${team.universalBurster.accessoryTraits.map(traitName).join(" + ")}) does ${thousands(team.burst)}, with ${thousands(team.partyMp)} MP in the gauge and Team Bonus ×${team.bonus.toFixed(1)}. Next best bursters with the bane: `}
+            {team.runnersUp.slice(0, 2).map((r, index) => (
+              <span key={r.id}>
+                {index > 0 ? ", " : null}
+                <MonsterName id={r.id} /> {thousands(r.burst)}
+              </span>
+            ))}
+            .
+          </p>
+        ) : null}
       </section>
 
       <section className="flex flex-col gap-3 rounded-3xl border-2 border-gold/50 bg-parchment-deep/30 p-3 sm:p-4">
@@ -384,7 +412,7 @@ function FarmingBattle() {
           <div>
             <p className="font-display text-xs font-extrabold tracking-widest text-chrome/70">Recommended team</p>
             <h2 className="font-display text-xl font-extrabold text-chrome">
-              {FARM.supports.map((m, index) => (
+              {supports.map((m, index) => (
                 <span key={m.id}>
                   {index > 0 ? " + " : null}
                   <MonsterName id={m.id} />
@@ -396,7 +424,7 @@ function FarmingBattle() {
           </div>
           <Link
             to="/team"
-            search={farmPlanner()}
+            search={farmPlanner(supports, bursterMember)}
             className="inline-flex min-h-11 items-center gap-2 rounded-lg border-2 border-gold bg-chrome px-4 font-display text-sm font-extrabold text-gold shadow-[0_4px_0_rgb(0_0_0_/0.25)] transition hover:-translate-y-0.5 hover:bg-chrome-hi"
           >
             <Users className="size-4" strokeWidth={3} aria-hidden />
@@ -404,7 +432,7 @@ function FarmingBattle() {
           </Link>
         </div>
         <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
-          {FARM.supports.map((member, index) => (
+          {supports.map((member, index) => (
             <MemberCard key={member.id} member={member} role={`Support ${index + 1}`} />
           ))}
           <MemberCard
@@ -415,7 +443,7 @@ function FarmingBattle() {
         </div>
       </section>
 
-      <section className="grid gap-3 sm:grid-cols-3">
+      <section className={cn("grid gap-3", team ? "sm:grid-cols-2 lg:grid-cols-4" : "sm:grid-cols-3")}>
         {[
           {
             title: "Burster moves last",
@@ -429,6 +457,14 @@ function FarmingBattle() {
             title: "One skill each",
             body: "Each support casts one buff before the burst. The other two skill slots are MP Booster IV and III, and every crown is the Crown of Magic.",
           },
+          ...(team
+            ? [
+                {
+                  title: "Two traits on every crown",
+                  body: "Each Accessory Workshop trait upgrades the accessory a level: the Crown of Magic gives 50 MP, then 75, then 100 with two traits. Copies of a trait stack. Auto-Cadabra refills the shared gauge after each support acts, Castcutter makes The Time Being's buff cheaper, and a second Sizzmeister takes the Universal burster to ×1.32 light damage.",
+                },
+              ]
+            : []),
         ].map((tip) => (
           <div key={tip.title} className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm leading-relaxed text-chrome">
             <h3 className="flex items-center gap-2 font-display text-base font-extrabold">
@@ -443,8 +479,9 @@ function FarmingBattle() {
       <section className="flex flex-col gap-2 rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm text-chrome">
         <h2 className="font-display text-xl font-extrabold">Top 10 supports</h2>
         <p className="text-xs">
-          Each support takes one slot of the recommended team in turn, and its best burst is listed. A team holds each
-          species once, and the whole top 10 sits within a few percent.
+          {team
+            ? `Each support takes one slot of the recommended team in turn, with the Universal burster, on the arena's ${familyLabel(familyRow!.family)} class. A team holds each species once.`
+            : "Each support takes one slot of the recommended team in turn, and its best burst is listed. A team holds each species once, and the whole top 10 sits within a few percent."}
         </p>
         <div className="overflow-x-auto">
           <table className="w-full min-w-[36rem] border-collapse text-left">
@@ -453,16 +490,16 @@ function FarmingBattle() {
                 <th className="py-1.5 pr-2">#</th>
                 <th className="py-1.5 pr-2">Support</th>
                 <th className="py-1.5 pr-2">Skill</th>
-                <th className="py-1.5 pr-2">Personality</th>
+                <th className="py-1.5 pr-2">{team ? "Personality · accessory traits" : "Personality"}</th>
                 <th className="py-1.5 pr-2 text-right">HP</th>
                 <th className="py-1.5 pr-2 text-right">MP</th>
                 <th className="py-1.5 text-right">Burst</th>
               </tr>
             </thead>
             <tbody>
-              {FARM.ranking.map((row, index) => {
+              {ranking.map((row, index) => {
                 const m = monster(row.id);
-                const pick = FARM.supports.some((s) => s.id === row.id);
+                const pick = supports.some((s) => s.id === row.id);
                 return (
                   <tr key={row.id} className={cn("border-t border-gold/40", pick ? "bg-gold/40" : null)}>
                     <td className="py-1.5 pr-2 font-display font-extrabold">{index + 1}</td>
@@ -480,7 +517,10 @@ function FarmingBattle() {
                         {SKILLS[row.skills[0]]?.name ?? row.skills[0]}
                       </Link>
                     </td>
-                    <td className="py-1.5 pr-2">{row.personality}</td>
+                    <td className="py-1.5 pr-2">
+                      {row.personality}
+                      {team && row.accessoryTraits.length ? <span className="block text-xs text-chrome/70">{row.accessoryTraits.map(traitName).join(" + ")}</span> : null}
+                    </td>
                     <td className="py-1.5 pr-2 text-right tabular-nums">{thousands(row.hp)}</td>
                     <td className="py-1.5 pr-2 text-right tabular-nums">{thousands(row.mp)}</td>
                     <td className="py-1.5 text-right tabular-nums">{thousands(row.burst)}</td>
@@ -494,7 +534,7 @@ function FarmingBattle() {
           {`* Under ${thousands(FARM.fragileHp)} HP. One hit from the boss can knock it out before the burst, so the recommended team leaves it out. `}
           The highlighted rows are the recommended team.
         </p>
-        {FARM.best.supports.some((m) => m.fragile) ? (
+        {!team && FARM.best.supports.some((m) => m.fragile) ? (
           <p className="text-xs">
             {"The top team overall is "}
             {FARM.best.supports.map((m, index) => (
@@ -510,6 +550,9 @@ function FarmingBattle() {
       </section>
 
       <p className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-xs leading-relaxed text-chrome">
+        {team
+          ? `The ${familyLabel(familyRow!.family)} figures come from the updated simulator: copies of a trait stack, and each workshop trait upgrades the accessory. The other picks still show the earlier run until the full update. `
+          : null}
         {`These come from the battle simulator: the first round only, ${FARM.seeds} runs on each arena class from G to A, with the burster moving last. A family figure uses that family's stand-in boss (the Category S boss with Robbin' 'Ood's resistances). `}
         Magic Burst's game row caps it at 600 before multipliers, but online bosses resist more, or the team is scaled
         down, so the simulator leaves that cap and the 99,999 hit limit off. The burst is the MP it spends × 1.5, times

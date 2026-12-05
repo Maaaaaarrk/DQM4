@@ -70,11 +70,12 @@ const FARM = farmData as unknown as {
   families: { family: Family; burster: FarmMember; burst: number; universal: number; runnersUp: { id: string; burst: number }[] }[];
   /** Support skills grouped by the move a support casts with them before the burst; any skill in a bucket works the same. */
   skillBuckets?: {
+    /** The buff a support casts first with these skills. */
     move: string;
-    kind: "buff" | "debuff";
-    /** Widest first: the trees that teach the most buffs to fall back on. */
+    /** The recommended team's skills first, then widest first: the most buffs to fall back on. */
     trees: string[];
-    buffs?: { [tree: string]: string[] };
+    /** The Team Bonus buffs each skill teaches. */
+    buffs: { [tree: string]: string[] };
     burst: number;
     recommended: boolean;
   }[];
@@ -361,69 +362,103 @@ function BursterSwitch({ pick, onPick }: { pick: BursterPick; onPick: (pick: Bur
   );
 }
 
-/** Support skills by the move they cast before the burst. Skills in one bucket give the same result. */
-function SkillBuckets({ buckets }: { buckets: NonNullable<typeof FARM.skillBuckets> }) {
-  const shown = buckets.slice(0, 12);
+/** A skill and the Team Bonus buffs it teaches. */
+function SkillWithBuffs({ tree, buffs, first }: { tree: string; buffs: string[]; first?: string }) {
+  return (
+    <span>
+      <Link to="/skills" search={{ skill: tree }} className={cn("font-bold", underline)}>
+        {SKILLS[tree]?.name ?? tree}
+      </Link>
+      <span className="text-chrome/70">
+        {` · ${buffs.length} buff${buffs.length === 1 ? "" : "s"}`}
+        {buffs.length ? `: ${[...buffs].sort((x, y) => (x === first ? -1 : y === first ? 1 : 0)).join(", ")}` : ""}
+      </span>
+    </span>
+  );
+}
+
+/**
+ * Support skills. Each support casts one buff before the burst, and a monster never recasts a buff that is already
+ * up, so a skill with more buffs to fall back on is safer in a room of teams like this one.
+ */
+function SupportSkills({ supports, buckets }: { supports: FarmMember[]; buckets: NonNullable<typeof FARM.skillBuckets> }) {
+  const bucketOf = (tree: string) => buckets.find((b) => b.trees.includes(tree));
+  const others = buckets.filter((b) => !supports.some((m) => bucketOf(m.skills[0]) === b)).slice(0, 10);
   return (
     <section className="flex flex-col gap-3 rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm text-chrome">
       <div>
-        <h2 className="font-display text-xl font-extrabold">Support skills, grouped by the buff they cast</h2>
+        <h2 className="font-display text-xl font-extrabold">Support skills</h2>
         <p className="mt-1 text-xs leading-relaxed">
-          Each support casts one buff before the burst, and that cast is what earns Team Bonus. A bucket is every skill
-          whose first choice is the same buff. In a room where every party runs a team like this, that buff is often
-          already up, and a monster never recasts a buff that is up: it casts another buff from its skill, or attacks
-          and earns nothing. So pick the widest skill in the bucket, the one with the most buffs to fall back on. Each
-          bucket lists its skills widest first, with the buffs they teach. Give the three supports three different
-          buckets; the recommended team uses the highlighted ones. The number is the burst with that buff on one of the
-          recommended supports, in place of its own.
+          Only buffs earn Team Bonus. Each support casts one before the burst, and in a room where every party runs a
+          team like this, the buff it wants first is often already up. A monster never recasts a buff that is up: it
+          casts another buff from its skill, or attacks and earns nothing. So the skills below are the widest ones, with
+          the most buffs to fall back on. Any skill with the same first buff works in its place; the wider the better.
         </p>
       </div>
-      <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
-        {shown.map((b) => (
-          <div
-            key={b.move}
-            className={cn(
-              "rounded-xl border-2 p-3",
-              b.recommended ? "border-chrome bg-gold/40" : "border-gold/40 bg-parchment/60",
-            )}
-          >
-            <div className="flex items-baseline justify-between gap-2">
-              <p className="font-display text-base font-extrabold">
-                {b.move}
-                <span className="ml-1.5 text-xs font-bold text-chrome/70">{b.kind === "debuff" ? "debuff" : "buff"}</span>
+      <div className="grid gap-2 md:grid-cols-3">
+        {supports.map((m) => {
+          const tree = m.skills[0];
+          const bucket = bucketOf(tree);
+          const alternatives = bucket ? bucket.trees.filter((t) => t !== tree).slice(0, 4) : [];
+          return (
+            <div key={m.id} className="rounded-xl border-2 border-chrome bg-gold/30 p-3 text-xs leading-relaxed">
+              <p className="font-display text-sm font-extrabold">
+                <MonsterName id={m.id} />
               </p>
-              <p className="font-display text-sm font-extrabold tabular-nums">{thousands(b.burst)}</p>
-            </div>
-            {b.recommended ? <p className="text-xs font-extrabold text-focus">In the recommended team</p> : null}
-            <ul className="mt-1.5 flex flex-col gap-1 text-xs leading-snug">
-              {b.trees.slice(0, 6).map((tree) => {
-                const buffs = b.buffs?.[tree] ?? [];
-                return (
-                  <li key={tree}>
-                    <Link to="/skills" search={{ skill: tree }} className={cn("font-bold", underline)}>
-                      {SKILLS[tree]?.name ?? tree}
-                    </Link>
-                    {buffs.length ? <span className="text-chrome/70">{` · ${buffs.length} buff${buffs.length > 1 ? "s" : ""}: ${buffs.join(", ")}`}</span> : null}
-                  </li>
-                );
-              })}
-              {b.trees.length > 6 ? (
-                <li className="text-chrome/70">
-                  {"Also: "}
-                  {b.trees.slice(6).map((tree, index) => (
-                    <span key={tree}>
-                      {index > 0 ? ", " : null}
-                      <Link to="/skills" search={{ skill: tree }} className={underline}>
-                        {SKILLS[tree]?.name ?? tree}
-                      </Link>
-                    </span>
-                  ))}
-                </li>
+              <p className="mt-1">
+                <SkillWithBuffs tree={tree} buffs={bucket?.buffs[tree] ?? []} first={bucket?.move} />
+              </p>
+              {bucket ? (
+                <p className="mt-1 font-bold">
+                  First buff: {bucket.move}
+                </p>
               ) : null}
-            </ul>
-          </div>
-        ))}
+              {alternatives.length ? (
+                <>
+                  <p className="mt-2 font-display font-extrabold">Same first buff, also fine</p>
+                  <ul className="flex flex-col gap-0.5">
+                    {alternatives.map((t) => (
+                      <li key={t}>
+                        <SkillWithBuffs tree={t} buffs={bucket?.buffs[t] ?? []} first={bucket?.move} />
+                      </li>
+                    ))}
+                  </ul>
+                </>
+              ) : null}
+            </div>
+          );
+        })}
       </div>
+      {others.length ? (
+        <div className="overflow-x-auto">
+          <p className="font-display text-sm font-extrabold">Other first buffs</p>
+          <p className="text-xs text-chrome/70">
+            The burst with that buff's widest skill on one of the recommended supports, in place of its own.
+          </p>
+          <table className="mt-1 w-full min-w-[30rem] border-collapse text-left text-xs">
+            <thead className="font-display font-extrabold tracking-wide text-chrome/70">
+              <tr>
+                <th className="py-1 pr-2">First buff</th>
+                <th className="py-1 pr-2">Widest skill</th>
+                <th className="py-1 pr-2 text-right">Skills</th>
+                <th className="py-1 text-right">Burst</th>
+              </tr>
+            </thead>
+            <tbody>
+              {others.map((b) => (
+                <tr key={b.move} className="border-t border-gold/40">
+                  <td className="py-1 pr-2 font-bold">{b.move}</td>
+                  <td className="py-1 pr-2">
+                    <SkillWithBuffs tree={b.trees[0]} buffs={b.buffs[b.trees[0]] ?? []} first={b.move} />
+                  </td>
+                  <td className="py-1 pr-2 text-right tabular-nums">{b.trees.length}</td>
+                  <td className="py-1 text-right tabular-nums">{thousands(b.burst)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      ) : null}
     </section>
   );
 }
@@ -535,14 +570,15 @@ function FarmingBattle() {
         ))}
       </section>
 
-      {FARM.skillBuckets?.length ? <SkillBuckets buckets={FARM.skillBuckets} /> : null}
+      {FARM.skillBuckets?.length ? <SupportSkills supports={supports} buckets={FARM.skillBuckets} /> : null}
 
       <section className="flex flex-col gap-2 rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm text-chrome">
         <h2 className="font-display text-xl font-extrabold">Top supports</h2>
         <p className="text-xs">
           Each monster takes one slot of the recommended team in turn and keeps that slot's build (skill, personality,
           crown, and traits), so this compares the monsters alone. Its best burst with the Universal burster is listed.
-          The list runs until every recommended support is shown.
+          The list shows the best 25, and always every recommended support. ★ marks Tactical Trooper: the monster
+          sometimes acts twice in a turn, so it can cast a second buff.
         </p>
         <div className="overflow-x-auto">
           <table className="w-full min-w-[24rem] border-collapse text-left">
@@ -550,6 +586,9 @@ function FarmingBattle() {
               <tr>
                 <th className="py-1.5 pr-2">#</th>
                 <th className="py-1.5 pr-2">Support</th>
+                <th className="py-1.5 pr-2 text-center" title="Tactical Trooper: sometimes acts twice in a turn">
+                  Tactical Trooper
+                </th>
                 <th className="py-1.5 pr-2 text-right">HP</th>
                 <th className="py-1.5 pr-2 text-right">MP</th>
                 <th className="py-1.5 text-right">Burst</th>
@@ -559,6 +598,8 @@ function FarmingBattle() {
               {ranking.map((row, index) => {
                 const m = monster(row.id);
                 const pick = supports.some((s) => s.id === row.id);
+                // Tactical Trooper (行動回数１から２) on a small monster: sometimes two actions, so two buffs.
+                const trooper = m.traits.some((t) => t.key === "行動回数１から２" && !t.largeOnly);
                 return (
                   <tr key={row.id} className={cn("border-t border-gold/40", pick ? "bg-gold/40" : null)}>
                     <td className="py-1.5 pr-2 font-display font-extrabold">{index + 1}</td>
@@ -570,6 +611,9 @@ function FarmingBattle() {
                         </span>
                       </Link>
                     </td>
+                    <td className="py-1.5 pr-2 text-center text-lg leading-none text-rank">
+                      {trooper ? <span title="Tactical Trooper: sometimes acts twice">★</span> : null}
+                    </td>
                     <td className="py-1.5 pr-2 text-right tabular-nums">{thousands(row.hp)}</td>
                     <td className="py-1.5 pr-2 text-right tabular-nums">{thousands(row.mp)}</td>
                     <td className="py-1.5 text-right tabular-nums">{thousands(row.burst)}</td>
@@ -580,8 +624,10 @@ function FarmingBattle() {
           </table>
         </div>
         <p className="text-xs">
-          The highlighted rows are the recommended team. A monster joins it only when it clearly beats the one it
-          replaces on the same battles; a few points either way is a tie.
+          The highlighted rows are the recommended team. The Time Being always stays in: with Tactical Trooper it can
+          act twice in a turn, and two buffs, with two chances to find one that is not already up, build Team Bonus
+          faster in a room of four teams. Any other monster joins only when it clearly beats the one it replaces on the
+          same battles; a few points either way is a tie.
         </p>
       </section>
 

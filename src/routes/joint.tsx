@@ -67,19 +67,7 @@ const FARM = farmData as {
   supports: FarmMember[];
   ranking: FarmRanked[];
   /** One burster per boss family, with that family's plain bane twice, scored on that family's stand-in boss. */
-  families: { family: Family; burster: FarmMember; burst: number; universal: number; team?: FarmTeam }[];
-};
-/** A family's own team from the updated simulator: duplicate traits stack and accessories upgrade with each trait. */
-type FarmTeam = {
-  arenaClass: string;
-  burst: number;
-  error: number;
-  bonus: number;
-  partyMp: number;
-  universalBurster: FarmMember;
-  supports: FarmMember[];
-  ranking: FarmRanked[];
-  runnersUp: { id: string; burst: number }[];
+  families: { family: Family; burster: FarmMember; burst: number; universal: number; runnersUp: { id: string; burst: number }[] }[];
 };
 
 /** Challenge battles: the support + Attacker duo for long fights. Farming battles: one Magic Burst on round 1. */
@@ -369,9 +357,8 @@ function FarmingBattle() {
   const bursterMember = familyRow?.burster ?? FARM.burster;
   const burster = monster(bursterMember.id);
   const bane = familyRow ? (TRAITS[familyRow.burster.accessoryTraits[0]]?.name ?? "") : "";
-  const team = familyRow?.team ?? null;
-  const supports = team?.supports ?? FARM.supports;
-  const ranking = team?.ranking ?? FARM.ranking;
+  const supports = FARM.supports;
+  const ranking = FARM.ranking;
   const traitName = (key: string) => TRAITS[key]?.name ?? key;
   return (
     <>
@@ -381,8 +368,10 @@ function FarmingBattle() {
         <p className="mt-2">
           A party in a joint battle shares one MP gauge. Four small monsters fill it: three supports buff the room for
           Team Bonus on the first round, and the burster moves last and spends the whole gauge on Magic Burst. Every
-          member is small and carries MP Booster IV and III. The Universal burster carries no bane, so it fits every boss
-          family. When you know the boss's family, pick it: the burster wears that family's bane twice.
+          member is small and carries MP Booster IV and III. The three supports are the same for every boss: the small
+          monsters with the most MP, each with a different buff. Only the burster's accessory changes: the Universal
+          burster carries no bane, so it fits every boss family, and when you know the boss's family, pick it: the
+          burster wears that family's bane twice.
         </p>
         <h2 className="mt-3 font-display text-xs font-extrabold tracking-widest text-chrome/70">Burster</h2>
         <BursterSwitch pick={pick} onPick={setPick} />
@@ -391,10 +380,10 @@ function FarmingBattle() {
             ? `${thousands(familyRow.burst)} Magic Burst damage on a ${familyLabel(familyRow.family)} boss · Universal does ${thousands(familyRow.universal)} on the same boss · ${bane} ×2 on the accessory`
             : `${thousands(FARM.burst)} Magic Burst damage on average · ${thousands(FARM.partyMp)} MP in the gauge · Team Bonus ×${FARM.bonus.toFixed(1)}`}
         </p>
-        {team ? (
+        {familyRow?.runnersUp?.length ? (
           <p className="mt-1 text-sm">
-            {`On the arena's ${familyLabel(familyRow!.family)} class (${team.arenaClass}), this team with the Universal burster (${team.universalBurster.accessoryTraits.map(traitName).join(" + ")}) does ${thousands(team.burst)}, with ${thousands(team.partyMp)} MP in the gauge and Team Bonus ×${team.bonus.toFixed(1)}. Next best bursters with the bane: `}
-            {team.runnersUp.slice(0, 2).map((r, index) => (
+            {"Next best bursters with the bane: "}
+            {familyRow.runnersUp.slice(0, 2).map((r, index) => (
               <span key={r.id}>
                 {index > 0 ? ", " : null}
                 <MonsterName id={r.id} /> {thousands(r.burst)}
@@ -457,7 +446,7 @@ function FarmingBattle() {
           },
           {
             title: "Two traits on every crown",
-            body: "Each Accessory Workshop trait upgrades the accessory a level: the Crown of Magic gives 50 MP, then 75, then 100 with two traits. Copies of a trait stack, so a second Sizzmeister takes the Universal burster to ×1.32 light damage, and Auto-Cadabra on a support refills the shared gauge after it acts. Each card lists its pair.",
+            body: "Each Accessory Workshop trait upgrades the accessory a level: the Crown of Magic gives 50 MP, then 75, then 100 with two traits. Copies of a trait stack, so a second Sizzmeister takes the Universal burster to ×1.32 light damage, and Auto-Cadabra on each support refills the shared gauge after every monster has acted, ready for the next burst if the boss survives. Every support wears the same pair.",
           },
         ].map((tip) => (
           <div key={tip.title} className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm leading-relaxed text-chrome">
@@ -473,9 +462,9 @@ function FarmingBattle() {
       <section className="flex flex-col gap-2 rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm text-chrome">
         <h2 className="font-display text-xl font-extrabold">Top 10 supports</h2>
         <p className="text-xs">
-          {team
-            ? `Each support takes one slot of the recommended team in turn, with the Universal burster, on the arena's ${familyLabel(familyRow!.family)} class. A team holds each species once.`
-            : "Each support takes one slot of the recommended team in turn, and its best burst is listed. A team holds each species once, and the whole top 10 sits within a few percent."}
+          Each monster takes one slot of the recommended team in turn, with that slot's skills, personality, crown, and
+          traits, and its best burst with the Universal burster is listed. Skills move with the slot, so this compares
+          the monsters alone.
         </p>
         <div className="overflow-x-auto">
           <table className="w-full min-w-[36rem] border-collapse text-left">
@@ -484,7 +473,7 @@ function FarmingBattle() {
                 <th className="py-1.5 pr-2">#</th>
                 <th className="py-1.5 pr-2">Support</th>
                 <th className="py-1.5 pr-2">Skill</th>
-                <th className="py-1.5 pr-2">{team ? "Personality · accessory traits" : "Personality"}</th>
+                <th className="py-1.5 pr-2">Personality · accessory traits</th>
                 <th className="py-1.5 pr-2 text-right">HP</th>
                 <th className="py-1.5 pr-2 text-right">MP</th>
                 <th className="py-1.5 text-right">Burst</th>
@@ -512,7 +501,7 @@ function FarmingBattle() {
                     </td>
                     <td className="py-1.5 pr-2">
                       {row.personality}
-                      {team && row.accessoryTraits.length ? <span className="block text-xs text-chrome/70">{row.accessoryTraits.map(traitName).join(" + ")}</span> : null}
+                      {row.accessoryTraits.length ? <span className="block text-xs text-chrome/70">{row.accessoryTraits.map(traitName).join(" + ")}</span> : null}
                     </td>
                     <td className="py-1.5 pr-2 text-right tabular-nums">{thousands(row.hp)}</td>
                     <td className="py-1.5 pr-2 text-right tabular-nums">{thousands(row.mp)}</td>
@@ -523,11 +512,15 @@ function FarmingBattle() {
             </tbody>
           </table>
         </div>
-        <p className="text-xs">The highlighted rows are the recommended team: the highest Magic Burst damage.</p>
+        <p className="text-xs">
+          The highlighted rows are the recommended team: the three small supports with the most MP. Metal Slime and Gem
+          Slime have Metal Skin, which doubles what their buff costs from the shared gauge, so a few monsters with a
+          little less MP edge them out here, by about 1%.
+        </p>
       </section>
 
       <p className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-xs leading-relaxed text-chrome">
-        {`These come from the battle simulator: the first round only, ${FARM.seeds} runs on each arena class from G to A, with the burster moving last. A family figure uses that family's stand-in boss (the Category S boss with Robbin' 'Ood's resistances), and its team is the best on that family's arena class; Beast and ??? have no arena class, so they keep the Universal team. Copies of a trait stack, and each Accessory Workshop trait upgrades the accessory a level. `}
+        {`These come from the battle simulator: the first round only, ${FARM.seeds} runs on each arena class from G to A, with the burster moving last. A family figure uses that family's stand-in boss (the Category S boss with Robbin' 'Ood's resistances). Copies of a trait stack, and each Accessory Workshop trait upgrades the accessory a level. `}
         Magic Burst's game row caps it at 600 before multipliers, but online bosses resist more, or the team is scaled
         down, so the simulator leaves that cap and the 99,999 hit limit off. The burst is the MP it spends × 1.5, times
         Team Bonus and the boss's light resistance.

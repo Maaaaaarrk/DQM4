@@ -79,6 +79,8 @@ const FARM = farmData as unknown as {
     burst: number;
     recommended: boolean;
   }[];
+  /** Who each buff reaches: the whole room (every party), one ally, or the caster (its own party). */
+  buffReach?: { [buff: string]: "room" | "single" | "self" };
 };
 
 /** Challenge battles: the support + Attacker duo for long fights. Farming battles: one Magic Burst on round 1. */
@@ -364,14 +366,24 @@ function BursterSwitch({ pick, onPick }: { pick: BursterPick; onPick: (pick: Bur
 
 /** A skill and the Team Bonus buffs it teaches. */
 function SkillWithBuffs({ tree, buffs, first }: { tree: string; buffs: string[]; first?: string }) {
+  const reach = FARM.buffReach ?? {};
+  const room = buffs.filter((b) => (reach[b] ?? "room") === "room").length;
+  const ordered = [...buffs].sort((x, y) => (x === first ? -1 : y === first ? 1 : 0));
   return (
     <span>
       <Link to="/skills" search={{ skill: tree }} className={cn("font-bold", underline)}>
         {SKILLS[tree]?.name ?? tree}
       </Link>
       <span className="text-chrome/70">
-        {` · ${buffs.length} buff${buffs.length === 1 ? "" : "s"}`}
-        {buffs.length ? `: ${[...buffs].sort((x, y) => (x === first ? -1 : y === first ? 1 : 0)).join(", ")}` : ""}
+        {` · ${room} of ${buffs.length} buff${buffs.length === 1 ? "" : "s"} reach the room`}
+        {ordered.length ? ": " : ""}
+        {ordered.map((b, index) => (
+          <span key={b}>
+            {index > 0 ? ", " : null}
+            <span className={(reach[b] ?? "room") === "room" ? "font-bold text-chrome" : undefined}>{b}</span>
+            {reach[b] === "single" ? " (one ally)" : reach[b] === "self" ? " (own party)" : ""}
+          </span>
+        ))}
       </span>
     </span>
   );
@@ -391,8 +403,11 @@ function SupportSkills({ supports, buckets }: { supports: FarmMember[]; buckets:
         <p className="mt-1 text-xs leading-relaxed">
           Only buffs earn Team Bonus. Each support casts one before the burst, and in a room where every party runs a
           team like this, the buff it wants first is often already up. A monster never recasts a buff that is up: it
-          casts another buff from its skill, or attacks and earns nothing. So the skills below are the widest ones, with
-          the most buffs to fall back on. Any skill with the same first buff works in its place; the wider the better.
+          casts another buff from its skill, or attacks and earns nothing. So a skill wants many buffs to fall back on,
+          and above all buffs that reach the whole room: a room-wide buff earns Team Bonus from every party it lands
+          on, while a buff on one ally or on the caster earns it once. Room-wide buffs are in bold. That is why
+          Smarty-Pants, with four room-wide buffs, beats Mouth Guard's seven, three of which reach one ally or the
+          caster (about 9% more burst). Any skill with the same first buff works in its place.
         </p>
       </div>
       <div className="grid gap-2 md:grid-cols-3">
@@ -557,7 +572,7 @@ function FarmingBattle() {
           },
           {
             title: "Two traits on every crown",
-            body: "Each Accessory Workshop trait upgrades the accessory a level: the Crown of Magic gives 50 MP, then 75, then 100 with two traits. Copies of a trait stack, so a second Sizzmeister takes the Universal burster to ×1.32 light damage, and Auto-Cadabra on each support refills the shared gauge after every monster has acted, ready for the next burst if the boss survives. Every support wears the same pair.",
+            body: "Each Accessory Workshop trait upgrades the accessory a level: the Crown of Magic gives 50 MP, then 75, then 100 with two traits. Copies of a trait stack, so a second Sizzmeister takes the Universal burster to ×1.32 light damage. Each support wears Auto-Cadabra, which refills the shared gauge after every monster has acted, ready for the next burst if the boss survives, and Low Heal in the second slot, since one accessory can't carry Auto-Cadabra twice.",
           },
         ].map((tip) => (
           <div key={tip.title} className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm leading-relaxed text-chrome">

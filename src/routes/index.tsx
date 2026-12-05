@@ -83,7 +83,7 @@ const GUIDES = [
     search: { family: "unknown" },
     kicker: "Online",
     title: "Joint battle duo",
-    body: "Two large monsters for the online joint battle. Michelos supports, and the Attacker changes with the boss's family. Open either duo in the team planner.",
+    body: "Online joint battle teams. Challenge Battles: a large Attacker matched to the boss's family, with its supports. Farming Battles: three supports and one Magic Burst on the first round.",
     icon: false,
   },
   {

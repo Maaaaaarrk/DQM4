@@ -2,6 +2,7 @@ import { useState } from "react";
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { Check, Swords, Users } from "lucide-react";
 import jointData from "@/data/dqm4/JointBattle.json";
+import farmData from "@/data/dqm4/FarmBattle.json";
 import { FamilyIcon } from "@/components/family-icon";
 import { MonsterSprite } from "@/components/monster-sprite";
 import { SiteFooter } from "@/components/site-footer";
@@ -52,10 +53,31 @@ type FamilyRow = {
 const DATA = jointData as { rule: string; rounds: number; seeds: number; families: FamilyRow[] };
 const FAMILIES = DATA.families;
 
+type FarmMember = Member & { hp: number; mp: number };
+type FarmRanked = FarmMember & { fragile: boolean; burst: number };
+const FARM = farmData as {
+  rule: string;
+  rounds: number;
+  seeds: number;
+  fragileHp: number;
+  burst: number;
+  error: number;
+  bonus: number;
+  partyMp: number;
+  burster: FarmMember;
+  supports: FarmMember[];
+  ranking: FarmRanked[];
+  best: { burst: number; supports: { id: string; fragile: boolean }[] };
+};
+
+/** Challenge battles: the support + Attacker duo for long fights. Farming battles: one Magic Burst on round 1. */
+type Mode = "challenge" | "farm";
+
 export const Route = createFileRoute("/joint")({
-  validateSearch: (search: Record<string, unknown>) => {
+  validateSearch: (search: Record<string, unknown>): { family: string; mode?: Mode } => {
     const requested = typeof search.family === "string" ? search.family : "";
-    return { family: FAMILIES.some((row) => row.key === requested) ? requested : (FAMILIES[0]?.key ?? "unknown") };
+    const family = FAMILIES.some((row) => row.key === requested) ? requested : (FAMILIES[0]?.key ?? "unknown");
+    return search.mode === "farm" ? { family, mode: "farm" } : { family };
   },
   component: JointBattle,
 });
@@ -291,9 +313,202 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
   );
 }
 
+function farmPlanner() {
+  return { main: [...FARM.supports, FARM.burster].map((m) => `${m.id}~`).join(","), reserve: "" };
+}
+
+function thousands(value: number) {
+  return value.toLocaleString("en-US");
+}
+
+function FarmingBattle() {
+  const burster = monster(FARM.burster.id);
+  return (
+    <>
+      <section className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm leading-relaxed text-chrome">
+        <p className="font-display text-xs font-extrabold tracking-widest text-chrome/70">Online · joint battle</p>
+        <h1 className="mt-1 font-display text-2xl font-extrabold text-chrome md:text-3xl">Farming battles: one Magic Burst</h1>
+        <p className="mt-2">
+          A party in a joint battle shares one MP gauge. Four small monsters fill it: three supports buff the room for
+          Team Bonus on the first round, and the burster moves last and spends the whole gauge on Magic Burst. Every
+          member is small and carries MP Booster IV and III. Nobody carries a bane, so the team fits every boss family.
+        </p>
+        <p className="mt-2 font-display text-base font-extrabold">
+          {`${thousands(FARM.burst)} Magic Burst damage on average · ${thousands(FARM.partyMp)} MP in the gauge · Team Bonus ×${FARM.bonus.toFixed(1)}`}
+        </p>
+      </section>
+
+      <section className="flex flex-col gap-3 rounded-3xl border-2 border-gold/50 bg-parchment-deep/30 p-3 sm:p-4">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <p className="font-display text-xs font-extrabold tracking-widest text-chrome/70">Recommended team</p>
+            <h2 className="font-display text-xl font-extrabold text-chrome">
+              {FARM.supports.map((m, index) => (
+                <span key={m.id}>
+                  {index > 0 ? " + " : null}
+                  <MonsterName id={m.id} />
+                </span>
+              ))}
+              {" + "}
+              <MonsterName id={burster.id} />
+            </h2>
+          </div>
+          <Link
+            to="/team"
+            search={farmPlanner()}
+            className="inline-flex min-h-11 items-center gap-2 rounded-lg border-2 border-gold bg-chrome px-4 font-display text-sm font-extrabold text-gold shadow-[0_4px_0_rgb(0_0_0_/0.25)] transition hover:-translate-y-0.5 hover:bg-chrome-hi"
+          >
+            <Users className="size-4" strokeWidth={3} aria-hidden />
+            Open in team planner
+          </Link>
+        </div>
+        <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+          {FARM.supports.map((member, index) => (
+            <MemberCard key={member.id} member={member} role={`Support ${index + 1}`} />
+          ))}
+          <MemberCard member={FARM.burster} role="Burster · Magic Burst only" attacker />
+        </div>
+      </section>
+
+      <section className="grid gap-3 sm:grid-cols-3">
+        {[
+          {
+            title: "Burster moves last",
+            body: "Give it the lowest agility in the party, so every buff lands first. It casts nothing but Magic Burst.",
+          },
+          {
+            title: "Why Black Dragon",
+            body: "Rocket Start (×1.2 early in the fight) and Ultra Crafty Sizzer, which lowers the boss's light resistance. Skip Sizzmeister and the other MP savers: they cut what Magic Burst spends, and the burst shrinks with it.",
+          },
+          {
+            title: "One skill each",
+            body: "Each support casts one buff before the burst. The other two skill slots are MP Booster IV and III, and every crown is the Crown of Magic.",
+          },
+        ].map((tip) => (
+          <div key={tip.title} className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm leading-relaxed text-chrome">
+            <h3 className="flex items-center gap-2 font-display text-base font-extrabold">
+              <Swords className="size-4 text-red-800" strokeWidth={3} aria-hidden />
+              {tip.title}
+            </h3>
+            <p className="mt-1">{tip.body}</p>
+          </div>
+        ))}
+      </section>
+
+      <section className="flex flex-col gap-2 rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm text-chrome">
+        <h2 className="font-display text-xl font-extrabold">Top 10 supports</h2>
+        <p className="text-xs">
+          Each support takes one slot of the recommended team in turn, and its best burst is listed. A team holds each
+          species once, and the whole top 10 sits within a few percent.
+        </p>
+        <div className="overflow-x-auto">
+          <table className="w-full min-w-[36rem] border-collapse text-left">
+            <thead className="font-display text-xs font-extrabold tracking-wide text-chrome/70">
+              <tr>
+                <th className="py-1.5 pr-2">#</th>
+                <th className="py-1.5 pr-2">Support</th>
+                <th className="py-1.5 pr-2">Skill</th>
+                <th className="py-1.5 pr-2">Personality</th>
+                <th className="py-1.5 pr-2 text-right">HP</th>
+                <th className="py-1.5 pr-2 text-right">MP</th>
+                <th className="py-1.5 text-right">Burst</th>
+              </tr>
+            </thead>
+            <tbody>
+              {FARM.ranking.map((row, index) => {
+                const m = monster(row.id);
+                const pick = FARM.supports.some((s) => s.id === row.id);
+                return (
+                  <tr key={row.id} className={cn("border-t border-gold/40", pick ? "bg-gold/40" : null)}>
+                    <td className="py-1.5 pr-2 font-display font-extrabold">{index + 1}</td>
+                    <td className="py-1.5 pr-2">
+                      <Link to="/monster" search={{ monster: m.id }} className="flex items-center gap-2 font-display font-extrabold hover:underline">
+                        <MonsterSprite id={m.id} family={m.family} size={32} alt="" />
+                        <span>
+                          <MonsterName id={m.id} />
+                          {row.fragile ? <span className="ml-0.5 text-red-800">*</span> : null}
+                        </span>
+                      </Link>
+                    </td>
+                    <td className="py-1.5 pr-2">
+                      <Link to="/skills" search={{ skill: row.skills[0] }} className={cn("font-bold", underline)}>
+                        {SKILLS[row.skills[0]]?.name ?? row.skills[0]}
+                      </Link>
+                    </td>
+                    <td className="py-1.5 pr-2">{row.personality}</td>
+                    <td className="py-1.5 pr-2 text-right tabular-nums">{thousands(row.hp)}</td>
+                    <td className="py-1.5 pr-2 text-right tabular-nums">{thousands(row.mp)}</td>
+                    <td className="py-1.5 text-right tabular-nums">{thousands(row.burst)}</td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs">
+          {`* Under ${thousands(FARM.fragileHp)} HP. One hit from the boss can knock it out before the burst, so the recommended team leaves it out. `}
+          The highlighted rows are the recommended team.
+        </p>
+        {FARM.best.supports.some((m) => m.fragile) ? (
+          <p className="text-xs">
+            {"The top team overall is "}
+            {FARM.best.supports.map((m, index) => (
+              <span key={m.id}>
+                {index > 0 ? " + " : null}
+                <MonsterName id={m.id} />
+                {m.fragile ? "*" : null}
+              </span>
+            ))}
+            {`, at ${thousands(FARM.best.burst)}: only ${(((FARM.best.burst - FARM.burst) / FARM.burst) * 100).toFixed(1)}% more for the risk.`}
+          </p>
+        ) : null}
+      </section>
+
+      <p className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-xs leading-relaxed text-chrome">
+        {`These come from the battle simulator: the first round only, ${FARM.seeds} runs on each arena class from G to A, with the burster moving last. `}
+        Magic Burst's game row caps it at 600 before multipliers, but online bosses resist more, or the team is scaled
+        down, so the simulator leaves that cap and the 99,999 hit limit off. The burst is the MP it spends × 1.5, times
+        Team Bonus and the boss's light resistance.
+      </p>
+    </>
+  );
+}
+
+const MODES: { key: Mode; label: string; body: string }[] = [
+  { key: "challenge", label: "Challenge Battles", body: "Long fights: a large Attacker and its supports." },
+  { key: "farm", label: "Farming Battles", body: "Quick clears: one Magic Burst on the first round." },
+];
+
+function ModeSwitch({ mode, onPick }: { mode: Mode; onPick: (mode: Mode) => void }) {
+  return (
+    <div role="group" aria-label="Battle type" className="grid gap-1.5 sm:grid-cols-2">
+      {MODES.map((item) => {
+        const on = item.key === mode;
+        return (
+          <button
+            key={item.key}
+            type="button"
+            aria-pressed={on}
+            onClick={() => onPick(item.key)}
+            className={cn(
+              "flex min-h-11 flex-col rounded-xl border-2 px-4 py-2 text-left transition",
+              on ? "border-gold bg-chrome text-gold" : "border-gold/50 bg-parchment text-chrome hover:border-gold",
+            )}
+          >
+            <span className="font-display text-lg font-extrabold leading-tight">{item.label}</span>
+            <span className="text-xs font-bold opacity-80">{item.body}</span>
+          </button>
+        );
+      })}
+    </div>
+  );
+}
+
 function JointBattle() {
-  const { family } = Route.useSearch();
+  const { family, mode = "challenge" } = Route.useSearch();
   const navigate = useNavigate({ from: "/joint" });
+  const pickMode = (next: Mode) =>
+    void navigate({ search: (prev) => (next === "farm" ? { ...prev, mode: "farm" } : { family: prev.family ?? family }), replace: true, resetScroll: false });
   const current = FAMILIES.find((row) => row.key === family) ?? FAMILIES[0];
   const fresh = (row: FamilyRow, attacker = defaultAttacker(row)) => ({
     family: row.key,
@@ -307,7 +522,7 @@ function JointBattle() {
   const pick = (key: string) => {
     const row = FAMILIES.find((item) => item.key === key) ?? current;
     setPicked(fresh(row));
-    void navigate({ search: { family: key }, replace: true, resetScroll: false });
+    void navigate({ search: { family: key, ...(mode === "farm" ? { mode } : {}) }, replace: true, resetScroll: false });
   };
   const pickAttacker = (id: string) => setPicked(fresh(current, id));
   const toggle = (place: number) => {
@@ -327,6 +542,11 @@ function JointBattle() {
       </header>
       <main className="stage-field min-h-0 flex-1 overflow-auto px-4 py-4">
         <div className="mx-auto flex max-w-5xl flex-col gap-4">
+          <ModeSwitch mode={mode} onPick={pickMode} />
+          {mode === "farm" ? (
+            <FarmingBattle />
+          ) : (
+          <>
           <section className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm leading-relaxed text-chrome">
             <p className="font-display text-xs font-extrabold tracking-widest text-chrome/70">Online · joint battle</p>
             <h1 className="mt-1 font-display text-2xl font-extrabold text-chrome md:text-3xl">Joint battle: Support + Attacker</h1>
@@ -530,6 +750,8 @@ function JointBattle() {
             are worth less. A monster can carry Attack Booster III and Attack Booster IV at the same time, and an accessory
             can carry the same trait twice.
           </p>
+          </>
+          )}
         </div>
       </main>
       <SiteFooter />

@@ -1,0 +1,261 @@
+{
+  "rule": "no cap",
+  "rounds": 1,
+  "seeds": 96,
+  "fragileHp": 1000,
+  "burst": 29501,
+  "error": 328,
+  "bonus": 2.05,
+  "partyMp": 5978,
+  "burster": {
+    "id": "black-dragon",
+    "size": "S",
+    "innate": false,
+    "skills": [
+      "覚醒術士",
+      "MPアップ４",
+      "MPアップ３"
+    ],
+    "personality": "Visionary",
+    "accessory": "crown-of-magic",
+    "accessoryTraits": [],
+    "hp": 1552,
+    "mp": 1203
+  },
+  "supports": [
+    {
+      "id": "snipevine",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "ソーサラー",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [],
+      "hp": 1522,
+      "mp": 1613
+    },
+    {
+      "id": "jester-slime",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "全体回復",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [],
+      "hp": 1364,
+      "mp": 1617
+    },
+    {
+      "id": "the-time-being",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "電撃の極意",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [],
+      "hp": 1275,
+      "mp": 1545
+    }
+  ],
+  "ranking": [
+    {
+      "id": "snipevine",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "ソーサラー",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [],
+      "hp": 1522,
+      "mp": 1613,
+      "fragile": false,
+      "burst": 29501
+    },
+    {
+      "id": "jester-slime",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "全体回復",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [],
+      "hp": 1364,
+      "mp": 1617,
+      "fragile": false,
+      "burst": 29501
+    },
+    {
+      "id": "the-time-being",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "電撃の極意",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [],
+      "hp": 1275,
+      "mp": 1545,
+      "fragile": false,
+      "burst": 29501
+    },
+    {
+      "id": "bubble-slime",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "インテリ",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [],
+      "hp": 1447,
+      "mp": 1555,
+      "fragile": false,
+      "burst": 29460
+    },
+    {
+      "id": "woebergine",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "インテリ",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [],
+      "hp": 1366,
+      "mp": 1505,
+      "fragile": false,
+      "burst": 29275
+    },
+    {
+      "id": "odd-cob",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "インテリ",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [],
+      "hp": 1310,
+      "mp": 1446,
+      "fragile": false,
+      "burst": 29026
+    },
+    {
+      "id": "lump-wizard",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "ソーサラー",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [],
+      "hp": 1346,
+      "mp": 1465,
+      "fragile": false,
+      "burst": 28976
+    },
+    {
+      "id": "metal-slime",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "電撃の極意",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [],
+      "hp": 720,
+      "mp": 1642,
+      "fragile": true,
+      "burst": 28889
+    },
+    {
+      "id": "gem-slime",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "電撃の極意",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [],
+      "hp": 835,
+      "mp": 1657,
+      "fragile": true,
+      "burst": 28859
+    },
+    {
+      "id": "box-slime",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "電撃の極意",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [],
+      "hp": 1430,
+      "mp": 1577,
+      "fragile": false,
+      "burst": 28858
+    }
+  ],
+  "best": {
+    "burst": 29634,
+    "supports": [
+      {
+        "id": "gem-slime",
+        "fragile": true
+      },
+      {
+        "id": "metal-slime",
+        "fragile": true
+      },
+      {
+        "id": "jester-slime",
+        "fragile": false
+      }
+    ]
+  }
+}

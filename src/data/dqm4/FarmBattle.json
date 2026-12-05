@@ -22,6 +22,192 @@
     "hp": 1552,
     "mp": 1203
   },
+  "families": [
+    {
+      "family": "boss",
+      "burster": {
+        "id": "black-dragon",
+        "size": "S",
+        "innate": false,
+        "skills": [
+          "覚醒術士",
+          "MPアップ４",
+          "MPアップ３"
+        ],
+        "personality": "Visionary",
+        "accessory": "crown-of-magic",
+        "accessoryTraits": [
+          "ハテナキラー",
+          "ハテナキラー"
+        ],
+        "hp": 1552,
+        "mp": 1203
+      },
+      "burst": 115101,
+      "universal": 27385
+    },
+    {
+      "family": "slime",
+      "burster": {
+        "id": "black-dragon",
+        "size": "S",
+        "innate": false,
+        "skills": [
+          "覚醒術士",
+          "MPアップ４",
+          "MPアップ３"
+        ],
+        "personality": "Visionary",
+        "accessory": "crown-of-magic",
+        "accessoryTraits": [
+          "スライムキラー",
+          "スライムキラー"
+        ],
+        "hp": 1552,
+        "mp": 1203
+      },
+      "burst": 115101,
+      "universal": 27385
+    },
+    {
+      "family": "dragon",
+      "burster": {
+        "id": "black-dragon",
+        "size": "S",
+        "innate": false,
+        "skills": [
+          "覚醒術士",
+          "MPアップ４",
+          "MPアップ３"
+        ],
+        "personality": "Visionary",
+        "accessory": "crown-of-magic",
+        "accessoryTraits": [
+          "ドラゴンキラー",
+          "ドラゴンキラー"
+        ],
+        "hp": 1552,
+        "mp": 1203
+      },
+      "burst": 115101,
+      "universal": 27385
+    },
+    {
+      "family": "nature",
+      "burster": {
+        "id": "black-dragon",
+        "size": "S",
+        "innate": false,
+        "skills": [
+          "覚醒術士",
+          "MPアップ４",
+          "MPアップ３"
+        ],
+        "personality": "Visionary",
+        "accessory": "crown-of-magic",
+        "accessoryTraits": [
+          "自然キラー",
+          "自然キラー"
+        ],
+        "hp": 1552,
+        "mp": 1203
+      },
+      "burst": 115101,
+      "universal": 27385
+    },
+    {
+      "family": "beast",
+      "burster": {
+        "id": "black-dragon",
+        "size": "S",
+        "innate": false,
+        "skills": [
+          "覚醒術士",
+          "MPアップ４",
+          "MPアップ３"
+        ],
+        "personality": "Visionary",
+        "accessory": "crown-of-magic",
+        "accessoryTraits": [
+          "魔獣キラー",
+          "魔獣キラー"
+        ],
+        "hp": 1552,
+        "mp": 1203
+      },
+      "burst": 115101,
+      "universal": 27385
+    },
+    {
+      "family": "material",
+      "burster": {
+        "id": "black-dragon",
+        "size": "S",
+        "innate": false,
+        "skills": [
+          "覚醒術士",
+          "MPアップ４",
+          "MPアップ３"
+        ],
+        "personality": "Visionary",
+        "accessory": "crown-of-magic",
+        "accessoryTraits": [
+          "物質キラー",
+          "物質キラー"
+        ],
+        "hp": 1552,
+        "mp": 1203
+      },
+      "burst": 115101,
+      "universal": 27385
+    },
+    {
+      "family": "demon",
+      "burster": {
+        "id": "black-dragon",
+        "size": "S",
+        "innate": false,
+        "skills": [
+          "覚醒術士",
+          "MPアップ４",
+          "MPアップ３"
+        ],
+        "personality": "Visionary",
+        "accessory": "crown-of-magic",
+        "accessoryTraits": [
+          "悪魔キラー",
+          "悪魔キラー"
+        ],
+        "hp": 1552,
+        "mp": 1203
+      },
+      "burst": 115101,
+      "universal": 27385
+    },
+    {
+      "family": "undead",
+      "burster": {
+        "id": "black-dragon",
+        "size": "S",
+        "innate": false,
+        "skills": [
+          "覚醒術士",
+          "MPアップ４",
+          "MPアップ３"
+        ],
+        "personality": "Visionary",
+        "accessory": "crown-of-magic",
+        "accessoryTraits": [
+          "ゾンビキラー",
+          "ゾンビキラー"
+        ],
+        "hp": 1552,
+        "mp": 1203
+      },
+      "burst": 115101,
+      "universal": 27385
+    }
+  ],
   "supports": [
     {
       "id": "snipevine",

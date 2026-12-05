@@ -3,7 +3,7 @@ import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { Check, Swords, Users } from "lucide-react";
 import jointData from "@/data/dqm4/JointBattle.json";
 import farmData from "@/data/dqm4/FarmBattle.json";
-import { FamilyIcon } from "@/components/family-icon";
+import { FamilyIcon, familyLabel } from "@/components/family-icon";
 import { MonsterSprite } from "@/components/monster-sprite";
 import { SiteFooter } from "@/components/site-footer";
 import { SynthlineWordmark } from "@/components/synthline-wordmark";
@@ -68,6 +68,8 @@ const FARM = farmData as {
   supports: FarmMember[];
   ranking: FarmRanked[];
   best: { burst: number; supports: { id: string; fragile: boolean }[] };
+  /** One burster per boss family, with that family's plain bane twice, scored on that family's stand-in boss. */
+  families: { family: Family; burster: FarmMember; burst: number; universal: number }[];
 };
 
 /** Challenge battles: the support + Attacker duo for long fights. Farming battles: one Magic Burst on round 1. */
@@ -321,8 +323,42 @@ function thousands(value: number) {
   return value.toLocaleString("en-US");
 }
 
+/** The farming burster: "universal" (no bane) or a boss family (its plain bane twice). */
+type BursterPick = "universal" | Family;
+
+function BursterSwitch({ pick, onPick }: { pick: BursterPick; onPick: (pick: BursterPick) => void }) {
+  const button = (key: BursterPick, label: string, icon: Family | null) => {
+    const on = key === pick;
+    return (
+      <button
+        key={key}
+        type="button"
+        aria-pressed={on}
+        onClick={() => onPick(key)}
+        className={cn(
+          "inline-flex min-h-11 items-center gap-2 rounded-lg border-2 px-3 font-display text-sm font-extrabold transition",
+          on ? "border-chrome bg-chrome text-gold" : "border-chrome/40 bg-parchment text-chrome hover:border-chrome",
+        )}
+      >
+        {icon ? <FamilyIcon family={icon} size="sm" /> : null}
+        {label}
+      </button>
+    );
+  };
+  return (
+    <div role="group" aria-label="Burster" className="mt-1.5 flex flex-wrap gap-1.5">
+      {button("universal", "Universal", null)}
+      {FARM.families.map((row) => button(row.family, familyLabel(row.family), row.family))}
+    </div>
+  );
+}
+
 function FarmingBattle() {
-  const burster = monster(FARM.burster.id);
+  const [pick, setPick] = useState<BursterPick>("universal");
+  const familyRow = pick === "universal" ? null : FARM.families.find((row) => row.family === pick);
+  const bursterMember = familyRow?.burster ?? FARM.burster;
+  const burster = monster(bursterMember.id);
+  const bane = familyRow ? (TRAITS[familyRow.burster.accessoryTraits[0]]?.name ?? "") : "";
   return (
     <>
       <section className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm leading-relaxed text-chrome">
@@ -331,10 +367,15 @@ function FarmingBattle() {
         <p className="mt-2">
           A party in a joint battle shares one MP gauge. Four small monsters fill it: three supports buff the room for
           Team Bonus on the first round, and the burster moves last and spends the whole gauge on Magic Burst. Every
-          member is small and carries MP Booster IV and III. Nobody carries a bane, so the team fits every boss family.
+          member is small and carries MP Booster IV and III. The Universal burster carries no bane, so it fits every boss
+          family. When you know the boss's family, pick it: the burster wears that family's bane twice.
         </p>
-        <p className="mt-2 font-display text-base font-extrabold">
-          {`${thousands(FARM.burst)} Magic Burst damage on average · ${thousands(FARM.partyMp)} MP in the gauge · Team Bonus ×${FARM.bonus.toFixed(1)}`}
+        <h2 className="mt-3 font-display text-xs font-extrabold tracking-widest text-chrome/70">Burster</h2>
+        <BursterSwitch pick={pick} onPick={setPick} />
+        <p className="mt-3 font-display text-base font-extrabold">
+          {familyRow
+            ? `${thousands(familyRow.burst)} Magic Burst damage on a ${familyLabel(familyRow.family)} boss · Universal does ${thousands(familyRow.universal)} on the same boss · ${bane} ×2 on the accessory`
+            : `${thousands(FARM.burst)} Magic Burst damage on average · ${thousands(FARM.partyMp)} MP in the gauge · Team Bonus ×${FARM.bonus.toFixed(1)}`}
         </p>
       </section>
 
@@ -366,7 +407,11 @@ function FarmingBattle() {
           {FARM.supports.map((member, index) => (
             <MemberCard key={member.id} member={member} role={`Support ${index + 1}`} />
           ))}
-          <MemberCard member={FARM.burster} role="Burster · Magic Burst only" attacker />
+          <MemberCard
+            member={bursterMember}
+            role={familyRow ? `Burster · ${familyLabel(familyRow.family)} bosses` : "Burster · Universal"}
+            attacker
+          />
         </div>
       </section>
 
@@ -378,7 +423,7 @@ function FarmingBattle() {
           },
           {
             title: "Why Black Dragon",
-            body: "Rocket Start (×1.2 early in the fight) and Ultra Crafty Sizzer, which lowers the boss's light resistance. Skip Sizzmeister and the other MP savers: they cut what Magic Burst spends, and the burst shrinks with it.",
+            body: "Rocket Start (×1.2 early in the fight) and Ultra Crafty Sizzer, which lowers the boss's light resistance. Small monsters have no Über bane, so Black Dragon stays the burster for every family and only its accessory changes. Skip Sizzmeister and the other MP savers: they cut what Magic Burst spends.",
           },
           {
             title: "One skill each",
@@ -465,7 +510,7 @@ function FarmingBattle() {
       </section>
 
       <p className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-xs leading-relaxed text-chrome">
-        {`These come from the battle simulator: the first round only, ${FARM.seeds} runs on each arena class from G to A, with the burster moving last. `}
+        {`These come from the battle simulator: the first round only, ${FARM.seeds} runs on each arena class from G to A, with the burster moving last. A family figure uses that family's stand-in boss (the Category S boss with Robbin' 'Ood's resistances). `}
         Magic Burst's game row caps it at 600 before multipliers, but online bosses resist more, or the team is scaled
         down, so the simulator leaves that cap and the 99,999 hit limit off. The burst is the MP it spends × 1.5, times
         Team Bonus and the boss's light resistance.

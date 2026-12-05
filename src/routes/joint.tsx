@@ -54,12 +54,11 @@ const DATA = jointData as { rule: string; rounds: number; seeds: number; familie
 const FAMILIES = DATA.families;
 
 type FarmMember = Member & { hp: number; mp: number };
-type FarmRanked = FarmMember & { fragile: boolean; burst: number };
+type FarmRanked = FarmMember & { burst: number };
 const FARM = farmData as {
   rule: string;
   rounds: number;
   seeds: number;
-  fragileHp: number;
   burst: number;
   error: number;
   bonus: number;
@@ -67,7 +66,6 @@ const FARM = farmData as {
   burster: FarmMember;
   supports: FarmMember[];
   ranking: FarmRanked[];
-  best: { burst: number; supports: { id: string; fragile: boolean }[] };
   /** One burster per boss family, with that family's plain bane twice, scored on that family's stand-in boss. */
   families: { family: Family; burster: FarmMember; burst: number; universal: number; team?: FarmTeam }[];
 };
@@ -443,7 +441,7 @@ function FarmingBattle() {
         </div>
       </section>
 
-      <section className={cn("grid gap-3", team ? "sm:grid-cols-2 lg:grid-cols-4" : "sm:grid-cols-3")}>
+      <section className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         {[
           {
             title: "Burster moves last",
@@ -457,14 +455,10 @@ function FarmingBattle() {
             title: "One skill each",
             body: "Each support casts one buff before the burst. The other two skill slots are MP Booster IV and III, and every crown is the Crown of Magic.",
           },
-          ...(team
-            ? [
-                {
-                  title: "Two traits on every crown",
-                  body: "Each Accessory Workshop trait upgrades the accessory a level: the Crown of Magic gives 50 MP, then 75, then 100 with two traits. Copies of a trait stack. Auto-Cadabra refills the shared gauge after each support acts, Castcutter makes The Time Being's buff cheaper, and a second Sizzmeister takes the Universal burster to ×1.32 light damage.",
-                },
-              ]
-            : []),
+          {
+            title: "Two traits on every crown",
+            body: "Each Accessory Workshop trait upgrades the accessory a level: the Crown of Magic gives 50 MP, then 75, then 100 with two traits. Copies of a trait stack, so a second Sizzmeister takes the Universal burster to ×1.32 light damage, and Auto-Cadabra on a support refills the shared gauge after it acts. Each card lists its pair.",
+          },
         ].map((tip) => (
           <div key={tip.title} className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm leading-relaxed text-chrome">
             <h3 className="flex items-center gap-2 font-display text-base font-extrabold">
@@ -508,7 +502,6 @@ function FarmingBattle() {
                         <MonsterSprite id={m.id} family={m.family} size={32} alt="" />
                         <span>
                           <MonsterName id={m.id} />
-                          {row.fragile ? <span className="ml-0.5 text-red-800">*</span> : null}
                         </span>
                       </Link>
                     </td>
@@ -530,30 +523,11 @@ function FarmingBattle() {
             </tbody>
           </table>
         </div>
-        <p className="text-xs">
-          {`* Under ${thousands(FARM.fragileHp)} HP. One hit from the boss can knock it out before the burst, so the recommended team leaves it out. `}
-          The highlighted rows are the recommended team.
-        </p>
-        {!team && FARM.best.supports.some((m) => m.fragile) ? (
-          <p className="text-xs">
-            {"The top team overall is "}
-            {FARM.best.supports.map((m, index) => (
-              <span key={m.id}>
-                {index > 0 ? " + " : null}
-                <MonsterName id={m.id} />
-                {m.fragile ? "*" : null}
-              </span>
-            ))}
-            {`, at ${thousands(FARM.best.burst)}: only ${(((FARM.best.burst - FARM.burst) / FARM.burst) * 100).toFixed(1)}% more for the risk.`}
-          </p>
-        ) : null}
+        <p className="text-xs">The highlighted rows are the recommended team: the highest Magic Burst damage.</p>
       </section>
 
       <p className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-xs leading-relaxed text-chrome">
-        {team
-          ? `The ${familyLabel(familyRow!.family)} figures come from the updated simulator: copies of a trait stack, and each workshop trait upgrades the accessory. The other picks still show the earlier run until the full update. `
-          : null}
-        {`These come from the battle simulator: the first round only, ${FARM.seeds} runs on each arena class from G to A, with the burster moving last. A family figure uses that family's stand-in boss (the Category S boss with Robbin' 'Ood's resistances). `}
+        {`These come from the battle simulator: the first round only, ${FARM.seeds} runs on each arena class from G to A, with the burster moving last. A family figure uses that family's stand-in boss (the Category S boss with Robbin' 'Ood's resistances), and its team is the best on that family's arena class; Beast and ??? have no arena class, so they keep the Universal team. Copies of a trait stack, and each Accessory Workshop trait upgrades the accessory a level. `}
         Magic Burst's game row caps it at 600 before multipliers, but online bosses resist more, or the team is scaled
         down, so the simulator leaves that cap and the 99,999 hit limit off. The burst is the MP it spends × 1.5, times
         Team Bonus and the boss's light resistance.

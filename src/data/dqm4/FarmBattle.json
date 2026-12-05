@@ -2,11 +2,10 @@
   "rule": "no cap",
   "rounds": 1,
   "seeds": 96,
-  "fragileHp": 1000,
-  "burst": 34561,
-  "error": 383,
-  "bonus": 2.05,
-  "partyMp": 6095,
+  "burst": 54800,
+  "error": 379,
+  "bonus": 2.03,
+  "partyMp": 6046,
   "burster": {
     "id": "gangleclaw",
     "size": "S",
@@ -18,7 +17,10 @@
     ],
     "personality": "Visionary",
     "accessory": "crown-of-magic",
-    "accessoryTraits": [],
+    "accessoryTraits": [
+      "光のコツ",
+      "光のコツ"
+    ],
     "hp": 1456,
     "mp": 1320
   },
@@ -43,8 +45,8 @@
         "hp": 1456,
         "mp": 1320
       },
-      "burst": 131212,
-      "universal": 30972
+      "burst": 161883,
+      "universal": 50730
     },
     {
       "family": "slime",
@@ -66,14 +68,14 @@
         "hp": 1456,
         "mp": 1320
       },
-      "burst": 146854,
-      "universal": 45768,
+      "burst": 146321,
+      "universal": 45066,
       "team": {
         "arenaClass": "F",
-        "burst": 67313,
-        "error": 338,
-        "bonus": 2.31,
-        "partyMp": 6095,
+        "burst": 67462,
+        "error": 158,
+        "bonus": 2.25,
+        "partyMp": 6264,
         "universalBurster": {
           "id": "gangleclaw",
           "size": "S",
@@ -94,43 +96,7 @@
         },
         "supports": [
           {
-            "id": "snipevine",
-            "size": "S",
-            "innate": false,
-            "skills": [
-              "ソーサラー",
-              "MPアップ４",
-              "MPアップ３"
-            ],
-            "personality": "Visionary",
-            "accessory": "crown-of-magic",
-            "accessoryTraits": [
-              "自動MP回復",
-              "自動MP回復"
-            ],
-            "hp": 1522,
-            "mp": 1613
-          },
-          {
-            "id": "jester-slime",
-            "size": "S",
-            "innate": false,
-            "skills": [
-              "全体回復",
-              "MPアップ４",
-              "MPアップ３"
-            ],
-            "personality": "Visionary",
-            "accessory": "crown-of-magic",
-            "accessoryTraits": [
-              "自動MP回復",
-              "自動MP回復"
-            ],
-            "hp": 1364,
-            "mp": 1617
-          },
-          {
-            "id": "the-time-being",
+            "id": "gem-slime",
             "size": "S",
             "innate": false,
             "skills": [
@@ -141,100 +107,36 @@
             "personality": "Visionary",
             "accessory": "crown-of-magic",
             "accessoryTraits": [
-              "しょうひＭＰせつやく",
-              "しょうひＭＰせつやく"
-            ],
-            "hp": 1275,
-            "mp": 1545
-          }
-        ],
-        "ranking": [
-          {
-            "id": "snipevine",
-            "size": "S",
-            "innate": false,
-            "skills": [
-              "ソーサラー",
-              "MPアップ４",
-              "MPアップ３"
-            ],
-            "personality": "Visionary",
-            "accessory": "crown-of-magic",
-            "accessoryTraits": [
               "自動MP回復",
               "自動MP回復"
             ],
-            "hp": 1522,
-            "mp": 1613,
-            "fragile": false,
-            "burst": 67313
-          },
-          {
-            "id": "jester-slime",
-            "size": "S",
-            "innate": false,
-            "skills": [
-              "全体回復",
-              "MPアップ４",
-              "MPアップ３"
-            ],
-            "personality": "Visionary",
-            "accessory": "crown-of-magic",
-            "accessoryTraits": [
-              "自動MP回復",
-              "自動MP回復"
-            ],
-            "hp": 1364,
-            "mp": 1617,
-            "fragile": false,
-            "burst": 67313
-          },
-          {
-            "id": "the-time-being",
-            "size": "S",
-            "innate": false,
-            "skills": [
-              "電撃の極意",
-              "MPアップ４",
-              "MPアップ３"
-            ],
-            "personality": "Visionary",
-            "accessory": "crown-of-magic",
-            "accessoryTraits": [
-              "しょうひＭＰせつやく",
-              "しょうひＭＰせつやく"
-            ],
-            "hp": 1275,
-            "mp": 1545,
-            "fragile": false,
-            "burst": 67313
-          },
-          {
-            "id": "baramos",
-            "size": "S",
-            "innate": false,
-            "skills": [
-              "ソーサラー",
-              "MPアップ４",
-              "MPアップ３"
-            ],
-            "personality": "Visionary",
-            "accessory": "crown-of-magic",
-            "accessoryTraits": [
-              "自動MP回復",
-              "自動MP回復"
-            ],
-            "hp": 1527,
-            "mp": 1578,
-            "fragile": false,
-            "burst": 66965
+            "hp": 835,
+            "mp": 1657
           },
           {
             "id": "metal-slime",
             "size": "S",
             "innate": false,
             "skills": [
-              "水の安らぎ",
+              "電撃の極意",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "しょうひＭＰせつやく",
+              "しょうひＭＰせつやく"
+            ],
+            "hp": 720,
+            "mp": 1642
+          },
+          {
+            "id": "jester-slime",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "ソーサラー",
               "MPアップ４",
               "MPアップ３"
             ],
@@ -244,10 +146,105 @@
               "自動MP回復",
               "自動MP回復"
             ],
+            "hp": 1364,
+            "mp": 1645
+          }
+        ],
+        "ranking": [
+          {
+            "id": "gem-slime",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "電撃の極意",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "自動MP回復",
+              "自動MP回復"
+            ],
+            "hp": 835,
+            "mp": 1657,
+            "burst": 67462
+          },
+          {
+            "id": "metal-slime",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "電撃の極意",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "しょうひＭＰせつやく",
+              "しょうひＭＰせつやく"
+            ],
             "hp": 720,
-            "mp": 1602,
-            "fragile": true,
-            "burst": 66855
+            "mp": 1642,
+            "burst": 67462
+          },
+          {
+            "id": "jester-slime",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "ソーサラー",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "自動MP回復",
+              "自動MP回復"
+            ],
+            "hp": 1364,
+            "mp": 1645,
+            "burst": 67462
+          },
+          {
+            "id": "the-darkling",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "ソーサラー",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "自動MP回復",
+              "自動MP回復"
+            ],
+            "hp": 1410,
+            "mp": 1624,
+            "burst": 67306
+          },
+          {
+            "id": "wight-prince",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "ソーサラー",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "自動MP回復",
+              "自動MP回復"
+            ],
+            "hp": 1347,
+            "mp": 1621,
+            "burst": 67238
           },
           {
             "id": "bubble-slime",
@@ -266,28 +263,7 @@
             ],
             "hp": 1447,
             "mp": 1615,
-            "fragile": false,
-            "burst": 66834
-          },
-          {
-            "id": "lips",
-            "size": "S",
-            "innate": false,
-            "skills": [
-              "ソーサラー",
-              "MPアップ４",
-              "MPアップ３"
-            ],
-            "personality": "Visionary",
-            "accessory": "crown-of-magic",
-            "accessoryTraits": [
-              "自動MP回復",
-              "自動MP回復"
-            ],
-            "hp": 1437,
-            "mp": 1585,
-            "fragile": false,
-            "burst": 66797
+            "burst": 67195
           },
           {
             "id": "wight-king",
@@ -306,11 +282,10 @@
             ],
             "hp": 1424,
             "mp": 1616,
-            "fragile": false,
-            "burst": 66736
+            "burst": 67170
           },
           {
-            "id": "liquid-metal-slime",
+            "id": "leafy-larrikin",
             "size": "S",
             "innate": false,
             "skills": [
@@ -324,13 +299,12 @@
               "自動MP回復",
               "自動MP回復"
             ],
-            "hp": 819,
-            "mp": 1603,
-            "fragile": true,
-            "burst": 66613
+            "hp": 1360,
+            "mp": 1617,
+            "burst": 67160
           },
           {
-            "id": "healslime",
+            "id": "zoma",
             "size": "S",
             "innate": false,
             "skills": [
@@ -344,24 +318,42 @@
               "自動MP回復",
               "自動MP回復"
             ],
-            "hp": 1326,
-            "mp": 1575,
-            "fragile": false,
-            "burst": 66246
+            "hp": 1403,
+            "mp": 1614,
+            "burst": 67128
+          },
+          {
+            "id": "the-time-being",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "ソーサラー",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "自動MP回復",
+              "自動MP回復"
+            ],
+            "hp": 1275,
+            "mp": 1565,
+            "burst": 67121
           }
         ],
         "runnersUp": [
           {
-            "id": "bomboulder",
-            "burst": 136661
-          },
-          {
             "id": "black-dragon",
-            "burst": 130899
+            "burst": 128953
           },
           {
-            "id": "graven-idol",
-            "burst": 120406
+            "id": "bomboulder",
+            "burst": 119828
+          },
+          {
+            "id": "delusionist",
+            "burst": 108624
           }
         ]
       }
@@ -378,16 +370,303 @@
           "MPアップ３"
         ],
         "personality": "Visionary",
-        "accessory": "crown-of-magic",
+        "accessory": "crown-of-animation",
         "accessoryTraits": [
           "ドラゴンキラー",
           "ドラゴンキラー"
         ],
-        "hp": 1456,
-        "mp": 1320
+        "hp": 1516,
+        "mp": 1280
       },
-      "burst": 131212,
-      "universal": 30972
+      "burst": 171364,
+      "universal": 53692,
+      "team": {
+        "arenaClass": "E",
+        "burst": 45476,
+        "error": 605,
+        "bonus": 1.81,
+        "partyMp": 6100,
+        "universalBurster": {
+          "id": "gangleclaw",
+          "size": "S",
+          "innate": false,
+          "skills": [
+            "覚醒術士",
+            "MPアップ４",
+            "MPアップ３"
+          ],
+          "personality": "Visionary",
+          "accessory": "crown-of-magic",
+          "accessoryTraits": [
+            "光ブレイク小",
+            "光のコツ"
+          ],
+          "hp": 1456,
+          "mp": 1320
+        },
+        "supports": [
+          {
+            "id": "the-time-being",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "電撃の極意",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "しょうひＭＰせつやく",
+              "しょうひＭＰせつやく"
+            ],
+            "hp": 1275,
+            "mp": 1545
+          },
+          {
+            "id": "metal-slime",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "プロテクト",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "しょうひＭＰせつやく",
+              "しょうひＭＰせつやく"
+            ],
+            "hp": 720,
+            "mp": 1618
+          },
+          {
+            "id": "gem-slime",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "守護神",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "しょうひＭＰせつやく",
+              "しょうひＭＰせつやく"
+            ],
+            "hp": 835,
+            "mp": 1617
+          }
+        ],
+        "ranking": [
+          {
+            "id": "jester-slime",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "プロテクト",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "しょうひＭＰせつやく",
+              "しょうひＭＰせつやく"
+            ],
+            "hp": 1364,
+            "mp": 1601,
+            "burst": 45800
+          },
+          {
+            "id": "leafy-larrikin",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "プロテクト",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "しょうひＭＰせつやく",
+              "しょうひＭＰせつやく"
+            ],
+            "hp": 1360,
+            "mp": 1573,
+            "burst": 45589
+          },
+          {
+            "id": "zoma",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "プロテクト",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "しょうひＭＰせつやく",
+              "しょうひＭＰせつやく"
+            ],
+            "hp": 1403,
+            "mp": 1570,
+            "burst": 45566
+          },
+          {
+            "id": "scruffy",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "プロテクト",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "しょうひＭＰせつやく",
+              "しょうひＭＰせつやく"
+            ],
+            "hp": 1478,
+            "mp": 1569,
+            "burst": 45559
+          },
+          {
+            "id": "gremlin",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "プロテクト",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "しょうひＭＰせつやく",
+              "しょうひＭＰせつやく"
+            ],
+            "hp": 1376,
+            "mp": 1561,
+            "burst": 45482
+          },
+          {
+            "id": "the-time-being",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "電撃の極意",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "しょうひＭＰせつやく",
+              "しょうひＭＰせつやく"
+            ],
+            "hp": 1275,
+            "mp": 1545,
+            "burst": 45476
+          },
+          {
+            "id": "metal-slime",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "プロテクト",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "しょうひＭＰせつやく",
+              "しょうひＭＰせつやく"
+            ],
+            "hp": 720,
+            "mp": 1618,
+            "burst": 45476
+          },
+          {
+            "id": "gem-slime",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "守護神",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "しょうひＭＰせつやく",
+              "しょうひＭＰせつやく"
+            ],
+            "hp": 835,
+            "mp": 1617,
+            "burst": 45476
+          },
+          {
+            "id": "ghost",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "プロテクト",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "しょうひＭＰせつやく",
+              "しょうひＭＰせつやく"
+            ],
+            "hp": 1356,
+            "mp": 1551,
+            "burst": 45423
+          },
+          {
+            "id": "phoenix",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "プロテクト",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "しょうひＭＰせつやく",
+              "しょうひＭＰせつやく"
+            ],
+            "hp": 1305,
+            "mp": 1353,
+            "burst": 45126
+          }
+        ],
+        "runnersUp": [
+          {
+            "id": "black-dragon",
+            "burst": 149979
+          },
+          {
+            "id": "bomboulder",
+            "burst": 142903
+          },
+          {
+            "id": "snipevine",
+            "burst": 131817
+          }
+        ]
+      }
     },
     {
       "family": "nature",
@@ -409,8 +688,295 @@
         "hp": 1456,
         "mp": 1320
       },
-      "burst": 131212,
-      "universal": 30972
+      "burst": 147648,
+      "universal": 46028,
+      "team": {
+        "arenaClass": "C",
+        "burst": 49465,
+        "error": 972,
+        "bonus": 1.98,
+        "partyMp": 6159,
+        "universalBurster": {
+          "id": "gangleclaw",
+          "size": "S",
+          "innate": false,
+          "skills": [
+            "覚醒術士",
+            "MPアップ４",
+            "MPアップ３"
+          ],
+          "personality": "Visionary",
+          "accessory": "crown-of-magic",
+          "accessoryTraits": [
+            "光ブレイク小",
+            "光のコツ"
+          ],
+          "hp": 1456,
+          "mp": 1320
+        },
+        "supports": [
+          {
+            "id": "gem-slime",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "ソーサラー",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "火ガード小",
+              "キラキラボディ"
+            ],
+            "hp": 835,
+            "mp": 1677
+          },
+          {
+            "id": "jester-slime",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "全体回復",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "マホキテボディ",
+              "どくどくボディ"
+            ],
+            "hp": 1364,
+            "mp": 1617
+          },
+          {
+            "id": "the-time-being",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "電撃の極意",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "キラキラボディ",
+              "しょうひＭＰせつやく"
+            ],
+            "hp": 1275,
+            "mp": 1545
+          }
+        ],
+        "ranking": [
+          {
+            "id": "gem-slime",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "ソーサラー",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "火ガード小",
+              "キラキラボディ"
+            ],
+            "hp": 835,
+            "mp": 1677,
+            "burst": 49465
+          },
+          {
+            "id": "jester-slime",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "全体回復",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "マホキテボディ",
+              "どくどくボディ"
+            ],
+            "hp": 1364,
+            "mp": 1617,
+            "burst": 49465
+          },
+          {
+            "id": "the-time-being",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "電撃の極意",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "キラキラボディ",
+              "しょうひＭＰせつやく"
+            ],
+            "hp": 1275,
+            "mp": 1545,
+            "burst": 49465
+          },
+          {
+            "id": "leafy-larrikin",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "全体回復",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "マホキテボディ",
+              "どくどくボディ"
+            ],
+            "hp": 1360,
+            "mp": 1589,
+            "burst": 49241
+          },
+          {
+            "id": "zoma",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "全体回復",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "マホキテボディ",
+              "どくどくボディ"
+            ],
+            "hp": 1403,
+            "mp": 1586,
+            "burst": 49215
+          },
+          {
+            "id": "scruffy",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "全体回復",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "マホキテボディ",
+              "どくどくボディ"
+            ],
+            "hp": 1478,
+            "mp": 1585,
+            "burst": 49185
+          },
+          {
+            "id": "gremlin",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "全体回復",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "マホキテボディ",
+              "どくどくボディ"
+            ],
+            "hp": 1376,
+            "mp": 1577,
+            "burst": 49085
+          },
+          {
+            "id": "ghost",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "全体回復",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "マホキテボディ",
+              "どくどくボディ"
+            ],
+            "hp": 1356,
+            "mp": 1567,
+            "burst": 49031
+          },
+          {
+            "id": "shogum",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "全体回復",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "マホキテボディ",
+              "どくどくボディ"
+            ],
+            "hp": 1370,
+            "mp": 1545,
+            "burst": 48968
+          },
+          {
+            "id": "metal-slime",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "全体回復",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "マホキテボディ",
+              "どくどくボディ"
+            ],
+            "hp": 720,
+            "mp": 1634,
+            "burst": 48806
+          }
+        ],
+        "runnersUp": [
+          {
+            "id": "black-dragon",
+            "burst": 130315
+          },
+          {
+            "id": "bomboulder",
+            "burst": 129310
+          },
+          {
+            "id": "graven-idol",
+            "burst": 111436
+          }
+        ]
+      }
     },
     {
       "family": "beast",
@@ -432,8 +998,8 @@
         "hp": 1456,
         "mp": 1320
       },
-      "burst": 131212,
-      "universal": 30972
+      "burst": 161883,
+      "universal": 50730
     },
     {
       "family": "material",
@@ -455,8 +1021,295 @@
         "hp": 1456,
         "mp": 1320
       },
-      "burst": 131212,
-      "universal": 30972
+      "burst": 145939,
+      "universal": 45220,
+      "team": {
+        "arenaClass": "D",
+        "burst": 63387,
+        "error": 222,
+        "bonus": 2.11,
+        "partyMp": 6284,
+        "universalBurster": {
+          "id": "gangleclaw",
+          "size": "S",
+          "innate": false,
+          "skills": [
+            "覚醒術士",
+            "MPアップ４",
+            "MPアップ３"
+          ],
+          "personality": "Visionary",
+          "accessory": "crown-of-magic",
+          "accessoryTraits": [
+            "光のコツ",
+            "光のコツ"
+          ],
+          "hp": 1456,
+          "mp": 1320
+        },
+        "supports": [
+          {
+            "id": "metal-slime",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "ソーサラー",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "しょうひＭＰせつやく",
+              "しょうひＭＰせつやく"
+            ],
+            "hp": 720,
+            "mp": 1662
+          },
+          {
+            "id": "jester-slime",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "ソーサラー",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "しょうひＭＰせつやく",
+              "しょうひＭＰせつやく"
+            ],
+            "hp": 1364,
+            "mp": 1645
+          },
+          {
+            "id": "gem-slime",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "電撃の極意",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "どくどくボディ",
+              "どくどくボディ"
+            ],
+            "hp": 835,
+            "mp": 1657
+          }
+        ],
+        "ranking": [
+          {
+            "id": "metal-slime",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "ソーサラー",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "しょうひＭＰせつやく",
+              "しょうひＭＰせつやく"
+            ],
+            "hp": 720,
+            "mp": 1662,
+            "burst": 63387
+          },
+          {
+            "id": "jester-slime",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "ソーサラー",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "しょうひＭＰせつやく",
+              "しょうひＭＰせつやく"
+            ],
+            "hp": 1364,
+            "mp": 1645,
+            "burst": 63387
+          },
+          {
+            "id": "gem-slime",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "電撃の極意",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "どくどくボディ",
+              "どくどくボディ"
+            ],
+            "hp": 835,
+            "mp": 1657,
+            "burst": 63387
+          },
+          {
+            "id": "the-time-being",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "ソーサラー",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "しょうひＭＰせつやく",
+              "しょうひＭＰせつやく"
+            ],
+            "hp": 1275,
+            "mp": 1565,
+            "burst": 63172
+          },
+          {
+            "id": "leafy-larrikin",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "ソーサラー",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "しょうひＭＰせつやく",
+              "しょうひＭＰせつやく"
+            ],
+            "hp": 1360,
+            "mp": 1617,
+            "burst": 63125
+          },
+          {
+            "id": "scruffy",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "ソーサラー",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "しょうひＭＰせつやく",
+              "しょうひＭＰせつやく"
+            ],
+            "hp": 1478,
+            "mp": 1613,
+            "burst": 63084
+          },
+          {
+            "id": "zoma",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "ソーサラー",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "しょうひＭＰせつやく",
+              "しょうひＭＰせつやく"
+            ],
+            "hp": 1403,
+            "mp": 1614,
+            "burst": 63073
+          },
+          {
+            "id": "wight-prince",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "ソーサラー",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "しょうひＭＰせつやく",
+              "しょうひＭＰせつやく"
+            ],
+            "hp": 1347,
+            "mp": 1621,
+            "burst": 63015
+          },
+          {
+            "id": "skellyfish",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "ソーサラー",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "しょうひＭＰせつやく",
+              "しょうひＭＰせつやく"
+            ],
+            "hp": 1438,
+            "mp": 1603,
+            "burst": 62983
+          },
+          {
+            "id": "snipevine",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "ソーサラー",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "しょうひＭＰせつやく",
+              "しょうひＭＰせつやく"
+            ],
+            "hp": 1522,
+            "mp": 1613,
+            "burst": 62963
+          }
+        ],
+        "runnersUp": [
+          {
+            "id": "black-dragon",
+            "burst": 129036
+          },
+          {
+            "id": "bomboulder",
+            "burst": 117330
+          },
+          {
+            "id": "snipevine",
+            "burst": 109141
+          }
+        ]
+      }
     },
     {
       "family": "demon",
@@ -478,8 +1331,295 @@
         "hp": 1456,
         "mp": 1320
       },
-      "burst": 131212,
-      "universal": 30972
+      "burst": 158238,
+      "universal": 48948,
+      "team": {
+        "arenaClass": "A",
+        "burst": 58653,
+        "error": 465,
+        "bonus": 2,
+        "partyMp": 6107,
+        "universalBurster": {
+          "id": "gangleclaw",
+          "size": "S",
+          "innate": false,
+          "skills": [
+            "覚醒術士",
+            "MPアップ４",
+            "MPアップ３"
+          ],
+          "personality": "Visionary",
+          "accessory": "crown-of-magic",
+          "accessoryTraits": [
+            "光のコツ",
+            "光のコツ"
+          ],
+          "hp": 1456,
+          "mp": 1320
+        },
+        "supports": [
+          {
+            "id": "the-time-being",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "つむじ風",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "自動MP回復",
+              "自動HP回復"
+            ],
+            "hp": 1275,
+            "mp": 1505
+          },
+          {
+            "id": "jester-slime",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "電撃の極意",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "ギャンブルボディ",
+              "どくどくボディ"
+            ],
+            "hp": 1364,
+            "mp": 1625
+          },
+          {
+            "id": "gem-slime",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "電撃の極意",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "マホトラ攻撃",
+              "マホトラ攻撃"
+            ],
+            "hp": 835,
+            "mp": 1657
+          }
+        ],
+        "ranking": [
+          {
+            "id": "the-time-being",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "つむじ風",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "自動MP回復",
+              "自動HP回復"
+            ],
+            "hp": 1275,
+            "mp": 1505,
+            "burst": 58653
+          },
+          {
+            "id": "jester-slime",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "電撃の極意",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "ギャンブルボディ",
+              "どくどくボディ"
+            ],
+            "hp": 1364,
+            "mp": 1625,
+            "burst": 58653
+          },
+          {
+            "id": "gem-slime",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "電撃の極意",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "マホトラ攻撃",
+              "マホトラ攻撃"
+            ],
+            "hp": 835,
+            "mp": 1657,
+            "burst": 58653
+          },
+          {
+            "id": "metal-slime",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "電撃の極意",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "ギャンブルボディ",
+              "どくどくボディ"
+            ],
+            "hp": 720,
+            "mp": 1642,
+            "burst": 58652
+          },
+          {
+            "id": "leafy-larrikin",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "電撃の極意",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "ギャンブルボディ",
+              "どくどくボディ"
+            ],
+            "hp": 1360,
+            "mp": 1597,
+            "burst": 58364
+          },
+          {
+            "id": "wight-king",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "電撃の極意",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "ギャンブルボディ",
+              "どくどくボディ"
+            ],
+            "hp": 1424,
+            "mp": 1596,
+            "burst": 58334
+          },
+          {
+            "id": "scruffy",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "電撃の極意",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "ギャンブルボディ",
+              "どくどくボディ"
+            ],
+            "hp": 1478,
+            "mp": 1593,
+            "burst": 58326
+          },
+          {
+            "id": "zoma",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "電撃の極意",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "ギャンブルボディ",
+              "どくどくボディ"
+            ],
+            "hp": 1403,
+            "mp": 1594,
+            "burst": 58233
+          },
+          {
+            "id": "metal-king-slime",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "電撃の極意",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "ギャンブルボディ",
+              "どくどくボディ"
+            ],
+            "hp": 878,
+            "mp": 1585,
+            "burst": 58106
+          },
+          {
+            "id": "liquid-metal-slime",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "電撃の極意",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "ギャンブルボディ",
+              "どくどくボディ"
+            ],
+            "hp": 819,
+            "mp": 1583,
+            "burst": 58086
+          }
+        ],
+        "runnersUp": [
+          {
+            "id": "bomboulder",
+            "burst": 140117
+          },
+          {
+            "id": "black-dragon",
+            "burst": 139793
+          },
+          {
+            "id": "graven-idol",
+            "burst": 123357
+          }
+        ]
+      }
     },
     {
       "family": "undead",
@@ -501,128 +1641,318 @@
         "hp": 1456,
         "mp": 1320
       },
-      "burst": 131212,
-      "universal": 30972
+      "burst": 156586,
+      "universal": 49992,
+      "team": {
+        "arenaClass": "B",
+        "burst": 61245,
+        "error": 1749,
+        "bonus": 2.2,
+        "partyMp": 6103,
+        "universalBurster": {
+          "id": "gangleclaw",
+          "size": "S",
+          "innate": false,
+          "skills": [
+            "覚醒術士",
+            "MPアップ４",
+            "MPアップ３"
+          ],
+          "personality": "Visionary",
+          "accessory": "crown-of-magic",
+          "accessoryTraits": [
+            "光のコツ",
+            "光のコツ"
+          ],
+          "hp": 1456,
+          "mp": 1320
+        },
+        "supports": [
+          {
+            "id": "gem-slime",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "守護神",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "マホトラ攻撃",
+              "マホトラ攻撃"
+            ],
+            "hp": 835,
+            "mp": 1617
+          },
+          {
+            "id": "the-darkling",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "水の安らぎ",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "マホトラ攻撃",
+              "マホトラ攻撃"
+            ],
+            "hp": 1410,
+            "mp": 1564
+          },
+          {
+            "id": "metal-slime",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "わたぼう",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "マホトラ攻撃",
+              "マホトラ攻撃"
+            ],
+            "hp": 720,
+            "mp": 1602
+          }
+        ],
+        "ranking": [
+          {
+            "id": "jester-slime",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "守護神",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "マホトラ攻撃",
+              "マホトラ攻撃"
+            ],
+            "hp": 1364,
+            "mp": 1585,
+            "burst": 63487
+          },
+          {
+            "id": "the-time-being",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "水の安らぎ",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "マホトラ攻撃",
+              "マホトラ攻撃"
+            ],
+            "hp": 1275,
+            "mp": 1505,
+            "burst": 63459
+          },
+          {
+            "id": "jasper-unbound",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "水の安らぎ",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "マホトラ攻撃",
+              "マホトラ攻撃"
+            ],
+            "hp": 1350,
+            "mp": 1376,
+            "burst": 63272
+          },
+          {
+            "id": "leafy-larrikin",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "守護神",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "マホトラ攻撃",
+              "マホトラ攻撃"
+            ],
+            "hp": 1360,
+            "mp": 1557,
+            "burst": 63229
+          },
+          {
+            "id": "zoma",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "守護神",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "マホトラ攻撃",
+              "マホトラ攻撃"
+            ],
+            "hp": 1403,
+            "mp": 1554,
+            "burst": 63198
+          },
+          {
+            "id": "phoenix",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "水の安らぎ",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "マホトラ攻撃",
+              "マホトラ攻撃"
+            ],
+            "hp": 1305,
+            "mp": 1337,
+            "burst": 63145
+          },
+          {
+            "id": "snipevine",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "わたぼう",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "マホトラ攻撃",
+              "マホトラ攻撃"
+            ],
+            "hp": 1522,
+            "mp": 1553,
+            "burst": 63052
+          },
+          {
+            "id": "scruffy",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "水の安らぎ",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "マホトラ攻撃",
+              "マホトラ攻撃"
+            ],
+            "hp": 1478,
+            "mp": 1553,
+            "burst": 62908
+          },
+          {
+            "id": "overkilling-machine",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "水の安らぎ",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "マホトラ攻撃",
+              "マホトラ攻撃"
+            ],
+            "hp": 1245,
+            "mp": 1307,
+            "burst": 62843
+          },
+          {
+            "id": "gremlin",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "水の安らぎ",
+              "MPアップ４",
+              "MPアップ３"
+            ],
+            "personality": "Visionary",
+            "accessory": "crown-of-magic",
+            "accessoryTraits": [
+              "マホトラ攻撃",
+              "マホトラ攻撃"
+            ],
+            "hp": 1376,
+            "mp": 1545,
+            "burst": 62826
+          }
+        ],
+        "runnersUp": [
+          {
+            "id": "black-dragon",
+            "burst": 134793
+          },
+          {
+            "id": "bomboulder",
+            "burst": 132422
+          },
+          {
+            "id": "snipevine",
+            "burst": 118385
+          }
+        ]
+      }
     }
   ],
   "supports": [
-    {
-      "id": "snipevine",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "ソーサラー",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [],
-      "hp": 1522,
-      "mp": 1613
-    },
-    {
-      "id": "jester-slime",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "全体回復",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [],
-      "hp": 1364,
-      "mp": 1617
-    },
-    {
-      "id": "the-time-being",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "電撃の極意",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [],
-      "hp": 1275,
-      "mp": 1545
-    }
-  ],
-  "ranking": [
-    {
-      "id": "snipevine",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "ソーサラー",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [],
-      "hp": 1522,
-      "mp": 1613,
-      "fragile": false,
-      "burst": 34561
-    },
-    {
-      "id": "jester-slime",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "全体回復",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [],
-      "hp": 1364,
-      "mp": 1617,
-      "fragile": false,
-      "burst": 34561
-    },
-    {
-      "id": "the-time-being",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "電撃の極意",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [],
-      "hp": 1275,
-      "mp": 1545,
-      "fragile": false,
-      "burst": 34561
-    },
     {
       "id": "metal-slime",
       "size": "S",
       "innate": false,
       "skills": [
-        "わたぼう",
+        "電撃の極意",
         "MPアップ４",
         "MPアップ３"
       ],
       "personality": "Visionary",
       "accessory": "crown-of-magic",
-      "accessoryTraits": [],
+      "accessoryTraits": [
+        "封じガード小",
+        "封じガード小"
+      ],
       "hp": 720,
-      "mp": 1602,
-      "fragile": true,
-      "burst": 34427
+      "mp": 1642
     },
     {
-      "id": "skellyfish",
+      "id": "the-time-being",
       "size": "S",
       "innate": false,
       "skills": [
@@ -632,14 +1962,15 @@
       ],
       "personality": "Visionary",
       "accessory": "crown-of-magic",
-      "accessoryTraits": [],
-      "hp": 1438,
-      "mp": 1575,
-      "fragile": false,
-      "burst": 34348
+      "accessoryTraits": [
+        "ときどきまもりの霧",
+        "ときどきまもりの霧"
+      ],
+      "hp": 1275,
+      "mp": 1537
     },
     {
-      "id": "jasper-unbound",
+      "id": "croc-a-bugle-doo",
       "size": "S",
       "innate": false,
       "skills": [
@@ -649,45 +1980,71 @@
       ],
       "personality": "Visionary",
       "accessory": "crown-of-magic",
-      "accessoryTraits": [],
-      "hp": 1350,
-      "mp": 1416,
-      "fragile": false,
-      "burst": 33886
-    },
+      "accessoryTraits": [
+        "休みガード小",
+        "しょうひＭＰせつやく"
+      ],
+      "hp": 1410,
+      "mp": 1547
+    }
+  ],
+  "ranking": [
     {
-      "id": "professaurus",
+      "id": "metal-slime",
       "size": "S",
       "innate": false,
       "skills": [
-        "インテリ",
+        "電撃の極意",
         "MPアップ４",
         "MPアップ３"
       ],
       "personality": "Visionary",
       "accessory": "crown-of-magic",
-      "accessoryTraits": [],
-      "hp": 1427,
-      "mp": 1407,
-      "fragile": false,
-      "burst": 33882
+      "accessoryTraits": [
+        "封じガード小",
+        "封じガード小"
+      ],
+      "hp": 720,
+      "mp": 1642,
+      "burst": 54800
     },
     {
-      "id": "lump-wizard",
+      "id": "the-time-being",
       "size": "S",
       "innate": false,
       "skills": [
-        "インテリ",
+        "全体回復",
         "MPアップ４",
         "MPアップ３"
       ],
       "personality": "Visionary",
       "accessory": "crown-of-magic",
-      "accessoryTraits": [],
-      "hp": 1346,
-      "mp": 1405,
-      "fragile": false,
-      "burst": 33879
+      "accessoryTraits": [
+        "ときどきまもりの霧",
+        "ときどきまもりの霧"
+      ],
+      "hp": 1275,
+      "mp": 1537,
+      "burst": 54800
+    },
+    {
+      "id": "croc-a-bugle-doo",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "電撃の極意",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "休みガード小",
+        "しょうひＭＰせつやく"
+      ],
+      "hp": 1410,
+      "mp": 1547,
+      "burst": 54800
     },
     {
       "id": "gem-slime",
@@ -700,14 +2057,16 @@
       ],
       "personality": "Visionary",
       "accessory": "crown-of-magic",
-      "accessoryTraits": [],
+      "accessoryTraits": [
+        "休みガード小",
+        "しょうひＭＰせつやく"
+      ],
       "hp": 835,
       "mp": 1657,
-      "fragile": true,
-      "burst": 33572
+      "burst": 54796
     },
     {
-      "id": "box-slime",
+      "id": "jester-slime",
       "size": "S",
       "innate": false,
       "skills": [
@@ -717,28 +2076,108 @@
       ],
       "personality": "Visionary",
       "accessory": "crown-of-magic",
-      "accessoryTraits": [],
-      "hp": 1430,
-      "mp": 1577,
-      "fragile": false,
-      "burst": 33547
+      "accessoryTraits": [
+        "封じガード小",
+        "封じガード小"
+      ],
+      "hp": 1364,
+      "mp": 1625,
+      "burst": 54790
+    },
+    {
+      "id": "snipevine",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "電撃の極意",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "休みガード小",
+        "しょうひＭＰせつやく"
+      ],
+      "hp": 1522,
+      "mp": 1593,
+      "burst": 54721
+    },
+    {
+      "id": "zoma",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "電撃の極意",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "封じガード小",
+        "封じガード小"
+      ],
+      "hp": 1403,
+      "mp": 1594,
+      "burst": 54430
+    },
+    {
+      "id": "wight-king",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "電撃の極意",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "休みガード小",
+        "しょうひＭＰせつやく"
+      ],
+      "hp": 1424,
+      "mp": 1596,
+      "burst": 54421
+    },
+    {
+      "id": "scruffy",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "電撃の極意",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "封じガード小",
+        "封じガード小"
+      ],
+      "hp": 1478,
+      "mp": 1593,
+      "burst": 54374
+    },
+    {
+      "id": "diamond-slime",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "電撃の極意",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "休みガード小",
+        "しょうひＭＰせつやく"
+      ],
+      "hp": 1402,
+      "mp": 1510,
+      "burst": 54342
     }
-  ],
-  "best": {
-    "burst": 34561,
-    "supports": [
-      {
-        "id": "snipevine",
-        "fragile": false
-      },
-      {
-        "id": "jester-slime",
-        "fragile": false
-      },
-      {
-        "id": "the-time-being",
-        "fragile": false
-      }
-    ]
-  }
+  ]
 }

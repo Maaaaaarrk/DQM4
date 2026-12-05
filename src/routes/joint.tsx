@@ -55,7 +55,7 @@ const FAMILIES = DATA.families;
 
 type FarmMember = Member & { hp: number; mp: number };
 type FarmRanked = FarmMember & { burst: number };
-const FARM = farmData as {
+const FARM = farmData as unknown as {
   rule: string;
   rounds: number;
   seeds: number;
@@ -69,7 +69,15 @@ const FARM = farmData as {
   /** One burster per boss family, with that family's plain bane twice, scored on that family's stand-in boss. */
   families: { family: Family; burster: FarmMember; burst: number; universal: number; runnersUp: { id: string; burst: number }[] }[];
   /** Support skills grouped by the move a support casts with them before the burst; any skill in a bucket works the same. */
-  skillBuckets?: { move: string; kind: "buff" | "debuff"; trees: string[]; burst: number; recommended: boolean }[];
+  skillBuckets?: {
+    move: string;
+    kind: "buff" | "debuff";
+    /** Widest first: the trees that teach the most buffs to fall back on. */
+    trees: string[];
+    buffs?: { [tree: string]: string[] };
+    burst: number;
+    recommended: boolean;
+  }[];
 };
 
 /** Challenge battles: the support + Attacker duo for long fights. Farming battles: one Magic Burst on round 1. */
@@ -361,10 +369,13 @@ function SkillBuckets({ buckets }: { buckets: NonNullable<typeof FARM.skillBucke
       <div>
         <h2 className="font-display text-xl font-extrabold">Support skills, grouped by the buff they cast</h2>
         <p className="mt-1 text-xs leading-relaxed">
-          Each support casts one move before the burst, and that move is what earns Team Bonus. Skills that teach the
-          same move cast the same buff, so any skill in a bucket gives the same burst: pick whichever your monster
-          already has. Give the three supports three different buckets; the recommended team uses the highlighted ones.
-          The number is the burst with that buff on one of the recommended supports, in place of its own.
+          Each support casts one buff before the burst, and that cast is what earns Team Bonus. A bucket is every skill
+          whose first choice is the same buff. In a room where every party runs a team like this, that buff is often
+          already up, and a monster never recasts a buff that is up: it casts another buff from its skill, or attacks
+          and earns nothing. So pick the widest skill in the bucket, the one with the most buffs to fall back on. Each
+          bucket lists its skills widest first, with the buffs they teach. Give the three supports three different
+          buckets; the recommended team uses the highlighted ones. The number is the burst with that buff on one of the
+          recommended supports, in place of its own.
         </p>
       </div>
       <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
@@ -384,16 +395,32 @@ function SkillBuckets({ buckets }: { buckets: NonNullable<typeof FARM.skillBucke
               <p className="font-display text-sm font-extrabold tabular-nums">{thousands(b.burst)}</p>
             </div>
             {b.recommended ? <p className="text-xs font-extrabold text-focus">In the recommended team</p> : null}
-            <p className="mt-1 text-xs leading-relaxed">
-              {b.trees.map((tree, index) => (
-                <span key={tree}>
-                  {index > 0 ? ", " : null}
-                  <Link to="/skills" search={{ skill: tree }} className={cn("font-bold", underline)}>
-                    {SKILLS[tree]?.name ?? tree}
-                  </Link>
-                </span>
-              ))}
-            </p>
+            <ul className="mt-1.5 flex flex-col gap-1 text-xs leading-snug">
+              {b.trees.slice(0, 6).map((tree) => {
+                const buffs = b.buffs?.[tree] ?? [];
+                return (
+                  <li key={tree}>
+                    <Link to="/skills" search={{ skill: tree }} className={cn("font-bold", underline)}>
+                      {SKILLS[tree]?.name ?? tree}
+                    </Link>
+                    {buffs.length ? <span className="text-chrome/70">{` · ${buffs.length} buff${buffs.length > 1 ? "s" : ""}: ${buffs.join(", ")}`}</span> : null}
+                  </li>
+                );
+              })}
+              {b.trees.length > 6 ? (
+                <li className="text-chrome/70">
+                  {"Also: "}
+                  {b.trees.slice(6).map((tree, index) => (
+                    <span key={tree}>
+                      {index > 0 ? ", " : null}
+                      <Link to="/skills" search={{ skill: tree }} className={underline}>
+                        {SKILLS[tree]?.name ?? tree}
+                      </Link>
+                    </span>
+                  ))}
+                </li>
+              ) : null}
+            </ul>
           </div>
         ))}
       </div>
@@ -417,8 +444,8 @@ function FarmingBattle() {
         <p className="mt-2">
           A party in a joint battle shares one MP gauge. Four small monsters fill it: three supports buff the room for
           Team Bonus on the first round, and the burster moves last and spends the whole gauge on Magic Burst. Every
-          member is small and carries MP Booster IV and III. The three supports are the same for every boss: the small
-          monsters with the most MP, each with a different buff. Only the burster's accessory changes: the Universal
+          member is small and carries MP Booster IV and III. The three supports are the same for every boss: the best
+          three small supports the simulator found, each with a different buff. Only the burster's accessory changes: the Universal
           burster carries no bane, so it fits every boss family, and when you know the boss's family, pick it: the
           burster wears that family's bane twice.
         </p>
@@ -553,13 +580,13 @@ function FarmingBattle() {
           </table>
         </div>
         <p className="text-xs">
-          The highlighted rows are the recommended team: the three small supports with the most MP. The Time Being scores a
-          little higher because it can act twice in a turn and cast a second buff, even with less MP.
+          The highlighted rows are the recommended team. A monster joins it only when it clearly beats the one it
+          replaces on the same battles; a few points either way is a tie.
         </p>
       </section>
 
       <p className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-xs leading-relaxed text-chrome">
-        {`These come from the battle simulator: the first round only, ${FARM.seeds} runs on each arena class from G to A, with the burster moving last. A family figure uses that family's stand-in boss (the Category S boss with Robbin' 'Ood's resistances). Copies of a trait stack, and each Accessory Workshop trait upgrades the accessory a level. `}
+        {`These come from the battle simulator: the first round only, ${FARM.seeds} runs on each arena class from G to A, with the burster moving last. Every room holds four parties running this same team, so the supports find some buffs already up. A family figure uses that family's stand-in boss (the Category S boss with Robbin' 'Ood's resistances). Copies of a trait stack, and each Accessory Workshop trait upgrades the accessory a level. `}
         Magic Burst's game row caps it at 600 before multipliers, but online bosses resist more, or the team is scaled
         down, so the simulator leaves that cap and the 99,999 hit limit off. The burst is the MP it spends × 1.5, times
         Team Bonus and the boss's light resistance.

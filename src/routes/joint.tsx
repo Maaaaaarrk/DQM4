@@ -119,7 +119,16 @@ const FARM = farmData as unknown as {
   supports: FarmMember[];
   ranking: FarmRanked[];
   /** One burster per boss family, with that family's plain bane and one other trait, scored on that family's stand-in boss. */
-  families: { family: Family; burster: FarmMember; burst: number; universal: number; runnersUp: { id: string; burst: number }[] }[];
+  families: {
+    family: Family;
+    burster: FarmMember;
+    burst: number;
+    universal: number;
+    runnersUp: { id: string; burst: number }[];
+    /** Set on rows re-simmed under the retail battle rules (team-by-team turn order, online chances). */
+    rules?: "retail";
+    searched?: { bursters: number; traits: number; battles: number };
+  }[];
   /** Support skills grouped by the move a support casts with them before the burst; any skill in a bucket works the same. */
   skillBuckets?: {
     /** The buff a support casts first with these skills. */
@@ -665,6 +674,11 @@ function FarmingBattle() {
               </span>
             ))}
             .
+          </p>
+        ) : null}
+        {familyRow?.rules === "retail" ? (
+          <p className="mt-1 text-xs">
+            {`Re-simmed under the game's battle tables, so it reads lower than the other families. A light break lowers resistance by 25 points, not the 50 the earlier run used. The four parties now act in agility order, each casting its buffs before it attacks, so a burst that fires before the other parties have buffed gets less Team Bonus. Trait chances use the online figures.${familyRow.searched ? ` ${familyRow.searched.bursters} bursters tried with ${familyRow.searched.traits} workshop traits beside the bane, ${count(familyRow.searched.battles)} battles.` : ""} The supports and the other families still use the earlier run.`}
           </p>
         ) : null}
       </section>

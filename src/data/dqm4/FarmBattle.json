@@ -810,18 +810,26 @@
         "hp": 1456,
         "mp": 1320
       },
-      "burst": 158444,
-      "universal": 87980,
+      "burst": 91853,
+      "universal": 47586,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 134976
+          "burst": 78254
         },
         {
           "id": "bomboulder",
-          "burst": 134581
+          "burst": 77611
         }
-      ]
+      ],
+      "turnOrder": "steps",
+      "chanceColumn": "network",
+      "rules": "retail",
+      "searched": {
+        "bursters": 6,
+        "traits": 103,
+        "battles": 16432
+      }
     }
   ],
   "skillBuckets": [

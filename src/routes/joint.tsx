@@ -338,6 +338,13 @@ function BanePairTag() {
   );
 }
 
+/**
+ * The support's switch round (when it starts attacking too) depends on the Team Bonus multiplier, and the rate that turns
+ * bond points into that multiplier is not in the game files. Players see it reach ×15 late in a room; the simulator's
+ * guessed rate stays far lower. The switch stays hidden until the rate is measured in game.
+ */
+const SHOW_SWITCH = false;
+
 function flipText(from: number | null) {
   if (from === null) return "never attacks: heals and buffs all 10 rounds";
   if (from === 1) return "attacks whenever it likes from round 1";
@@ -404,7 +411,7 @@ function SearchScale({ searched, label }: { searched?: Searched; label: string }
   if (searched?.teams) parts.push(`${count(searched.teams)} distinct teams tried`);
   if (searched?.battles) parts.push(`${count(searched.battles)} simulated battles`);
   const pair = searched?.banePair;
-  const flip = searched?.flip;
+  const flip = SHOW_SWITCH ? searched?.flip : null;
   const missing = !searched?.teams || !searched?.battles;
   return (
     <p className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-xs leading-relaxed text-chrome">
@@ -434,7 +441,7 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
           <p className="text-sm font-bold text-chrome">
             {`${millions(option.damage)} room damage · Team Bonus ×${option.bonus.toFixed(1)}`}
           </p>
-          {option.flip ? (
+          {SHOW_SWITCH && option.flip ? (
             <p className="mt-1 text-sm font-extrabold text-chrome">{`Support tactic: ${flipText(option.flip.from)}.`}</p>
           ) : null}
           {option.banePair ? (
@@ -463,7 +470,7 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
         ))}
         <MemberCard member={option.attacker} role={`Attacker · ${TRAITS[family.bane]?.name ?? ""}`} attacker />
       </div>
-      <FlipTable option={option} />
+      {SHOW_SWITCH ? <FlipTable option={option} /> : null}
     </section>
   );
 }
@@ -952,7 +959,7 @@ function JointBattle() {
                 </div>
                 <p className="mt-1.5 text-xs">
                   The materials for a bane are hard to get. The teams were searched with the bane on every accessory and
-                  replayed with it taken off, keeping each accessory's other trait and setting the support's switch round again.
+                  replayed with it taken off, keeping each accessory's other trait.
                 </p>
               </>
             ) : (

@@ -277,13 +277,13 @@ function SupportName({ option }: { option: SupportOption }) {
 
 /** The Attacker of the family's top option. */
 function defaultAttacker(row: FamilyRow) {
-  // The Über-bane pair is shown under every Attacker, so the family opens on the best ordinary option's Attacker.
+  // An Über-bane pair can top the list with a support that is really a second attacker; open on the best regular
+  // support's Attacker instead.
   return row.options.find((option) => !option.banePair)?.attacker.id ?? row.attacker;
 }
 
 function optionsFor(row: FamilyRow, attacker: string) {
-  // The Über-bane pair is listed with every Attacker: its point is the second Über bane.
-  return row.options.filter((option) => option.attacker.id === attacker || option.banePair);
+  return row.options.filter((option) => option.attacker.id === attacker);
 }
 
 /** The best option and the popular pick, so the page opens on the comparison people ask about. */
@@ -378,7 +378,7 @@ function SearchScale({ searched, label }: { searched?: Searched; label: string }
       <span className="font-extrabold">{`How thorough the ${label} search was: `}</span>
       {parts.length ? `${parts.join(", ")}. ` : ""}
       {pair
-        ? `The Über bane pair tried every pair of the ${pair.holders} monsters with this Über bane in both roles, screening all ${pair.trees} skill trees on the support${pair.teams ? `: ${count(pair.teams)} teams over ${count(pair.battles)} battles` : ""}. `
+        ? `Every monster with this Über bane (${pair.holders}) was tried as the Attacker with the top supports, and every pair of them in both roles, screening all ${pair.trees} skill trees on the support${pair.teams ? `: ${count(pair.teams)} teams over ${count(pair.battles)} battles` : ""}. `
         : ""}
       {flip ? `The support's switch round was tested for ${flip.options} options at ${flip.rounds} settings each (${count(flip.battles)} battles). ` : ""}
       {missing ? "The support search's count of teams and battles was not recorded on this run; it is added at the next re-sim." : ""}
@@ -406,7 +406,7 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
           ) : null}
           {option.banePair ? (
             <p className="mt-1 text-xs font-bold text-chrome">
-              Both monsters carry the family's Über bane, so the support's attacks hit as hard as the Attacker's.
+              Both monsters carry the family's Über bane, so the support's attacks get the same ×3 as the Attacker's.
             </p>
           ) : null}
           {option.support.some((m) => m.id === option.attacker.id) ? (
@@ -902,7 +902,7 @@ function JointBattle() {
                   })}
                 </div>
                 <p className="mt-1.5 text-xs">
-                  {`The supports were searched with ${monster(current.attackers[0]).name} and replayed with the other on the same seeds. `}
+                  {`The supports were searched with ${monster(current.attackers[0]).name} and replayed with ${current.attackers.length > 2 ? "the others" : "the other"} on the same seeds. `}
                   HP lost is the party's mean over the run. Higher defence loses less of it, and lower agility lets the
                   Attacker swing after the buffs land.
                 </p>

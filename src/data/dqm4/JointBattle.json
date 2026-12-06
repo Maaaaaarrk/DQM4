@@ -9,7 +9,8 @@
       "bane": "超ハテナキラー",
       "attacker": "skeleton-swordsman",
       "attackers": [
-        "skeleton-swordsman"
+        "skeleton-swordsman",
+        "sugarstar-slime"
       ],
       "searched": {
         "species": 579,
@@ -23,9 +24,9 @@
           "battles": 82456
         },
         "flip": {
-          "options": 5,
+          "options": 10,
           "rounds": 11,
-          "battles": 11000
+          "battles": 22000
         }
       },
       "options": [
@@ -246,6 +247,110 @@
                 "from": null,
                 "damage": 5186788,
                 "bonus": 7.01
+              }
+            ]
+          }
+        },
+        {
+          "popular": false,
+          "banePair": true,
+          "damage": 5823198,
+          "error": 42605,
+          "bonus": 5.48,
+          "wipes": 0,
+          "hpLost": 3145,
+          "partyHp": 3406,
+          "support": [
+            {
+              "id": "sugarstar-slime",
+              "size": "L",
+              "innate": false,
+              "skills": [
+                "わたぼう",
+                "慈愛",
+                "ごうけつ"
+              ],
+              "personality": "Optimist",
+              "accessory": "crown-of-greatness",
+              "accessoryTraits": [
+                "ハテナキラー",
+                "アンチみかわし"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "skeleton-swordsman",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "ハテナキラー",
+              "星のおくりもの"
+            ]
+          },
+          "flip": {
+            "from": 2,
+            "rows": [
+              {
+                "from": 1,
+                "damage": 5729938,
+                "bonus": 5.46
+              },
+              {
+                "from": 2,
+                "damage": 5823198,
+                "bonus": 5.48
+              },
+              {
+                "from": 3,
+                "damage": 5809668,
+                "bonus": 5.44
+              },
+              {
+                "from": 4,
+                "damage": 5763860,
+                "bonus": 5.45
+              },
+              {
+                "from": 5,
+                "damage": 5618083,
+                "bonus": 5.45
+              },
+              {
+                "from": 6,
+                "damage": 5618575,
+                "bonus": 5.45
+              },
+              {
+                "from": 7,
+                "damage": 5535804,
+                "bonus": 5.57
+              },
+              {
+                "from": 8,
+                "damage": 5452118,
+                "bonus": 5.74
+              },
+              {
+                "from": 9,
+                "damage": 5215878,
+                "bonus": 5.94
+              },
+              {
+                "from": 10,
+                "damage": 5134969,
+                "bonus": 6.16
+              },
+              {
+                "from": null,
+                "damage": 4773381,
+                "bonus": 6.55
               }
             ]
           }
@@ -585,6 +690,459 @@
               }
             ]
           }
+        },
+        {
+          "popular": false,
+          "damage": 5112507,
+          "error": 42903,
+          "bonus": 6.33,
+          "wipes": 0,
+          "hpLost": 2908,
+          "partyHp": 4193,
+          "support": [
+            {
+              "id": "gracos",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "仙術",
+                "竜神王"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "ハテナキラー",
+                "風ガード小"
+              ]
+            },
+            {
+              "id": "tyriant",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "わたぼう",
+                "全体回復"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-alacrity",
+              "accessoryTraits": [
+                "ハテナキラー",
+                "スヤスヤボディ"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "sugarstar-slime",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "ハテナキラー",
+              "マホトラ攻撃"
+            ]
+          },
+          "flip": {
+            "from": 1,
+            "rows": [
+              {
+                "from": 1,
+                "damage": 5112507,
+                "bonus": 6.33
+              },
+              {
+                "from": 2,
+                "damage": 5107438,
+                "bonus": 6.33
+              },
+              {
+                "from": 3,
+                "damage": 5050417,
+                "bonus": 6.31
+              },
+              {
+                "from": 4,
+                "damage": 5035121,
+                "bonus": 6.35
+              },
+              {
+                "from": 5,
+                "damage": 4927747,
+                "bonus": 6.32
+              },
+              {
+                "from": 6,
+                "damage": 4885887,
+                "bonus": 6.36
+              },
+              {
+                "from": 7,
+                "damage": 4742170,
+                "bonus": 6.33
+              },
+              {
+                "from": 8,
+                "damage": 4686543,
+                "bonus": 6.33
+              },
+              {
+                "from": 9,
+                "damage": 4541725,
+                "bonus": 6.39
+              },
+              {
+                "from": 10,
+                "damage": 4446640,
+                "bonus": 6.59
+              },
+              {
+                "from": null,
+                "damage": 4343548,
+                "bonus": 6.96
+              }
+            ]
+          }
+        },
+        {
+          "popular": false,
+          "damage": 5060007,
+          "error": 41633,
+          "bonus": 6.42,
+          "wipes": 0,
+          "hpLost": 2926,
+          "partyHp": 4204,
+          "support": [
+            {
+              "id": "tyriant",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "神秘",
+                "仙術"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "ハテナキラー",
+                "爆発ブレイク小"
+              ]
+            },
+            {
+              "id": "lieutenant-goresby-purrvis",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "わたぼう",
+                "慈愛"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-fortitude",
+              "accessoryTraits": [
+                "ハテナキラー",
+                "光のコツ"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "sugarstar-slime",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "ハテナキラー",
+              "弱体化ブレイク小"
+            ]
+          },
+          "flip": {
+            "from": 1,
+            "rows": [
+              {
+                "from": 1,
+                "damage": 5060007,
+                "bonus": 6.42
+              },
+              {
+                "from": 2,
+                "damage": 4982459,
+                "bonus": 6.43
+              },
+              {
+                "from": 3,
+                "damage": 4969544,
+                "bonus": 6.42
+              },
+              {
+                "from": 4,
+                "damage": 4972384,
+                "bonus": 6.41
+              },
+              {
+                "from": 5,
+                "damage": 4863880,
+                "bonus": 6.44
+              },
+              {
+                "from": 6,
+                "damage": 4777434,
+                "bonus": 6.4
+              },
+              {
+                "from": 7,
+                "damage": 4696176,
+                "bonus": 6.3
+              },
+              {
+                "from": 8,
+                "damage": 4654330,
+                "bonus": 6.32
+              },
+              {
+                "from": 9,
+                "damage": 4541787,
+                "bonus": 6.42
+              },
+              {
+                "from": 10,
+                "damage": 4526192,
+                "bonus": 6.6
+              },
+              {
+                "from": null,
+                "damage": 4373386,
+                "bonus": 6.93
+              }
+            ]
+          }
+        },
+        {
+          "popular": false,
+          "damage": 4818888,
+          "error": 40852,
+          "bonus": 6.48,
+          "wipes": 0,
+          "hpLost": 2746,
+          "partyHp": 4495,
+          "support": [
+            {
+              "id": "tyriant",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "つむじ風",
+                "慈愛"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-virtuosity",
+              "accessoryTraits": [
+                "ハテナキラー",
+                "しっぺがえし"
+              ]
+            },
+            {
+              "id": "randolfo-the-tyrant",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "わたぼう",
+                "慈愛"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "ハテナキラー",
+                "やいばのボディ"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "sugarstar-slime",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "ハテナキラー",
+              "たいでんたいしつ"
+            ]
+          },
+          "flip": {
+            "from": 2,
+            "rows": [
+              {
+                "from": 1,
+                "damage": 4805554,
+                "bonus": 6.54
+              },
+              {
+                "from": 2,
+                "damage": 4818888,
+                "bonus": 6.48
+              },
+              {
+                "from": 3,
+                "damage": 4805709,
+                "bonus": 6.49
+              },
+              {
+                "from": 4,
+                "damage": 4633071,
+                "bonus": 6.34
+              },
+              {
+                "from": 5,
+                "damage": 4559770,
+                "bonus": 6.34
+              },
+              {
+                "from": 6,
+                "damage": 4519042,
+                "bonus": 6.29
+              },
+              {
+                "from": 7,
+                "damage": 4458416,
+                "bonus": 6.24
+              },
+              {
+                "from": 8,
+                "damage": 4458333,
+                "bonus": 6.2
+              },
+              {
+                "from": 9,
+                "damage": 4384264,
+                "bonus": 6.29
+              },
+              {
+                "from": 10,
+                "damage": 4325944,
+                "bonus": 6.41
+              },
+              {
+                "from": null,
+                "damage": 4196342,
+                "bonus": 6.7
+              }
+            ]
+          }
+        },
+        {
+          "popular": true,
+          "damage": 4570695,
+          "error": 42037,
+          "bonus": 6.07,
+          "wipes": 0.005,
+          "hpLost": 3146,
+          "partyHp": 2971,
+          "support": [
+            {
+              "id": "the-archeagle-michelos",
+              "size": "L",
+              "innate": true,
+              "skills": [
+                "わたぼう",
+                "全体回復"
+              ],
+              "personality": "Daredevil",
+              "accessory": "crown-of-erudition",
+              "accessoryTraits": [
+                "ハテナキラー",
+                "やいばのボディ"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "sugarstar-slime",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "ハテナキラー",
+              "マホトラ攻撃"
+            ]
+          },
+          "flip": {
+            "from": 3,
+            "rows": [
+              {
+                "from": 1,
+                "damage": 4473445,
+                "bonus": 6.02
+              },
+              {
+                "from": 2,
+                "damage": 4418661,
+                "bonus": 6.04
+              },
+              {
+                "from": 3,
+                "damage": 4570695,
+                "bonus": 6.07
+              },
+              {
+                "from": 4,
+                "damage": 4560919,
+                "bonus": 6.11
+              },
+              {
+                "from": 5,
+                "damage": 4473409,
+                "bonus": 6.1
+              },
+              {
+                "from": 6,
+                "damage": 4429860,
+                "bonus": 6.1
+              },
+              {
+                "from": 7,
+                "damage": 4426216,
+                "bonus": 6.02
+              },
+              {
+                "from": 8,
+                "damage": 4322953,
+                "bonus": 5.95
+              },
+              {
+                "from": 9,
+                "damage": 4263424,
+                "bonus": 5.96
+              },
+              {
+                "from": 10,
+                "damage": 4254293,
+                "bonus": 6.21
+              },
+              {
+                "from": null,
+                "damage": 4223484,
+                "bonus": 6.64
+              }
+            ]
+          }
         }
       ]
     },
@@ -594,7 +1152,8 @@
       "bane": "超スライムキラー",
       "attacker": "chihuawyrm",
       "attackers": [
-        "chihuawyrm"
+        "chihuawyrm",
+        "wyrtle"
       ],
       "searched": {
         "species": 579,
@@ -705,6 +1264,106 @@
           }
         },
         {
+          "popular": false,
+          "damage": 5510386,
+          "error": 54855,
+          "bonus": 6.33,
+          "wipes": 0,
+          "hpLost": 3405,
+          "partyHp": 4187,
+          "support": [
+            {
+              "id": "dark-sabrecat",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "パワぷる",
+                "賢者"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "スライムキラー",
+                "闇のコツ"
+              ]
+            },
+            {
+              "id": "tyriant",
+              "size": "S",
+              "innate": false,
+              "skills": [
+                "わたぼう",
+                "風の極意",
+                "パワぷる"
+              ],
+              "personality": "Trailblazer",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "スライムキラー",
+                "MP吸収ブレイク小"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "wyrtle",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "スライムキラー",
+              "ピンチで会心"
+            ]
+          }
+        },
+        {
+          "popular": false,
+          "damage": 5474484,
+          "error": 55094,
+          "bonus": 5.97,
+          "wipes": 0,
+          "hpLost": 3226,
+          "partyHp": 3062,
+          "support": [
+            {
+              "id": "slionheart",
+              "size": "L",
+              "innate": true,
+              "skills": [
+                "風の極意",
+                "賢者"
+              ],
+              "personality": "Daredevil",
+              "accessory": "crown-of-sagacity",
+              "accessoryTraits": [
+                "スライムキラー",
+                "会心率アップ大"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "wyrtle",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "スライムキラー",
+              "闇ブレイク小"
+            ]
+          }
+        },
+        {
           "popular": true,
           "damage": 5124190,
           "error": 50961,
@@ -801,6 +1460,106 @@
             "accessoryTraits": [
               "スライムキラー",
               "マジシャンズハイ"
+            ]
+          }
+        },
+        {
+          "popular": false,
+          "damage": 5022161,
+          "error": 56483,
+          "bonus": 6.32,
+          "wipes": 0,
+          "hpLost": 3251,
+          "partyHp": 4378,
+          "support": [
+            {
+              "id": "gracos",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "神秘",
+                "賢者"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "スライムキラー",
+                "氷結のコツ"
+              ]
+            },
+            {
+              "id": "red-mist",
+              "size": "S",
+              "innate": false,
+              "skills": [
+                "わたぼう",
+                "暴風",
+                "つむじ風"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "スライムキラー",
+                "闇ガード小"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "wyrtle",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "スライムキラー",
+              "マジシャンズハイ"
+            ]
+          }
+        },
+        {
+          "popular": true,
+          "damage": 4893003,
+          "error": 49759,
+          "bonus": 6.03,
+          "wipes": 0.013,
+          "hpLost": 3714,
+          "partyHp": 2995,
+          "support": [
+            {
+              "id": "the-archeagle-michelos",
+              "size": "L",
+              "innate": true,
+              "skills": [
+                "わたぼう",
+                "全体回復"
+              ],
+              "personality": "Daredevil",
+              "accessory": "crown-of-impulse",
+              "accessoryTraits": [
+                "スライムキラー",
+                "光のコツ"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "wyrtle",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "スライムキラー",
+              "闇ブレイク小"
             ]
           }
         }
@@ -1229,7 +1988,9 @@
       "bane": "超自然キラー",
       "attacker": "fat-rat",
       "attackers": [
-        "fat-rat"
+        "fat-rat",
+        "scarfish",
+        "drygon"
       ],
       "searched": {
         "species": 579,
@@ -1342,6 +2103,49 @@
         },
         {
           "popular": false,
+          "damage": 5210980,
+          "error": 50650,
+          "bonus": 5.98,
+          "wipes": 0.02,
+          "hpLost": 3372,
+          "partyHp": 2903,
+          "support": [
+            {
+              "id": "gize-the-red",
+              "size": "L",
+              "innate": false,
+              "skills": [
+                "全体回復",
+                "賢者",
+                "仙術"
+              ],
+              "personality": "Trailblazer",
+              "accessory": "crown-of-tempo",
+              "accessoryTraits": [
+                "自然キラー",
+                "封じブレイク小"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "drygon",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "自然キラー",
+              "休みガード小"
+            ]
+          }
+        },
+        {
+          "popular": false,
           "damage": 5129134,
           "error": 54317,
           "bonus": 6.39,
@@ -1399,6 +2203,64 @@
           }
         },
         {
+          "popular": false,
+          "damage": 5114593,
+          "error": 52944,
+          "bonus": 6.63,
+          "wipes": 0,
+          "hpLost": 3391,
+          "partyHp": 4189,
+          "support": [
+            {
+              "id": "tyriant",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "ソーサラー",
+                "慈愛"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "自然キラー",
+                "電撃ガード小"
+              ]
+            },
+            {
+              "id": "dread-dragooner",
+              "size": "S",
+              "innate": false,
+              "skills": [
+                "ソーサラー",
+                "賢者",
+                "ドルマゲス"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-tempo",
+              "accessoryTraits": [
+                "どくどくボディ",
+                "マヒガード小"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "drygon",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "自然キラー",
+              "会心率アップ小"
+            ]
+          }
+        },
+        {
           "popular": true,
           "damage": 4987359,
           "error": 52754,
@@ -1439,6 +2301,307 @@
               "休みガード小"
             ]
           }
+        },
+        {
+          "popular": false,
+          "damage": 4955875,
+          "error": 47277,
+          "bonus": 6,
+          "wipes": 0.007,
+          "hpLost": 3104,
+          "partyHp": 2978,
+          "support": [
+            {
+              "id": "gize-the-red",
+              "size": "L",
+              "innate": false,
+              "skills": [
+                "全体回復",
+                "賢者",
+                "仙術"
+              ],
+              "personality": "Trailblazer",
+              "accessory": "crown-of-tempo",
+              "accessoryTraits": [
+                "自然キラー",
+                "封じブレイク小"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "scarfish",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "自然キラー",
+              "休みガード小"
+            ]
+          }
+        },
+        {
+          "popular": false,
+          "damage": 4885551,
+          "error": 48773,
+          "bonus": 6.45,
+          "wipes": 0,
+          "hpLost": 3076,
+          "partyHp": 4392,
+          "support": [
+            {
+              "id": "frostburn",
+              "size": "S",
+              "innate": false,
+              "skills": [
+                "わたぼう",
+                "賢者",
+                "仙術"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "自然キラー",
+                "ねむり攻撃"
+              ]
+            },
+            {
+              "id": "dark-sabrecat",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "わたぼう",
+                "全体回復"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "自然キラー",
+                "火ブレイク小"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "drygon",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "自然キラー",
+              "みかわしアップ小"
+            ]
+          }
+        },
+        {
+          "popular": true,
+          "damage": 4673312,
+          "error": 48054,
+          "bonus": 6.11,
+          "wipes": 0.02,
+          "hpLost": 3558,
+          "partyHp": 2930,
+          "support": [
+            {
+              "id": "the-archeagle-michelos",
+              "size": "L",
+              "innate": true,
+              "skills": [
+                "わたぼう",
+                "全体回復"
+              ],
+              "personality": "Trailblazer",
+              "accessory": "crown-of-alchemy",
+              "accessoryTraits": [
+                "自然キラー",
+                "光ブレイク小"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "drygon",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "自然キラー",
+              "休みガード小"
+            ]
+          }
+        },
+        {
+          "popular": false,
+          "damage": 4576936,
+          "error": 49147,
+          "bonus": 6.61,
+          "wipes": 0,
+          "hpLost": 3464,
+          "partyHp": 4264,
+          "support": [
+            {
+              "id": "tyriant",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "ソーサラー",
+                "慈愛"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "自然キラー",
+                "電撃ガード小"
+              ]
+            },
+            {
+              "id": "dread-dragooner",
+              "size": "S",
+              "innate": false,
+              "skills": [
+                "ソーサラー",
+                "賢者",
+                "ドルマゲス"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-tempo",
+              "accessoryTraits": [
+                "どくどくボディ",
+                "マヒガード小"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "scarfish",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "自然キラー",
+              "会心率アップ小"
+            ]
+          }
+        },
+        {
+          "popular": false,
+          "damage": 4483177,
+          "error": 46436,
+          "bonus": 6.44,
+          "wipes": 0,
+          "hpLost": 3019,
+          "partyHp": 4467,
+          "support": [
+            {
+              "id": "frostburn",
+              "size": "S",
+              "innate": false,
+              "skills": [
+                "わたぼう",
+                "賢者",
+                "仙術"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "自然キラー",
+                "ねむり攻撃"
+              ]
+            },
+            {
+              "id": "dark-sabrecat",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "わたぼう",
+                "全体回復"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "自然キラー",
+                "火ブレイク小"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "scarfish",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "自然キラー",
+              "みかわしアップ小"
+            ]
+          }
+        },
+        {
+          "popular": true,
+          "damage": 4409578,
+          "error": 43486,
+          "bonus": 6.13,
+          "wipes": 0.013,
+          "hpLost": 3394,
+          "partyHp": 3005,
+          "support": [
+            {
+              "id": "the-archeagle-michelos",
+              "size": "L",
+              "innate": true,
+              "skills": [
+                "わたぼう",
+                "全体回復"
+              ],
+              "personality": "Trailblazer",
+              "accessory": "crown-of-alchemy",
+              "accessoryTraits": [
+                "自然キラー",
+                "光ブレイク小"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "scarfish",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "自然キラー",
+              "休みガード小"
+            ]
+          }
         }
       ]
     },
@@ -1448,7 +2611,9 @@
       "bane": "超魔獣キラー",
       "attacker": "dragonthorn",
       "attackers": [
-        "dragonthorn"
+        "dragonthorn",
+        "chimaera",
+        "king-guzzle-slime"
       ],
       "searched": {
         "species": 579,
@@ -1603,6 +2768,150 @@
           }
         },
         {
+          "popular": false,
+          "damage": 5190891,
+          "error": 42239,
+          "bonus": 6.41,
+          "wipes": 0,
+          "hpLost": 3235,
+          "partyHp": 4214,
+          "support": [
+            {
+              "id": "tyriant",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "インテリ",
+                "仙術"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "魔獣キラー",
+                "とうそうほんのう"
+              ]
+            },
+            {
+              "id": "dread-dragooner",
+              "size": "S",
+              "innate": false,
+              "skills": [
+                "わたぼう",
+                "ソーサラー",
+                "暴風"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "魔獣キラー",
+                "てんしのきまぐれ"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "chimaera",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "魔獣キラー",
+              "とうそうほんのう"
+            ]
+          }
+        },
+        {
+          "popular": false,
+          "damage": 5141814,
+          "error": 42934,
+          "bonus": 6.14,
+          "wipes": 0.02,
+          "hpLost": 3422,
+          "partyHp": 2968,
+          "support": [
+            {
+              "id": "gize-the-red",
+              "size": "L",
+              "innate": false,
+              "skills": [
+                "わたぼう",
+                "仙術",
+                "慈愛"
+              ],
+              "personality": "Hotspur",
+              "accessory": "crown-of-guile",
+              "accessoryTraits": [
+                "魔獣キラー",
+                "氷結のコツ"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "chimaera",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "魔獣キラー",
+              "毒ガード小"
+            ]
+          }
+        },
+        {
+          "popular": false,
+          "damage": 5073846,
+          "error": 40505,
+          "bonus": 5.26,
+          "wipes": 0.007,
+          "hpLost": 2246,
+          "partyHp": 3006,
+          "support": [
+            {
+              "id": "chiron",
+              "size": "L",
+              "innate": false,
+              "skills": [
+                "わたぼう",
+                "全体回復",
+                "仙術"
+              ],
+              "personality": "Trailblazer",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "魔獣キラー",
+                "魔力の風"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "chimaera",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "魔獣キラー",
+              "即死ブレイク小"
+            ]
+          }
+        },
+        {
           "popular": true,
           "damage": 5064651,
           "error": 53969,
@@ -1643,6 +2952,234 @@
               "即死ブレイク小"
             ]
           }
+        },
+        {
+          "popular": true,
+          "damage": 4846503,
+          "error": 42117,
+          "bonus": 6.17,
+          "wipes": 0.013,
+          "hpLost": 3438,
+          "partyHp": 2935,
+          "support": [
+            {
+              "id": "the-archeagle-michelos",
+              "size": "L",
+              "innate": true,
+              "skills": [
+                "わたぼう",
+                "全体回復"
+              ],
+              "personality": "Trailblazer",
+              "accessory": "crown-of-greatness",
+              "accessoryTraits": [
+                "魔獣キラー",
+                "光ブレイク小"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "chimaera",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "魔獣キラー",
+              "即死ブレイク小"
+            ]
+          }
+        },
+        {
+          "popular": false,
+          "damage": 2932438,
+          "error": 30280,
+          "bonus": 4.73,
+          "wipes": 0.427,
+          "hpLost": 2707,
+          "partyHp": 1469,
+          "support": [
+            {
+              "id": "chiron",
+              "size": "L",
+              "innate": false,
+              "skills": [
+                "わたぼう",
+                "全体回復",
+                "仙術"
+              ],
+              "personality": "Trailblazer",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "魔獣キラー",
+                "魔力の風"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "king-guzzle-slime",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "魔獣キラー",
+              "即死ブレイク小"
+            ]
+          }
+        },
+        {
+          "popular": false,
+          "damage": 2913614,
+          "error": 35380,
+          "bonus": 6.3,
+          "wipes": 0.047,
+          "hpLost": 3674,
+          "partyHp": 2677,
+          "support": [
+            {
+              "id": "tyriant",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "インテリ",
+                "仙術"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "魔獣キラー",
+                "とうそうほんのう"
+              ]
+            },
+            {
+              "id": "dread-dragooner",
+              "size": "S",
+              "innate": false,
+              "skills": [
+                "わたぼう",
+                "ソーサラー",
+                "暴風"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "魔獣キラー",
+                "てんしのきまぐれ"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "king-guzzle-slime",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "魔獣キラー",
+              "とうそうほんのう"
+            ]
+          }
+        },
+        {
+          "popular": false,
+          "damage": 2482786,
+          "error": 26556,
+          "bonus": 5.59,
+          "wipes": 1.087,
+          "hpLost": 3654,
+          "partyHp": 1431,
+          "support": [
+            {
+              "id": "gize-the-red",
+              "size": "L",
+              "innate": false,
+              "skills": [
+                "わたぼう",
+                "仙術",
+                "慈愛"
+              ],
+              "personality": "Hotspur",
+              "accessory": "crown-of-guile",
+              "accessoryTraits": [
+                "魔獣キラー",
+                "氷結のコツ"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "king-guzzle-slime",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "魔獣キラー",
+              "毒ガード小"
+            ]
+          }
+        },
+        {
+          "popular": true,
+          "damage": 2343214,
+          "error": 22215,
+          "bonus": 6.04,
+          "wipes": 0.893,
+          "hpLost": 3870,
+          "partyHp": 1398,
+          "support": [
+            {
+              "id": "the-archeagle-michelos",
+              "size": "L",
+              "innate": true,
+              "skills": [
+                "わたぼう",
+                "全体回復"
+              ],
+              "personality": "Trailblazer",
+              "accessory": "crown-of-greatness",
+              "accessoryTraits": [
+                "魔獣キラー",
+                "光ブレイク小"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "king-guzzle-slime",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "魔獣キラー",
+              "即死ブレイク小"
+            ]
+          }
         }
       ]
     },
@@ -1652,7 +3189,8 @@
       "bane": "超物質キラー",
       "attacker": "cosmic-chimaera",
       "attackers": [
-        "cosmic-chimaera"
+        "cosmic-chimaera",
+        "king-bubble-slime"
       ],
       "searched": {
         "species": 579,
@@ -1836,6 +3374,122 @@
           }
         },
         {
+          "popular": false,
+          "damage": 5380441,
+          "error": 44270,
+          "bonus": 6.36,
+          "wipes": 0,
+          "hpLost": 2805,
+          "partyHp": 4532,
+          "support": [
+            {
+              "id": "nokturnus",
+              "size": "S",
+              "innate": false,
+              "skills": [
+                "ジェネラル",
+                "バーニング",
+                "プロテクト"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "物質キラー",
+                "てんしのきまぐれ"
+              ]
+            },
+            {
+              "id": "uberkilling-machine",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "わたぼう",
+                "ラーミア"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "物質キラー",
+                "火ガード小"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "king-bubble-slime",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "物質キラー",
+              "背水の陣"
+            ]
+          }
+        },
+        {
+          "popular": false,
+          "damage": 5154450,
+          "error": 47037,
+          "bonus": 6.35,
+          "wipes": 0,
+          "hpLost": 2918,
+          "partyHp": 4588,
+          "support": [
+            {
+              "id": "nokturnus",
+              "size": "S",
+              "innate": false,
+              "skills": [
+                "風の極意",
+                "ジェネラル",
+                "プロテクト"
+              ],
+              "personality": "Optimist",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "物質キラー",
+                "ピンチで呪文会心"
+              ]
+            },
+            {
+              "id": "lieutenant-goresby-purrvis",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "わたぼう",
+                "神秘"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "物質キラー",
+                "ハテナキラー"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "king-bubble-slime",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "物質キラー",
+              "しっぺがえし"
+            ]
+          }
+        },
+        {
           "popular": true,
           "damage": 5059545,
           "error": 48036,
@@ -1876,6 +3530,105 @@
               "背水の陣"
             ]
           }
+        },
+        {
+          "popular": true,
+          "damage": 4830544,
+          "error": 46426,
+          "bonus": 6.13,
+          "wipes": 0.007,
+          "hpLost": 3521,
+          "partyHp": 3215,
+          "support": [
+            {
+              "id": "the-archeagle-michelos",
+              "size": "L",
+              "innate": true,
+              "skills": [
+                "わたぼう",
+                "全体回復"
+              ],
+              "personality": "Daredevil",
+              "accessory": "crown-of-resilience",
+              "accessoryTraits": [
+                "物質キラー",
+                "爆発のコツ"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "king-bubble-slime",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "物質キラー",
+              "背水の陣"
+            ]
+          }
+        },
+        {
+          "popular": false,
+          "damage": 4767957,
+          "error": 46338,
+          "bonus": 6.32,
+          "wipes": 0,
+          "hpLost": 3339,
+          "partyHp": 4527,
+          "support": [
+            {
+              "id": "see-urchin",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "暴風",
+                "ラーミア"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "物質キラー",
+                "ときどきピオラ"
+              ]
+            },
+            {
+              "id": "uberkilling-machine",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "わたぼう",
+                "全体回復"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "物質キラー",
+                "星のおくりもの"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "king-bubble-slime",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "物質キラー",
+              "毒ガード小"
+            ]
+          }
         }
       ]
     },
@@ -1885,7 +3638,8 @@
       "bane": "超悪魔キラー",
       "attacker": "great-argon-lizard",
       "attackers": [
-        "great-argon-lizard"
+        "great-argon-lizard",
+        "treeface"
       ],
       "searched": {
         "species": 579,
@@ -2095,6 +3849,207 @@
               "ねむり攻撃"
             ]
           }
+        },
+        {
+          "popular": false,
+          "damage": 5236813,
+          "error": 51695,
+          "bonus": 6.12,
+          "wipes": 0.033,
+          "hpLost": 3381,
+          "partyHp": 3026,
+          "support": [
+            {
+              "id": "slionheart",
+              "size": "L",
+              "innate": false,
+              "skills": [
+                "慈愛",
+                "風の極意",
+                "賢者"
+              ],
+              "personality": "Daredevil",
+              "accessory": "crown-of-erudition",
+              "accessoryTraits": [
+                "悪魔キラー",
+                "呪文会心率アップ小"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "treeface",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "悪魔キラー",
+              "自動MP回復"
+            ]
+          }
+        },
+        {
+          "popular": false,
+          "damage": 5088966,
+          "error": 52377,
+          "bonus": 6.81,
+          "wipes": 0,
+          "hpLost": 3420,
+          "partyHp": 4442,
+          "support": [
+            {
+              "id": "dark-sabrecat",
+              "size": "S",
+              "innate": false,
+              "skills": [
+                "慈愛",
+                "風の極意",
+                "賢者"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "きょうせんし",
+                "スライムキラー"
+              ]
+            },
+            {
+              "id": "thaumatosaurus",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "わたぼう",
+                "慈愛"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "悪魔キラー",
+                "幻惑ブレイク小"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "treeface",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "悪魔キラー",
+              "ねむり攻撃"
+            ]
+          }
+        },
+        {
+          "popular": false,
+          "damage": 5065360,
+          "error": 53835,
+          "bonus": 6.36,
+          "wipes": 0,
+          "hpLost": 2877,
+          "partyHp": 4329,
+          "support": [
+            {
+              "id": "gracos",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "ソーサラー",
+                "仙術"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "悪魔キラー",
+                "水のコツ"
+              ]
+            },
+            {
+              "id": "nokturnus",
+              "size": "S",
+              "innate": false,
+              "skills": [
+                "ソーサラー",
+                "慈愛",
+                "賢者"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "呪文会心率アップ小",
+                "火ブレイク小"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "treeface",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "悪魔キラー",
+              "ファイターズハイ"
+            ]
+          }
+        },
+        {
+          "popular": true,
+          "damage": 4775199,
+          "error": 51044,
+          "bonus": 6.1,
+          "wipes": 0,
+          "hpLost": 3209,
+          "partyHp": 2919,
+          "support": [
+            {
+              "id": "the-archeagle-michelos",
+              "size": "L",
+              "innate": true,
+              "skills": [
+                "わたぼう",
+                "全体回復"
+              ],
+              "personality": "Trailblazer",
+              "accessory": "crown-of-impulse",
+              "accessoryTraits": [
+                "悪魔キラー",
+                "マホキテボディ"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "treeface",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "悪魔キラー",
+              "ねむり攻撃"
+            ]
+          }
         }
       ]
     },
@@ -2104,7 +4059,8 @@
       "bane": "超ゾンビキラー",
       "attacker": "fandangow",
       "attackers": [
-        "fandangow"
+        "fandangow",
+        "abyss-diver"
       ],
       "searched": {
         "species": 579,
@@ -2114,6 +4070,63 @@
         "banePair": null
       },
       "options": [
+        {
+          "popular": false,
+          "damage": 5911656,
+          "error": 59816,
+          "bonus": 6.53,
+          "wipes": 0.007,
+          "hpLost": 2861,
+          "partyHp": 4016,
+          "support": [
+            {
+              "id": "tyriant",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "わたぼう",
+                "全体回復"
+              ],
+              "personality": "Trailblazer",
+              "accessory": "crown-of-magic",
+              "accessoryTraits": [
+                "ゾンビキラー",
+                "封じブレイク小"
+              ]
+            },
+            {
+              "id": "gracos",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "慈愛",
+                "プロテクト"
+              ],
+              "personality": "Bossyboots",
+              "accessory": "crown-of-wisdom",
+              "accessoryTraits": [
+                "ゾンビキラー",
+                "火ブレイク小"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "abyss-diver",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "ゾンビキラー",
+              "背水の陣"
+            ]
+          }
+        },
         {
           "popular": false,
           "damage": 5837799,
@@ -2216,6 +4229,49 @@
         },
         {
           "popular": false,
+          "damage": 5486108,
+          "error": 52255,
+          "bonus": 6.15,
+          "wipes": 0,
+          "hpLost": 2915,
+          "partyHp": 3061,
+          "support": [
+            {
+              "id": "slionheart",
+              "size": "L",
+              "innate": false,
+              "skills": [
+                "わたぼう",
+                "慈愛",
+                "デスピサロ"
+              ],
+              "personality": "Hotspur",
+              "accessory": "crown-of-resilience",
+              "accessoryTraits": [
+                "ゾンビキラー",
+                "ドラゴンキラー"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "abyss-diver",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "ゾンビキラー",
+              "即死ブレイク小"
+            ]
+          }
+        },
+        {
+          "popular": false,
           "damage": 5462140,
           "error": 39888,
           "bonus": 6.72,
@@ -2272,6 +4328,63 @@
           }
         },
         {
+          "popular": false,
+          "damage": 5461496,
+          "error": 54048,
+          "bonus": 6.63,
+          "wipes": 0,
+          "hpLost": 2529,
+          "partyHp": 4412,
+          "support": [
+            {
+              "id": "tyriant",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "慈愛",
+                "プロテクト"
+              ],
+              "personality": "Sore Loser",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "電撃のコツ",
+                "物質キラー"
+              ]
+            },
+            {
+              "id": "headless-horseman",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "わたぼう",
+                "全体回復"
+              ],
+              "personality": "Optimist",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "ゾンビキラー",
+                "みかわしアップ小"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "abyss-diver",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "ゾンビキラー",
+              "ちからため"
+            ]
+          }
+        },
+        {
           "popular": true,
           "damage": 5110808,
           "error": 47221,
@@ -2298,6 +4411,48 @@
           ],
           "attacker": {
             "id": "fandangow",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "ゾンビキラー",
+              "背水の陣"
+            ]
+          }
+        },
+        {
+          "popular": true,
+          "damage": 5059131,
+          "error": 52921,
+          "bonus": 5.99,
+          "wipes": 0.007,
+          "hpLost": 3266,
+          "partyHp": 2954,
+          "support": [
+            {
+              "id": "the-archeagle-michelos",
+              "size": "L",
+              "innate": true,
+              "skills": [
+                "わたぼう",
+                "全体回復"
+              ],
+              "personality": "Trailblazer",
+              "accessory": "crown-of-agility",
+              "accessoryTraits": [
+                "ゾンビキラー",
+                "スヤスヤボディ"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "abyss-diver",
             "size": "L",
             "innate": false,
             "skills": [

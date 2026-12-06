@@ -3,10 +3,13 @@
   "rounds": 1,
   "seeds": 200,
   "fixedSupports": true,
-  "burst": 82353,
-  "error": 230,
-  "bonus": 3.18,
-  "partyMp": 5818,
+  "turnOrder": "steps",
+  "chanceColumn": "network",
+  "rules": "retail",
+  "burst": 55681,
+  "error": 483,
+  "bonus": 3.03,
+  "partyMp": 5786,
   "burster": {
     "id": "gangleclaw",
     "size": "S",
@@ -27,22 +30,22 @@
   },
   "supports": [
     {
-      "id": "gem-slime",
+      "id": "jester-slime",
       "size": "S",
       "innate": false,
       "skills": [
-        "神獣カシャル",
+        "魔の手",
         "MPアップ４",
         "MPアップ３"
       ],
       "personality": "Visionary",
       "accessory": "crown-of-magic",
       "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
+        "ときどきまもりの霧",
+        "弱体化ブレイク小"
       ],
-      "hp": 835,
-      "mp": 1617
+      "hp": 1364,
+      "mp": 1585
     },
     {
       "id": "jasper-unbound",
@@ -56,8 +59,8 @@
       "personality": "Visionary",
       "accessory": "crown-of-magic",
       "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
+        "ときどきまもりの霧",
+        "弱体化ブレイク小"
       ],
       "hp": 1350,
       "mp": 1376
@@ -67,15 +70,15 @@
       "size": "S",
       "innate": false,
       "skills": [
-        "インテリ",
+        "慈愛",
         "MPアップ４",
         "MPアップ３"
       ],
       "personality": "Visionary",
       "accessory": "crown-of-magic",
       "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
+        "ときどきまもりの霧",
+        "弱体化ブレイク小"
       ],
       "hp": 1275,
       "mp": 1505
@@ -83,23 +86,23 @@
   ],
   "ranking": [
     {
-      "id": "gem-slime",
+      "id": "jester-slime",
       "size": "S",
       "innate": false,
       "skills": [
-        "神獣カシャル",
+        "魔の手",
         "MPアップ４",
         "MPアップ３"
       ],
       "personality": "Visionary",
       "accessory": "crown-of-magic",
       "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
+        "ときどきまもりの霧",
+        "弱体化ブレイク小"
       ],
-      "hp": 835,
-      "mp": 1617,
-      "burst": 83089
+      "hp": 1364,
+      "mp": 1585,
+      "burst": 54395
     },
     {
       "id": "jasper-unbound",
@@ -113,259 +116,50 @@
       "personality": "Visionary",
       "accessory": "crown-of-magic",
       "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
+        "ときどきまもりの霧",
+        "弱体化ブレイク小"
       ],
       "hp": 1350,
       "mp": 1376,
-      "burst": 83089
+      "burst": 54395
     },
     {
       "id": "the-time-being",
       "size": "S",
       "innate": false,
       "skills": [
-        "インテリ",
+        "慈愛",
         "MPアップ４",
         "MPアップ３"
       ],
       "personality": "Visionary",
       "accessory": "crown-of-magic",
       "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
+        "ときどきまもりの霧",
+        "弱体化ブレイク小"
       ],
       "hp": 1275,
       "mp": 1505,
-      "burst": 83089
+      "burst": 54395
     },
     {
-      "id": "jester-slime",
+      "id": "phoenix",
       "size": "S",
       "innate": false,
       "skills": [
-        "神獣カシャル",
+        "賢者",
         "MPアップ４",
         "MPアップ３"
       ],
       "personality": "Visionary",
       "accessory": "crown-of-magic",
       "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
+        "ときどきまもりの霧",
+        "弱体化ブレイク小"
       ],
-      "hp": 1364,
-      "mp": 1585,
-      "burst": 82911
-    },
-    {
-      "id": "gremlin",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "神獣カシャル",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
-      ],
-      "hp": 1376,
-      "mp": 1545,
-      "burst": 82860
-    },
-    {
-      "id": "metal-slime",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "神獣カシャル",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
-      ],
-      "hp": 720,
-      "mp": 1602,
-      "burst": 82850
-    },
-    {
-      "id": "leafy-larrikin",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "神獣カシャル",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
-      ],
-      "hp": 1360,
-      "mp": 1557,
-      "burst": 82676
-    },
-    {
-      "id": "zoma",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "神獣カシャル",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
-      ],
-      "hp": 1403,
-      "mp": 1554,
-      "burst": 82637
-    },
-    {
-      "id": "wight-king",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "神獣カシャル",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
-      ],
-      "hp": 1424,
-      "mp": 1556,
-      "burst": 82568
-    },
-    {
-      "id": "scruffy",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "神獣カシャル",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
-      ],
-      "hp": 1478,
-      "mp": 1553,
-      "burst": 82535
-    },
-    {
-      "id": "the-darkling",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "神獣カシャル",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
-      ],
-      "hp": 1410,
-      "mp": 1564,
-      "burst": 82492
-    },
-    {
-      "id": "ghost",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "神獣カシャル",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
-      ],
-      "hp": 1356,
-      "mp": 1535,
-      "burst": 82344
-    },
-    {
-      "id": "shogum",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "神獣カシャル",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
-      ],
-      "hp": 1370,
-      "mp": 1513,
-      "burst": 82334
-    },
-    {
-      "id": "metal-king-slime",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "神獣カシャル",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
-      ],
-      "hp": 878,
-      "mp": 1545,
-      "burst": 82306
-    },
-    {
-      "id": "skellyfish",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "神獣カシャル",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
-      ],
-      "hp": 1438,
-      "mp": 1543,
-      "burst": 82301
+      "hp": 1305,
+      "mp": 1337,
+      "burst": 54212
     },
     {
       "id": "belial",
@@ -379,107 +173,69 @@
       "personality": "Visionary",
       "accessory": "crown-of-magic",
       "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
+        "ときどきまもりの霧",
+        "弱体化ブレイク小"
       ],
       "hp": 1334,
       "mp": 1327,
-      "burst": 82274
+      "burst": 54098
     },
     {
-      "id": "cureslime",
+      "id": "metal-king-slime",
       "size": "S",
       "innate": false,
       "skills": [
-        "神獣カシャル",
+        "魔の手",
         "MPアップ４",
         "MPアップ３"
       ],
       "personality": "Visionary",
       "accessory": "crown-of-magic",
       "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
+        "ときどきまもりの霧",
+        "弱体化ブレイク小"
       ],
-      "hp": 1448,
-      "mp": 1532,
-      "burst": 82127
+      "hp": 878,
+      "mp": 1545,
+      "burst": 54003
     },
     {
-      "id": "fluffy",
+      "id": "overkilling-machine",
       "size": "S",
       "innate": false,
       "skills": [
-        "神獣カシャル",
+        "賢者",
         "MPアップ４",
         "MPアップ３"
       ],
       "personality": "Visionary",
       "accessory": "crown-of-magic",
       "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
+        "ときどきまもりの霧",
+        "弱体化ブレイク小"
       ],
-      "hp": 1556,
-      "mp": 1508,
-      "burst": 82114
+      "hp": 1245,
+      "mp": 1307,
+      "burst": 53939
     },
     {
-      "id": "wight-prince",
+      "id": "frighturn",
       "size": "S",
       "innate": false,
       "skills": [
-        "神獣カシャル",
+        "賢者",
         "MPアップ４",
         "MPアップ３"
       ],
       "personality": "Visionary",
       "accessory": "crown-of-magic",
       "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
+        "ときどきまもりの霧",
+        "弱体化ブレイク小"
       ],
-      "hp": 1347,
-      "mp": 1561,
-      "burst": 82090
-    },
-    {
-      "id": "liquid-metal-slime",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "神獣カシャル",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
-      ],
-      "hp": 819,
-      "mp": 1543,
-      "burst": 81995
-    },
-    {
-      "id": "baramos",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "神獣カシャル",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
-      ],
-      "hp": 1527,
-      "mp": 1518,
-      "burst": 81941
+      "hp": 1303,
+      "mp": 1307,
+      "burst": 53820
     },
     {
       "id": "skullrider",
@@ -493,15 +249,15 @@
       "personality": "Visionary",
       "accessory": "crown-of-magic",
       "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
+        "ときどきまもりの霧",
+        "弱体化ブレイク小"
       ],
       "hp": 1269,
       "mp": 1282,
-      "burst": 81841
+      "burst": 53593
     },
     {
-      "id": "bone-baron",
+      "id": "gracos",
       "size": "S",
       "innate": false,
       "skills": [
@@ -512,31 +268,12 @@
       "personality": "Visionary",
       "accessory": "crown-of-magic",
       "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
+        "ときどきまもりの霧",
+        "弱体化ブレイク小"
       ],
-      "hp": 1300,
-      "mp": 1268,
-      "burst": 81813
-    },
-    {
-      "id": "murdaw",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "賢者",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
-      ],
-      "hp": 1390,
-      "mp": 1305,
-      "burst": 81740
+      "hp": 1314,
+      "mp": 1307,
+      "burst": 53570
     },
     {
       "id": "slime-knight",
@@ -550,12 +287,278 @@
       "personality": "Visionary",
       "accessory": "crown-of-magic",
       "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
+        "ときどきまもりの霧",
+        "弱体化ブレイク小"
       ],
       "hp": 1206,
       "mp": 1272,
-      "burst": 81648
+      "burst": 53485
+    },
+    {
+      "id": "murdaw",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "ときどきまもりの霧",
+        "弱体化ブレイク小"
+      ],
+      "hp": 1390,
+      "mp": 1305,
+      "burst": 53453
+    },
+    {
+      "id": "lieutenant-goresby-purrvis",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "ときどきまもりの霧",
+        "弱体化ブレイク小"
+      ],
+      "hp": 1265,
+      "mp": 1288,
+      "burst": 53415
+    },
+    {
+      "id": "equinox",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "ときどきまもりの霧",
+        "弱体化ブレイク小"
+      ],
+      "hp": 1295,
+      "mp": 1297,
+      "burst": 53381
+    },
+    {
+      "id": "slaughtomaton",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "ときどきまもりの霧",
+        "弱体化ブレイク小"
+      ],
+      "hp": 1404,
+      "mp": 1258,
+      "burst": 53352
+    },
+    {
+      "id": "bone-baron",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "ときどきまもりの霧",
+        "弱体化ブレイク小"
+      ],
+      "hp": 1300,
+      "mp": 1268,
+      "burst": 53346
+    },
+    {
+      "id": "demon-at-arms",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "ときどきまもりの霧",
+        "弱体化ブレイク小"
+      ],
+      "hp": 1290,
+      "mp": 1248,
+      "burst": 53339
+    },
+    {
+      "id": "tyriant",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "ときどきまもりの霧",
+        "弱体化ブレイク小"
+      ],
+      "hp": 1305,
+      "mp": 1278,
+      "burst": 53337
+    },
+    {
+      "id": "killing-machine",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "ときどきまもりの霧",
+        "弱体化ブレイク小"
+      ],
+      "hp": 1185,
+      "mp": 1248,
+      "burst": 53308
+    },
+    {
+      "id": "night-knight",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "ときどきまもりの霧",
+        "弱体化ブレイク小"
+      ],
+      "hp": 1324,
+      "mp": 1248,
+      "burst": 53259
+    },
+    {
+      "id": "serket",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "ときどきまもりの霧",
+        "弱体化ブレイク小"
+      ],
+      "hp": 1271,
+      "mp": 1268,
+      "burst": 53196
+    },
+    {
+      "id": "the-winter-queen",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "ときどきまもりの霧",
+        "弱体化ブレイク小"
+      ],
+      "hp": 1433,
+      "mp": 1248,
+      "burst": 53167
+    },
+    {
+      "id": "dread-dragooner",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "ときどきまもりの霧",
+        "弱体化ブレイク小"
+      ],
+      "hp": 1251,
+      "mp": 1268,
+      "burst": 53143
+    },
+    {
+      "id": "nokturnus",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "ときどきまもりの霧",
+        "弱体化ブレイク小"
+      ],
+      "hp": 1333,
+      "mp": 1271,
+      "burst": 53141
+    },
+    {
+      "id": "mimic",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "ときどきまもりの霧",
+        "弱体化ブレイク小"
+      ],
+      "hp": 1208,
+      "mp": 1242,
+      "burst": 53002
     }
   ],
   "families": [
@@ -579,18 +582,26 @@
         "hp": 1456,
         "mp": 1320
       },
-      "burst": 158444,
-      "universal": 87980,
+      "burst": 118599,
+      "universal": 60791,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 134976
+          "burst": 101039
         },
         {
           "id": "bomboulder",
-          "burst": 134581
+          "burst": 92752
         }
-      ]
+      ],
+      "turnOrder": "steps",
+      "chanceColumn": "network",
+      "rules": "retail",
+      "searched": {
+        "bursters": 6,
+        "traits": 103,
+        "battles": 14272
+      }
     },
     {
       "family": "slime",
@@ -612,18 +623,26 @@
         "hp": 1456,
         "mp": 1320
       },
-      "burst": 158444,
-      "universal": 87980,
+      "burst": 118599,
+      "universal": 60791,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 134976
+          "burst": 101039
         },
         {
           "id": "bomboulder",
-          "burst": 134581
+          "burst": 92752
         }
-      ]
+      ],
+      "turnOrder": "steps",
+      "chanceColumn": "network",
+      "rules": "retail",
+      "searched": {
+        "bursters": 6,
+        "traits": 103,
+        "battles": 14272
+      }
     },
     {
       "family": "dragon",
@@ -645,18 +664,26 @@
         "hp": 1456,
         "mp": 1320
       },
-      "burst": 158444,
-      "universal": 87980,
+      "burst": 118599,
+      "universal": 60791,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 134976
+          "burst": 101039
         },
         {
           "id": "bomboulder",
-          "burst": 134581
+          "burst": 92752
         }
-      ]
+      ],
+      "turnOrder": "steps",
+      "chanceColumn": "network",
+      "rules": "retail",
+      "searched": {
+        "bursters": 6,
+        "traits": 103,
+        "battles": 14272
+      }
     },
     {
       "family": "nature",
@@ -678,18 +705,26 @@
         "hp": 1456,
         "mp": 1320
       },
-      "burst": 158444,
-      "universal": 87980,
+      "burst": 118599,
+      "universal": 60791,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 134976
+          "burst": 101039
         },
         {
           "id": "bomboulder",
-          "burst": 134581
+          "burst": 92752
         }
-      ]
+      ],
+      "turnOrder": "steps",
+      "chanceColumn": "network",
+      "rules": "retail",
+      "searched": {
+        "bursters": 6,
+        "traits": 103,
+        "battles": 14272
+      }
     },
     {
       "family": "beast",
@@ -711,18 +746,26 @@
         "hp": 1456,
         "mp": 1320
       },
-      "burst": 158444,
-      "universal": 87980,
+      "burst": 118599,
+      "universal": 60791,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 134976
+          "burst": 101039
         },
         {
           "id": "bomboulder",
-          "burst": 134581
+          "burst": 92752
         }
-      ]
+      ],
+      "turnOrder": "steps",
+      "chanceColumn": "network",
+      "rules": "retail",
+      "searched": {
+        "bursters": 6,
+        "traits": 103,
+        "battles": 14272
+      }
     },
     {
       "family": "material",
@@ -744,18 +787,26 @@
         "hp": 1456,
         "mp": 1320
       },
-      "burst": 158444,
-      "universal": 87980,
+      "burst": 118599,
+      "universal": 60791,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 134976
+          "burst": 101039
         },
         {
           "id": "bomboulder",
-          "burst": 134581
+          "burst": 92752
         }
-      ]
+      ],
+      "turnOrder": "steps",
+      "chanceColumn": "network",
+      "rules": "retail",
+      "searched": {
+        "bursters": 6,
+        "traits": 103,
+        "battles": 14272
+      }
     },
     {
       "family": "demon",
@@ -777,18 +828,26 @@
         "hp": 1456,
         "mp": 1320
       },
-      "burst": 158444,
-      "universal": 87980,
+      "burst": 118599,
+      "universal": 60791,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 134976
+          "burst": 101039
         },
         {
           "id": "bomboulder",
-          "burst": 134581
+          "burst": 92752
         }
-      ]
+      ],
+      "turnOrder": "steps",
+      "chanceColumn": "network",
+      "rules": "retail",
+      "searched": {
+        "bursters": 6,
+        "traits": 103,
+        "battles": 14272
+      }
     },
     {
       "family": "undead",
@@ -810,16 +869,16 @@
         "hp": 1456,
         "mp": 1320
       },
-      "burst": 91853,
-      "universal": 47586,
+      "burst": 118599,
+      "universal": 60791,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 78254
+          "burst": 101039
         },
         {
           "id": "bomboulder",
-          "burst": 77611
+          "burst": 92752
         }
       ],
       "turnOrder": "steps",
@@ -828,32 +887,54 @@
       "searched": {
         "bursters": 6,
         "traits": 103,
-        "battles": 16432
+        "battles": 14272
       }
     }
   ],
   "skillBuckets": [
     {
-      "move": "Mist Me",
+      "move": "Insulatle",
       "trees": [
-        "神獣カシャル",
-        "ワイルド"
+        "インテリ",
+        "暴風",
+        "全体回復",
+        "竜神王",
+        "風の心",
+        "風の極意",
+        "聖鳥テペル"
       ],
       "buffs": {
-        "神獣カシャル": [
-          "Seethe",
-          "Mist Me",
-          "Snap, Crackle, Poof"
+        "インテリ": [
+          "Kaping",
+          "Insulatle",
+          "Kabuff",
+          "Buffer Zone"
         ],
-        "ワイルド": [
-          "Mist Me"
+        "暴風": [
+          "Insulatle",
+          "Brake Wind"
+        ],
+        "全体回復": [
+          "Kabuff",
+          "Insulatle"
+        ],
+        "竜神王": [
+          "Insulatle",
+          "Buffer Zone"
+        ],
+        "風の心": [
+          "Insulate"
+        ],
+        "風の極意": [
+          "Insulatle"
+        ],
+        "聖鳥テペル": [
+          "Insulatle"
         ]
       },
-      "burst": 82908,
-      "recommended": true,
-      "picked": [
-        "神獣カシャル"
-      ]
+      "burst": 56167,
+      "recommended": false,
+      "picked": []
     },
     {
       "move": "Oomphle",
@@ -912,10 +993,62 @@
           "Oomphle"
         ]
       },
-      "burst": 82815,
+      "burst": 55633,
       "recommended": true,
       "picked": [
         "賢者"
+      ]
+    },
+    {
+      "move": "Black Light",
+      "trees": [
+        "魔の手",
+        "竜王",
+        "ミルドラース",
+        "ゾーマ",
+        "闇討ち",
+        "邪悪",
+        "ミステリアス",
+        "ましょう",
+        "ヴェノム",
+        "死の誘い",
+        "絶望",
+        "暗黒神ラプソーン",
+        "大魔王ウルノーガ",
+        "邪黒鳥テペル",
+        "エスターク",
+        "邪黒鳥テペル２"
+      ],
+      "buffs": {
+        "魔の手": [
+          "Seethe"
+        ],
+        "竜王": [
+          "Deep Breath"
+        ],
+        "ミルドラース": [
+          "Bounce"
+        ],
+        "ゾーマ": [
+          "Bounce"
+        ],
+        "闇討ち": [],
+        "邪悪": [],
+        "ミステリアス": [],
+        "ましょう": [],
+        "ヴェノム": [],
+        "死の誘い": [],
+        "絶望": [],
+        "暗黒神ラプソーン": [],
+        "大魔王ウルノーガ": [],
+        "邪黒鳥テペル": [],
+        "エスターク": [],
+        "邪黒鳥テペル２": []
+      },
+      "burst": 55633,
+      "recommended": true,
+      "picked": [
+        "魔の手"
       ]
     },
     {
@@ -966,72 +1099,29 @@
           "Prezing"
         ]
       },
-      "burst": 81952,
-      "recommended": false,
-      "picked": []
+      "burst": 55633,
+      "recommended": true,
+      "picked": [
+        "慈愛"
+      ]
     },
     {
-      "move": "Bounce",
+      "move": "Mist Me",
       "trees": [
-        "ゾーマ"
-      ],
-      "buffs": {
-        "ゾーマ": [
-          "Bounce"
-        ]
-      },
-      "burst": 75461,
-      "recommended": false,
-      "picked": []
-    },
-    {
-      "move": "Buffer Zone",
-      "trees": [
-        "インテリ",
-        "プロテクト",
         "ガーディアン",
-        "プリンセス",
         "アンチスペル",
         "風の加護",
         "守護神",
-        "エスパー",
-        "護身術",
-        "イリュージョン",
-        "神秘",
-        "イブール",
-        "竜神王",
-        "サージタウス２",
-        "超回復SP",
-        "闇戦士"
+        "神獣カシャル",
+        "ワイルド"
       ],
       "buffs": {
-        "インテリ": [
-          "Kaping",
-          "Insulatle",
-          "Kabuff",
-          "Buffer Zone"
-        ],
-        "プロテクト": [
-          "Insulate",
-          "Snap, Crackle, Poof",
-          "Insulatle",
-          "Brake Wind",
-          "Mirror Moves",
-          "Buffer Zone",
-          "Bounce"
-        ],
         "ガーディアン": [
           "Kabuff",
           "Mist Me",
           "Selflessness",
           "Buffer Zone",
           "Bounce"
-        ],
-        "プリンセス": [
-          "Kabuff",
-          "Dodgy Dance",
-          "Snap, Crackle, Poof",
-          "Buffer Zone"
         ],
         "アンチスペル": [
           "Ping",
@@ -1051,101 +1141,137 @@
           "Selflessness",
           "Buffer Zone"
         ],
-        "エスパー": [
+        "神獣カシャル": [
           "Seethe",
-          "Brake Wind",
-          "Buffer Zone"
-        ],
-        "護身術": [
-          "Buff",
           "Mist Me",
-          "Buffer Zone"
+          "Snap, Crackle, Poof"
         ],
-        "イリュージョン": [
-          "Snap, Crackle, Poof",
-          "Buffer Zone"
-        ],
-        "神秘": [
-          "Snap, Crackle, Poof",
-          "Buffer Zone"
-        ],
-        "イブール": [
-          "Buffer Zone",
-          "Bounce"
-        ],
-        "竜神王": [
-          "Insulatle",
-          "Buffer Zone"
-        ],
-        "サージタウス２": [
-          "Snap, Crackle, Poof",
-          "Buffer Zone"
-        ],
-        "超回復SP": [
-          "Dodgy Dance",
-          "Buffer Zone"
-        ],
-        "闇戦士": [
-          "Buffer Zone"
+        "ワイルド": [
+          "Mist Me"
         ]
       },
-      "burst": 75115,
-      "recommended": true,
-      "picked": [
-        "インテリ"
-      ]
-    },
-    {
-      "move": "Acceleratle",
-      "trees": [
-        "電撃の心",
-        "電撃の極意",
-        "ダークホース"
-      ],
-      "buffs": {
-        "電撃の心": [
-          "Accelerate"
-        ],
-        "電撃の極意": [
-          "Acceleratle"
-        ],
-        "ダークホース": [
-          "Acceleratle"
-        ]
-      },
-      "burst": 74748,
+      "burst": 53872,
       "recommended": false,
       "picked": []
     },
     {
-      "move": "Insulatle",
+      "move": "Kabuff",
       "trees": [
-        "暴風",
-        "全体回復",
-        "風の心",
-        "風の極意",
-        "聖鳥テペル"
+        "プリンセス",
+        "王道",
+        "てつじん",
+        "デスピサロ",
+        "おたすけヒーロー",
+        "地の心",
+        "地の極意",
+        "いしあたま",
+        "神の使い",
+        "水の安らぎ",
+        "シドー",
+        "黒騎士"
       ],
       "buffs": {
-        "暴風": [
-          "Insulatle",
-          "Brake Wind"
-        ],
-        "全体回復": [
+        "プリンセス": [
           "Kabuff",
-          "Insulatle"
+          "Dodgy Dance",
+          "Snap, Crackle, Poof",
+          "Buffer Zone"
         ],
-        "風の心": [
-          "Insulate"
+        "王道": [
+          "Kabuff",
+          "Selflessness"
         ],
-        "風の極意": [
-          "Insulatle"
+        "てつじん": [
+          "Kabuff",
+          "Selflessness"
         ],
-        "聖鳥テペル": [
-          "Insulatle"
+        "デスピサロ": [
+          "Kabuff",
+          "Bounce"
+        ],
+        "おたすけヒーロー": [
+          "Snap, Crackle, Poof",
+          "Kabuff"
+        ],
+        "地の心": [
+          "Buff"
+        ],
+        "地の極意": [
+          "Kabuff"
+        ],
+        "いしあたま": [
+          "Kabuff"
+        ],
+        "神の使い": [
+          "Kabuff"
+        ],
+        "水の安らぎ": [
+          "Kabuff"
+        ],
+        "シドー": [
+          "Kabuff"
+        ],
+        "黒騎士": [
+          "Kabuff"
         ]
       },
-      "burst": 74156,
+      "burst": 53248,
+      "recommended": false,
+      "picked": []
+    },
+    {
+      "move": "Insulate",
+      "trees": [
+        "プロテクト",
+        "てっぺき",
+        "妖精",
+        "アンチブレス",
+        "HP回復",
+        "風の舞",
+        "のぼり竜"
+      ],
+      "buffs": {
+        "プロテクト": [
+          "Insulate",
+          "Snap, Crackle, Poof",
+          "Insulatle",
+          "Brake Wind",
+          "Mirror Moves",
+          "Buffer Zone",
+          "Bounce"
+        ],
+        "てっぺき": [
+          "Insulate",
+          "Kabuff",
+          "Mist Me",
+          "Snap, Crackle, Poof",
+          "Selflessness"
+        ],
+        "妖精": [
+          "Buff",
+          "Insulate",
+          "Snap, Crackle, Poof",
+          "Mist Me"
+        ],
+        "アンチブレス": [
+          "Insulate",
+          "Insulatle",
+          "Mist Me",
+          "Brake Wind"
+        ],
+        "HP回復": [
+          "Buff",
+          "Insulate",
+          "Mist Me"
+        ],
+        "風の舞": [
+          "Insulate"
+        ],
+        "のぼり竜": [
+          "Insulate"
+        ]
+      },
+      "burst": 53105,
       "recommended": false,
       "picked": []
     },
@@ -1190,61 +1316,7 @@
           "Accelerate"
         ]
       },
-      "burst": 73727,
-      "recommended": false,
-      "picked": []
-    },
-    {
-      "move": "Kabuff",
-      "trees": [
-        "王道",
-        "てつじん",
-        "デスピサロ",
-        "おたすけヒーロー",
-        "地の心",
-        "地の極意",
-        "いしあたま",
-        "水の安らぎ",
-        "シドー",
-        "黒騎士"
-      ],
-      "buffs": {
-        "王道": [
-          "Kabuff",
-          "Selflessness"
-        ],
-        "てつじん": [
-          "Kabuff",
-          "Selflessness"
-        ],
-        "デスピサロ": [
-          "Kabuff",
-          "Bounce"
-        ],
-        "おたすけヒーロー": [
-          "Snap, Crackle, Poof",
-          "Kabuff"
-        ],
-        "地の心": [
-          "Buff"
-        ],
-        "地の極意": [
-          "Kabuff"
-        ],
-        "いしあたま": [
-          "Kabuff"
-        ],
-        "水の安らぎ": [
-          "Kabuff"
-        ],
-        "シドー": [
-          "Kabuff"
-        ],
-        "黒騎士": [
-          "Kabuff"
-        ]
-      },
-      "burst": 72758,
+      "burst": 51860,
       "recommended": false,
       "picked": []
     },
@@ -1359,92 +1431,7 @@
           "Oomph"
         ]
       },
-      "burst": 72270,
-      "recommended": false,
-      "picked": []
-    },
-    {
-      "move": "Insulate",
-      "trees": [
-        "てっぺき",
-        "妖精",
-        "アンチブレス",
-        "HP回復",
-        "風の舞",
-        "のぼり竜"
-      ],
-      "buffs": {
-        "てっぺき": [
-          "Insulate",
-          "Kabuff",
-          "Mist Me",
-          "Snap, Crackle, Poof",
-          "Selflessness"
-        ],
-        "妖精": [
-          "Buff",
-          "Insulate",
-          "Snap, Crackle, Poof",
-          "Mist Me"
-        ],
-        "アンチブレス": [
-          "Insulate",
-          "Insulatle",
-          "Mist Me",
-          "Brake Wind"
-        ],
-        "HP回復": [
-          "Buff",
-          "Insulate",
-          "Mist Me"
-        ],
-        "風の舞": [
-          "Insulate"
-        ],
-        "のぼり竜": [
-          "Insulate"
-        ]
-      },
-      "burst": 72054,
-      "recommended": false,
-      "picked": []
-    },
-    {
-      "move": "Dodgy Dance",
-      "trees": [
-        "マッスル",
-        "トリッキー",
-        "カーニバル",
-        "かく乱",
-        "妖魔軍王ブギー",
-        "サージタウス"
-      ],
-      "buffs": {
-        "マッスル": [
-          "Dodgy Dance",
-          "Seethe",
-          "Selflessness"
-        ],
-        "トリッキー": [
-          "Dodgy Dance",
-          "Brake Wind"
-        ],
-        "カーニバル": [
-          "Dodgy Dance",
-          "Mirror Moves"
-        ],
-        "かく乱": [
-          "Dodgy Dance",
-          "Brake Wind"
-        ],
-        "妖魔軍王ブギー": [
-          "Dodgy Dance"
-        ],
-        "サージタウス": [
-          "Dodgy Dance"
-        ]
-      },
-      "burst": 69386,
+      "burst": 49377,
       "recommended": false,
       "picked": []
     },
@@ -1452,6 +1439,7 @@
       "move": "Buff",
       "trees": [
         "ぼうぎょ",
+        "護身術",
         "かけだし術士",
         "かたぶつ",
         "ロックスター",
@@ -1465,6 +1453,11 @@
           "Buff",
           "Kabuff",
           "Selflessness"
+        ],
+        "護身術": [
+          "Buff",
+          "Mist Me",
+          "Buffer Zone"
         ],
         "かけだし術士": [
           "Ping",
@@ -1491,31 +1484,164 @@
           "Buff"
         ]
       },
-      "burst": 68112,
+      "burst": 48341,
+      "recommended": false,
+      "picked": []
+    },
+    {
+      "move": "Acceleratle",
+      "trees": [
+        "電撃の心",
+        "電撃の極意",
+        "ダークホース"
+      ],
+      "buffs": {
+        "電撃の心": [
+          "Accelerate"
+        ],
+        "電撃の極意": [
+          "Acceleratle"
+        ],
+        "ダークホース": [
+          "Acceleratle"
+        ]
+      },
+      "burst": 48022,
+      "recommended": false,
+      "picked": []
+    },
+    {
+      "move": "Buffer Zone",
+      "trees": [
+        "エスパー",
+        "イリュージョン",
+        "神秘",
+        "イブール",
+        "サージタウス２",
+        "闇戦士"
+      ],
+      "buffs": {
+        "エスパー": [
+          "Seethe",
+          "Brake Wind",
+          "Buffer Zone"
+        ],
+        "イリュージョン": [
+          "Snap, Crackle, Poof",
+          "Buffer Zone"
+        ],
+        "神秘": [
+          "Snap, Crackle, Poof",
+          "Buffer Zone"
+        ],
+        "イブール": [
+          "Buffer Zone",
+          "Bounce"
+        ],
+        "サージタウス２": [
+          "Snap, Crackle, Poof",
+          "Buffer Zone"
+        ],
+        "闇戦士": [
+          "Buffer Zone"
+        ]
+      },
+      "burst": 47974,
+      "recommended": false,
+      "picked": []
+    },
+    {
+      "move": "Dodgy Dance",
+      "trees": [
+        "マッスル",
+        "トリッキー",
+        "カーニバル",
+        "ポップスター",
+        "かく乱",
+        "超回復SP",
+        "妖魔軍王ブギー",
+        "ピピぼう",
+        "サージタウス",
+        "大地の踊り子"
+      ],
+      "buffs": {
+        "マッスル": [
+          "Dodgy Dance",
+          "Seethe",
+          "Selflessness"
+        ],
+        "トリッキー": [
+          "Dodgy Dance",
+          "Brake Wind"
+        ],
+        "カーニバル": [
+          "Dodgy Dance",
+          "Mirror Moves"
+        ],
+        "ポップスター": [
+          "Dodgy Dance",
+          "Snap, Crackle, Poof"
+        ],
+        "かく乱": [
+          "Dodgy Dance",
+          "Brake Wind"
+        ],
+        "超回復SP": [
+          "Dodgy Dance",
+          "Buffer Zone"
+        ],
+        "妖魔軍王ブギー": [
+          "Dodgy Dance"
+        ],
+        "ピピぼう": [
+          "Dodgy Dance"
+        ],
+        "サージタウス": [
+          "Dodgy Dance"
+        ],
+        "大地の踊り子": [
+          "Dodgy Dance"
+        ]
+      },
+      "burst": 44010,
       "recommended": false,
       "picked": []
     }
   ],
   "buffReach": {
-    "Seethe": "self",
-    "Mist Me": "self",
-    "Snap, Crackle, Poof": "single",
-    "Acceleratle": "room",
+    "Insulatle": "room",
     "Kaping": "room",
     "Kabuff": "room",
-    "Oomphle": "room",
     "Buffer Zone": "room",
-    "Oomph": "single",
-    "Insulatle": "room",
-    "Prezing": "single",
-    "Bounce": "self",
-    "Insulate": "single",
     "Brake Wind": "room",
-    "Mirror Moves": "room",
+    "Insulate": "single",
+    "Oomphle": "room",
+    "Acceleratle": "room",
+    "Snap, Crackle, Poof": "single",
+    "Seethe": "self",
+    "Oomph": "single",
+    "Black Light": "room",
+    "Deep Breath": "self",
+    "Bounce": "self",
+    "Prezing": "single",
+    "Mist Me": "self",
     "Selflessness": "self",
-    "Dodgy Dance": "self",
     "Ping": "single",
+    "Dodgy Dance": "self",
     "Buff": "single",
+    "Mirror Moves": "room",
     "Accelerate": "single"
+  },
+  "searched": {
+    "species": 62,
+    "trees": 35,
+    "teams": 13491,
+    "battles": 1925420,
+    "bucketBattles": 13888,
+    "bursters": {
+      "bursters": 6,
+      "traits": 103,
+      "battles": 134476
+    }
   }
 }

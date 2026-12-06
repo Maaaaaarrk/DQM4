@@ -109,6 +109,16 @@ type FarmMember = Member & { hp: number; mp: number };
 type FarmRanked = FarmMember & { burst: number };
 const FARM = farmData as unknown as {
   rule: string;
+  /** "retail": team-by-team turn order, online trait chances, and the retail battle tables. */
+  rules?: "retail";
+  searched?: {
+    species: number;
+    trees: number;
+    teams: number;
+    battles: number;
+    bucketBattles?: number;
+    bursters?: { bursters: number; traits: number; battles: number };
+  };
   rounds: number;
   seeds: number;
   burst: number;
@@ -536,7 +546,7 @@ function SkillWithBuffs({ tree, buffs, first }: { tree: string; buffs: string[];
         {SKILLS[tree]?.name ?? tree}
       </Link>
       <span className="text-chrome/70">
-        {` · ${room} of ${buffs.length} buff${buffs.length === 1 ? "" : "s"} reach the room`}
+        {buffs.length ? ` · ${room} of ${buffs.length} buff${buffs.length === 1 ? "" : "s"} reach the room` : first ? ` · casts ${first}, no Team Bonus buffs` : " · no Team Bonus buffs"}
         {ordered.length ? ": " : ""}
         {ordered.map((b, index) => (
           <span key={b}>
@@ -568,7 +578,8 @@ function SupportSkills({ supports, buckets }: { supports: FarmMember[]; buckets:
           and above all buffs that reach the whole room: a room-wide buff earns Team Bonus from every party it lands
           on, while a buff on one ally or on the caster earns it once. Room-wide buffs are in bold. That is why
           Smarty-Pants, with four room-wide buffs, beats Mouth Guard's seven, three of which reach one ally or the
-          caster (about 9% more burst). Any skill with the same first buff works in its place.
+          caster (about 9% more burst). Black Light earns no Team Bonus, but it lowers every enemy resistance a stage
+          (25 points), and Magic Burst hits harder for it. Any skill with the same first move works in its place.
         </p>
       </div>
       <div className="grid gap-2 md:grid-cols-3">
@@ -586,12 +597,12 @@ function SupportSkills({ supports, buckets }: { supports: FarmMember[]; buckets:
               </p>
               {bucket ? (
                 <p className="mt-1 font-bold">
-                  First buff: {bucket.move}
+                  First move: {bucket.move}
                 </p>
               ) : null}
               {alternatives.length ? (
                 <>
-                  <p className="mt-2 font-display font-extrabold">Same first buff, also fine</p>
+                  <p className="mt-2 font-display font-extrabold">Same first move, also fine</p>
                   <ul className="flex flex-col gap-0.5">
                     {alternatives.map((t) => (
                       <li key={t}>
@@ -607,14 +618,14 @@ function SupportSkills({ supports, buckets }: { supports: FarmMember[]; buckets:
       </div>
       {others.length ? (
         <div className="overflow-x-auto">
-          <p className="font-display text-sm font-extrabold">Other first buffs</p>
+          <p className="font-display text-sm font-extrabold">Other first moves</p>
           <p className="text-xs text-chrome/70">
-            The burst with that buff's widest skill on one of the recommended supports, in place of its own.
+            The burst with that move's widest skill on one of the recommended supports, in place of its own.
           </p>
           <table className="mt-1 w-full min-w-[30rem] border-collapse text-left text-xs">
             <thead className="font-display font-extrabold tracking-wide text-chrome/70">
               <tr>
-                <th className="py-1 pr-2">First buff</th>
+                <th className="py-1 pr-2">First move</th>
                 <th className="py-1 pr-2">Widest skill</th>
                 <th className="py-1 pr-2 text-right">Skills</th>
                 <th className="py-1 text-right">Burst</th>
@@ -653,10 +664,10 @@ function FarmingBattle() {
         <p className="font-display text-xs font-extrabold tracking-widest text-chrome/70">Online · joint battle</p>
         <h1 className="mt-1 font-display text-2xl font-extrabold text-chrome md:text-3xl">Farming battles: one Magic Burst</h1>
         <p className="mt-2">
-          A party in a joint battle shares one MP gauge. Four small monsters fill it: three supports buff the room for
-          Team Bonus on the first round, and the burster moves last and spends the whole gauge on Magic Burst. Every
+          A party in a joint battle shares one MP gauge. Four small monsters fill it: on the first round three supports buff the room for
+          Team Bonus or lower the boss's resistances, then the burster spends the whole gauge on Magic Burst. Every
           member is small and carries MP Booster IV and III. The three supports are the same for every boss: the best
-          three small supports the simulator found, each with a different buff. Only the burster's accessory changes: the Universal
+          three small supports the simulator found, each with a different first move. Only the burster's accessory changes: the Universal
           burster carries no bane, so it fits every boss family, and when you know the boss's family, pick it: the
           burster wears that family's bane plus one other trait. One accessory can't carry the same trait twice.
         </p>
@@ -680,11 +691,6 @@ function FarmingBattle() {
               </span>
             ))}
             .
-          </p>
-        ) : null}
-        {familyRow?.rules === "retail" ? (
-          <p className="mt-1 text-xs">
-            {`Re-simmed under the game's battle tables, so it reads lower than the other families. A light break lowers resistance by 25 points, not the 50 the earlier run used. The four parties now act in agility order, each casting its buffs before it attacks, so a burst that fires before the other parties have buffed gets less Team Bonus. Trait chances use the online figures.${familyRow.searched ? ` ${familyRow.searched.bursters} bursters tried with ${familyRow.searched.traits} workshop traits beside the bane, ${count(familyRow.searched.battles)} battles.` : ""} The supports and the other families still use the earlier run.`}
           </p>
         ) : null}
       </section>
@@ -728,8 +734,8 @@ function FarmingBattle() {
       <section className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         {[
           {
-            title: "Burster moves last",
-            body: "Give it the lowest agility in the party, so every buff lands first. It casts nothing but Magic Burst.",
+            title: "Burster goes after the buffs",
+            body: "A party casts all its buffs and debuffs before any of its attacks, so the burst always follows its own supports. It casts nothing but Magic Burst.",
           },
           {
             title: "Why Gangleclaw",
@@ -741,7 +747,7 @@ function FarmingBattle() {
           },
           {
             title: "Two traits on every crown",
-            body: "Each Accessory Workshop trait upgrades the accessory a level: the Crown of Magic gives 50 MP, then 75, then 100 with two traits. One accessory can't carry the same trait twice, but two different traits both count. Each support wears Auto-Cadabra, which refills the shared gauge after every monster has acted, ready for the next burst if the boss survives, and Low Heal in the second slot, since one accessory can't carry Auto-Cadabra twice.",
+            body: "Each Accessory Workshop trait upgrades the accessory a level: the Crown of Magic gives 50 MP, then 75, then 100 with two traits. One accessory can't carry the same trait twice, but two different traits both count. Each support wears Rando-Mister and Crafty Debilitator, about 3% more burst than Auto-Cadabra and Low Heal. Crafty Debilitator wins because the simulator rolls Black Light against the boss's debuff resistance, which it lowers. The game's description names only attack, defence, agility and wisdom, so if Black Light ignores it, Auto-Cadabra is as good.",
           },
         ].map((tip) => (
           <div key={tip.title} className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm leading-relaxed text-chrome">
@@ -816,11 +822,12 @@ function FarmingBattle() {
       </section>
 
       <p className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-xs leading-relaxed text-chrome">
-        {`These come from the battle simulator: the first round only, ${FARM.seeds} runs on each arena class from G to A, with the burster moving last. Every room holds four parties running this same team, so the supports find some buffs already up. A family figure uses that family's stand-in boss (the Category S boss with Robbin' 'Ood's resistances). One accessory can't carry the same trait twice, and each Accessory Workshop trait upgrades the accessory a level. `}
-        Magic Burst's game row caps it at 600 before multipliers, but online bosses resist more, or the team is scaled
-        down, so the simulator leaves that cap and the 99,999 hit limit off. The burst is the MP it spends × 1.5, times
-        Team Bonus and the boss's light resistance.
-        {" How many combinations the farming search tested isn't recorded yet; the count is added at the next farming re-sim."}
+        {`These come from the battle simulator: the first round only, ${FARM.seeds} runs on each arena class from G to A. Every room holds four parties running this same team. The parties act in agility order, and each casts its buffs and debuffs before its burster attacks, so a party that goes first bursts before the others have buffed. Trait chances use the online figures, and resistance breaks and stages follow the game's battle tables. A family figure uses that family's stand-in boss (the Category S boss with Robbin' 'Ood's resistances), which is why every family shows the same burst. One accessory can't carry the same trait twice, and each Accessory Workshop trait upgrades the accessory a level. `}
+        The simulator leaves Magic Burst's caps off, including the 60,000 single-hit limit, because the boss is a target
+        dummy. The burst is the MP it spends × 1.5, times Team Bonus and the boss's light resistance.
+        {FARM.searched
+          ? ` The support search tried ${count(FARM.searched.species)} species and ${count(FARM.searched.trees)} skill trees: ${count(FARM.searched.teams)} teams over ${count(FARM.searched.battles)} battles.${FARM.searched.bursters ? ` The burster search tried ${FARM.searched.bursters.bursters} bursters with ${FARM.searched.bursters.traits} workshop traits over ${count(FARM.searched.bursters.battles)} battles.` : ""}`
+          : " How many combinations the farming search tested isn't recorded yet; the count is added at the next farming re-sim."}
       </p>
     </>
   );

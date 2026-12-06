@@ -277,7 +277,8 @@ function SupportName({ option }: { option: SupportOption }) {
 
 /** The Attacker of the family's top option. */
 function defaultAttacker(row: FamilyRow) {
-  return row.options[0]?.attacker.id ?? row.attacker;
+  // The Über-bane pair is shown under every Attacker, so the family opens on the best ordinary option's Attacker.
+  return row.options.find((option) => !option.banePair)?.attacker.id ?? row.attacker;
 }
 
 function optionsFor(row: FamilyRow, attacker: string) {
@@ -307,6 +308,7 @@ function BanePairTag() {
 function flipText(from: number | null) {
   if (from === null) return "never attacks: heals and buffs all 10 rounds";
   if (from === 1) return "attacks whenever it likes from round 1";
+  if (from === 2) return "heals and buffs only in round 1, then also attacks from round 2";
   return `heals and buffs only for rounds 1–${from - 1}, then also attacks from round ${from}`;
 }
 

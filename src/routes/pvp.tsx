@@ -501,11 +501,10 @@ function PvpGuide() {
               </span>
             </p>
             <p className="mt-2">
-              <b className="font-extrabold">Still being checked.</b> This run has every monster act in
-              its own agility order, and uses the offline chance for traits. In game, turns may go
-              team by team (buffs first, then attacks). Online battles may also use a separate trait
-              chance that is often far higher, for example 40% instead of 4% for Poisonous Touch. The
-              list can shift once both are confirmed.
+              <b className="font-extrabold">Still being checked.</b> Every monster on both sides acts in
+              its own agility order, as in game. This run uses the offline chance for traits, but online
+              battles may use a separate trait chance that is often far higher, for example 40% instead
+              of 4% for Poisonous Touch. The list can shift once that is confirmed.
             </p>
           </section>
 
@@ -527,6 +526,10 @@ function PvpGuide() {
               </button>
             ))}
           </div>
+
+          <p className="text-sm text-muted">
+            {`These ${num(PVP.teams.length)} teams are every distinct team from the final round. The final round held ${num(st.finalTeams)} teams, but most of them were the same monsters with different builds, so each team is listed once with its best build.`}
+          </p>
 
           <ol className="flex flex-col gap-2.5">
             {shown

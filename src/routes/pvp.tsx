@@ -429,40 +429,11 @@ function PvpGuide() {
             </h1>
             <p className="mt-3 max-w-2xl text-sm leading-relaxed">
               {FULL
-                ? `A tuning run before the all-monster one: the ${num(PVP.eligible)} species of rank A and up, the ??? family and four-parent monsters included. Every monster gets a full build: any three skills (its own kept or dropped), a personality, a crown, and two Accessory Workshop traits, each chosen in battles. `
+                ? `Every monster is in: all ${num(PVP.eligible)} species of every rank, the ??? family and four-parent monsters included. Every monster gets a full build: any three skills (its own kept or dropped), a personality, a crown, and two different Accessory Workshop traits, each chosen in battles. `
                 : `All ${num(PVP.eligible)} species are in: rank S and X, the ??? family, and four-parent monsters. Each monster fights with its own skill at its last upgrade, no extra skills and no accessory. `}
               These come from the battle simulator, not real matches, so treat them as a starting
               point.
             </p>
-            <div className="mt-3 flex flex-wrap gap-1.5">
-              {(FULL
-                ? [
-                    "Level 100",
-                    "Rank A and up",
-                    "Any 3 skills",
-                    "Personality and crown",
-                    "2 workshop traits",
-                    "No instant-KO skills",
-                    "No team layout",
-                    "10-round limit",
-                  ]
-                : [
-                    "Level 100",
-                    "Own skill, maxed",
-                    "No extra skills or accessory",
-                    "No instant-KO skills",
-                    "No team layout",
-                    "10-round limit",
-                  ]
-              ).map((chip) => (
-                <span
-                  key={chip}
-                  className="rounded-full border border-gold/60 px-2.5 py-0.5 text-xs font-bold text-gold"
-                >
-                  {chip}
-                </span>
-              ))}
-            </div>
           </div>
           <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-2">
             <Tile value={num(PVP.eligible)} label="eligible species" />

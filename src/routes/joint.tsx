@@ -66,7 +66,7 @@ const FARM = farmData as unknown as {
   burster: FarmMember;
   supports: FarmMember[];
   ranking: FarmRanked[];
-  /** One burster per boss family, with that family's plain bane twice, scored on that family's stand-in boss. */
+  /** One burster per boss family, with that family's plain bane and one other trait, scored on that family's stand-in boss. */
   families: { family: Family; burster: FarmMember; burst: number; universal: number; runnersUp: { id: string; burst: number }[] }[];
   /** Support skills grouped by the move a support casts with them before the burst; any skill in a bucket works the same. */
   skillBuckets?: {
@@ -334,7 +334,7 @@ function thousands(value: number) {
   return value.toLocaleString("en-US");
 }
 
-/** The farming burster: "universal" (no bane) or a boss family (its plain bane twice). */
+/** The farming burster: "universal" (no bane) or a boss family (its plain bane plus one other trait). */
 type BursterPick = "universal" | Family;
 
 function BursterSwitch({ pick, onPick }: { pick: BursterPick; onPick: (pick: BursterPick) => void }) {
@@ -483,7 +483,7 @@ function FarmingBattle() {
   const familyRow = pick === "universal" ? null : FARM.families.find((row) => row.family === pick);
   const bursterMember = familyRow?.burster ?? FARM.burster;
   const burster = monster(bursterMember.id);
-  const bane = familyRow ? (TRAITS[familyRow.burster.accessoryTraits[0]]?.name ?? "") : "";
+  const craftLabel = (key: string) => TRAITS[key]?.name ?? key;
   const supports = FARM.supports;
   const ranking = FARM.ranking;
   return (
@@ -497,13 +497,13 @@ function FarmingBattle() {
           member is small and carries MP Booster IV and III. The three supports are the same for every boss: the best
           three small supports the simulator found, each with a different buff. Only the burster's accessory changes: the Universal
           burster carries no bane, so it fits every boss family, and when you know the boss's family, pick it: the
-          burster wears that family's bane twice.
+          burster wears that family's bane plus one other trait. One accessory can't carry the same trait twice.
         </p>
         <h2 className="mt-3 font-display text-xs font-extrabold tracking-widest text-chrome/70">Burster</h2>
         <BursterSwitch pick={pick} onPick={setPick} />
         <p className="mt-3 font-display text-base font-extrabold">
           {familyRow
-            ? `${thousands(familyRow.burst)} Magic Burst damage on a ${familyLabel(familyRow.family)} boss · Universal does ${thousands(familyRow.universal)} on the same boss · ${bane} ×2 on the accessory`
+            ? `${thousands(familyRow.burst)} Magic Burst damage on a ${familyLabel(familyRow.family)} boss · Universal does ${thousands(familyRow.universal)} on the same boss · ${familyRow.burster.accessoryTraits.map(craftLabel).join(" + ")} on the accessory`
             : `${thousands(FARM.burst)} Magic Burst damage on average · ${thousands(FARM.partyMp)} MP in the gauge · Team Bonus ×${FARM.bonus.toFixed(1)}`}
         </p>
         {familyRow?.runnersUp?.length ? (
@@ -572,7 +572,7 @@ function FarmingBattle() {
           },
           {
             title: "Two traits on every crown",
-            body: "Each Accessory Workshop trait upgrades the accessory a level: the Crown of Magic gives 50 MP, then 75, then 100 with two traits. Copies of a trait stack, so a second Sizzmeister takes the Universal burster to ×1.32 light damage. Each support wears Auto-Cadabra, which refills the shared gauge after every monster has acted, ready for the next burst if the boss survives, and Low Heal in the second slot, since one accessory can't carry Auto-Cadabra twice.",
+            body: "Each Accessory Workshop trait upgrades the accessory a level: the Crown of Magic gives 50 MP, then 75, then 100 with two traits. One accessory can't carry the same trait twice, but two different traits both count. Each support wears Auto-Cadabra, which refills the shared gauge after every monster has acted, ready for the next burst if the boss survives, and Low Heal in the second slot, since one accessory can't carry Auto-Cadabra twice.",
           },
         ].map((tip) => (
           <div key={tip.title} className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm leading-relaxed text-chrome">
@@ -928,9 +928,9 @@ function JointBattle() {
             {`These come from the battle simulator: a room of four copies of the party over ${DATA.rounds} rounds, ${DATA.seeds} runs each. `}
             The online bosses are not in the game files, so each family uses a stand-in: the Category S arena boss with that
             family and Robbin' 'Ood's resistances. The game's trait table marks banes as not merged, so the simulator
-            multiplies them: Über ×3 and two plain banes at ×2 each make ×12. If they only add up in game, the plain banes
-            are worth less. A monster can carry Attack Booster III and Attack Booster IV at the same time, and an accessory
-            can carry the same trait twice.
+            multiplies them: an innate Über ×3 and a plain bane at ×2 on the accessory make ×6. If they only add up in game, the plain bane
+            is worth less. A monster can carry Attack Booster III and Attack Booster IV at the same time. An accessory can't
+            carry the same trait twice, though two different banes fit, and an accessory bane stacks with the monster's own.
           </p>
           </>
           )}

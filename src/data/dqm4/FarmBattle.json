@@ -3,8 +3,8 @@
   "rounds": 1,
   "seeds": 200,
   "fixedSupports": true,
-  "burst": 83089,
-  "error": 264,
+  "burst": 82353,
+  "error": 230,
   "bonus": 3.18,
   "partyMp": 5818,
   "burster": {
@@ -20,7 +20,7 @@
     "accessory": "crown-of-magic",
     "accessoryTraits": [
       "光のコツ",
-      "光のコツ"
+      "光ブレイク小"
     ],
     "hp": 1456,
     "mp": 1320
@@ -574,21 +574,21 @@
         "accessory": "crown-of-magic",
         "accessoryTraits": [
           "ハテナキラー",
-          "ハテナキラー"
+          "光のコツ"
         ],
         "hp": 1456,
         "mp": 1320
       },
-      "burst": 286436,
-      "universal": 89695,
+      "burst": 158444,
+      "universal": 87980,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 244261
+          "burst": 134976
         },
         {
           "id": "bomboulder",
-          "burst": 243078
+          "burst": 134581
         }
       ]
     },
@@ -607,21 +607,21 @@
         "accessory": "crown-of-magic",
         "accessoryTraits": [
           "スライムキラー",
-          "スライムキラー"
+          "光のコツ"
         ],
         "hp": 1456,
         "mp": 1320
       },
-      "burst": 286436,
-      "universal": 89695,
+      "burst": 158444,
+      "universal": 87980,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 244261
+          "burst": 134976
         },
         {
           "id": "bomboulder",
-          "burst": 243078
+          "burst": 134581
         }
       ]
     },
@@ -640,21 +640,21 @@
         "accessory": "crown-of-magic",
         "accessoryTraits": [
           "ドラゴンキラー",
-          "ドラゴンキラー"
+          "光のコツ"
         ],
         "hp": 1456,
         "mp": 1320
       },
-      "burst": 286436,
-      "universal": 89695,
+      "burst": 158444,
+      "universal": 87980,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 244261
+          "burst": 134976
         },
         {
           "id": "bomboulder",
-          "burst": 243078
+          "burst": 134581
         }
       ]
     },
@@ -673,21 +673,21 @@
         "accessory": "crown-of-magic",
         "accessoryTraits": [
           "自然キラー",
-          "自然キラー"
+          "光のコツ"
         ],
         "hp": 1456,
         "mp": 1320
       },
-      "burst": 286436,
-      "universal": 89695,
+      "burst": 158444,
+      "universal": 87980,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 244261
+          "burst": 134976
         },
         {
           "id": "bomboulder",
-          "burst": 243078
+          "burst": 134581
         }
       ]
     },
@@ -706,21 +706,21 @@
         "accessory": "crown-of-magic",
         "accessoryTraits": [
           "魔獣キラー",
-          "魔獣キラー"
+          "光のコツ"
         ],
         "hp": 1456,
         "mp": 1320
       },
-      "burst": 286436,
-      "universal": 89695,
+      "burst": 158444,
+      "universal": 87980,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 244261
+          "burst": 134976
         },
         {
           "id": "bomboulder",
-          "burst": 243078
+          "burst": 134581
         }
       ]
     },
@@ -739,21 +739,21 @@
         "accessory": "crown-of-magic",
         "accessoryTraits": [
           "物質キラー",
-          "物質キラー"
+          "光のコツ"
         ],
         "hp": 1456,
         "mp": 1320
       },
-      "burst": 286436,
-      "universal": 89695,
+      "burst": 158444,
+      "universal": 87980,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 244261
+          "burst": 134976
         },
         {
           "id": "bomboulder",
-          "burst": 243078
+          "burst": 134581
         }
       ]
     },
@@ -772,21 +772,21 @@
         "accessory": "crown-of-magic",
         "accessoryTraits": [
           "悪魔キラー",
-          "悪魔キラー"
+          "光のコツ"
         ],
         "hp": 1456,
         "mp": 1320
       },
-      "burst": 286436,
-      "universal": 89695,
+      "burst": 158444,
+      "universal": 87980,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 244261
+          "burst": 134976
         },
         {
           "id": "bomboulder",
-          "burst": 243078
+          "burst": 134581
         }
       ]
     },
@@ -805,21 +805,21 @@
         "accessory": "crown-of-magic",
         "accessoryTraits": [
           "ゾンビキラー",
-          "ゾンビキラー"
+          "光のコツ"
         ],
         "hp": 1456,
         "mp": 1320
       },
-      "burst": 286436,
-      "universal": 89695,
+      "burst": 158444,
+      "universal": 87980,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 244261
+          "burst": 134976
         },
         {
           "id": "bomboulder",
-          "burst": 243078
+          "burst": 134581
         }
       ]
     }

@@ -70,7 +70,12 @@ function BuildGuide() {
   }, [matches, lockedId]);
 
   const tip = path[path.length - 1] ?? { id: lockedId, partner: null };
-  const choices = useMemo(() => buildsFrom(tip.id), [tip.id]);
+  // Wildcard matches (the monster filling a family slot) swamp higher-ranked monsters, so they start hidden.
+  const [wildcards, setWildcards] = useState(false);
+  const allChoices = useMemo(() => buildsFrom(tip.id), [tip.id]);
+  const choices = useMemo(() => (wildcards ? allChoices : allChoices.filter((option) => !option.wildcard)), [allChoices, wildcards]);
+  const hiddenWild = allChoices.length - choices.length;
+  const tipMonster = monster(tip.id);
   const used = useMemo(() => new Set(path.map((step) => step.id)), [path]);
 
   function lockStart(id: string) {
@@ -135,6 +140,18 @@ function BuildGuide() {
           <SynthlineWordmark className="h-7" />
         </Link>
         <div className="ml-auto flex min-w-0 items-center gap-2">
+          <button
+            type="button"
+            aria-pressed={wildcards}
+            onClick={() => setWildcards((on) => !on)}
+            title="Recipes that take any monster of this family, at its rank or any rank, instead of naming it"
+            className={cn(
+              "shrink-0 rounded-lg border-2 border-gold px-2 py-1 font-display text-sm font-bold",
+              wildcards ? "bg-gold text-chrome" : "bg-chrome text-gold",
+            )}
+          >
+            {`Wildcard matches: ${wildcards ? "On" : "Off"}`}
+          </button>
           <label className="sr-only" htmlFor="build-search">
             Search monsters
           </label>
@@ -164,6 +181,17 @@ function BuildGuide() {
       </header>
 
       <main className="stage-field relative min-h-0 flex-1 overflow-hidden">
+        {!wildcards && choices.length === 0 && hiddenWild > 0 ? (
+          <div className="pointer-events-none absolute inset-x-0 top-3 z-10 flex justify-center px-3">
+            <p className="pointer-events-auto max-w-xl rounded-xl border-2 border-gold bg-parchment px-4 py-3 text-center text-sm font-bold text-chrome shadow-lg">
+              {`No recipe names ${monsterLabel(tip.id)}, but it fits ${hiddenWild} recipe${hiddenWild === 1 ? "" : "s"} as a wildcard: any ${familyLabel(tipMonster.family)} monster of its rank, or of any rank. `}
+              <button type="button" onClick={() => setWildcards(true)} className="underline decoration-2 underline-offset-2 hover:text-rank">
+                Turn on Wildcard matches
+              </button>
+              {" to see them."}
+            </p>
+          </div>
+        ) : null}
         <TreeViewport ref={viewportRef}>
           <ClimbCanvas
             path={path}

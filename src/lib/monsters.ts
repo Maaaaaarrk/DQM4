@@ -564,6 +564,8 @@ export const RANK_ORDER: Rank[] = ["G", "F", "E", "D", "C", "B", "A", "S", "X"];
 export type BuildOption = {
   resultId: string;
   partner: ParentRef;
+  /** The monster fills a family slot (its family at its rank, or at any rank) rather than being named. */
+  wildcard?: boolean;
 };
 
 const buildsBySpecies = new Map<string, BuildOption[]>();
@@ -603,10 +605,11 @@ function rankIndex(rank: Rank): number {
 /** Syntheses that use this monster as one parent. The partner is the other parent. */
 export function buildsFrom(id: string): BuildOption[] {
   const self = monster(id);
+  const wild = (list: BuildOption[] = []) => list.map((option) => ({ ...option, wildcard: true }));
   const hits = [
     ...(buildsBySpecies.get(id) ?? []),
-    ...(buildsByFamilyRank.get(`${self.family}:${self.rank}`) ?? []),
-    ...(buildsByFamilyRank.get(`${self.family}:Any`) ?? []),
+    ...wild(buildsByFamilyRank.get(`${self.family}:${self.rank}`)),
+    ...wild(buildsByFamilyRank.get(`${self.family}:Any`)),
   ];
   const seen = new Set<string>();
   const options: BuildOption[] = [];

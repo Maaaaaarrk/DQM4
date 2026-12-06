@@ -40,8 +40,37 @@ type SupportOption = {
   /** Both monsters carry the family's Über bane innately (the support is the second one). */
   banePair?: boolean;
   /** When the support should start attacking too: it heals and buffs only before round `from` (null: never attack). */
-  flip?: { from: number | null; rows: { from: number | null; damage: number; bonus: number }[] };
+  flip?: Flip;
+  /** The same team with the family's plain bane only on the Attacker's accessory, and on no accessory. */
+  banes?: Record<"attacker" | "none", { damage: number; error: number; bonus: number; flip: Flip }>;
 };
+
+type Flip = { from: number | null; rows: { from: number | null; damage: number; bonus: number }[] };
+
+/** Where the family's plain bane goes: every accessory (as searched), only the Attacker's, or none. */
+type BaneChoice = "two" | "attacker" | "none";
+
+/** The option as the bane choice leaves it: the bane taken off the accessories it no longer sits on, and its figures. */
+function withBanes(option: SupportOption, choice: BaneChoice, family: FamilyRow): SupportOption {
+  const figures = choice === "two" ? null : option.banes?.[choice];
+  if (!figures) return option;
+  const plain = plainBane(family);
+  const strip = (m: Member) => ({ ...m, accessoryTraits: m.accessoryTraits.filter((t) => t !== plain) });
+  return {
+    ...option,
+    damage: figures.damage,
+    error: figures.error,
+    bonus: figures.bonus,
+    flip: figures.flip,
+    support: option.support.map(strip),
+    attacker: choice === "none" ? strip(option.attacker) : option.attacker,
+  };
+}
+
+/** The family's plain bane (the Accessory Workshop trait), from its Über bane key. */
+function plainBane(family: FamilyRow) {
+  return family.bane.replace(/^超/, "");
+}
 
 /** How much a search tried; null where the run predates the counters. */
 type Searched = {
@@ -293,10 +322,6 @@ function defaultPlaces(options: SupportOption[]) {
   return [...new Set([0, ...(popular >= 0 ? [popular] : []), ...(pair >= 0 ? [pair] : [])])].sort();
 }
 
-function hpLost(option: SupportOption) {
-  return `${option.hpLost.toLocaleString("en-US")} HP lost`;
-}
-
 function BanePairTag() {
   return (
     <span className="ml-1.5 inline-block rounded-md bg-violet-800 px-1.5 py-0.5 align-middle font-display text-[11px] font-extrabold leading-none text-parchment">
@@ -399,7 +424,7 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
             {option.banePair ? <BanePairTag /> : null}
           </h3>
           <p className="text-sm font-bold text-chrome">
-            {`${millions(option.damage)} room damage · ${hpLost(option)} of ${option.partyHp.toLocaleString("en-US")} · Team Bonus ×${option.bonus.toFixed(1)}`}
+            {`${millions(option.damage)} room damage · Team Bonus ×${option.bonus.toFixed(1)}`}
           </p>
           {option.flip ? (
             <p className="mt-1 text-sm font-extrabold text-chrome">{`Support tactic: ${flipText(option.flip.from)}.`}</p>
@@ -796,21 +821,39 @@ function ModeSwitch({ mode, onPick }: { mode: Mode; onPick: (mode: Mode) => void
   );
 }
 
+const BANE_CHOICES: { key: BaneChoice; label: string; body: string }[] = [
+  { key: "two", label: "Two banes", body: "On the support's and the Attacker's accessories" },
+  { key: "attacker", label: "One, on the Attacker", body: "Only the Attacker's accessory" },
+  { key: "none", label: "None", body: "No bane on any accessory" },
+];
+
 function JointBattle() {
   const { family, mode = "challenge" } = Route.useSearch();
   const navigate = useNavigate({ from: "/joint" });
   const pickMode = (next: Mode) =>
     void navigate({ search: (prev) => (next === "farm" ? { ...prev, mode: "farm" } : { family: prev.family ?? family }), replace: true, resetScroll: false });
   const current = FAMILIES.find((row) => row.key === family) ?? FAMILIES[0];
-  const fresh = (row: FamilyRow, attacker = defaultAttacker(row)) => ({
+  const [bane, setBane] = useState<BaneChoice>("two");
+  /** A family's options for one Attacker under a bane choice, best first. Families not yet re-simmed keep two banes. */
+  const shown = (row: FamilyRow, id: string, choice = bane) =>
+    optionsFor(row, id)
+      .map((option) => withBanes(option, row.options.every((o) => o.banes) ? choice : "two", row))
+      .sort((a, b) => b.damage - a.damage);
+  const fresh = (row: FamilyRow, attacker = defaultAttacker(row), choice = bane) => ({
     family: row.key,
     attacker,
-    places: defaultPlaces(optionsFor(row, attacker)),
+    places: defaultPlaces(shown(row, attacker, choice)),
   });
   const [picked, setPicked] = useState(() => fresh(current));
   const state = picked.family === current.key ? picked : fresh(current);
   const { attacker, places } = state;
-  const options = optionsFor(current, attacker);
+  const hasBanes = current.options.every((option) => option.banes);
+  const choice: BaneChoice = hasBanes ? bane : "two";
+  const options = shown(current, attacker);
+  const pickBane = (next: BaneChoice) => {
+    setBane(next);
+    setPicked(fresh(current, attacker, next));
+  };
   const pick = (key: string) => {
     const row = FAMILIES.find((item) => item.key === key) ?? current;
     setPicked(fresh(row));
@@ -847,6 +890,11 @@ function JointBattle() {
               Attacker is the large monster whose Über …bane trait matches the boss's family. When two monsters carry
               that bane, pick either one. Pick the boss's family, then pick one or more supports to compare them: the
               three best the simulator found, and Archeagle Michelos, the support most players use, tuned the same way.
+              {hasBanes
+                ? "Every support knows Omniheal and Zing or Kazing. "
+                : "This family is searched again soon so that every support knows Omniheal and Zing or Kazing; its current picks may lack them. "}
+              The online bosses aren't in the game files, so the stand-in boss is a damage dummy: compare the teams by
+              damage, not by how much HP they lose.
             </p>
             <h2 className="mt-3 font-display text-xs font-extrabold tracking-widest text-chrome/70">Boss family</h2>
             <div role="group" aria-label="Boss family" className="mt-1.5 flex flex-wrap gap-1.5">
@@ -869,6 +917,41 @@ function JointBattle() {
                 );
               })}
             </div>
+            <h2 className="mt-3 font-display text-xs font-extrabold tracking-widest text-chrome/70">
+              {`${TRAITS[plainBane(current)]?.name ?? "Bane"} on the accessories`}
+            </h2>
+            {hasBanes ? (
+              <>
+                <div role="group" aria-label="Bane on the accessories" className="mt-1.5 grid gap-1.5 sm:grid-cols-3">
+                  {BANE_CHOICES.map((item) => {
+                    const on = item.key === choice;
+                    return (
+                      <button
+                        key={item.key}
+                        type="button"
+                        aria-pressed={on}
+                        onClick={() => pickBane(item.key)}
+                        className={cn(
+                          "flex min-h-11 flex-col justify-center rounded-lg border-2 px-3 py-2 text-left transition",
+                          on ? "border-chrome bg-chrome text-gold" : "border-chrome/40 bg-parchment text-chrome hover:border-chrome",
+                        )}
+                      >
+                        <span className="font-display text-sm font-extrabold leading-tight">{item.label}</span>
+                        <span className="text-xs font-bold opacity-80">{item.body}</span>
+                      </button>
+                    );
+                  })}
+                </div>
+                <p className="mt-1.5 text-xs">
+                  The materials for a bane are hard to get. The teams were searched with the bane on every accessory and
+                  replayed with it taken off, keeping each accessory's other trait and setting the support's switch round again.
+                </p>
+              </>
+            ) : (
+              <p className="mt-1.5 text-xs">
+                These teams wear the bane on every accessory. The Attacker-only and no-bane figures come with this family's next re-sim.
+              </p>
+            )}
             {current.attackers.length > 1 ? (
               <>
                 <h2 className="mt-3 font-display text-xs font-extrabold tracking-widest text-chrome/70">Attacker</h2>
@@ -876,7 +959,7 @@ function JointBattle() {
                   {current.attackers.map((id) => {
                     const on = id === attacker;
                     const row = monster(id);
-                    const best = optionsFor(current, id)[0];
+                    const best = shown(current, id)[0];
                     return (
                       <button
                         key={id}
@@ -894,7 +977,7 @@ function JointBattle() {
                             <MonsterName id={row.id} />
                           </span>
                           <span className="block text-xs font-bold opacity-80">
-                            {`Defence ${row.maxDef ?? "?"} · Agility ${row.maxAgi ?? "?"} · best ${best ? millions(best.damage) : "—"}, ${best ? hpLost(best) : ""}`}
+                            {`Rank ${row.rank} · best ${best ? millions(best.damage) : "—"}`}
                           </span>
                         </span>
                       </button>
@@ -902,9 +985,7 @@ function JointBattle() {
                   })}
                 </div>
                 <p className="mt-1.5 text-xs">
-                  {`The supports were searched with ${monster(current.attackers[0]).name} and replayed with ${current.attackers.length > 2 ? "the others" : "the other"} on the same seeds. `}
-                  HP lost is the party's mean over the run. Higher defence loses less of it, and lower agility lets the
-                  Attacker swing after the buffs land.
+                  {`The supports were searched with ${monster(current.attackers[0]).name} and replayed with ${current.attackers.length > 2 ? "the others" : "the other"} on the same seeds.`}
                 </p>
               </>
             ) : null}
@@ -941,7 +1022,7 @@ function JointBattle() {
                         {option.popular ? <PopularTag /> : null}
                         {option.banePair ? <BanePairTag /> : null}
                       </span>
-                      <span className="block text-xs font-bold opacity-80">{`${millions(option.damage)} room damage · ${hpLost(option)}`}</span>
+                      <span className="block text-xs font-bold opacity-80">{`${millions(option.damage)} room damage`}</span>
                     </span>
                   </button>
                 );
@@ -967,11 +1048,11 @@ function JointBattle() {
               },
               {
                 title: "Bane on the accessory",
-                body: "Two of the plain bane for the boss's family on the Attacker's accessory gave the biggest jump in damage. The supports' accessories take two as well.",
+                body: "The plain bane for the boss's family is the biggest single jump in damage, on the Attacker first. Use the switch above to see what each one adds.",
               },
               {
-                title: "Attacker moves last",
-                body: "Keep agility off the Attacker, so it swings after the support's attack and defence buffs land.",
+                title: "Heal and revive",
+                body: "Give the support Omniheal and Zing or Kazing, so the party can recover whatever the live boss does. The re-simmed families require both.",
               },
             ].map((tip) => (
               <div key={tip.title} className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm leading-relaxed text-chrome">
@@ -986,49 +1067,38 @@ function JointBattle() {
 
           <section className="flex flex-col gap-3">
             <h2 className="font-display text-xl font-extrabold text-chrome">Every boss family</h2>
-            <ul className="grid gap-2">
+            <ul className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4">
               {FAMILIES.flatMap((row) => row.attackers.map((id) => ({ row, id }))).map(({ row, id }) => {
                 const on = row.key === current.key && id === attacker;
                 const attackerRow = monster(id);
+                const top = shown(row, id)[0];
                 return (
-                  <li
-                    key={`${row.key}-${id}`}
-                    className={cn(
-                      "rounded-2xl border-2 p-3 text-sm text-chrome",
-                      on ? "border-chrome bg-gold/70" : "border-gold/40 bg-parchment-deep/40",
-                    )}
-                  >
-                    <div className="flex flex-wrap items-center gap-3">
-                      <button
-                        type="button"
-                        onClick={() => {
-                          pick(row.key);
-                          setPicked(fresh(row, id));
-                        }}
-                        className="inline-flex w-28 shrink-0 items-center gap-2 text-left font-display text-base font-extrabold hover:underline"
-                        aria-label={`Show the ${row.label} teams`}
-                      >
-                        <FamilyIcon family={familyOf(row)} size="sm" />
-                        {row.label}
-                      </button>
-                      <Link to="/monster" search={{ monster: attackerRow.id }} className="flex min-w-48 flex-1 items-center gap-2 hover:underline">
-                        <MonsterSprite id={attackerRow.id} family={attackerRow.family} size={40} alt="" />
-                        <span className="min-w-0">
-                          <span className="block font-display font-extrabold leading-tight"><MonsterName id={attackerRow.id} /></span>
-                          <span className="block text-xs">{`Rank ${attackerRow.rank} · ${TRAITS[row.bane]?.name ?? ""}`}</span>
+                  <li key={`${row.key}-${id}`}>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        pick(row.key);
+                        setPicked(fresh(row, id));
+                      }}
+                      aria-pressed={on}
+                      aria-label={`Show the ${row.label} teams with ${attackerRow.name}`}
+                      className={cn(
+                        "flex w-full items-center gap-2 rounded-xl border-2 p-2 text-left text-chrome transition",
+                        on ? "border-chrome bg-gold/70" : "border-gold/40 bg-parchment-deep/40 hover:border-chrome",
+                      )}
+                    >
+                      <MonsterSprite id={attackerRow.id} family={attackerRow.family} size={32} alt="" />
+                      <span className="min-w-0">
+                        <span className="flex items-center gap-1 font-display text-xs font-extrabold">
+                          <FamilyIcon family={familyOf(row)} size="sm" />
+                          {row.label}
                         </span>
-                      </Link>
-                    </div>
-                    <ol className="mt-2 grid gap-1 text-xs sm:grid-cols-2 sm:pl-[7.75rem] lg:grid-cols-4">
-                      {optionsFor(row, id).map((option, place) => (
-                        <li key={place}>
-                          <span className="font-display font-extrabold">{`${place + 1}. `}
-                        <SupportName option={option} /></span>
-                          {` ${millions(option.damage)}`}
-                          {option.popular ? " (popular pick)" : ""}
-                        </li>
-                      ))}
-                    </ol>
+                        <span className="block truncate font-display text-sm font-extrabold leading-tight">
+                          <MonsterName id={attackerRow.id} />
+                        </span>
+                        <span className="block text-xs font-bold">{top ? `best ${millions(top.damage)}` : ""}</span>
+                      </span>
+                    </button>
                   </li>
                 );
               })}

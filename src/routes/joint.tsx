@@ -909,7 +909,10 @@ function JointBattle() {
                 ? "Every support knows Omniheal and Zing or Kazing. "
                 : "This family is searched again soon so that every support knows Omniheal and Zing or Kazing; its current picks may lack them. "}
               The online bosses aren't in the game files, so the stand-in boss is a damage dummy: compare the teams by
-              damage, not by how much HP they lose.
+              damage, not by how much HP they lose.{" "}
+              <strong className="font-extrabold">
+                Keep the supports on heals and buffs until the Team Bonus is high, then switch them to attacking.
+              </strong>
             </p>
             <h2 className="mt-3 font-display text-xs font-extrabold tracking-widest text-chrome/70">Boss family</h2>
             <div role="group" aria-label="Boss family" className="mt-1.5 flex flex-wrap gap-1.5">

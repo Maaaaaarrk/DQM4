@@ -6,8 +6,8 @@
   "turnOrder": "steps",
   "chanceColumn": "network",
   "rules": "retail",
-  "burst": 55681,
-  "error": 483,
+  "burst": 54421,
+  "error": 474,
   "bonus": 3.03,
   "partyMp": 5786,
   "burster": {
@@ -102,7 +102,8 @@
       ],
       "hp": 1364,
       "mp": 1585,
-      "burst": 54395
+      "rank": 1,
+      "burst": 54421
     },
     {
       "id": "jasper-unbound",
@@ -121,7 +122,8 @@
       ],
       "hp": 1350,
       "mp": 1376,
-      "burst": 54395
+      "rank": 2,
+      "burst": 54421
     },
     {
       "id": "the-time-being",
@@ -140,121 +142,8 @@
       ],
       "hp": 1275,
       "mp": 1505,
-      "burst": 54395
-    },
-    {
-      "id": "phoenix",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "賢者",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
-      ],
-      "hp": 1305,
-      "mp": 1337,
-      "burst": 54212
-    },
-    {
-      "id": "belial",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "賢者",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
-      ],
-      "hp": 1334,
-      "mp": 1327,
-      "burst": 54098
-    },
-    {
-      "id": "metal-king-slime",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "魔の手",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "弱体化ブレイク小"
-      ],
-      "hp": 878,
-      "mp": 1545,
-      "burst": 54003
-    },
-    {
-      "id": "overkilling-machine",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "賢者",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
-      ],
-      "hp": 1245,
-      "mp": 1307,
-      "burst": 53939
-    },
-    {
-      "id": "frighturn",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "賢者",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
-      ],
-      "hp": 1303,
-      "mp": 1307,
-      "burst": 53820
-    },
-    {
-      "id": "skullrider",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "賢者",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
-      ],
-      "hp": 1269,
-      "mp": 1282,
-      "burst": 53593
+      "rank": 3,
+      "burst": 54421
     },
     {
       "id": "gracos",
@@ -273,10 +162,11 @@
       ],
       "hp": 1314,
       "mp": 1307,
-      "burst": 53570
+      "rank": 4,
+      "burst": 54291
     },
     {
-      "id": "slime-knight",
+      "id": "belial",
       "size": "S",
       "innate": false,
       "skills": [
@@ -290,9 +180,130 @@
         "自動MP回復",
         "癒しの力"
       ],
-      "hp": 1206,
-      "mp": 1272,
-      "burst": 53485
+      "hp": 1334,
+      "mp": 1327,
+      "rank": 5,
+      "burst": 53990
+    },
+    {
+      "id": "phoenix",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "癒しの力"
+      ],
+      "hp": 1305,
+      "mp": 1337,
+      "rank": 6,
+      "burst": 53983
+    },
+    {
+      "id": "metal-king-slime",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "魔の手",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "弱体化ブレイク小"
+      ],
+      "hp": 878,
+      "mp": 1545,
+      "rank": 7,
+      "burst": 53966
+    },
+    {
+      "id": "overkilling-machine",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "癒しの力"
+      ],
+      "hp": 1245,
+      "mp": 1307,
+      "rank": 8,
+      "burst": 53883
+    },
+    {
+      "id": "uberkilling-machine",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "癒しの力"
+      ],
+      "hp": 1309,
+      "mp": 1254,
+      "rank": 9,
+      "burst": 53777
+    },
+    {
+      "id": "frighturn",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "癒しの力"
+      ],
+      "hp": 1303,
+      "mp": 1307,
+      "rank": 10,
+      "burst": 53729
+    },
+    {
+      "id": "dark-sabrecat",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "癒しの力"
+      ],
+      "hp": 1300,
+      "mp": 1190,
+      "rank": 11,
+      "burst": 53649
     },
     {
       "id": "murdaw",
@@ -311,10 +322,11 @@
       ],
       "hp": 1390,
       "mp": 1305,
-      "burst": 53453
+      "rank": 12,
+      "burst": 53548
     },
     {
-      "id": "lieutenant-goresby-purrvis",
+      "id": "skullrider",
       "size": "S",
       "innate": false,
       "skills": [
@@ -328,9 +340,30 @@
         "自動MP回復",
         "癒しの力"
       ],
-      "hp": 1265,
-      "mp": 1288,
-      "burst": 53415
+      "hp": 1269,
+      "mp": 1282,
+      "rank": 13,
+      "burst": 53546
+    },
+    {
+      "id": "slime-knight",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "癒しの力"
+      ],
+      "hp": 1206,
+      "mp": 1272,
+      "rank": 14,
+      "burst": 53441
     },
     {
       "id": "equinox",
@@ -349,26 +382,8 @@
       ],
       "hp": 1295,
       "mp": 1297,
-      "burst": 53381
-    },
-    {
-      "id": "slaughtomaton",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "賢者",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
-      ],
-      "hp": 1404,
-      "mp": 1258,
-      "burst": 53352
+      "rank": 15,
+      "burst": 53347
     },
     {
       "id": "bone-baron",
@@ -387,10 +402,11 @@
       ],
       "hp": 1300,
       "mp": 1268,
-      "burst": 53346
+      "rank": 16,
+      "burst": 53343
     },
     {
-      "id": "demon-at-arms",
+      "id": "lieutenant-goresby-purrvis",
       "size": "S",
       "innate": false,
       "skills": [
@@ -404,9 +420,50 @@
         "自動MP回復",
         "癒しの力"
       ],
-      "hp": 1290,
-      "mp": 1248,
-      "burst": 53339
+      "hp": 1265,
+      "mp": 1288,
+      "rank": 17,
+      "burst": 53323
+    },
+    {
+      "id": "slaughtomaton",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "癒しの力"
+      ],
+      "hp": 1404,
+      "mp": 1258,
+      "rank": 18,
+      "burst": 53296
+    },
+    {
+      "id": "corvus",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "癒しの力"
+      ],
+      "hp": 1390,
+      "mp": 1225,
+      "rank": 19,
+      "burst": 53286
     },
     {
       "id": "tyriant",
@@ -425,10 +482,11 @@
       ],
       "hp": 1305,
       "mp": 1278,
-      "burst": 53337
+      "rank": 20,
+      "burst": 53283
     },
     {
-      "id": "killing-machine",
+      "id": "demon-at-arms",
       "size": "S",
       "innate": false,
       "skills": [
@@ -442,9 +500,10 @@
         "自動MP回復",
         "癒しの力"
       ],
-      "hp": 1185,
+      "hp": 1290,
       "mp": 1248,
-      "burst": 53308
+      "rank": 21,
+      "burst": 53237
     },
     {
       "id": "night-knight",
@@ -463,7 +522,28 @@
       ],
       "hp": 1324,
       "mp": 1248,
-      "burst": 53259
+      "rank": 22,
+      "burst": 53232
+    },
+    {
+      "id": "liquid-metal-slime",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "魔の手",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "弱体化ブレイク小"
+      ],
+      "hp": 819,
+      "mp": 1543,
+      "rank": 23,
+      "burst": 53211
     },
     {
       "id": "serket",
@@ -482,7 +562,8 @@
       ],
       "hp": 1271,
       "mp": 1268,
-      "burst": 53196
+      "rank": 24,
+      "burst": 53168
     },
     {
       "id": "the-winter-queen",
@@ -501,10 +582,51 @@
       ],
       "hp": 1433,
       "mp": 1248,
-      "burst": 53167
+      "rank": 25,
+      "burst": 53135
     },
     {
-      "id": "dread-dragooner",
+      "id": "gem-slime",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "魔の手",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "弱体化ブレイク小"
+      ],
+      "hp": 835,
+      "mp": 1617,
+      "rank": 29,
+      "burst": 53086
+    },
+    {
+      "id": "metal-slime",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "魔の手",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "弱体化ブレイク小"
+      ],
+      "hp": 720,
+      "mp": 1602,
+      "rank": 33,
+      "burst": 52984
+    },
+    {
+      "id": "fuzzy",
       "size": "S",
       "innate": false,
       "skills": [
@@ -518,47 +640,10 @@
         "自動MP回復",
         "癒しの力"
       ],
-      "hp": 1251,
-      "mp": 1268,
-      "burst": 53143
-    },
-    {
-      "id": "nokturnus",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "賢者",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
-      ],
-      "hp": 1333,
-      "mp": 1271,
-      "burst": 53141
-    },
-    {
-      "id": "mimic",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "賢者",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "癒しの力"
-      ],
-      "hp": 1208,
-      "mp": 1242,
-      "burst": 53002
+      "hp": 1489,
+      "mp": 1407,
+      "rank": 62,
+      "burst": 51327
     }
   ],
   "families": [
@@ -1643,5 +1728,6 @@
       "traits": 103,
       "battles": 134476
     }
-  }
+  },
+  "rankedSpecies": 63
 }

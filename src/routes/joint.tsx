@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { Fragment, useState } from "react";
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { Check, Swords, Users } from "lucide-react";
 import jointData from "@/data/dqm4/JointBattle.json";
@@ -106,7 +106,8 @@ const DATA = jointData as { rule: string; rounds: number; seeds: number; familie
 const FAMILIES = DATA.families;
 
 type FarmMember = Member & { hp: number; mp: number };
-type FarmRanked = FarmMember & { burst: number };
+/** rank: the species' place among every species scored; rows between listed ranks are left out. */
+type FarmRanked = FarmMember & { burst: number; rank?: number };
 const FARM = farmData as unknown as {
   rule: string;
   /** "retail": team-by-team turn order, online trait chances, and the retail battle tables. */
@@ -658,6 +659,8 @@ function FarmingBattle() {
   const craftLabel = (key: string) => TRAITS[key]?.name ?? key;
   const supports = FARM.supports;
   const ranking = FARM.ranking;
+  // Trees whose first move is Black Light: a support in that slot is a −Res Support.
+  const blackLightTrees = new Set(FARM.skillBuckets?.find((b) => b.move === "Black Light")?.trees ?? []);
   return (
     <>
       <section className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm leading-relaxed text-chrome">
@@ -767,7 +770,9 @@ function FarmingBattle() {
         <p className="text-xs">
           Each monster takes one slot of the recommended team in turn and keeps that slot's build (skill, personality,
           crown, and traits), so this compares the monsters alone. Its best burst with the Universal burster is listed.
-          The list shows the best 25, and always every recommended support. ★ marks Tactical Trooper: the monster
+          The list shows the best 25, every recommended support, and always Metal Slime, Metal King Slime, Liquid Metal
+          Slime, Gem Slime, and Fuzzy, with . . . where ranks in between are left out. 💀 marks a −Res Support: its best slot is the Black
+          Light caster's, lowering the boss's resistances before the burst. ★ marks Tactical Trooper: the monster
           sometimes acts twice in a turn, so it can cast a second buff.
         </p>
         <div className="overflow-x-auto">
@@ -776,6 +781,9 @@ function FarmingBattle() {
               <tr>
                 <th className="py-1.5 pr-2">#</th>
                 <th className="py-1.5 pr-2">Support</th>
+                <th className="py-1.5 pr-2 text-center" title="−Res Support: casts Black Light to lower the boss's resistances">
+                  −Res Support
+                </th>
                 <th className="py-1.5 pr-2 text-center" title="Tactical Trooper: sometimes acts twice in a turn">
                   Tactical Trooper
                 </th>
@@ -790,9 +798,20 @@ function FarmingBattle() {
                 const pick = supports.some((s) => s.id === row.id);
                 // Tactical Trooper (行動回数１から２) on a small monster: sometimes two actions, so two buffs.
                 const trooper = m.traits.some((t) => t.key === "行動回数１から２" && !t.largeOnly);
+                const negRes = blackLightTrees.has(row.skills[0]);
+                const rank = row.rank ?? index + 1;
+                const previous = index > 0 ? (ranking[index - 1].rank ?? index) : 0;
                 return (
-                  <tr key={row.id} className={cn("border-t border-gold/40", pick ? "bg-gold/40" : null)}>
-                    <td className="py-1.5 pr-2 font-display font-extrabold">{index + 1}</td>
+                  <Fragment key={row.id}>
+                  {rank > previous + 1 ? (
+                    <tr className="border-t border-gold/40" aria-label="ranks left out">
+                      <td colSpan={7} className="py-1 text-center font-display font-extrabold tracking-[0.5em] text-chrome/60">
+                        . . .
+                      </td>
+                    </tr>
+                  ) : null}
+                  <tr className={cn("border-t border-gold/40", pick ? "bg-gold/40" : null)}>
+                    <td className="py-1.5 pr-2 font-display font-extrabold">{rank}</td>
                     <td className="py-1.5 pr-2">
                       <Link to="/monster" search={{ monster: m.id }} className="flex items-center gap-2 font-display font-extrabold hover:underline">
                         <MonsterSprite id={m.id} family={m.family} size={32} alt="" />
@@ -801,6 +820,9 @@ function FarmingBattle() {
                         </span>
                       </Link>
                     </td>
+                    <td className="py-1.5 pr-2 text-center text-lg leading-none">
+                      {negRes ? <span title="−Res Support: casts Black Light">💀</span> : null}
+                    </td>
                     <td className="py-1.5 pr-2 text-center text-lg leading-none text-rank">
                       {trooper ? <span title="Tactical Trooper: sometimes acts twice">★</span> : null}
                     </td>
@@ -808,6 +830,7 @@ function FarmingBattle() {
                     <td className="py-1.5 pr-2 text-right tabular-nums">{thousands(row.mp)}</td>
                     <td className="py-1.5 text-right tabular-nums">{thousands(row.burst)}</td>
                   </tr>
+                  </Fragment>
                 );
               })}
             </tbody>

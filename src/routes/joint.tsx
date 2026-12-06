@@ -91,6 +91,10 @@ type FamilyRow = {
   attacker: string;
   /** Every large monster with that Über bane, each replayed on the same supports. */
   attackers: string[];
+  /** "steps": teams act by agility, each casting its buffs, then attacking, then restoring. Absent: the older per-monster agility order. */
+  turnOrder?: "steps";
+  /** Every support was required to know Omniheal and Zing or Kazing. */
+  healRule?: boolean;
   options: SupportOption[];
 };
 
@@ -890,7 +894,7 @@ function JointBattle() {
               Attacker is the large monster whose Über …bane trait matches the boss's family. When two monsters carry
               that bane, pick either one. Pick the boss's family, then pick one or more supports to compare them: the
               three best the simulator found, and Archeagle Michelos, the support most players use, tuned the same way.{" "}
-              {hasBanes
+              {current.healRule
                 ? "Every support knows Omniheal and Zing or Kazing. "
                 : "This family is searched again soon so that every support knows Omniheal and Zing or Kazing; its current picks may lack them. "}
               The online bosses aren't in the game files, so the stand-in boss is a damage dummy: compare the teams by
@@ -1112,6 +1116,9 @@ function JointBattle() {
             multiplies them: an innate Über ×3 and a plain bane at ×2 on the accessory make ×6. If they only add up in game, the plain bane
             is worth less. A monster can carry Attack Booster III and Attack Booster IV at the same time. An accessory can't
             carry the same trait twice, though two different banes fit, and an accessory bane stacks with the monster's own.
+            {current.turnOrder === "steps"
+              ? ` Turn order (${current.label}): each round the teams act in agility order (every party and the boss is a team). Within a team, all buffs, debuffs and heals go first, then all attacks, then HP/MP restoration and leech, each step in agility order.`
+              : ` Turn order (${current.label}): this family still uses the older model, where every monster acts in its own agility order. It moves to the team-by-team order at its next re-sim.`}
           </p>
           <SearchScale searched={current.searched} label={current.label} />
           </>

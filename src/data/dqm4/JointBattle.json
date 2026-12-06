@@ -2272,16 +2272,18 @@
         "soy-soldier",
         "tyrannoceratops"
       ],
+      "turnOrder": "steps",
+      "healRule": true,
       "searched": {
         "species": 578,
         "trees": 92,
-        "teams": 13447,
-        "battles": 109592,
+        "teams": 13573,
+        "battles": 110616,
         "banePair": {
           "holders": 2,
           "trees": 317,
-          "teams": 2083,
-          "battles": 51032
+          "teams": 1999,
+          "battles": 48992
         },
         "flip": {
           "options": 10,
@@ -2293,11 +2295,11 @@
         {
           "popular": false,
           "banePair": true,
-          "damage": 6598831,
-          "error": 51340,
-          "bonus": 5.18,
-          "wipes": 0,
-          "hpLost": 2990,
+          "damage": 6467378,
+          "error": 56970,
+          "bonus": 5.16,
+          "wipes": 0.01,
+          "hpLost": 3058,
           "partyHp": 3319,
           "support": [
             {
@@ -2307,13 +2309,13 @@
               "skills": [
                 "わたぼう",
                 "全体回復",
-                "ごうけつ"
+                "破天荒"
               ],
               "personality": "Trailblazer",
-              "accessory": "crown-of-impulse",
+              "accessory": "crown-of-strength",
               "accessoryTraits": [
                 "ドラゴンキラー",
-                "休みガード小"
+                "ちからため"
               ]
             }
           ],
@@ -2338,188 +2340,188 @@
             "rows": [
               {
                 "from": 1,
-                "damage": 6490082,
-                "bonus": 5.23
+                "damage": 6397871,
+                "bonus": 5.2
               },
               {
                 "from": 2,
-                "damage": 6598831,
-                "bonus": 5.18
+                "damage": 6467378,
+                "bonus": 5.16
               },
               {
                 "from": 3,
-                "damage": 6524735,
-                "bonus": 5.19
+                "damage": 6442670,
+                "bonus": 5.1
               },
               {
                 "from": 4,
-                "damage": 6340024,
-                "bonus": 5.22
+                "damage": 6288000,
+                "bonus": 5.12
               },
               {
                 "from": 5,
-                "damage": 6105873,
-                "bonus": 5.31
+                "damage": 5951986,
+                "bonus": 5.14
               },
               {
                 "from": 6,
-                "damage": 6028422,
-                "bonus": 5.3
+                "damage": 5944397,
+                "bonus": 5.19
               },
               {
                 "from": 7,
-                "damage": 5937841,
-                "bonus": 5.41
+                "damage": 5844105,
+                "bonus": 5.33
               },
               {
                 "from": 8,
-                "damage": 5703769,
-                "bonus": 5.61
+                "damage": 5724064,
+                "bonus": 5.56
               },
               {
                 "from": 9,
-                "damage": 5294384,
-                "bonus": 5.79
+                "damage": 5088172,
+                "bonus": 5.75
               },
               {
                 "from": 10,
-                "damage": 5027830,
-                "bonus": 6.04
+                "damage": 4889844,
+                "bonus": 5.98
               },
               {
                 "from": null,
-                "damage": 4553469,
-                "bonus": 6.41
+                "damage": 4386302,
+                "bonus": 6.36
               }
             ]
           },
           "banes": {
             "attacker": {
-              "damage": 5420843,
-              "error": 49016,
-              "bonus": 5.6,
+              "damage": 5276630,
+              "error": 46465,
+              "bonus": 5.65,
               "flip": {
-                "from": 2,
+                "from": 3,
                 "rows": [
                   {
                     "from": 1,
-                    "damage": 5361824,
-                    "bonus": 5.59
+                    "damage": 5192669,
+                    "bonus": 5.7
                   },
                   {
                     "from": 2,
-                    "damage": 5420843,
-                    "bonus": 5.6
+                    "damage": 5198592,
+                    "bonus": 5.72
                   },
                   {
                     "from": 3,
-                    "damage": 5404470,
-                    "bonus": 5.56
+                    "damage": 5276630,
+                    "bonus": 5.65
                   },
                   {
                     "from": 4,
-                    "damage": 5349023,
-                    "bonus": 5.58
+                    "damage": 5194685,
+                    "bonus": 5.59
                   },
                   {
                     "from": 5,
-                    "damage": 5219634,
-                    "bonus": 5.63
+                    "damage": 5175154,
+                    "bonus": 5.65
                   },
                   {
                     "from": 6,
-                    "damage": 5175995,
-                    "bonus": 5.67
+                    "damage": 5099954,
+                    "bonus": 5.66
                   },
                   {
                     "from": 7,
-                    "damage": 5142062,
+                    "damage": 4997548,
                     "bonus": 5.62
                   },
                   {
                     "from": 8,
-                    "damage": 5092965,
-                    "bonus": 5.7
+                    "damage": 5005525,
+                    "bonus": 5.71
                   },
                   {
                     "from": 9,
-                    "damage": 4938930,
-                    "bonus": 5.79
+                    "damage": 4766542,
+                    "bonus": 5.78
                   },
                   {
                     "from": 10,
-                    "damage": 4837408,
-                    "bonus": 5.99
+                    "damage": 4656108,
+                    "bonus": 5.97
                   },
                   {
                     "from": null,
-                    "damage": 4546834,
-                    "bonus": 6.35
+                    "damage": 4408450,
+                    "bonus": 6.36
                   }
                 ]
               }
             },
             "none": {
-              "damage": 3268849,
-              "error": 30731,
-              "bonus": 5.06,
+              "damage": 3210950,
+              "error": 29081,
+              "bonus": 5.08,
               "flip": {
-                "from": 2,
+                "from": 3,
                 "rows": [
                   {
                     "from": 1,
-                    "damage": 3241238,
-                    "bonus": 5.12
+                    "damage": 3171349,
+                    "bonus": 5.17
                   },
                   {
                     "from": 2,
-                    "damage": 3268849,
-                    "bonus": 5.06
+                    "damage": 3174711,
+                    "bonus": 5.16
                   },
                   {
                     "from": 3,
-                    "damage": 3261554,
-                    "bonus": 5
+                    "damage": 3210950,
+                    "bonus": 5.08
                   },
                   {
                     "from": 4,
-                    "damage": 3199862,
+                    "damage": 3111165,
                     "bonus": 5.08
                   },
                   {
                     "from": 5,
-                    "damage": 3077581,
-                    "bonus": 5.11
-                  },
-                  {
-                    "from": 6,
-                    "damage": 2983084,
+                    "damage": 3014337,
                     "bonus": 5.12
                   },
                   {
+                    "from": 6,
+                    "damage": 2873549,
+                    "bonus": 5.11
+                  },
+                  {
                     "from": 7,
-                    "damage": 2972783,
+                    "damage": 2899114,
                     "bonus": 5.29
                   },
                   {
                     "from": 8,
-                    "damage": 2887791,
-                    "bonus": 5.51
+                    "damage": 2807428,
+                    "bonus": 5.5
                   },
                   {
                     "from": 9,
-                    "damage": 2633648,
-                    "bonus": 5.74
+                    "damage": 2574323,
+                    "bonus": 5.71
                   },
                   {
                     "from": 10,
-                    "damage": 2510317,
-                    "bonus": 5.96
+                    "damage": 2460684,
+                    "bonus": 5.95
                   },
                   {
                     "from": null,
-                    "damage": 2275986,
-                    "bonus": 6.32
+                    "damage": 2199087,
+                    "bonus": 6.35
                   }
                 ]
               }
@@ -2529,12 +2531,12 @@
         {
           "popular": false,
           "banePair": true,
-          "damage": 5954725,
-          "error": 50998,
-          "bonus": 5.04,
-          "wipes": 0.01,
-          "hpLost": 3463,
-          "partyHp": 3419,
+          "damage": 6360539,
+          "error": 58124,
+          "bonus": 5.13,
+          "wipes": 0,
+          "hpLost": 2992,
+          "partyHp": 3319,
           "support": [
             {
               "id": "tyrannoceratops",
@@ -2543,245 +2545,10 @@
               "skills": [
                 "わたぼう",
                 "全体回復",
-                "レッドソード"
+                "破天荒"
               ],
-              "personality": "Daredevil",
-              "accessory": "crown-of-impulse",
-              "accessoryTraits": [
-                "ドラゴンキラー",
-                "電撃ガード小"
-              ]
-            }
-          ],
-          "attacker": {
-            "id": "soy-soldier",
-            "size": "L",
-            "innate": false,
-            "skills": [
-              "クラッシャー",
-              "攻撃力アップ４",
-              "攻撃力アップ３"
-            ],
-            "personality": "Trailblazer",
-            "accessory": "crown-of-strength",
-            "accessoryTraits": [
-              "ドラゴンキラー",
-              "ちからため"
-            ]
-          },
-          "flip": {
-            "from": 3,
-            "rows": [
-              {
-                "from": 1,
-                "damage": 5908997,
-                "bonus": 5.04
-              },
-              {
-                "from": 2,
-                "damage": 5908963,
-                "bonus": 4.97
-              },
-              {
-                "from": 3,
-                "damage": 5954725,
-                "bonus": 5.04
-              },
-              {
-                "from": 4,
-                "damage": 5800982,
-                "bonus": 4.95
-              },
-              {
-                "from": 5,
-                "damage": 5607964,
-                "bonus": 4.94
-              },
-              {
-                "from": 6,
-                "damage": 5415883,
-                "bonus": 4.98
-              },
-              {
-                "from": 7,
-                "damage": 5378795,
-                "bonus": 5.14
-              },
-              {
-                "from": 8,
-                "damage": 5239175,
-                "bonus": 5.34
-              },
-              {
-                "from": 9,
-                "damage": 4983909,
-                "bonus": 5.52
-              },
-              {
-                "from": 10,
-                "damage": 4744099,
-                "bonus": 5.7
-              },
-              {
-                "from": null,
-                "damage": 4363381,
-                "bonus": 6.08
-              }
-            ]
-          },
-          "banes": {
-            "attacker": {
-              "damage": 5029098,
-              "error": 44900,
-              "bonus": 5.53,
-              "flip": {
-                "from": 3,
-                "rows": [
-                  {
-                    "from": 1,
-                    "damage": 4958711,
-                    "bonus": 5.55
-                  },
-                  {
-                    "from": 2,
-                    "damage": 5006610,
-                    "bonus": 5.51
-                  },
-                  {
-                    "from": 3,
-                    "damage": 5029098,
-                    "bonus": 5.53
-                  },
-                  {
-                    "from": 4,
-                    "damage": 5012771,
-                    "bonus": 5.52
-                  },
-                  {
-                    "from": 5,
-                    "damage": 4835710,
-                    "bonus": 5.53
-                  },
-                  {
-                    "from": 6,
-                    "damage": 4757415,
-                    "bonus": 5.49
-                  },
-                  {
-                    "from": 7,
-                    "damage": 4731110,
-                    "bonus": 5.4
-                  },
-                  {
-                    "from": 8,
-                    "damage": 4666402,
-                    "bonus": 5.41
-                  },
-                  {
-                    "from": 9,
-                    "damage": 4544486,
-                    "bonus": 5.43
-                  },
-                  {
-                    "from": 10,
-                    "damage": 4444676,
-                    "bonus": 5.61
-                  },
-                  {
-                    "from": null,
-                    "damage": 4275250,
-                    "bonus": 5.98
-                  }
-                ]
-              }
-            },
-            "none": {
-              "damage": 2929031,
-              "error": 24193,
-              "bonus": 5.02,
-              "flip": {
-                "from": 3,
-                "rows": [
-                  {
-                    "from": 1,
-                    "damage": 2873800,
-                    "bonus": 5.08
-                  },
-                  {
-                    "from": 2,
-                    "damage": 2874261,
-                    "bonus": 5.04
-                  },
-                  {
-                    "from": 3,
-                    "damage": 2929031,
-                    "bonus": 5.02
-                  },
-                  {
-                    "from": 4,
-                    "damage": 2856759,
-                    "bonus": 4.99
-                  },
-                  {
-                    "from": 5,
-                    "damage": 2697621,
-                    "bonus": 4.99
-                  },
-                  {
-                    "from": 6,
-                    "damage": 2662321,
-                    "bonus": 5.01
-                  },
-                  {
-                    "from": 7,
-                    "damage": 2631523,
-                    "bonus": 5.14
-                  },
-                  {
-                    "from": 8,
-                    "damage": 2564340,
-                    "bonus": 5.27
-                  },
-                  {
-                    "from": 9,
-                    "damage": 2430841,
-                    "bonus": 5.46
-                  },
-                  {
-                    "from": 10,
-                    "damage": 2362371,
-                    "bonus": 5.67
-                  },
-                  {
-                    "from": null,
-                    "damage": 2172545,
-                    "bonus": 6.02
-                  }
-                ]
-              }
-            }
-          }
-        },
-        {
-          "popular": false,
-          "damage": 5679946,
-          "error": 49745,
-          "bonus": 5.83,
-          "wipes": 0.01,
-          "hpLost": 3604,
-          "partyHp": 3087,
-          "support": [
-            {
-              "id": "gize-the-red",
-              "size": "L",
-              "innate": false,
-              "skills": [
-                "わたぼう",
-                "超回復SP",
-                "インテリ"
-              ],
-              "personality": "Daredevil",
-              "accessory": "crown-of-guile",
+              "personality": "Trailblazer",
+              "accessory": "crown-of-strength",
               "accessoryTraits": [
                 "ドラゴンキラー",
                 "ちからため"
@@ -2801,1240 +2568,7 @@
             "accessory": "crown-of-strength",
             "accessoryTraits": [
               "ドラゴンキラー",
-              "ファイターズハイ"
-            ]
-          },
-          "flip": {
-            "from": 3,
-            "rows": [
-              {
-                "from": 1,
-                "damage": 5561895,
-                "bonus": 5.84
-              },
-              {
-                "from": 2,
-                "damage": 5610035,
-                "bonus": 5.8
-              },
-              {
-                "from": 3,
-                "damage": 5679946,
-                "bonus": 5.83
-              },
-              {
-                "from": 4,
-                "damage": 5651969,
-                "bonus": 5.88
-              },
-              {
-                "from": 5,
-                "damage": 5491963,
-                "bonus": 5.85
-              },
-              {
-                "from": 6,
-                "damage": 5497632,
-                "bonus": 5.83
-              },
-              {
-                "from": 7,
-                "damage": 5404016,
-                "bonus": 5.77
-              },
-              {
-                "from": 8,
-                "damage": 5331955,
-                "bonus": 5.83
-              },
-              {
-                "from": 9,
-                "damage": 5212700,
-                "bonus": 5.94
-              },
-              {
-                "from": 10,
-                "damage": 5111922,
-                "bonus": 6.21
-              },
-              {
-                "from": null,
-                "damage": 4876712,
-                "bonus": 6.66
-              }
-            ]
-          },
-          "banes": {
-            "attacker": {
-              "damage": 5183071,
-              "error": 46300,
-              "bonus": 5.93,
-              "flip": {
-                "from": 3,
-                "rows": [
-                  {
-                    "from": 1,
-                    "damage": 5094715,
-                    "bonus": 5.95
-                  },
-                  {
-                    "from": 2,
-                    "damage": 5051607,
-                    "bonus": 5.91
-                  },
-                  {
-                    "from": 3,
-                    "damage": 5183071,
-                    "bonus": 5.93
-                  },
-                  {
-                    "from": 4,
-                    "damage": 5180115,
-                    "bonus": 5.94
-                  },
-                  {
-                    "from": 5,
-                    "damage": 5060388,
-                    "bonus": 5.96
-                  },
-                  {
-                    "from": 6,
-                    "damage": 5067286,
-                    "bonus": 5.95
-                  },
-                  {
-                    "from": 7,
-                    "damage": 5046821,
-                    "bonus": 5.95
-                  },
-                  {
-                    "from": 8,
-                    "damage": 5041800,
-                    "bonus": 5.96
-                  },
-                  {
-                    "from": 9,
-                    "damage": 4948100,
-                    "bonus": 6.01
-                  },
-                  {
-                    "from": 10,
-                    "damage": 4938645,
-                    "bonus": 6.22
-                  },
-                  {
-                    "from": null,
-                    "damage": 4870392,
-                    "bonus": 6.66
-                  }
-                ]
-              }
-            },
-            "none": {
-              "damage": 2867770,
-              "error": 24518,
-              "bonus": 5.84,
-              "flip": {
-                "from": 3,
-                "rows": [
-                  {
-                    "from": 1,
-                    "damage": 2762462,
-                    "bonus": 5.84
-                  },
-                  {
-                    "from": 2,
-                    "damage": 2803181,
-                    "bonus": 5.83
-                  },
-                  {
-                    "from": 3,
-                    "damage": 2867770,
-                    "bonus": 5.84
-                  },
-                  {
-                    "from": 4,
-                    "damage": 2855131,
-                    "bonus": 5.83
-                  },
-                  {
-                    "from": 5,
-                    "damage": 2783478,
-                    "bonus": 5.81
-                  },
-                  {
-                    "from": 6,
-                    "damage": 2710967,
-                    "bonus": 5.81
-                  },
-                  {
-                    "from": 7,
-                    "damage": 2673975,
-                    "bonus": 5.71
-                  },
-                  {
-                    "from": 8,
-                    "damage": 2660377,
-                    "bonus": 5.76
-                  },
-                  {
-                    "from": 9,
-                    "damage": 2604687,
-                    "bonus": 5.85
-                  },
-                  {
-                    "from": 10,
-                    "damage": 2548090,
-                    "bonus": 6.15
-                  },
-                  {
-                    "from": null,
-                    "damage": 2469292,
-                    "bonus": 6.56
-                  }
-                ]
-              }
-            }
-          }
-        },
-        {
-          "popular": false,
-          "damage": 5549340,
-          "error": 51038,
-          "bonus": 6.12,
-          "wipes": 0.005,
-          "hpLost": 2882,
-          "partyHp": 4412,
-          "support": [
-            {
-              "id": "nokturnus",
-              "size": "S",
-              "innate": true,
-              "skills": [
-                "プロテクト",
-                "鉄鬼軍王キラゴルド"
-              ],
-              "personality": "Professional",
-              "accessory": "crown-of-guile",
-              "accessoryTraits": [
-                "ドラゴンキラー",
-                "たいでんたいしつ"
-              ]
-            },
-            {
-              "id": "gize-the-red",
-              "size": "S",
-              "innate": true,
-              "skills": [
-                "わたぼう",
-                "超回復SP"
-              ],
-              "personality": "Professional",
-              "accessory": "crown-of-animation",
-              "accessoryTraits": [
-                "ドラゴンキラー",
-                "セラピー"
-              ]
-            }
-          ],
-          "attacker": {
-            "id": "soy-soldier",
-            "size": "L",
-            "innate": false,
-            "skills": [
-              "クラッシャー",
-              "攻撃力アップ４",
-              "攻撃力アップ３"
-            ],
-            "personality": "Trailblazer",
-            "accessory": "crown-of-strength",
-            "accessoryTraits": [
-              "ドラゴンキラー",
-              "火ブレイク小"
-            ]
-          },
-          "flip": {
-            "from": 1,
-            "rows": [
-              {
-                "from": 1,
-                "damage": 5549340,
-                "bonus": 6.12
-              },
-              {
-                "from": 2,
-                "damage": 5532022,
-                "bonus": 6.05
-              },
-              {
-                "from": 3,
-                "damage": 5525071,
-                "bonus": 6.02
-              },
-              {
-                "from": 4,
-                "damage": 5492407,
-                "bonus": 6.08
-              },
-              {
-                "from": 5,
-                "damage": 5436384,
-                "bonus": 6.08
-              },
-              {
-                "from": 6,
-                "damage": 5334756,
-                "bonus": 6.07
-              },
-              {
-                "from": 7,
-                "damage": 5314657,
-                "bonus": 6.05
-              },
-              {
-                "from": 8,
-                "damage": 5257137,
-                "bonus": 6.08
-              },
-              {
-                "from": 9,
-                "damage": 5175524,
-                "bonus": 6.26
-              },
-              {
-                "from": 10,
-                "damage": 5173183,
-                "bonus": 6.53
-              },
-              {
-                "from": null,
-                "damage": 4950951,
-                "bonus": 6.87
-              }
-            ]
-          },
-          "banes": {
-            "attacker": {
-              "damage": 5274829,
-              "error": 46944,
-              "bonus": 6.3,
-              "flip": {
-                "from": 1,
-                "rows": [
-                  {
-                    "from": 1,
-                    "damage": 5274829,
-                    "bonus": 6.3
-                  },
-                  {
-                    "from": 2,
-                    "damage": 5078052,
-                    "bonus": 6.33
-                  },
-                  {
-                    "from": 3,
-                    "damage": 5105189,
-                    "bonus": 6.32
-                  },
-                  {
-                    "from": 4,
-                    "damage": 5139893,
-                    "bonus": 6.27
-                  },
-                  {
-                    "from": 5,
-                    "damage": 5118470,
-                    "bonus": 6.29
-                  },
-                  {
-                    "from": 6,
-                    "damage": 5114285,
-                    "bonus": 6.32
-                  },
-                  {
-                    "from": 7,
-                    "damage": 5059287,
-                    "bonus": 6.28
-                  },
-                  {
-                    "from": 8,
-                    "damage": 5073146,
-                    "bonus": 6.28
-                  },
-                  {
-                    "from": 9,
-                    "damage": 4985153,
-                    "bonus": 6.37
-                  },
-                  {
-                    "from": 10,
-                    "damage": 4945662,
-                    "bonus": 6.53
-                  },
-                  {
-                    "from": null,
-                    "damage": 4917676,
-                    "bonus": 6.91
-                  }
-                ]
-              }
-            },
-            "none": {
-              "damage": 2814088,
-              "error": 25729,
-              "bonus": 6.1,
-              "flip": {
-                "from": 2,
-                "rows": [
-                  {
-                    "from": 1,
-                    "damage": 2785116,
-                    "bonus": 6.1
-                  },
-                  {
-                    "from": 2,
-                    "damage": 2814088,
-                    "bonus": 6.1
-                  },
-                  {
-                    "from": 3,
-                    "damage": 2770461,
-                    "bonus": 6.09
-                  },
-                  {
-                    "from": 4,
-                    "damage": 2805595,
-                    "bonus": 6.1
-                  },
-                  {
-                    "from": 5,
-                    "damage": 2737003,
-                    "bonus": 6.1
-                  },
-                  {
-                    "from": 6,
-                    "damage": 2747580,
-                    "bonus": 6.06
-                  },
-                  {
-                    "from": 7,
-                    "damage": 2694646,
-                    "bonus": 6.04
-                  },
-                  {
-                    "from": 8,
-                    "damage": 2677250,
-                    "bonus": 6.08
-                  },
-                  {
-                    "from": 9,
-                    "damage": 2624386,
-                    "bonus": 6.26
-                  },
-                  {
-                    "from": 10,
-                    "damage": 2571983,
-                    "bonus": 6.52
-                  },
-                  {
-                    "from": null,
-                    "damage": 2502521,
-                    "bonus": 6.86
-                  }
-                ]
-              }
-            }
-          }
-        },
-        {
-          "popular": false,
-          "damage": 5489729,
-          "error": 52704,
-          "bonus": 6.23,
-          "wipes": 0,
-          "hpLost": 2968,
-          "partyHp": 4340,
-          "support": [
-            {
-              "id": "nokturnus",
-              "size": "S",
-              "innate": false,
-              "skills": [
-                "全体回復",
-                "賢者",
-                "ラーミア"
-              ],
-              "personality": "Professional",
-              "accessory": "crown-of-animation",
-              "accessoryTraits": [
-                "ドラゴンキラー",
-                "火ガード小"
-              ]
-            },
-            {
-              "id": "headless-horseman",
-              "size": "S",
-              "innate": true,
-              "skills": [
-                "わたぼう",
-                "超回復SP"
-              ],
-              "personality": "Professional",
-              "accessory": "crown-of-tempo",
-              "accessoryTraits": [
-                "ドラゴンキラー",
-                "電撃のコツ"
-              ]
-            }
-          ],
-          "attacker": {
-            "id": "soy-soldier",
-            "size": "L",
-            "innate": false,
-            "skills": [
-              "クラッシャー",
-              "攻撃力アップ４",
-              "攻撃力アップ３"
-            ],
-            "personality": "Trailblazer",
-            "accessory": "crown-of-strength",
-            "accessoryTraits": [
-              "ドラゴンキラー",
-              "会心率アップ大"
-            ]
-          },
-          "flip": {
-            "from": 3,
-            "rows": [
-              {
-                "from": 1,
-                "damage": 5441334,
-                "bonus": 6.28
-              },
-              {
-                "from": 2,
-                "damage": 5469325,
-                "bonus": 6.25
-              },
-              {
-                "from": 3,
-                "damage": 5489729,
-                "bonus": 6.23
-              },
-              {
-                "from": 4,
-                "damage": 5356208,
-                "bonus": 6.15
-              },
-              {
-                "from": 5,
-                "damage": 5392744,
-                "bonus": 6.15
-              },
-              {
-                "from": 6,
-                "damage": 5365320,
-                "bonus": 6.17
-              },
-              {
-                "from": 7,
-                "damage": 5330899,
-                "bonus": 6.17
-              },
-              {
-                "from": 8,
-                "damage": 5253838,
-                "bonus": 6.17
-              },
-              {
-                "from": 9,
-                "damage": 5184507,
-                "bonus": 6.21
-              },
-              {
-                "from": 10,
-                "damage": 5118505,
-                "bonus": 6.4
-              },
-              {
-                "from": null,
-                "damage": 5031590,
-                "bonus": 6.76
-              }
-            ]
-          },
-          "banes": {
-            "attacker": {
-              "damage": 5234046,
-              "error": 45054,
-              "bonus": 6.39,
-              "flip": {
-                "from": 2,
-                "rows": [
-                  {
-                    "from": 1,
-                    "damage": 5208381,
-                    "bonus": 6.44
-                  },
-                  {
-                    "from": 2,
-                    "damage": 5234046,
-                    "bonus": 6.39
-                  },
-                  {
-                    "from": 3,
-                    "damage": 5228212,
-                    "bonus": 6.41
-                  },
-                  {
-                    "from": 4,
-                    "damage": 5096836,
-                    "bonus": 6.33
-                  },
-                  {
-                    "from": 5,
-                    "damage": 5095709,
-                    "bonus": 6.33
-                  },
-                  {
-                    "from": 6,
-                    "damage": 5102031,
-                    "bonus": 6.31
-                  },
-                  {
-                    "from": 7,
-                    "damage": 5094501,
-                    "bonus": 6.35
-                  },
-                  {
-                    "from": 8,
-                    "damage": 5093483,
-                    "bonus": 6.32
-                  },
-                  {
-                    "from": 9,
-                    "damage": 5029984,
-                    "bonus": 6.35
-                  },
-                  {
-                    "from": 10,
-                    "damage": 4986744,
-                    "bonus": 6.4
-                  },
-                  {
-                    "from": null,
-                    "damage": 4982901,
-                    "bonus": 6.73
-                  }
-                ]
-              }
-            },
-            "none": {
-              "damage": 2754969,
-              "error": 25504,
-              "bonus": 6.23,
-              "flip": {
-                "from": 1,
-                "rows": [
-                  {
-                    "from": 1,
-                    "damage": 2754969,
-                    "bonus": 6.23
-                  },
-                  {
-                    "from": 2,
-                    "damage": 2751196,
-                    "bonus": 6.26
-                  },
-                  {
-                    "from": 3,
-                    "damage": 2721757,
-                    "bonus": 6.22
-                  },
-                  {
-                    "from": 4,
-                    "damage": 2724780,
-                    "bonus": 6.18
-                  },
-                  {
-                    "from": 5,
-                    "damage": 2710509,
-                    "bonus": 6.2
-                  },
-                  {
-                    "from": 6,
-                    "damage": 2685150,
-                    "bonus": 6.18
-                  },
-                  {
-                    "from": 7,
-                    "damage": 2665375,
-                    "bonus": 6.21
-                  },
-                  {
-                    "from": 8,
-                    "damage": 2627516,
-                    "bonus": 6.2
-                  },
-                  {
-                    "from": 9,
-                    "damage": 2577926,
-                    "bonus": 6.25
-                  },
-                  {
-                    "from": 10,
-                    "damage": 2558770,
-                    "bonus": 6.44
-                  },
-                  {
-                    "from": null,
-                    "damage": 2537511,
-                    "bonus": 6.8
-                  }
-                ]
-              }
-            }
-          }
-        },
-        {
-          "popular": false,
-          "damage": 5435990,
-          "error": 44234,
-          "bonus": 5.87,
-          "wipes": 0.01,
-          "hpLost": 3103,
-          "partyHp": 3124,
-          "support": [
-            {
-              "id": "gize-the-red",
-              "size": "L",
-              "innate": false,
-              "skills": [
-                "わたぼう",
-                "超回復SP",
-                "インテリ"
-              ],
-              "personality": "Daredevil",
-              "accessory": "crown-of-guile",
-              "accessoryTraits": [
-                "ドラゴンキラー",
-                "ちからため"
-              ]
-            }
-          ],
-          "attacker": {
-            "id": "tyrannoceratops",
-            "size": "L",
-            "innate": false,
-            "skills": [
-              "クラッシャー",
-              "攻撃力アップ４",
-              "攻撃力アップ３"
-            ],
-            "personality": "Trailblazer",
-            "accessory": "crown-of-strength",
-            "accessoryTraits": [
-              "ドラゴンキラー",
-              "ファイターズハイ"
-            ]
-          },
-          "flip": {
-            "from": 3,
-            "rows": [
-              {
-                "from": 1,
-                "damage": 5379036,
-                "bonus": 5.86
-              },
-              {
-                "from": 2,
-                "damage": 5313088,
-                "bonus": 5.89
-              },
-              {
-                "from": 3,
-                "damage": 5435990,
-                "bonus": 5.87
-              },
-              {
-                "from": 4,
-                "damage": 5407303,
-                "bonus": 5.83
-              },
-              {
-                "from": 5,
-                "damage": 5231392,
-                "bonus": 5.88
-              },
-              {
-                "from": 6,
-                "damage": 5217861,
-                "bonus": 5.85
-              },
-              {
-                "from": 7,
-                "damage": 5098837,
-                "bonus": 5.76
-              },
-              {
-                "from": 8,
-                "damage": 4985218,
-                "bonus": 5.76
-              },
-              {
-                "from": 9,
-                "damage": 4797368,
-                "bonus": 5.85
-              },
-              {
-                "from": 10,
-                "damage": 4741222,
-                "bonus": 6.12
-              },
-              {
-                "from": null,
-                "damage": 4537392,
-                "bonus": 6.49
-              }
-            ]
-          },
-          "banes": {
-            "attacker": {
-              "damage": 4906319,
-              "error": 42877,
-              "bonus": 5.91,
-              "flip": {
-                "from": 3,
-                "rows": [
-                  {
-                    "from": 1,
-                    "damage": 4865744,
-                    "bonus": 5.93
-                  },
-                  {
-                    "from": 2,
-                    "damage": 4814196,
-                    "bonus": 5.94
-                  },
-                  {
-                    "from": 3,
-                    "damage": 4906319,
-                    "bonus": 5.91
-                  },
-                  {
-                    "from": 4,
-                    "damage": 4884535,
-                    "bonus": 5.89
-                  },
-                  {
-                    "from": 5,
-                    "damage": 4864654,
-                    "bonus": 5.93
-                  },
-                  {
-                    "from": 6,
-                    "damage": 4808214,
-                    "bonus": 5.9
-                  },
-                  {
-                    "from": 7,
-                    "damage": 4865342,
-                    "bonus": 5.92
-                  },
-                  {
-                    "from": 8,
-                    "damage": 4762627,
-                    "bonus": 5.91
-                  },
-                  {
-                    "from": 9,
-                    "damage": 4718259,
-                    "bonus": 5.97
-                  },
-                  {
-                    "from": 10,
-                    "damage": 4682662,
-                    "bonus": 6.14
-                  },
-                  {
-                    "from": null,
-                    "damage": 4578552,
-                    "bonus": 6.49
-                  }
-                ]
-              }
-            },
-            "none": {
-              "damage": 2756096,
-              "error": 24872,
-              "bonus": 5.88,
-              "flip": {
-                "from": 3,
-                "rows": [
-                  {
-                    "from": 1,
-                    "damage": 2627292,
-                    "bonus": 5.88
-                  },
-                  {
-                    "from": 2,
-                    "damage": 2660732,
-                    "bonus": 5.88
-                  },
-                  {
-                    "from": 3,
-                    "damage": 2756096,
-                    "bonus": 5.88
-                  },
-                  {
-                    "from": 4,
-                    "damage": 2749633,
-                    "bonus": 5.9
-                  },
-                  {
-                    "from": 5,
-                    "damage": 2637523,
-                    "bonus": 5.92
-                  },
-                  {
-                    "from": 6,
-                    "damage": 2635365,
-                    "bonus": 5.9
-                  },
-                  {
-                    "from": 7,
-                    "damage": 2595100,
-                    "bonus": 5.77
-                  },
-                  {
-                    "from": 8,
-                    "damage": 2547852,
-                    "bonus": 5.77
-                  },
-                  {
-                    "from": 9,
-                    "damage": 2451411,
-                    "bonus": 5.87
-                  },
-                  {
-                    "from": 10,
-                    "damage": 2421961,
-                    "bonus": 6.13
-                  },
-                  {
-                    "from": null,
-                    "damage": 2289027,
-                    "bonus": 6.51
-                  }
-                ]
-              }
-            }
-          }
-        },
-        {
-          "popular": false,
-          "damage": 5392821,
-          "error": 44966,
-          "bonus": 6.26,
-          "wipes": 0,
-          "hpLost": 2499,
-          "partyHp": 4449,
-          "support": [
-            {
-              "id": "nokturnus",
-              "size": "S",
-              "innate": true,
-              "skills": [
-                "プロテクト",
-                "鉄鬼軍王キラゴルド"
-              ],
-              "personality": "Professional",
-              "accessory": "crown-of-guile",
-              "accessoryTraits": [
-                "ドラゴンキラー",
-                "たいでんたいしつ"
-              ]
-            },
-            {
-              "id": "gize-the-red",
-              "size": "S",
-              "innate": true,
-              "skills": [
-                "わたぼう",
-                "超回復SP"
-              ],
-              "personality": "Professional",
-              "accessory": "crown-of-animation",
-              "accessoryTraits": [
-                "ドラゴンキラー",
-                "セラピー"
-              ]
-            }
-          ],
-          "attacker": {
-            "id": "tyrannoceratops",
-            "size": "L",
-            "innate": false,
-            "skills": [
-              "クラッシャー",
-              "攻撃力アップ４",
-              "攻撃力アップ３"
-            ],
-            "personality": "Trailblazer",
-            "accessory": "crown-of-strength",
-            "accessoryTraits": [
-              "ドラゴンキラー",
-              "火ブレイク小"
-            ]
-          },
-          "flip": {
-            "from": 3,
-            "rows": [
-              {
-                "from": 1,
-                "damage": 5301139,
-                "bonus": 6.29
-              },
-              {
-                "from": 2,
-                "damage": 5356541,
-                "bonus": 6.25
-              },
-              {
-                "from": 3,
-                "damage": 5392821,
-                "bonus": 6.26
-              },
-              {
-                "from": 4,
-                "damage": 5274811,
-                "bonus": 6.26
-              },
-              {
-                "from": 5,
-                "damage": 5173650,
-                "bonus": 6.26
-              },
-              {
-                "from": 6,
-                "damage": 5262900,
-                "bonus": 6.29
-              },
-              {
-                "from": 7,
-                "damage": 5147627,
-                "bonus": 6.22
-              },
-              {
-                "from": 8,
-                "damage": 5037768,
-                "bonus": 6.26
-              },
-              {
-                "from": 9,
-                "damage": 4956723,
-                "bonus": 6.41
-              },
-              {
-                "from": 10,
-                "damage": 4923365,
-                "bonus": 6.68
-              },
-              {
-                "from": null,
-                "damage": 4784999,
-                "bonus": 7.06
-              }
-            ]
-          },
-          "banes": {
-            "attacker": {
-              "damage": 5009663,
-              "error": 45470,
-              "bonus": 6.49,
-              "flip": {
-                "from": 7,
-                "rows": [
-                  {
-                    "from": 1,
-                    "damage": 4936669,
-                    "bonus": 6.53
-                  },
-                  {
-                    "from": 2,
-                    "damage": 4942051,
-                    "bonus": 6.46
-                  },
-                  {
-                    "from": 3,
-                    "damage": 5001688,
-                    "bonus": 6.54
-                  },
-                  {
-                    "from": 4,
-                    "damage": 4999982,
-                    "bonus": 6.47
-                  },
-                  {
-                    "from": 5,
-                    "damage": 4885492,
-                    "bonus": 6.51
-                  },
-                  {
-                    "from": 6,
-                    "damage": 4958099,
-                    "bonus": 6.51
-                  },
-                  {
-                    "from": 7,
-                    "damage": 5009663,
-                    "bonus": 6.49
-                  },
-                  {
-                    "from": 8,
-                    "damage": 4922940,
-                    "bonus": 6.5
-                  },
-                  {
-                    "from": 9,
-                    "damage": 4831866,
-                    "bonus": 6.59
-                  },
-                  {
-                    "from": 10,
-                    "damage": 4799205,
-                    "bonus": 6.76
-                  },
-                  {
-                    "from": null,
-                    "damage": 4694415,
-                    "bonus": 7.14
-                  }
-                ]
-              }
-            },
-            "none": {
-              "damage": 2689116,
-              "error": 21531,
-              "bonus": 6.36,
-              "flip": {
-                "from": 1,
-                "rows": [
-                  {
-                    "from": 1,
-                    "damage": 2689116,
-                    "bonus": 6.36
-                  },
-                  {
-                    "from": 2,
-                    "damage": 2634312,
-                    "bonus": 6.31
-                  },
-                  {
-                    "from": 3,
-                    "damage": 2623401,
-                    "bonus": 6.27
-                  },
-                  {
-                    "from": 4,
-                    "damage": 2630508,
-                    "bonus": 6.29
-                  },
-                  {
-                    "from": 5,
-                    "damage": 2577564,
-                    "bonus": 6.28
-                  },
-                  {
-                    "from": 6,
-                    "damage": 2582254,
-                    "bonus": 6.33
-                  },
-                  {
-                    "from": 7,
-                    "damage": 2537202,
-                    "bonus": 6.28
-                  },
-                  {
-                    "from": 8,
-                    "damage": 2520157,
-                    "bonus": 6.33
-                  },
-                  {
-                    "from": 9,
-                    "damage": 2466905,
-                    "bonus": 6.48
-                  },
-                  {
-                    "from": 10,
-                    "damage": 2470338,
-                    "bonus": 6.76
-                  },
-                  {
-                    "from": null,
-                    "damage": 2382433,
-                    "bonus": 7.12
-                  }
-                ]
-              }
-            }
-          }
-        },
-        {
-          "popular": false,
-          "damage": 5365049,
-          "error": 45033,
-          "bonus": 6.49,
-          "wipes": 0,
-          "hpLost": 2721,
-          "partyHp": 4377,
-          "support": [
-            {
-              "id": "nokturnus",
-              "size": "S",
-              "innate": false,
-              "skills": [
-                "全体回復",
-                "賢者",
-                "ラーミア"
-              ],
-              "personality": "Professional",
-              "accessory": "crown-of-animation",
-              "accessoryTraits": [
-                "ドラゴンキラー",
-                "火ガード小"
-              ]
-            },
-            {
-              "id": "headless-horseman",
-              "size": "S",
-              "innate": true,
-              "skills": [
-                "わたぼう",
-                "超回復SP"
-              ],
-              "personality": "Professional",
-              "accessory": "crown-of-tempo",
-              "accessoryTraits": [
-                "ドラゴンキラー",
-                "電撃のコツ"
-              ]
-            }
-          ],
-          "attacker": {
-            "id": "tyrannoceratops",
-            "size": "L",
-            "innate": false,
-            "skills": [
-              "クラッシャー",
-              "攻撃力アップ４",
-              "攻撃力アップ３"
-            ],
-            "personality": "Trailblazer",
-            "accessory": "crown-of-strength",
-            "accessoryTraits": [
-              "ドラゴンキラー",
-              "会心率アップ大"
+              "背水の陣"
             ]
           },
           "flip": {
@@ -4042,188 +2576,1686 @@
             "rows": [
               {
                 "from": 1,
-                "damage": 5316072,
-                "bonus": 6.46
+                "damage": 6309176,
+                "bonus": 5.15
               },
               {
                 "from": 2,
-                "damage": 5365049,
-                "bonus": 6.49
+                "damage": 6360539,
+                "bonus": 5.13
               },
               {
                 "from": 3,
-                "damage": 5346540,
-                "bonus": 6.44
+                "damage": 6224705,
+                "bonus": 5.03
               },
               {
                 "from": 4,
-                "damage": 5238371,
-                "bonus": 6.37
+                "damage": 6076971,
+                "bonus": 4.98
               },
               {
                 "from": 5,
-                "damage": 5190404,
-                "bonus": 6.37
+                "damage": 5807004,
+                "bonus": 4.98
               },
               {
                 "from": 6,
-                "damage": 5189763,
-                "bonus": 6.35
+                "damage": 5731657,
+                "bonus": 4.99
               },
               {
                 "from": 7,
-                "damage": 5042259,
-                "bonus": 6.34
+                "damage": 5618037,
+                "bonus": 5.06
               },
               {
                 "from": 8,
-                "damage": 4988425,
-                "bonus": 6.33
+                "damage": 5453568,
+                "bonus": 5.22
               },
               {
                 "from": 9,
-                "damage": 4950715,
-                "bonus": 6.38
+                "damage": 5066232,
+                "bonus": 5.38
               },
               {
                 "from": 10,
-                "damage": 4927431,
-                "bonus": 6.57
+                "damage": 4851352,
+                "bonus": 5.56
               },
               {
                 "from": null,
-                "damage": 4916062,
-                "bonus": 6.95
+                "damage": 4378217,
+                "bonus": 5.91
               }
             ]
           },
           "banes": {
             "attacker": {
-              "damage": 5082209,
-              "error": 49572,
-              "bonus": 6.64,
+              "damage": 5334745,
+              "error": 44698,
+              "bonus": 5.58,
               "flip": {
-                "from": 3,
+                "from": 2,
                 "rows": [
                   {
                     "from": 1,
-                    "damage": 5073434,
-                    "bonus": 6.66
+                    "damage": 5315447,
+                    "bonus": 5.6
                   },
                   {
                     "from": 2,
-                    "damage": 5080862,
-                    "bonus": 6.65
+                    "damage": 5334745,
+                    "bonus": 5.58
                   },
                   {
                     "from": 3,
-                    "damage": 5082209,
-                    "bonus": 6.64
+                    "damage": 5267112,
+                    "bonus": 5.5
                   },
                   {
                     "from": 4,
-                    "damage": 5066674,
-                    "bonus": 6.6
+                    "damage": 5173589,
+                    "bonus": 5.45
                   },
                   {
                     "from": 5,
-                    "damage": 5036722,
-                    "bonus": 6.55
+                    "damage": 5013480,
+                    "bonus": 5.46
                   },
                   {
                     "from": 6,
-                    "damage": 5063572,
-                    "bonus": 6.57
+                    "damage": 4948547,
+                    "bonus": 5.42
                   },
                   {
                     "from": 7,
-                    "damage": 4965174,
-                    "bonus": 6.57
+                    "damage": 4905083,
+                    "bonus": 5.36
                   },
                   {
                     "from": 8,
-                    "damage": 4920254,
-                    "bonus": 6.57
+                    "damage": 4877678,
+                    "bonus": 5.34
                   },
                   {
                     "from": 9,
-                    "damage": 4890110,
-                    "bonus": 6.58
+                    "damage": 4690135,
+                    "bonus": 5.4
                   },
                   {
                     "from": 10,
-                    "damage": 4905727,
-                    "bonus": 6.61
+                    "damage": 4612789,
+                    "bonus": 5.55
                   },
                   {
                     "from": null,
-                    "damage": 4921165,
-                    "bonus": 6.98
+                    "damage": 4349587,
+                    "bonus": 5.9
                   }
                 ]
               }
             },
             "none": {
-              "damage": 2691437,
-              "error": 23498,
+              "damage": 3172465,
+              "error": 26903,
+              "bonus": 5.1,
+              "flip": {
+                "from": 2,
+                "rows": [
+                  {
+                    "from": 1,
+                    "damage": 3118000,
+                    "bonus": 5.1
+                  },
+                  {
+                    "from": 2,
+                    "damage": 3172465,
+                    "bonus": 5.1
+                  },
+                  {
+                    "from": 3,
+                    "damage": 3113594,
+                    "bonus": 5.06
+                  },
+                  {
+                    "from": 4,
+                    "damage": 3085648,
+                    "bonus": 5.02
+                  },
+                  {
+                    "from": 5,
+                    "damage": 2889854,
+                    "bonus": 5.03
+                  },
+                  {
+                    "from": 6,
+                    "damage": 2876639,
+                    "bonus": 4.98
+                  },
+                  {
+                    "from": 7,
+                    "damage": 2832374,
+                    "bonus": 5.08
+                  },
+                  {
+                    "from": 8,
+                    "damage": 2738371,
+                    "bonus": 5.25
+                  },
+                  {
+                    "from": 9,
+                    "damage": 2547777,
+                    "bonus": 5.41
+                  },
+                  {
+                    "from": 10,
+                    "damage": 2471443,
+                    "bonus": 5.6
+                  },
+                  {
+                    "from": null,
+                    "damage": 2239145,
+                    "bonus": 5.94
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "popular": false,
+          "damage": 5571455,
+          "error": 50799,
+          "bonus": 6.07,
+          "wipes": 0,
+          "hpLost": 3272,
+          "partyHp": 4394,
+          "support": [
+            {
+              "id": "dark-sabrecat",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "超回復SP",
+                "ジェネラル"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "ドラゴンキラー",
+                "マヒ攻撃"
+              ]
+            },
+            {
+              "id": "tyriant",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "わたぼう",
+                "全体回復"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "ドラゴンキラー",
+                "呪文会心率アップ小"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "soy-soldier",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "ドラゴンキラー",
+              "物質キラー"
+            ]
+          },
+          "flip": {
+            "from": 1,
+            "rows": [
+              {
+                "from": 1,
+                "damage": 5571455,
+                "bonus": 6.07
+              },
+              {
+                "from": 2,
+                "damage": 5524357,
+                "bonus": 6.01
+              },
+              {
+                "from": 3,
+                "damage": 5534175,
+                "bonus": 5.99
+              },
+              {
+                "from": 4,
+                "damage": 5415442,
+                "bonus": 6.01
+              },
+              {
+                "from": 5,
+                "damage": 5344446,
+                "bonus": 6.04
+              },
+              {
+                "from": 6,
+                "damage": 5237097,
+                "bonus": 6.04
+              },
+              {
+                "from": 7,
+                "damage": 5232179,
+                "bonus": 6.05
+              },
+              {
+                "from": 8,
+                "damage": 5112754,
+                "bonus": 6.06
+              },
+              {
+                "from": 9,
+                "damage": 4991730,
+                "bonus": 6.12
+              },
+              {
+                "from": 10,
+                "damage": 4934507,
+                "bonus": 6.31
+              },
+              {
+                "from": null,
+                "damage": 4803424,
+                "bonus": 6.65
+              }
+            ]
+          },
+          "banes": {
+            "attacker": {
+              "damage": 5135424,
+              "error": 49406,
+              "bonus": 6.11,
+              "flip": {
+                "from": 1,
+                "rows": [
+                  {
+                    "from": 1,
+                    "damage": 5135424,
+                    "bonus": 6.11
+                  },
+                  {
+                    "from": 2,
+                    "damage": 5061625,
+                    "bonus": 6.16
+                  },
+                  {
+                    "from": 3,
+                    "damage": 5119398,
+                    "bonus": 6.08
+                  },
+                  {
+                    "from": 4,
+                    "damage": 5114419,
+                    "bonus": 6.11
+                  },
+                  {
+                    "from": 5,
+                    "damage": 5084667,
+                    "bonus": 6.13
+                  },
+                  {
+                    "from": 6,
+                    "damage": 4983435,
+                    "bonus": 6.13
+                  },
+                  {
+                    "from": 7,
+                    "damage": 4927053,
+                    "bonus": 6.12
+                  },
+                  {
+                    "from": 8,
+                    "damage": 4963653,
+                    "bonus": 6.16
+                  },
+                  {
+                    "from": 9,
+                    "damage": 4897190,
+                    "bonus": 6.21
+                  },
+                  {
+                    "from": 10,
+                    "damage": 4871663,
+                    "bonus": 6.31
+                  },
+                  {
+                    "from": null,
+                    "damage": 4835648,
+                    "bonus": 6.64
+                  }
+                ]
+              }
+            },
+            "none": {
+              "damage": 2807616,
+              "error": 25092,
+              "bonus": 6.03,
+              "flip": {
+                "from": 1,
+                "rows": [
+                  {
+                    "from": 1,
+                    "damage": 2807616,
+                    "bonus": 6.03
+                  },
+                  {
+                    "from": 2,
+                    "damage": 2773020,
+                    "bonus": 6.01
+                  },
+                  {
+                    "from": 3,
+                    "damage": 2801634,
+                    "bonus": 6.02
+                  },
+                  {
+                    "from": 4,
+                    "damage": 2751688,
+                    "bonus": 6.01
+                  },
+                  {
+                    "from": 5,
+                    "damage": 2697029,
+                    "bonus": 6.01
+                  },
+                  {
+                    "from": 6,
+                    "damage": 2657992,
+                    "bonus": 6.01
+                  },
+                  {
+                    "from": 7,
+                    "damage": 2666051,
+                    "bonus": 6.04
+                  },
+                  {
+                    "from": 8,
+                    "damage": 2581713,
+                    "bonus": 6.05
+                  },
+                  {
+                    "from": 9,
+                    "damage": 2520732,
+                    "bonus": 6.1
+                  },
+                  {
+                    "from": 10,
+                    "damage": 2511517,
+                    "bonus": 6.27
+                  },
+                  {
+                    "from": null,
+                    "damage": 2431080,
+                    "bonus": 6.64
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "popular": false,
+          "damage": 5450984,
+          "error": 50216,
+          "bonus": 6.29,
+          "wipes": 0,
+          "hpLost": 3424,
+          "partyHp": 4113,
+          "support": [
+            {
+              "id": "tyriant",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "神秘",
+                "ラーミア"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-alacrity",
+              "accessoryTraits": [
+                "ドラゴンキラー",
+                "ピンチで会心"
+              ]
+            },
+            {
+              "id": "dread-dragooner",
+              "size": "S",
+              "innate": false,
+              "skills": [
+                "賢者",
+                "超回復SP",
+                "慈愛"
+              ],
+              "personality": "Trailblazer",
+              "accessory": "crown-of-warding",
+              "accessoryTraits": [
+                "ドラゴンキラー",
+                "幻惑ブレイク小"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "soy-soldier",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "ドラゴンキラー",
+              "ヘロヘロボディ"
+            ]
+          },
+          "flip": {
+            "from": 3,
+            "rows": [
+              {
+                "from": 1,
+                "damage": 5408698,
+                "bonus": 6.29
+              },
+              {
+                "from": 2,
+                "damage": 5392776,
+                "bonus": 6.33
+              },
+              {
+                "from": 3,
+                "damage": 5450984,
+                "bonus": 6.29
+              },
+              {
+                "from": 4,
+                "damage": 5311782,
+                "bonus": 6.26
+              },
+              {
+                "from": 5,
+                "damage": 5243956,
+                "bonus": 6.18
+              },
+              {
+                "from": 6,
+                "damage": 5220470,
+                "bonus": 6.16
+              },
+              {
+                "from": 7,
+                "damage": 5107783,
+                "bonus": 6.16
+              },
+              {
+                "from": 8,
+                "damage": 5056156,
+                "bonus": 6.13
+              },
+              {
+                "from": 9,
+                "damage": 5004406,
+                "bonus": 6.19
+              },
+              {
+                "from": 10,
+                "damage": 4944364,
+                "bonus": 6.33
+              },
+              {
+                "from": null,
+                "damage": 4815447,
+                "bonus": 6.64
+              }
+            ]
+          },
+          "banes": {
+            "attacker": {
+              "damage": 5164940,
+              "error": 53851,
+              "bonus": 6.41,
+              "flip": {
+                "from": 2,
+                "rows": [
+                  {
+                    "from": 1,
+                    "damage": 5099982,
+                    "bonus": 6.36
+                  },
+                  {
+                    "from": 2,
+                    "damage": 5164940,
+                    "bonus": 6.41
+                  },
+                  {
+                    "from": 3,
+                    "damage": 5143593,
+                    "bonus": 6.41
+                  },
+                  {
+                    "from": 4,
+                    "damage": 5080350,
+                    "bonus": 6.39
+                  },
+                  {
+                    "from": 5,
+                    "damage": 5022921,
+                    "bonus": 6.28
+                  },
+                  {
+                    "from": 6,
+                    "damage": 4937496,
+                    "bonus": 6.28
+                  },
+                  {
+                    "from": 7,
+                    "damage": 4969897,
+                    "bonus": 6.25
+                  },
+                  {
+                    "from": 8,
+                    "damage": 4909668,
+                    "bonus": 6.27
+                  },
+                  {
+                    "from": 9,
+                    "damage": 4904314,
+                    "bonus": 6.31
+                  },
+                  {
+                    "from": 10,
+                    "damage": 4879179,
+                    "bonus": 6.4
+                  },
+                  {
+                    "from": null,
+                    "damage": 4836950,
+                    "bonus": 6.66
+                  }
+                ]
+              }
+            },
+            "none": {
+              "damage": 2752022,
+              "error": 27050,
+              "bonus": 6.28,
+              "flip": {
+                "from": 3,
+                "rows": [
+                  {
+                    "from": 1,
+                    "damage": 2747969,
+                    "bonus": 6.29
+                  },
+                  {
+                    "from": 2,
+                    "damage": 2732565,
+                    "bonus": 6.29
+                  },
+                  {
+                    "from": 3,
+                    "damage": 2752022,
+                    "bonus": 6.28
+                  },
+                  {
+                    "from": 4,
+                    "damage": 2747486,
+                    "bonus": 6.2
+                  },
+                  {
+                    "from": 5,
+                    "damage": 2664927,
+                    "bonus": 6.18
+                  },
+                  {
+                    "from": 6,
+                    "damage": 2645747,
+                    "bonus": 6.13
+                  },
+                  {
+                    "from": 7,
+                    "damage": 2624996,
+                    "bonus": 6.15
+                  },
+                  {
+                    "from": 8,
+                    "damage": 2595054,
+                    "bonus": 6.1
+                  },
+                  {
+                    "from": 9,
+                    "damage": 2522159,
+                    "bonus": 6.17
+                  },
+                  {
+                    "from": 10,
+                    "damage": 2502724,
+                    "bonus": 6.3
+                  },
+                  {
+                    "from": null,
+                    "damage": 2456973,
+                    "bonus": 6.6
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "popular": false,
+          "damage": 5424606,
+          "error": 43684,
+          "bonus": 6.25,
+          "wipes": 0,
+          "hpLost": 2997,
+          "partyHp": 4431,
+          "support": [
+            {
+              "id": "dark-sabrecat",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "超回復SP",
+                "ジェネラル"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "ドラゴンキラー",
+                "マヒ攻撃"
+              ]
+            },
+            {
+              "id": "tyriant",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "わたぼう",
+                "全体回復"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "ドラゴンキラー",
+                "呪文会心率アップ小"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "tyrannoceratops",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "ドラゴンキラー",
+              "物質キラー"
+            ]
+          },
+          "flip": {
+            "from": 2,
+            "rows": [
+              {
+                "from": 1,
+                "damage": 5404675,
+                "bonus": 6.22
+              },
+              {
+                "from": 2,
+                "damage": 5424606,
+                "bonus": 6.25
+              },
+              {
+                "from": 3,
+                "damage": 5314721,
+                "bonus": 6.23
+              },
+              {
+                "from": 4,
+                "damage": 5269509,
+                "bonus": 6.29
+              },
+              {
+                "from": 5,
+                "damage": 5199507,
+                "bonus": 6.29
+              },
+              {
+                "from": 6,
+                "damage": 5130656,
+                "bonus": 6.27
+              },
+              {
+                "from": 7,
+                "damage": 5108343,
+                "bonus": 6.26
+              },
+              {
+                "from": 8,
+                "damage": 4980466,
+                "bonus": 6.29
+              },
+              {
+                "from": 9,
+                "damage": 4814934,
+                "bonus": 6.35
+              },
+              {
+                "from": 10,
+                "damage": 4756891,
+                "bonus": 6.52
+              },
+              {
+                "from": null,
+                "damage": 4637208,
+                "bonus": 6.9
+              }
+            ]
+          },
+          "banes": {
+            "attacker": {
+              "damage": 5029532,
+              "error": 41967,
+              "bonus": 6.37,
+              "flip": {
+                "from": 1,
+                "rows": [
+                  {
+                    "from": 1,
+                    "damage": 5029532,
+                    "bonus": 6.37
+                  },
+                  {
+                    "from": 2,
+                    "damage": 4977601,
+                    "bonus": 6.44
+                  },
+                  {
+                    "from": 3,
+                    "damage": 4961614,
+                    "bonus": 6.38
+                  },
+                  {
+                    "from": 4,
+                    "damage": 4994727,
+                    "bonus": 6.39
+                  },
+                  {
+                    "from": 5,
+                    "damage": 4897343,
+                    "bonus": 6.4
+                  },
+                  {
+                    "from": 6,
+                    "damage": 4921781,
+                    "bonus": 6.36
+                  },
+                  {
+                    "from": 7,
+                    "damage": 4842021,
+                    "bonus": 6.36
+                  },
+                  {
+                    "from": 8,
+                    "damage": 4794129,
+                    "bonus": 6.39
+                  },
+                  {
+                    "from": 9,
+                    "damage": 4732794,
+                    "bonus": 6.45
+                  },
+                  {
+                    "from": 10,
+                    "damage": 4743932,
+                    "bonus": 6.53
+                  },
+                  {
+                    "from": null,
+                    "damage": 4682952,
+                    "bonus": 6.88
+                  }
+                ]
+              }
+            },
+            "none": {
+              "damage": 2749925,
+              "error": 24762,
+              "bonus": 6.24,
+              "flip": {
+                "from": 2,
+                "rows": [
+                  {
+                    "from": 1,
+                    "damage": 2727902,
+                    "bonus": 6.26
+                  },
+                  {
+                    "from": 2,
+                    "damage": 2749925,
+                    "bonus": 6.24
+                  },
+                  {
+                    "from": 3,
+                    "damage": 2706818,
+                    "bonus": 6.25
+                  },
+                  {
+                    "from": 4,
+                    "damage": 2686992,
+                    "bonus": 6.22
+                  },
+                  {
+                    "from": 5,
+                    "damage": 2592754,
+                    "bonus": 6.24
+                  },
+                  {
+                    "from": 6,
+                    "damage": 2586935,
+                    "bonus": 6.23
+                  },
+                  {
+                    "from": 7,
+                    "damage": 2601711,
+                    "bonus": 6.23
+                  },
+                  {
+                    "from": 8,
+                    "damage": 2487299,
+                    "bonus": 6.25
+                  },
+                  {
+                    "from": 9,
+                    "damage": 2419189,
+                    "bonus": 6.3
+                  },
+                  {
+                    "from": 10,
+                    "damage": 2389208,
+                    "bonus": 6.46
+                  },
+                  {
+                    "from": null,
+                    "damage": 2363138,
+                    "bonus": 6.85
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "popular": false,
+          "damage": 5403550,
+          "error": 48296,
+          "bonus": 6.11,
+          "wipes": 0,
+          "hpLost": 3238,
+          "partyHp": 4386,
+          "support": [
+            {
+              "id": "gracos",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "超回復SP",
+                "ラーミア"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "ドラゴンキラー",
+                "封じブレイク小"
+              ]
+            },
+            {
+              "id": "equinox",
+              "size": "S",
+              "innate": false,
+              "skills": [
+                "わたぼう",
+                "全体回復",
+                "神秘"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "ドラゴンキラー",
+                "ぼうえいほんのう"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "soy-soldier",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "ドラゴンキラー",
+              "即死ガード小"
+            ]
+          },
+          "flip": {
+            "from": 4,
+            "rows": [
+              {
+                "from": 1,
+                "damage": 5329076,
+                "bonus": 6.15
+              },
+              {
+                "from": 2,
+                "damage": 5376045,
+                "bonus": 6.09
+              },
+              {
+                "from": 3,
+                "damage": 5355734,
+                "bonus": 6.06
+              },
+              {
+                "from": 4,
+                "damage": 5403550,
+                "bonus": 6.11
+              },
+              {
+                "from": 5,
+                "damage": 5272278,
+                "bonus": 6.06
+              },
+              {
+                "from": 6,
+                "damage": 5185605,
+                "bonus": 6.07
+              },
+              {
+                "from": 7,
+                "damage": 5113721,
+                "bonus": 6.09
+              },
+              {
+                "from": 8,
+                "damage": 5052838,
+                "bonus": 6.09
+              },
+              {
+                "from": 9,
+                "damage": 5002679,
+                "bonus": 6.14
+              },
+              {
+                "from": 10,
+                "damage": 4879184,
+                "bonus": 6.27
+              },
+              {
+                "from": null,
+                "damage": 4769428,
+                "bonus": 6.6
+              }
+            ]
+          },
+          "banes": {
+            "attacker": {
+              "damage": 5011344,
+              "error": 48398,
+              "bonus": 6.16,
+              "flip": {
+                "from": 5,
+                "rows": [
+                  {
+                    "from": 1,
+                    "damage": 4917815,
+                    "bonus": 6.23
+                  },
+                  {
+                    "from": 2,
+                    "damage": 4964297,
+                    "bonus": 6.19
+                  },
+                  {
+                    "from": 3,
+                    "damage": 4943960,
+                    "bonus": 6.17
+                  },
+                  {
+                    "from": 4,
+                    "damage": 4893368,
+                    "bonus": 6.18
+                  },
+                  {
+                    "from": 5,
+                    "damage": 5011344,
+                    "bonus": 6.16
+                  },
+                  {
+                    "from": 6,
+                    "damage": 4955890,
+                    "bonus": 6.15
+                  },
+                  {
+                    "from": 7,
+                    "damage": 4891251,
+                    "bonus": 6.13
+                  },
+                  {
+                    "from": 8,
+                    "damage": 4835370,
+                    "bonus": 6.17
+                  },
+                  {
+                    "from": 9,
+                    "damage": 4794916,
+                    "bonus": 6.2
+                  },
+                  {
+                    "from": 10,
+                    "damage": 4752446,
+                    "bonus": 6.25
+                  },
+                  {
+                    "from": null,
+                    "damage": 4699685,
+                    "bonus": 6.59
+                  }
+                ]
+              }
+            },
+            "none": {
+              "damage": 2674688,
+              "error": 26474,
+              "bonus": 6.04,
+              "flip": {
+                "from": 4,
+                "rows": [
+                  {
+                    "from": 1,
+                    "damage": 2650315,
+                    "bonus": 6.1
+                  },
+                  {
+                    "from": 2,
+                    "damage": 2671854,
+                    "bonus": 6.07
+                  },
+                  {
+                    "from": 3,
+                    "damage": 2645595,
+                    "bonus": 6.05
+                  },
+                  {
+                    "from": 4,
+                    "damage": 2674688,
+                    "bonus": 6.04
+                  },
+                  {
+                    "from": 5,
+                    "damage": 2607592,
+                    "bonus": 6.03
+                  },
+                  {
+                    "from": 6,
+                    "damage": 2593393,
+                    "bonus": 5.98
+                  },
+                  {
+                    "from": 7,
+                    "damage": 2539191,
+                    "bonus": 6.01
+                  },
+                  {
+                    "from": 8,
+                    "damage": 2501813,
+                    "bonus": 6.05
+                  },
+                  {
+                    "from": 9,
+                    "damage": 2477893,
+                    "bonus": 6.1
+                  },
+                  {
+                    "from": 10,
+                    "damage": 2446000,
+                    "bonus": 6.23
+                  },
+                  {
+                    "from": null,
+                    "damage": 2398835,
+                    "bonus": 6.54
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "popular": false,
+          "damage": 5302863,
+          "error": 44123,
+          "bonus": 6.5,
+          "wipes": 0.005,
+          "hpLost": 3105,
+          "partyHp": 4150,
+          "support": [
+            {
+              "id": "tyriant",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "神秘",
+                "ラーミア"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-alacrity",
+              "accessoryTraits": [
+                "ドラゴンキラー",
+                "ピンチで会心"
+              ]
+            },
+            {
+              "id": "dread-dragooner",
+              "size": "S",
+              "innate": false,
+              "skills": [
+                "賢者",
+                "超回復SP",
+                "慈愛"
+              ],
+              "personality": "Trailblazer",
+              "accessory": "crown-of-warding",
+              "accessoryTraits": [
+                "ドラゴンキラー",
+                "幻惑ブレイク小"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "tyrannoceratops",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "ドラゴンキラー",
+              "ヘロヘロボディ"
+            ]
+          },
+          "flip": {
+            "from": 1,
+            "rows": [
+              {
+                "from": 1,
+                "damage": 5302863,
+                "bonus": 6.5
+              },
+              {
+                "from": 2,
+                "damage": 5246518,
+                "bonus": 6.52
+              },
+              {
+                "from": 3,
+                "damage": 5274038,
+                "bonus": 6.42
+              },
+              {
+                "from": 4,
+                "damage": 5191589,
+                "bonus": 6.35
+              },
+              {
+                "from": 5,
+                "damage": 5117546,
+                "bonus": 6.31
+              },
+              {
+                "from": 6,
+                "damage": 5054905,
+                "bonus": 6.29
+              },
+              {
+                "from": 7,
+                "damage": 5001804,
+                "bonus": 6.28
+              },
+              {
+                "from": 8,
+                "damage": 4950943,
+                "bonus": 6.28
+              },
+              {
+                "from": 9,
+                "damage": 4836409,
+                "bonus": 6.33
+              },
+              {
+                "from": 10,
+                "damage": 4786277,
+                "bonus": 6.47
+              },
+              {
+                "from": null,
+                "damage": 4698576,
+                "bonus": 6.8
+              }
+            ]
+          },
+          "banes": {
+            "attacker": {
+              "damage": 5088111,
+              "error": 47097,
+              "bonus": 6.61,
+              "flip": {
+                "from": 1,
+                "rows": [
+                  {
+                    "from": 1,
+                    "damage": 5088111,
+                    "bonus": 6.61
+                  },
+                  {
+                    "from": 2,
+                    "damage": 4987252,
+                    "bonus": 6.61
+                  },
+                  {
+                    "from": 3,
+                    "damage": 5015553,
+                    "bonus": 6.6
+                  },
+                  {
+                    "from": 4,
+                    "damage": 4989718,
+                    "bonus": 6.52
+                  },
+                  {
+                    "from": 5,
+                    "damage": 4899604,
+                    "bonus": 6.46
+                  },
+                  {
+                    "from": 6,
+                    "damage": 4913095,
+                    "bonus": 6.45
+                  },
+                  {
+                    "from": 7,
+                    "damage": 4813663,
+                    "bonus": 6.46
+                  },
+                  {
+                    "from": 8,
+                    "damage": 4770637,
+                    "bonus": 6.46
+                  },
+                  {
+                    "from": 9,
+                    "damage": 4790931,
+                    "bonus": 6.51
+                  },
+                  {
+                    "from": 10,
+                    "damage": 4728009,
+                    "bonus": 6.58
+                  },
+                  {
+                    "from": null,
+                    "damage": 4713685,
+                    "bonus": 6.87
+                  }
+                ]
+              }
+            },
+            "none": {
+              "damage": 2711772,
+              "error": 23301,
               "bonus": 6.47,
               "flip": {
                 "from": 1,
                 "rows": [
                   {
                     "from": 1,
-                    "damage": 2691437,
+                    "damage": 2711772,
                     "bonus": 6.47
                   },
                   {
                     "from": 2,
-                    "damage": 2667359,
+                    "damage": 2665728,
+                    "bonus": 6.5
+                  },
+                  {
+                    "from": 3,
+                    "damage": 2652166,
+                    "bonus": 6.5
+                  },
+                  {
+                    "from": 4,
+                    "damage": 2635894,
+                    "bonus": 6.41
+                  },
+                  {
+                    "from": 5,
+                    "damage": 2556033,
+                    "bonus": 6.37
+                  },
+                  {
+                    "from": 6,
+                    "damage": 2577245,
+                    "bonus": 6.33
+                  },
+                  {
+                    "from": 7,
+                    "damage": 2513042,
+                    "bonus": 6.35
+                  },
+                  {
+                    "from": 8,
+                    "damage": 2503410,
+                    "bonus": 6.32
+                  },
+                  {
+                    "from": 9,
+                    "damage": 2436859,
+                    "bonus": 6.37
+                  },
+                  {
+                    "from": 10,
+                    "damage": 2428454,
+                    "bonus": 6.51
+                  },
+                  {
+                    "from": null,
+                    "damage": 2393485,
+                    "bonus": 6.83
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "popular": false,
+          "damage": 5276166,
+          "error": 41853,
+          "bonus": 6.46,
+          "wipes": 0,
+          "hpLost": 2969,
+          "partyHp": 4423,
+          "support": [
+            {
+              "id": "gracos",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "超回復SP",
+                "ラーミア"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "ドラゴンキラー",
+                "封じブレイク小"
+              ]
+            },
+            {
+              "id": "equinox",
+              "size": "S",
+              "innate": false,
+              "skills": [
+                "わたぼう",
+                "全体回復",
+                "神秘"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "ドラゴンキラー",
+                "ぼうえいほんのう"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "tyrannoceratops",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "ドラゴンキラー",
+              "即死ガード小"
+            ]
+          },
+          "flip": {
+            "from": 3,
+            "rows": [
+              {
+                "from": 1,
+                "damage": 5193935,
+                "bonus": 6.43
+              },
+              {
+                "from": 2,
+                "damage": 5185390,
+                "bonus": 6.45
+              },
+              {
+                "from": 3,
+                "damage": 5276166,
+                "bonus": 6.46
+              },
+              {
+                "from": 4,
+                "damage": 5257061,
+                "bonus": 6.42
+              },
+              {
+                "from": 5,
+                "damage": 5194823,
+                "bonus": 6.44
+              },
+              {
+                "from": 6,
+                "damage": 5126347,
+                "bonus": 6.44
+              },
+              {
+                "from": 7,
+                "damage": 5062266,
+                "bonus": 6.46
+              },
+              {
+                "from": 8,
+                "damage": 5029155,
+                "bonus": 6.5
+              },
+              {
+                "from": 9,
+                "damage": 4868592,
+                "bonus": 6.52
+              },
+              {
+                "from": 10,
+                "damage": 4842838,
+                "bonus": 6.63
+              },
+              {
+                "from": null,
+                "damage": 4712568,
+                "bonus": 7.01
+              }
+            ]
+          },
+          "banes": {
+            "attacker": {
+              "damage": 4868417,
+              "error": 46834,
+              "bonus": 6.6,
+              "flip": {
+                "from": 1,
+                "rows": [
+                  {
+                    "from": 1,
+                    "damage": 4868417,
+                    "bonus": 6.6
+                  },
+                  {
+                    "from": 2,
+                    "damage": 4865149,
+                    "bonus": 6.61
+                  },
+                  {
+                    "from": 3,
+                    "damage": 4799755,
+                    "bonus": 6.59
+                  },
+                  {
+                    "from": 4,
+                    "damage": 4816929,
+                    "bonus": 6.55
+                  },
+                  {
+                    "from": 5,
+                    "damage": 4813743,
+                    "bonus": 6.56
+                  },
+                  {
+                    "from": 6,
+                    "damage": 4778491,
+                    "bonus": 6.56
+                  },
+                  {
+                    "from": 7,
+                    "damage": 4855787,
+                    "bonus": 6.53
+                  },
+                  {
+                    "from": 8,
+                    "damage": 4805816,
+                    "bonus": 6.56
+                  },
+                  {
+                    "from": 9,
+                    "damage": 4740562,
+                    "bonus": 6.6
+                  },
+                  {
+                    "from": 10,
+                    "damage": 4716939,
+                    "bonus": 6.64
+                  },
+                  {
+                    "from": null,
+                    "damage": 4699447,
+                    "bonus": 6.99
+                  }
+                ]
+              }
+            },
+            "none": {
+              "damage": 2691958,
+              "error": 24946,
+              "bonus": 6.5,
+              "flip": {
+                "from": 3,
+                "rows": [
+                  {
+                    "from": 1,
+                    "damage": 2629709,
+                    "bonus": 6.49
+                  },
+                  {
+                    "from": 2,
+                    "damage": 2610312,
                     "bonus": 6.49
                   },
                   {
                     "from": 3,
-                    "damage": 2644908,
-                    "bonus": 6.47
+                    "damage": 2691958,
+                    "bonus": 6.5
                   },
                   {
                     "from": 4,
-                    "damage": 2659237,
-                    "bonus": 6.4
+                    "damage": 2657158,
+                    "bonus": 6.46
                   },
                   {
                     "from": 5,
-                    "damage": 2617781,
-                    "bonus": 6.35
+                    "damage": 2587899,
+                    "bonus": 6.45
                   },
                   {
                     "from": 6,
-                    "damage": 2609133,
-                    "bonus": 6.36
+                    "damage": 2568633,
+                    "bonus": 6.43
                   },
                   {
                     "from": 7,
-                    "damage": 2621590,
-                    "bonus": 6.36
+                    "damage": 2551447,
+                    "bonus": 6.45
                   },
                   {
                     "from": 8,
-                    "damage": 2574047,
-                    "bonus": 6.35
+                    "damage": 2521766,
+                    "bonus": 6.49
                   },
                   {
                     "from": 9,
-                    "damage": 2501839,
-                    "bonus": 6.4
+                    "damage": 2440059,
+                    "bonus": 6.51
                   },
                   {
                     "from": 10,
-                    "damage": 2488093,
-                    "bonus": 6.57
+                    "damage": 2427237,
+                    "bonus": 6.62
                   },
                   {
                     "from": null,
-                    "damage": 2474524,
-                    "bonus": 6.97
+                    "damage": 2370184,
+                    "bonus": 6.98
                   }
                 ]
               }
@@ -4232,9 +4264,9 @@
         },
         {
           "popular": true,
-          "damage": 5086043,
-          "error": 46099,
-          "bonus": 5.89,
+          "damage": 4989672,
+          "error": 43814,
+          "bonus": 5.84,
           "wipes": 0,
           "hpLost": 3534,
           "partyHp": 3114,
@@ -4248,10 +4280,10 @@
                 "全体回復"
               ],
               "personality": "Daredevil",
-              "accessory": "crown-of-resilience",
+              "accessory": "crown-of-erudition",
               "accessoryTraits": [
                 "ドラゴンキラー",
-                "自動MP回復"
+                "星のおくりもの"
               ]
             }
           ],
@@ -4268,7 +4300,7 @@
             "accessory": "crown-of-strength",
             "accessoryTraits": [
               "ドラゴンキラー",
-              "ファイターズハイ"
+              "物質キラー"
             ]
           },
           "flip": {
@@ -4276,188 +4308,188 @@
             "rows": [
               {
                 "from": 1,
-                "damage": 5059326,
-                "bonus": 5.93
+                "damage": 4879334,
+                "bonus": 5.85
               },
               {
                 "from": 2,
-                "damage": 4923326,
-                "bonus": 5.86
-              },
-              {
-                "from": 3,
-                "damage": 5052705,
+                "damage": 4890909,
                 "bonus": 5.84
               },
               {
+                "from": 3,
+                "damage": 4946517,
+                "bonus": 5.85
+              },
+              {
                 "from": 4,
-                "damage": 5086043,
-                "bonus": 5.89
+                "damage": 4989672,
+                "bonus": 5.84
               },
               {
                 "from": 5,
-                "damage": 4986688,
-                "bonus": 5.91
+                "damage": 4906146,
+                "bonus": 5.85
               },
               {
                 "from": 6,
-                "damage": 4882722,
-                "bonus": 5.86
+                "damage": 4841341,
+                "bonus": 5.85
               },
               {
                 "from": 7,
-                "damage": 4922240,
+                "damage": 4771828,
                 "bonus": 5.82
               },
               {
                 "from": 8,
-                "damage": 4846674,
-                "bonus": 5.81
+                "damage": 4710994,
+                "bonus": 5.79
               },
               {
                 "from": 9,
-                "damage": 4775380,
-                "bonus": 5.81
+                "damage": 4639534,
+                "bonus": 5.79
               },
               {
                 "from": 10,
-                "damage": 4796819,
-                "bonus": 5.99
+                "damage": 4608081,
+                "bonus": 5.98
               },
               {
                 "from": null,
-                "damage": 4686818,
+                "damage": 4546849,
                 "bonus": 6.37
               }
             ]
           },
           "banes": {
             "attacker": {
-              "damage": 4817704,
-              "error": 42331,
-              "bonus": 5.99,
+              "damage": 4750834,
+              "error": 44932,
+              "bonus": 5.96,
               "flip": {
-                "from": 3,
+                "from": 4,
                 "rows": [
                   {
                     "from": 1,
-                    "damage": 4736973,
-                    "bonus": 6.01
-                  },
-                  {
-                    "from": 2,
-                    "damage": 4744187,
-                    "bonus": 5.97
-                  },
-                  {
-                    "from": 3,
-                    "damage": 4817704,
-                    "bonus": 5.99
-                  },
-                  {
-                    "from": 4,
-                    "damage": 4753287,
-                    "bonus": 5.94
-                  },
-                  {
-                    "from": 5,
-                    "damage": 4746214,
-                    "bonus": 5.98
-                  },
-                  {
-                    "from": 6,
-                    "damage": 4707110,
-                    "bonus": 5.98
-                  },
-                  {
-                    "from": 7,
-                    "damage": 4749251,
+                    "damage": 4674078,
                     "bonus": 5.95
                   },
                   {
-                    "from": 8,
-                    "damage": 4768139,
+                    "from": 2,
+                    "damage": 4740447,
+                    "bonus": 5.95
+                  },
+                  {
+                    "from": 3,
+                    "damage": 4724480,
+                    "bonus": 5.97
+                  },
+                  {
+                    "from": 4,
+                    "damage": 4750834,
+                    "bonus": 5.96
+                  },
+                  {
+                    "from": 5,
+                    "damage": 4726455,
                     "bonus": 5.94
                   },
                   {
+                    "from": 6,
+                    "damage": 4663320,
+                    "bonus": 5.94
+                  },
+                  {
+                    "from": 7,
+                    "damage": 4632277,
+                    "bonus": 5.96
+                  },
+                  {
+                    "from": 8,
+                    "damage": 4549399,
+                    "bonus": 5.95
+                  },
+                  {
                     "from": 9,
-                    "damage": 4679342,
+                    "damage": 4517593,
                     "bonus": 5.94
                   },
                   {
                     "from": 10,
-                    "damage": 4704469,
-                    "bonus": 5.99
+                    "damage": 4549224,
+                    "bonus": 6
                   },
                   {
                     "from": null,
-                    "damage": 4668559,
-                    "bonus": 6.39
+                    "damage": 4541640,
+                    "bonus": 6.37
                   }
                 ]
               }
             },
             "none": {
-              "damage": 2520797,
-              "error": 23715,
-              "bonus": 5.87,
+              "damage": 2483493,
+              "error": 22518,
+              "bonus": 5.85,
               "flip": {
-                "from": 3,
+                "from": 4,
                 "rows": [
                   {
                     "from": 1,
-                    "damage": 2478199,
-                    "bonus": 5.88
+                    "damage": 2407940,
+                    "bonus": 5.83
                   },
                   {
                     "from": 2,
-                    "damage": 2491900,
-                    "bonus": 5.86
+                    "damage": 2406663,
+                    "bonus": 5.83
                   },
                   {
                     "from": 3,
-                    "damage": 2520797,
-                    "bonus": 5.87
-                  },
-                  {
-                    "from": 4,
-                    "damage": 2513377,
+                    "damage": 2457696,
                     "bonus": 5.86
                   },
                   {
-                    "from": 5,
-                    "damage": 2485055,
-                    "bonus": 5.89
-                  },
-                  {
-                    "from": 6,
-                    "damage": 2455203,
+                    "from": 4,
+                    "damage": 2483493,
                     "bonus": 5.85
                   },
                   {
-                    "from": 7,
-                    "damage": 2452618,
+                    "from": 5,
+                    "damage": 2434590,
+                    "bonus": 5.86
+                  },
+                  {
+                    "from": 6,
+                    "damage": 2458755,
                     "bonus": 5.84
                   },
                   {
-                    "from": 8,
-                    "damage": 2430620,
-                    "bonus": 5.8
+                    "from": 7,
+                    "damage": 2449797,
+                    "bonus": 5.83
                   },
                   {
-                    "from": 9,
-                    "damage": 2418085,
+                    "from": 8,
+                    "damage": 2386766,
                     "bonus": 5.79
                   },
                   {
+                    "from": 9,
+                    "damage": 2365349,
+                    "bonus": 5.8
+                  },
+                  {
                     "from": 10,
-                    "damage": 2405669,
+                    "damage": 2333869,
                     "bonus": 5.96
                   },
                   {
                     "from": null,
-                    "damage": 2376849,
-                    "bonus": 6.35
+                    "damage": 2302028,
+                    "bonus": 6.36
                   }
                 ]
               }
@@ -4466,11 +4498,11 @@
         },
         {
           "popular": true,
-          "damage": 4883010,
-          "error": 42488,
-          "bonus": 5.85,
+          "damage": 4879087,
+          "error": 40913,
+          "bonus": 6.02,
           "wipes": 0,
-          "hpLost": 3089,
+          "hpLost": 3107,
           "partyHp": 3151,
           "support": [
             {
@@ -4482,10 +4514,10 @@
                 "全体回復"
               ],
               "personality": "Daredevil",
-              "accessory": "crown-of-resilience",
+              "accessory": "crown-of-erudition",
               "accessoryTraits": [
                 "ドラゴンキラー",
-                "自動MP回復"
+                "星のおくりもの"
               ]
             }
           ],
@@ -4502,7 +4534,7 @@
             "accessory": "crown-of-strength",
             "accessoryTraits": [
               "ドラゴンキラー",
-              "ファイターズハイ"
+              "物質キラー"
             ]
           },
           "flip": {
@@ -4510,188 +4542,188 @@
             "rows": [
               {
                 "from": 1,
-                "damage": 4660824,
-                "bonus": 5.86
+                "damage": 4669998,
+                "bonus": 6.08
               },
               {
                 "from": 2,
-                "damage": 4769359,
-                "bonus": 5.8
+                "damage": 4713054,
+                "bonus": 6.09
               },
               {
                 "from": 3,
-                "damage": 4883010,
-                "bonus": 5.85
+                "damage": 4879087,
+                "bonus": 6.02
               },
               {
                 "from": 4,
-                "damage": 4766828,
-                "bonus": 5.84
+                "damage": 4826858,
+                "bonus": 6.03
               },
               {
                 "from": 5,
-                "damage": 4679614,
-                "bonus": 5.86
+                "damage": 4754753,
+                "bonus": 6.07
               },
               {
                 "from": 6,
-                "damage": 4683215,
-                "bonus": 5.86
+                "damage": 4763806,
+                "bonus": 6.05
               },
               {
                 "from": 7,
-                "damage": 4607990,
-                "bonus": 5.85
+                "damage": 4708494,
+                "bonus": 6.03
               },
               {
                 "from": 8,
-                "damage": 4609687,
-                "bonus": 5.82
+                "damage": 4629053,
+                "bonus": 6
               },
               {
                 "from": 9,
-                "damage": 4520148,
-                "bonus": 5.82
-              },
-              {
-                "from": 10,
-                "damage": 4493781,
+                "damage": 4537447,
                 "bonus": 5.99
               },
               {
+                "from": 10,
+                "damage": 4536006,
+                "bonus": 6.16
+              },
+              {
                 "from": null,
-                "damage": 4415348,
-                "bonus": 6.38
+                "damage": 4476511,
+                "bonus": 6.61
               }
             ]
           },
           "banes": {
             "attacker": {
-              "damage": 4559145,
-              "error": 40824,
-              "bonus": 5.98,
+              "damage": 4611683,
+              "error": 41835,
+              "bonus": 6.2,
               "flip": {
-                "from": 4,
+                "from": 5,
                 "rows": [
                   {
                     "from": 1,
-                    "damage": 4459927,
-                    "bonus": 5.96
+                    "damage": 4461792,
+                    "bonus": 6.19
                   },
                   {
                     "from": 2,
-                    "damage": 4495054,
-                    "bonus": 5.96
+                    "damage": 4471680,
+                    "bonus": 6.15
                   },
                   {
                     "from": 3,
-                    "damage": 4486701,
-                    "bonus": 5.97
+                    "damage": 4579930,
+                    "bonus": 6.21
                   },
                   {
                     "from": 4,
-                    "damage": 4559145,
-                    "bonus": 5.98
+                    "damage": 4543141,
+                    "bonus": 6.21
                   },
                   {
                     "from": 5,
-                    "damage": 4506799,
-                    "bonus": 5.96
+                    "damage": 4611683,
+                    "bonus": 6.2
                   },
                   {
                     "from": 6,
-                    "damage": 4507112,
-                    "bonus": 5.99
+                    "damage": 4572897,
+                    "bonus": 6.17
                   },
                   {
                     "from": 7,
-                    "damage": 4488482,
-                    "bonus": 5.98
+                    "damage": 4513790,
+                    "bonus": 6.15
                   },
                   {
                     "from": 8,
-                    "damage": 4504193,
-                    "bonus": 5.96
+                    "damage": 4516672,
+                    "bonus": 6.14
                   },
                   {
                     "from": 9,
-                    "damage": 4465618,
-                    "bonus": 5.94
+                    "damage": 4501258,
+                    "bonus": 6.14
                   },
                   {
                     "from": 10,
-                    "damage": 4429778,
-                    "bonus": 5.99
+                    "damage": 4486469,
+                    "bonus": 6.19
                   },
                   {
                     "from": null,
-                    "damage": 4410403,
-                    "bonus": 6.37
+                    "damage": 4488843,
+                    "bonus": 6.62
                   }
                 ]
               }
             },
             "none": {
-              "damage": 2412277,
-              "error": 24193,
-              "bonus": 5.86,
+              "damage": 2397250,
+              "error": 21988,
+              "bonus": 6.02,
               "flip": {
                 "from": 4,
                 "rows": [
                   {
                     "from": 1,
-                    "damage": 2371797,
-                    "bonus": 5.86
+                    "damage": 2319226,
+                    "bonus": 6.05
                   },
                   {
                     "from": 2,
-                    "damage": 2351292,
-                    "bonus": 5.87
+                    "damage": 2332095,
+                    "bonus": 6.01
                   },
                   {
                     "from": 3,
-                    "damage": 2368989,
-                    "bonus": 5.83
+                    "damage": 2366060,
+                    "bonus": 6
                   },
                   {
                     "from": 4,
-                    "damage": 2412277,
-                    "bonus": 5.86
+                    "damage": 2397250,
+                    "bonus": 6.02
                   },
                   {
                     "from": 5,
-                    "damage": 2340733,
-                    "bonus": 5.84
+                    "damage": 2348364,
+                    "bonus": 6.08
                   },
                   {
                     "from": 6,
-                    "damage": 2328377,
-                    "bonus": 5.82
+                    "damage": 2328443,
+                    "bonus": 6.05
                   },
                   {
                     "from": 7,
-                    "damage": 2334717,
-                    "bonus": 5.83
+                    "damage": 2353560,
+                    "bonus": 6.06
                   },
                   {
                     "from": 8,
-                    "damage": 2309368,
-                    "bonus": 5.79
+                    "damage": 2315744,
+                    "bonus": 6
                   },
                   {
                     "from": 9,
-                    "damage": 2277262,
-                    "bonus": 5.79
+                    "damage": 2266929,
+                    "bonus": 5.97
                   },
                   {
                     "from": 10,
-                    "damage": 2251232,
-                    "bonus": 5.94
+                    "damage": 2257000,
+                    "bonus": 6.12
                   },
                   {
                     "from": null,
-                    "damage": 2223781,
-                    "bonus": 6.3
+                    "damage": 2235591,
+                    "bonus": 6.58
                   }
                 ]
               }

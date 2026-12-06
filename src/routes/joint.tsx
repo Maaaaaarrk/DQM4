@@ -37,10 +37,25 @@ type SupportOption = {
   partyHp: number;
   support: Member[];
   attacker: Member;
+  /** Both monsters carry the family's Über bane innately (the support is the second one). */
+  banePair?: boolean;
+  /** When the support should start attacking too: it heals and buffs only before round `from` (null: never attack). */
+  flip?: { from: number | null; rows: { from: number | null; damage: number; bonus: number }[] };
+};
+
+/** How much a search tried; null where the run predates the counters. */
+type Searched = {
+  species?: number | null;
+  trees?: number | null;
+  teams?: number | null;
+  battles?: number | null;
+  banePair?: { holders: number; trees: number; teams: number | null; battles: number } | null;
+  flip?: { options: number; rounds: number; battles: number } | null;
 };
 
 type FamilyRow = {
   key: string;
+  searched?: Searched;
   label: string;
   /** Über bane trait key of the Attacker. */
   bane: string;
@@ -266,17 +281,72 @@ function defaultAttacker(row: FamilyRow) {
 }
 
 function optionsFor(row: FamilyRow, attacker: string) {
-  return row.options.filter((option) => option.attacker.id === attacker);
+  // The Über-bane pair is listed with every Attacker: its point is the second Über bane.
+  return row.options.filter((option) => option.attacker.id === attacker || option.banePair);
 }
 
 /** The best option and the popular pick, so the page opens on the comparison people ask about. */
 function defaultPlaces(options: SupportOption[]) {
   const popular = options.findIndex((option) => option.popular);
-  return [...new Set([0, ...(popular >= 0 ? [popular] : [])])].sort();
+  const pair = options.findIndex((option) => option.banePair);
+  return [...new Set([0, ...(popular >= 0 ? [popular] : []), ...(pair >= 0 ? [pair] : [])])].sort();
 }
 
 function hpLost(option: SupportOption) {
   return `${option.hpLost.toLocaleString("en-US")} HP lost`;
+}
+
+function BanePairTag() {
+  return (
+    <span className="ml-1.5 inline-block rounded-md bg-violet-800 px-1.5 py-0.5 align-middle font-display text-[11px] font-extrabold leading-none text-parchment">
+      Über bane pair
+    </span>
+  );
+}
+
+function flipText(from: number | null) {
+  if (from === null) return "never attacks: heals and buffs all 10 rounds";
+  if (from === 1) return "attacks whenever it likes from round 1";
+  return `heals and buffs only for rounds 1–${from - 1}, then also attacks from round ${from}`;
+}
+
+/** Room damage by the round the support starts attacking too, the best one marked. */
+function FlipTable({ option }: { option: SupportOption }) {
+  const flip = option.flip;
+  if (!flip) return null;
+  const top = Math.max(...flip.rows.map((r) => r.damage));
+  return (
+    <div className="overflow-x-auto">
+      <table className="w-full min-w-[34rem] text-center text-xs">
+        <caption className="pb-1 text-left text-xs font-bold text-chrome">
+          Room damage by the round the support starts attacking (Team Bonus below)
+        </caption>
+        <thead>
+          <tr className="text-chrome/70">
+            {flip.rows.map((r) => (
+              <th key={String(r.from)} scope="col" className="px-1 font-display font-extrabold">
+                {r.from === null ? "Never" : `R${r.from}`}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            {flip.rows.map((r) => (
+              <td key={String(r.from)} className={cn("px-1 py-0.5 tabular-nums", r.damage === top ? "rounded bg-chrome font-extrabold text-gold" : "text-chrome")}>
+                {millions(r.damage)}
+              </td>
+            ))}
+          </tr>
+          <tr>
+            {flip.rows.map((r) => (
+              <td key={String(r.from)} className="px-1 tabular-nums text-chrome/70">{`×${r.bonus.toFixed(1)}`}</td>
+            ))}
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  );
 }
 
 function PopularTag() {
@@ -284,6 +354,33 @@ function PopularTag() {
     <span className="ml-1.5 inline-block rounded-md bg-red-800 px-1.5 py-0.5 align-middle font-display text-[11px] font-extrabold leading-none text-parchment">
       Popular pick
     </span>
+  );
+}
+
+function count(value: number) {
+  return value.toLocaleString("en-US");
+}
+
+/** How thorough the family's search was, so readers can judge the picks. */
+function SearchScale({ searched, label }: { searched?: Searched; label: string }) {
+  const parts: string[] = [];
+  if (searched?.species) parts.push(`${count(searched.species)} species screened as supports`);
+  if (searched?.trees) parts.push(`${count(searched.trees)} skill trees in the pool`);
+  if (searched?.teams) parts.push(`${count(searched.teams)} distinct teams tried`);
+  if (searched?.battles) parts.push(`${count(searched.battles)} simulated battles`);
+  const pair = searched?.banePair;
+  const flip = searched?.flip;
+  const missing = !searched?.teams || !searched?.battles;
+  return (
+    <p className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-xs leading-relaxed text-chrome">
+      <span className="font-extrabold">{`How thorough the ${label} search was: `}</span>
+      {parts.length ? `${parts.join(", ")}. ` : ""}
+      {pair
+        ? `The Über bane pair tried every pair of the ${pair.holders} monsters with this Über bane in both roles, screening all ${pair.trees} skill trees on the support${pair.teams ? `: ${count(pair.teams)} teams over ${count(pair.battles)} battles` : ""}. `
+        : ""}
+      {flip ? `The support's switch round was tested for ${flip.options} options at ${flip.rounds} settings each (${count(flip.battles)} battles). ` : ""}
+      {missing ? "The support search's count of teams and battles was not recorded on this run; it is added at the next re-sim." : ""}
+    </p>
   );
 }
 
@@ -297,10 +394,19 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
           <h3 className="font-display text-xl font-extrabold text-chrome">
             <SupportName option={option} />
             {option.popular ? <PopularTag /> : null}
+            {option.banePair ? <BanePairTag /> : null}
           </h3>
           <p className="text-sm font-bold text-chrome">
             {`${millions(option.damage)} room damage · ${hpLost(option)} of ${option.partyHp.toLocaleString("en-US")} · Team Bonus ×${option.bonus.toFixed(1)}`}
           </p>
+          {option.flip ? (
+            <p className="mt-1 text-sm font-extrabold text-chrome">{`Support tactic: ${flipText(option.flip.from)}.`}</p>
+          ) : null}
+          {option.banePair ? (
+            <p className="mt-1 text-xs font-bold text-chrome">
+              Both monsters carry the family's Über bane, so the support's attacks hit as hard as the Attacker's.
+            </p>
+          ) : null}
           {option.support.some((m) => m.id === option.attacker.id) ? (
             <p className="mt-1 text-xs font-bold text-chrome">
               The support is a second copy of the Attacker. It carries the same Über bane, so this is really two attackers.
@@ -322,6 +428,7 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
         ))}
         <MemberCard member={option.attacker} role={`Attacker · ${TRAITS[family.bane]?.name ?? ""}`} attacker />
       </div>
+      <FlipTable option={option} />
     </section>
   );
 }
@@ -647,10 +754,11 @@ function FarmingBattle() {
       </section>
 
       <p className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-xs leading-relaxed text-chrome">
-        {`These come from the battle simulator: the first round only, ${FARM.seeds} runs on each arena class from G to A, with the burster moving last. Every room holds four parties running this same team, so the supports find some buffs already up. A family figure uses that family's stand-in boss (the Category S boss with Robbin' 'Ood's resistances). Copies of a trait stack, and each Accessory Workshop trait upgrades the accessory a level. `}
+        {`These come from the battle simulator: the first round only, ${FARM.seeds} runs on each arena class from G to A, with the burster moving last. Every room holds four parties running this same team, so the supports find some buffs already up. A family figure uses that family's stand-in boss (the Category S boss with Robbin' 'Ood's resistances). One accessory can't carry the same trait twice, and each Accessory Workshop trait upgrades the accessory a level. `}
         Magic Burst's game row caps it at 600 before multipliers, but online bosses resist more, or the team is scaled
         down, so the simulator leaves that cap and the 99,999 hit limit off. The burst is the MP it spends × 1.5, times
         Team Bonus and the boss's light resistance.
+        {" How many combinations the farming search tested isn't recorded yet; the count is added at the next farming re-sim."}
       </p>
     </>
   );
@@ -829,6 +937,7 @@ function JointBattle() {
                         {`${place + 1}. `}
                         <SupportName option={option} />
                         {option.popular ? <PopularTag /> : null}
+                        {option.banePair ? <BanePairTag /> : null}
                       </span>
                       <span className="block text-xs font-bold opacity-80">{`${millions(option.damage)} room damage · ${hpLost(option)}`}</span>
                     </span>
@@ -932,6 +1041,7 @@ function JointBattle() {
             is worth less. A monster can carry Attack Booster III and Attack Booster IV at the same time. An accessory can't
             carry the same trait twice, though two different banes fit, and an accessory bane stacks with the monster's own.
           </p>
+          <SearchScale searched={current.searched} label={current.label} />
           </>
           )}
         </div>

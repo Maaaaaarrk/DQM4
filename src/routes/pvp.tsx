@@ -382,7 +382,7 @@ function PvpGuide() {
   const st = PVP.stages;
   const popular = useMemo(() => {
     const counts = new Map<string, { id: string; label: string; n: number }>();
-    for (const t of PVP.teams)
+    for (const t of PVP.teams.slice(0, 25))
       for (const m of t.members) {
         const label = `${monster(m.id).name}${m.variant === "selfless" ? " (Selfless only)" : ""}`;
         const row = counts.get(label) ?? { id: m.id, label, n: 0 };
@@ -557,15 +557,17 @@ function PvpGuide() {
           </div>
 
           <ol className="flex flex-col gap-2.5">
-            {shown.map((team) => (
-              <TeamRow key={team.rank} team={team} />
-            ))}
+            {shown
+              .filter((team) => team.rank <= 25)
+              .map((team) => (
+                <TeamRow key={team.rank} team={team} />
+              ))}
           </ol>
 
           <section className="grid gap-6 rounded-2xl border-2 border-gold/50 bg-parchment-deep/30 p-4 lg:grid-cols-2">
             <div>
               <h2 className="font-display text-2xl font-extrabold">Who keeps showing up</h2>
-              <p className="mb-3 text-sm text-muted">{`Appearances across these ${PVP.teams.length} teams.`}</p>
+              <p className="mb-3 text-sm text-muted">{`Appearances across the top ${Math.min(25, PVP.teams.length)} teams.`}</p>
               <Bars rows={popular} />
             </div>
             <div>
@@ -576,6 +578,19 @@ function PvpGuide() {
               <Bars rows={finalRows} />
             </div>
           </section>
+
+          {shown.some((team) => team.rank > 25) ? (
+            <>
+              <h2 className="font-display text-2xl font-extrabold">The rest of the final round</h2>
+              <ol className="flex flex-col gap-2.5">
+                {shown
+                  .filter((team) => team.rank > 25)
+                  .map((team) => (
+                    <TeamRow key={team.rank} team={team} />
+                  ))}
+              </ol>
+            </>
+          ) : null}
 
           {FULL && PVP.process?.length ? (
             <section className="rounded-2xl border-2 border-gold/50 bg-parchment/80 p-4 text-sm leading-relaxed">

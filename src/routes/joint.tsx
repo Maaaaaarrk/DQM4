@@ -747,7 +747,7 @@ function FarmingBattle() {
           },
           {
             title: "Two traits on every crown",
-            body: "Each Accessory Workshop trait upgrades the accessory a level: the Crown of Magic gives 50 MP, then 75, then 100 with two traits. One accessory can't carry the same trait twice, but two different traits both count. Each support wears Rando-Mister and Crafty Debilitator, about 3% more burst than Auto-Cadabra and Low Heal. Crafty Debilitator wins because the simulator rolls Black Light against the boss's debuff resistance, which it lowers. The game's description names only attack, defence, agility and wisdom, so if Black Light ignores it, Auto-Cadabra is as good.",
+            body: "Each Accessory Workshop trait upgrades the accessory a level: the Crown of Magic gives 50 MP, then 75, then 100 with two traits. One accessory can't carry the same trait twice, but two different traits both count. Crafty Debilitator lowers the boss's debuff resistance, and the game's battle tables roll Black Light against that same resistance, so Black Light lands more often. It only helps on the support that casts Black Light; Jester Slime's own Ultra Crafty Debilitator is why it beats Gem Slime there.",
           },
         ].map((tip) => (
           <div key={tip.title} className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm leading-relaxed text-chrome">

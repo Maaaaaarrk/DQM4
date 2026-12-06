@@ -93,6 +93,10 @@ type FamilyRow = {
   attackers: string[];
   /** "steps": teams act by agility, each casting its buffs, then attacking, then restoring. Absent: the older per-monster agility order. */
   turnOrder?: "steps";
+  /** "network": trait and skill chances use the game's online column (online joint battles are network battles). */
+  chanceColumn?: "network";
+  /** "retail": condition lengths, resistance steps and size bonuses come from the retail battle tables. */
+  rules?: "retail";
   /** Every support was required to know Omniheal and Zing or Kazing. */
   healRule?: boolean;
   options: SupportOption[];
@@ -1119,6 +1123,12 @@ function JointBattle() {
             {current.turnOrder === "steps"
               ? ` Turn order (${current.label}): each round the teams act in agility order (every party and the boss is a team). Within a team, all buffs, debuffs and heals go first, then all attacks, then HP/MP restoration and leech, each step in agility order.`
               : ` Turn order (${current.label}): this family still uses the older model, where every monster acts in its own agility order. It moves to the team-by-team order at its next re-sim.`}
+            {current.chanceColumn === "network"
+              ? " Online joint battles are network battles, so trait and skill chances use the game's online figures, which are often far higher than offline (Poisonous Touch 40% instead of 4%)."
+              : ""}
+            {current.rules === "retail"
+              ? " Buff, debuff and status lengths, resistance break and ward sizes, resistance stages (25 points each), and the large-size resistance bonus follow the game's battle tables."
+              : ""}
           </p>
           <SearchScale searched={current.searched} label={current.label} />
           </>

@@ -448,7 +448,7 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
             {option.banePair ? <BanePairTag /> : null}
           </h3>
           <p className="text-sm font-bold text-chrome">
-            {`${millions(option.damage)} room damage · Team Bonus ×${option.bonus.toFixed(1)}`}
+            {`${millions(option.damage)}* room damage · Team Bonus ×${option.bonus.toFixed(1)}`}
           </p>
           {SHOW_SWITCH && option.flip ? (
             <p className="mt-1 text-sm font-extrabold text-chrome">{`Support tactic: ${flipText(option.flip.from)}.`}</p>
@@ -487,6 +487,9 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
 function farmPlanner(supports: FarmMember[], burster: FarmMember) {
   return { main: [...supports, burster].map((m) => `${m.id}~`).join(","), reserve: "" };
 }
+
+/** The footnote behind every starred damage figure. */
+const MAX_BUILD_NOTE = "Modeled with max stats and the maximum + on every monster.";
 
 function thousands(value: number) {
   return value.toLocaleString("en-US");
@@ -661,8 +664,11 @@ function FarmingBattle() {
         <BursterSwitch pick={pick} onPick={setPick} />
         <p className="mt-3 font-display text-base font-extrabold">
           {familyRow
-            ? `${thousands(familyRow.burst)} Magic Burst damage on a ${familyLabel(familyRow.family)} boss · Universal does ${thousands(familyRow.universal)} on the same boss · ${familyRow.burster.accessoryTraits.map(craftLabel).join(" + ")} on the accessory`
-            : `${thousands(FARM.burst)} Magic Burst damage on average · ${thousands(FARM.partyMp)} MP in the gauge · Team Bonus ×${FARM.bonus.toFixed(1)}`}
+            ? `${thousands(familyRow.burst)}* Magic Burst damage on a ${familyLabel(familyRow.family)} boss · Universal does ${thousands(familyRow.universal)}* on the same boss · ${familyRow.burster.accessoryTraits.map(craftLabel).join(" + ")} on the accessory`
+            : `${thousands(FARM.burst)}* Magic Burst damage on average · ${thousands(FARM.partyMp)} MP in the gauge · Team Bonus ×${FARM.bonus.toFixed(1)}`}
+        </p>
+        <p className="mt-1 text-xs">
+          {`* ${MAX_BUILD_NOTE} Magic Burst has a single-hit limit of 60,000 in game, but this sim hits a target dummy with no limit, so real damage varies with the boss's resistances.`}
         </p>
         {familyRow?.runnersUp?.length ? (
           <p className="mt-1 text-sm">
@@ -1054,12 +1060,13 @@ function JointBattle() {
                         {option.popular ? <PopularTag /> : null}
                         {option.banePair ? <BanePairTag /> : null}
                       </span>
-                      <span className="block text-xs font-bold opacity-80">{`${millions(option.damage)} room damage`}</span>
+                      <span className="block text-xs font-bold opacity-80">{`${millions(option.damage)}* room damage`}</span>
                     </span>
                   </button>
                 );
               })}
             </div>
+            <p className="mt-1.5 text-xs">{`* ${MAX_BUILD_NOTE}`}</p>
           </section>
 
           {places.length === 0 ? (

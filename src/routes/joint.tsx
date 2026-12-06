@@ -889,7 +889,7 @@ function JointBattle() {
               Two monsters fill the four party slots: a large Attacker, and one large support or two small ones. The
               Attacker is the large monster whose Über …bane trait matches the boss's family. When two monsters carry
               that bane, pick either one. Pick the boss's family, then pick one or more supports to compare them: the
-              three best the simulator found, and Archeagle Michelos, the support most players use, tuned the same way.
+              three best the simulator found, and Archeagle Michelos, the support most players use, tuned the same way.{" "}
               {hasBanes
                 ? "Every support knows Omniheal and Zing or Kazing. "
                 : "This family is searched again soon so that every support knows Omniheal and Zing or Kazing; its current picks may lack them. "}

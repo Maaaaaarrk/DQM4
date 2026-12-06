@@ -771,7 +771,7 @@ function FarmingBattle() {
           Each monster takes one slot of the recommended team in turn and keeps that slot's build (skill, personality,
           crown, and traits), so this compares the monsters alone. Its best burst with the Universal burster is listed.
           The list shows the best 25, every recommended support, and always Metal Slime, Metal King Slime, Liquid Metal
-          Slime, Gem Slime, and Fuzzy, with . . . where ranks in between are left out. 💀 marks a −Res Support: its best slot is the Black
+          Slime, Gem Slime, Fuzzy, and The Darkling, with . . . where ranks in between are left out. 💀 marks a −Res Support: its best slot is the Black
           Light caster's, lowering the boss's resistances before the burst. ★ marks Tactical Trooper: the monster
           sometimes acts twice in a turn, so it can cast a second buff.
         </p>

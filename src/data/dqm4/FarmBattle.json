@@ -626,6 +626,26 @@
       "burst": 52984
     },
     {
+      "id": "the-darkling",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "魔の手",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "弱体化ブレイク小"
+      ],
+      "hp": 1410,
+      "mp": 1564,
+      "rank": 44,
+      "burst": 52568
+    },
+    {
       "id": "fuzzy",
       "size": "S",
       "innate": false,

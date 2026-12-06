@@ -530,10 +530,11 @@ function PvpGuide() {
               </span>
             </p>
             <p className="mt-2">
-              <b className="font-extrabold">Chiron is likely overrated.</b> The simulator rolls
-              Weedy Touch (steal a stat stage) on every hit of every target, and Chiron hits every
-              enemy up to six times, two or three times a turn. If the game rolls it once an action,
-              the teams with Chiron drop.
+              <b className="font-extrabold">Still being checked.</b> This run has every monster act in
+              its own agility order, and uses the offline chance for traits. In game, turns may go
+              team by team (buffs first, then attacks). Online battles may also use a separate trait
+              chance that is often far higher, for example 40% instead of 4% for Poisonous Touch. The
+              list can shift once both are confirmed.
             </p>
           </section>
 

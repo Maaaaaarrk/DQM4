@@ -8,7 +8,7 @@ import { MonsterSprite } from "@/components/monster-sprite";
 import { SiteFooter } from "@/components/site-footer";
 import { SynthlineWordmark } from "@/components/synthline-wordmark";
 import { ACCESSORIES } from "@/lib/accessories";
-import { monster, SKILLS } from "@/lib/monsters";
+import { monster, SKILLS, TRAITS } from "@/lib/monsters";
 import { cn } from "@/lib/utils";
 
 type Role = "attack" | "heal" | "support" | "selfless";
@@ -55,6 +55,8 @@ type Pvp = {
   /** own: each monster plays its own skill only. full: any skills, personality, crown, and workshop traits. */
   mode?: "own" | "full";
   title?: string;
+  /** Which monsters the run took in, when it is not every species. */
+  scope?: string;
   /** A run still being checked: the page says so in a banner. */
   draft?: boolean;
   rules?: { oneHitSkills: boolean; chanceColumn: "ally" | "network"; pins?: { name: string; count: number }[] | null };
@@ -164,6 +166,33 @@ function SkillLink({ name }: { name: string }) {
       {name}
     </Link>
   );
+}
+
+/**
+ * A build's traits grouped by where they come from: the monster itself, large size, each skill set
+ * (traits it learns), and the crown's Accessory Workshop traits. Anything unmatched is listed last.
+ */
+function traitSources(member: PvpMember, m: ReturnType<typeof monster>) {
+  const groups = new Map<string, string[]>();
+  const add = (from: string, trait: string) => groups.set(from, [...(groups.get(from) ?? []), trait]);
+  const own = new Map((m?.traits ?? []).map((t) => [TRAITS[t.key]?.name ?? t.key, t]));
+  const bySkill = (member.skills ?? []).map((name) => {
+    const key = SKILL_KEY_BY_NAME.get(name);
+    const learned = new Set(
+      (key ? SKILLS[key]?.learns ?? [] : []).filter((l) => l.kind === "trait").map((l) => l.name),
+    );
+    return { name, learned };
+  });
+  for (const trait of member.traits) {
+    const mine = own.get(trait);
+    const skill = bySkill.find((s) => s.learned.has(trait));
+    if (mine) add(mine.largeOnly ? "Large size" : "Its own", trait);
+    else if (skill) add(skill.name, trait);
+    else add("Other", trait);
+  }
+  for (const trait of member.accessoryTraits ?? []) add("Crown workshop", trait);
+  const order = ["Its own", "Large size", ...bySkill.map((s) => s.name), "Crown workshop", "Other"];
+  return order.filter((from) => groups.has(from)).map((from) => ({ from, traits: groups.get(from)! }));
 }
 
 function Tile({ value, label, wide }: { value: React.ReactNode; label: string; wide?: boolean }) {
@@ -310,10 +339,10 @@ function MemberDetail({ member }: { member: PvpMember }) {
       {member.ownSkill === false ? (
         <p className="text-muted">
           Doesn't keep its own skill
-          {m.skill && SKILLS[m.skill] ? (
+          {m.skill && SKILLS[m.skill]?.name ? (
             <>
               {" "}
-              (<SkillLink name={SKILLS[m.skill].name} />)
+              (<SkillLink name={SKILLS[m.skill].name ?? ""} />)
             </>
           ) : null}
           : all three skills are inherited.
@@ -344,10 +373,17 @@ function MemberDetail({ member }: { member: PvpMember }) {
           </p>
         </>
       ) : null}
-      {member.traits.length ? (
+      {member.traits.length || member.accessoryTraits?.length ? (
         <>
           <p className="mt-1.5 font-display font-extrabold">Traits</p>
-          <p className="text-muted">{member.traits.join(", ")}</p>
+          <dl className="grid grid-cols-[auto_minmax(0,1fr)] gap-x-2 gap-y-0.5">
+            {traitSources(member, m).map(({ from, traits }) => (
+              <div key={from} className="contents">
+                <dt className="text-muted">{from}</dt>
+                <dd>{traits.join(", ")}</dd>
+              </div>
+            ))}
+          </dl>
         </>
       ) : null}
     </div>
@@ -504,7 +540,7 @@ function PvpGuide() {
             </h1>
             <p className="mt-3 max-w-2xl text-sm leading-relaxed">
               {FULL
-                ? `Every monster is in: all ${num(PVP.eligible)} species of every rank, the ??? family and four-parent monsters included. Every monster gets a full build: any three skills (its own kept or dropped), a personality, a crown, and two different Accessory Workshop traits, each chosen in battles. `
+                ? `${PVP.scope ?? `Every monster is in: all ${num(PVP.eligible)} species of every rank, the ??? family and four-parent monsters included.`} Every monster gets a full build: any three skills (its own kept or dropped), a personality, a crown, and two different Accessory Workshop traits, each chosen in battles. `
                 : `All ${num(PVP.eligible)} species are in: rank S and X, the ??? family, and four-parent monsters. Each monster fights with its own skill at its last upgrade, no extra skills and no accessory. `}
               These come from the battle simulator, not real matches, so treat them as a starting
               point.

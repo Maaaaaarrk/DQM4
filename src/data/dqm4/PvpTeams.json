@@ -167,6 +167,13 @@
       "seconds": 213,
       "changed": 2,
       "teams": 12
+    },
+    {
+      "name": "lineage final pass and round robin",
+      "battles": 879784,
+      "seconds": 276,
+      "changed": null,
+      "teams": null
     }
   ],
   "lineagePass": {
@@ -174,7 +181,7 @@
     "field": 162,
     "seeds": 8,
     "ranks": true,
-    "generated": "2026-12-08T18:27:40.510Z"
+    "generated": "2026-12-08T18:53:29.276Z"
   },
   "teams": [
     {

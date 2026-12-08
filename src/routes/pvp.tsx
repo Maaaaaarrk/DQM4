@@ -106,6 +106,16 @@ export const Route = createFileRoute("/pvp")({
   component: PvpGuide,
 });
 
+/** Seconds as "1hr 10min", "45min", or "30s" under a minute. */
+const duration = (seconds: number) => {
+  const minutes = Math.round(seconds / 60);
+  if (minutes < 1) return `${Math.round(seconds)}s`;
+  const hours = Math.floor(minutes / 60);
+  const rest = minutes % 60;
+  if (!hours) return `${rest}min`;
+  return rest ? `${hours}hr ${rest}min` : `${hours}hr`;
+};
+
 const num = (value: number | null | undefined) =>
   value == null ? "—" : value.toLocaleString("en-US");
 const pct = (value: number) => `${Math.round(value * 100)}%`;
@@ -862,7 +872,7 @@ function PvpGuide() {
                     <tr>
                       <th className="py-1 pr-2">Stage</th>
                       <th className="py-1 pr-2 text-right">Battles</th>
-                      <th className="py-1 pr-2 text-right">Minutes</th>
+                      <th className="py-1 pr-2 text-right">Time</th>
                       <th className="py-1 text-right">Teams changed</th>
                     </tr>
                   </thead>
@@ -874,7 +884,7 @@ function PvpGuide() {
                         </td>
                         <td className="py-1 pr-2 text-right tabular-nums">{num(step.battles)}</td>
                         <td className="py-1 pr-2 text-right tabular-nums">
-                          {step.seconds == null ? "—" : (step.seconds / 60).toFixed(1)}
+                          {step.seconds == null ? "—" : duration(step.seconds)}
                         </td>
                         <td className="py-1 text-right tabular-nums">
                           {step.changed == null ? "" : `${step.changed} of ${step.teams}`}
@@ -882,6 +892,22 @@ function PvpGuide() {
                       </tr>
                     ))}
                   </tbody>
+                  <tfoot>
+                    {(() => {
+                      const battles = (PVP.process ?? []).reduce((sum, step) => sum + (step.battles ?? 0), 0);
+                      const seconds = (PVP.process ?? []).reduce((sum, step) => sum + (step.seconds ?? 0), 0);
+                      return (
+                        <tr className="border-t-2 border-gold font-display font-extrabold">
+                          <td className="py-1 pr-2">Total</td>
+                          <td className="py-1 pr-2 text-right tabular-nums">{num(battles)}</td>
+                          <td className="py-1 pr-2 text-right tabular-nums">
+                            {duration(seconds)}
+                          </td>
+                          <td />
+                        </tr>
+                      );
+                    })()}
+                  </tfoot>
                 </table>
               </div>
             </section>

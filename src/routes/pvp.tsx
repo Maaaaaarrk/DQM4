@@ -7,7 +7,8 @@ import { MonsterName } from "@/components/monster-name";
 import { MonsterSprite } from "@/components/monster-sprite";
 import { SiteFooter } from "@/components/site-footer";
 import { SynthlineWordmark } from "@/components/synthline-wordmark";
-import { ACCESSORIES } from "@/lib/accessories";
+import { ACCESSORIES, CRAFT_TRAITS } from "@/lib/accessories";
+import { PERSONALITIES, PERSONALITY_STATS } from "@/lib/personalities";
 import { monster, SKILLS, TRAITS } from "@/lib/monsters";
 import { cn } from "@/lib/utils";
 
@@ -148,6 +149,18 @@ function pinLabel(pin: string) {
   if (pin === "metal") return "Kept in the final: metal slimes only";
   const [id, size] = pin.split("@");
   return `Kept in the final: ${monster(id)?.name ?? id}${size === "L" ? " (large)" : size === "S" ? " (small)" : ""}`;
+}
+
+const LINK = "underline decoration-gold decoration-2 underline-offset-2 hover:decoration-chrome";
+
+/** A personality's growth changes, e.g. "Attack +2, HP −1"; empty when it changes nothing. */
+function personalityChanges(name: string) {
+  const p = PERSONALITIES.find((x) => x.name === name);
+  if (!p) return "";
+  return PERSONALITY_STATS.filter((s) => p[s.key] !== 0)
+    .sort((a, b) => p[b.key] - p[a.key])
+    .map((s) => `${s.label} ${p[s.key] > 0 ? "+" : "−"}${Math.abs(p[s.key])}`)
+    .join(", ");
 }
 
 /** English skill set name → its key, for the Skills page's ?skill= link. */
@@ -337,12 +350,40 @@ function MemberDetail({ member }: { member: PvpMember }) {
       {member.variant === "selfless" && member.skills?.length ? (
         <p className="text-muted">Casts only Selflessness.</p>
       ) : null}
-      {member.personality || accessory ? (
-        <p>
-          {member.personality ? `${member.personality}` : ""}
-          {member.personality && accessory ? " · " : ""}
-          {accessory ?? ""}
-          {member.accessoryTraits?.length ? ` {${member.accessoryTraits.join(", ")}}` : ""}
+      {member.personality ? (
+        <p className="mt-1">
+          <span className="font-display font-extrabold">Personality: </span>
+          {member.personality}
+          {personalityChanges(member.personality) ? `, ${personalityChanges(member.personality)}` : ""}
+        </p>
+      ) : null}
+      {accessory && member.accessory ? (
+        <p className="mt-1">
+          <span className="font-display font-extrabold">Accessory: </span>
+          <Link to="/accessories" search={{ item: member.accessory }} className={LINK}>
+            {accessory}
+          </Link>
+          {member.accessoryTraits?.length ? (
+            <>
+              {" {"}
+              {member.accessoryTraits.map((name, i) => {
+                const trait = CRAFT_TRAITS.find((t) => t.name === name);
+                return (
+                  <span key={name}>
+                    {i ? ", " : ""}
+                    {trait ? (
+                      <Link to="/accessories" search={{ item: trait.id }} className={LINK}>
+                        {name}
+                      </Link>
+                    ) : (
+                      name
+                    )}
+                  </span>
+                );
+              })}
+              {"}"}
+            </>
+          ) : null}
         </p>
       ) : null}
       {member.actionsOff ? (

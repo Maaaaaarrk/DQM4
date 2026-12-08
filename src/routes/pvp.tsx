@@ -169,30 +169,28 @@ function SkillLink({ name }: { name: string }) {
 }
 
 /**
- * A build's traits grouped by where they come from: the monster itself, large size, each skill set
- * (traits it learns), and the crown's Accessory Workshop traits. Anything unmatched is listed last.
+ * A build's traits split by source. Monster traits are the species' own (large: only at large size).
+ * Skill traits are learned from a skill set; skill.number is its place in the build's skill list.
+ * A trait matching neither is listed with the skill traits, without a number.
  */
 function traitSources(member: PvpMember, m: ReturnType<typeof monster>) {
-  const groups = new Map<string, string[]>();
-  const add = (from: string, trait: string) => groups.set(from, [...(groups.get(from) ?? []), trait]);
   const own = new Map((m?.traits ?? []).map((t) => [TRAITS[t.key]?.name ?? t.key, t]));
-  const bySkill = (member.skills ?? []).map((name) => {
-    const key = SKILL_KEY_BY_NAME.get(name);
+  const bySkill = (member.skills ?? []).map((name, index) => {
+    const key = SKILL_KEY_BY_NAME.get(name) ?? "";
     const learned = new Set(
       (key ? SKILLS[key]?.learns ?? [] : []).filter((l) => l.kind === "trait").map((l) => l.name),
     );
-    return { name, learned };
+    return { name, key, number: index + 1, learned };
   });
+  const monsterTraits: { name: string; large: boolean }[] = [];
+  const skillTraits: { name: string; skill: { name: string; key: string; number: number } | null }[] = [];
   for (const trait of member.traits) {
     const mine = own.get(trait);
     const skill = bySkill.find((s) => s.learned.has(trait));
-    if (mine) add(mine.largeOnly ? "Large size" : "Its own", trait);
-    else if (skill) add(skill.name, trait);
-    else add("Other", trait);
+    if (mine) monsterTraits.push({ name: trait, large: mine.largeOnly });
+    else skillTraits.push({ name: trait, skill: skill && skill.key ? skill : null });
   }
-  for (const trait of member.accessoryTraits ?? []) add("Crown workshop", trait);
-  const order = ["Its own", "Large size", ...bySkill.map((s) => s.name), "Crown workshop", "Other"];
-  return order.filter((from) => groups.has(from)).map((from) => ({ from, traits: groups.get(from)! }));
+  return { monsterTraits, skillTraits };
 }
 
 function Tile({ value, label, wide }: { value: React.ReactNode; label: string; wide?: boolean }) {
@@ -336,18 +334,6 @@ function MemberDetail({ member }: { member: PvpMember }) {
           ))}
         </p>
       )}
-      {member.ownSkill === false ? (
-        <p className="text-muted">
-          Doesn't keep its own skill
-          {m.skill && SKILLS[m.skill]?.name ? (
-            <>
-              {" "}
-              (<SkillLink name={SKILLS[m.skill].name ?? ""} />)
-            </>
-          ) : null}
-          : all three skills are inherited.
-        </p>
-      ) : null}
       {member.variant === "selfless" && member.skills?.length ? (
         <p className="text-muted">Casts only Selflessness.</p>
       ) : null}
@@ -373,19 +359,52 @@ function MemberDetail({ member }: { member: PvpMember }) {
           </p>
         </>
       ) : null}
-      {member.traits.length || member.accessoryTraits?.length ? (
-        <>
-          <p className="mt-1.5 font-display font-extrabold">Traits</p>
-          <dl className="grid grid-cols-[auto_minmax(0,1fr)] gap-x-2 gap-y-0.5">
-            {traitSources(member, m).map(({ from, traits }) => (
-              <div key={from} className="contents">
-                <dt className="text-muted">{from}</dt>
-                <dd>{traits.join(", ")}</dd>
-              </div>
-            ))}
-          </dl>
-        </>
-      ) : null}
+      {member.traits.length
+        ? (() => {
+            const { monsterTraits, skillTraits } = traitSources(member, m);
+            return (
+              <>
+                {monsterTraits.length ? (
+                  <p className="mt-1.5">
+                    <span className="font-display font-extrabold">Monster Traits: </span>
+                    {monsterTraits.map((t, i) => (
+                      <span key={t.name}>
+                        {i ? ", " : ""}
+                        {t.name}
+                        {t.large ? <span className="text-muted" title="Only when the monster is large"> (L)</span> : null}
+                      </span>
+                    ))}
+                  </p>
+                ) : null}
+                {skillTraits.length ? (
+                  <p className="mt-1">
+                    <span className="font-display font-extrabold">Skill Traits: </span>
+                    {skillTraits.map((t, i) => (
+                      <span key={t.name}>
+                        {i ? ", " : ""}
+                        {t.name}
+                        {t.skill ? (
+                          <>
+                            {" ("}
+                            <Link
+                              to="/skills"
+                              search={{ skill: t.skill.key }}
+                              title={`From skill ${t.skill.number}, ${t.skill.name}`}
+                              className="underline decoration-gold decoration-2 underline-offset-2 hover:decoration-chrome"
+                            >
+                              {t.skill.number}
+                            </Link>
+                            {")"}
+                          </>
+                        ) : null}
+                      </span>
+                    ))}
+                  </p>
+                ) : null}
+              </>
+            );
+          })()
+        : null}
     </div>
   );
 }

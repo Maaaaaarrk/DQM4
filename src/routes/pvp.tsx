@@ -310,8 +310,9 @@ function LineageLine({ lineage, name }: { lineage: NonNullable<PvpMember["lineag
         </span>
       </p>
       <p className="text-muted">
-        Parents: {name} + any {lineage.parent} monster. Grandparents: {name} + any {mine} on the {name} side, and the{" "}
-        {lineage.parent} monster + any {theirs} on its side.
+        Parents: {name} + any {lineage.parent} monster, keeping {name} as the child (no recipe needed). Grandparents:{" "}
+        {name} + any {mine} on the {name} side, and the
+        {" "}{lineage.parent} monster + any {theirs} on its side, made the same way.
       </p>
     </div>
   );

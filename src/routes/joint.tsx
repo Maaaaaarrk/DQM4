@@ -754,7 +754,7 @@ function FarmingBattle() {
           },
           {
             title: "Two traits on every crown",
-            body: "Each Accessory Workshop trait upgrades the accessory a level: the Crown of Magic gives 50 MP, then 75, then 100 with two traits. One accessory can't carry the same trait twice, but two different traits both count. Every support wears Auto-Cadabra, which refills the shared gauge after every monster has acted, ready for a second burst if the boss survives. The Black Light caster adds Crafty Debilitator: it lowers the boss's debuff resistance, and the game's battle tables roll Black Light against that same resistance, so Black Light lands more often (Jester Slime's own Ultra Crafty Debilitator is why it beats Gem Slime there). The other two add Low Heal.",
+            body: "Each Accessory Workshop trait upgrades the accessory a level: the Crown of Magic gives 50 MP, then 75, then 100 with two traits. One accessory can't carry the same trait twice, but two different traits both count. Every support wears Auto-Cadabra, which refills the shared gauge after every monster has acted, ready for a second burst if the boss survives. The Black Light caster adds Crafty Debilitator: it lowers the boss's debuff resistance, and the game's battle tables roll Black Light against that same resistance, so Black Light lands more often (Jester Slime's own Ultra Crafty Debilitator is why it beats Gem Slime there). The other two add Auto-Restora.",
           },
         ].map((tip) => (
           <div key={tip.title} className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm leading-relaxed text-chrome">

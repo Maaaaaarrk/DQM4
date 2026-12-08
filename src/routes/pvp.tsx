@@ -452,10 +452,10 @@ function MemberDetail({ member }: { member: PvpMember }) {
           ) : null}
         </p>
       ) : null}
-      {member.actionsOff ? (
+      {member.actionsOff?.length ? (
         <p className="mt-1">
           <span className="font-display font-extrabold">Turned off: </span>
-          {member.actionsOff.length ? member.actionsOff.join(", ") : "nothing, it uses every move"}
+          {member.actionsOff.join(", ")}
         </p>
       ) : null}
       {member.topActions.length ? (

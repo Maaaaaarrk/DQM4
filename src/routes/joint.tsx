@@ -891,7 +891,7 @@ function ModeSwitch({ mode, onPick }: { mode: Mode; onPick: (mode: Mode) => void
 }
 
 const BANE_CHOICES: { key: BaneChoice; label: string; body: string }[] = [
-  { key: "two", label: "Two banes", body: "On the support's and the Attacker's accessories" },
+  { key: "two", label: "All banes", body: "On every accessory that can take one" },
   { key: "attacker", label: "One, on the Attacker", body: "Only the Attacker's accessory" },
   { key: "none", label: "None", body: "No bane on any accessory" },
 ];

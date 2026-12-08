@@ -40,6 +40,15 @@ type PvpMember = {
   actionsPerTurn: { min: number; max: number };
   traits: string[];
   topActions: { name: string; share: number }[];
+  /** The lineage pass's pick: a buildable lineage per stat, the families that build it, and the stats it gives. */
+  lineage?: {
+    target: string;
+    values: Stats;
+    family: string;
+    parent: string;
+    grandparents: [string, string];
+    stats: Stats;
+  };
 };
 type WinRecord = { rate: number; wins: number | null; draws: number | null; games: number };
 type PvpTeam = {
@@ -49,6 +58,8 @@ type PvpTeam = {
   pin?: string;
   robin: WinRecord & { rounds: number };
   field: WinRecord | null;
+  /** Lineage pass: the same games vs every finalist, at the search's flat lineage (before) and the picked lineage (after). */
+  lineage?: { before: WinRecord; after: WinRecord };
   members: PvpMember[];
 };
 type Pvp = {
@@ -61,6 +72,8 @@ type Pvp = {
   /** A run still being checked: the page says so in a banner. */
   draft?: boolean;
   rules?: { oneHitSkills: boolean; chanceColumn: "ally" | "network"; pins?: { name: string; count: number }[] | null };
+  /** The lineage pass: how many of the listed teams it covered, and whether its round robin set the list's rates and order. */
+  lineagePass?: { teams: number; field: number; seeds: number; ranks: boolean; generated: string };
   eligible: number | null;
   process?: {
     name: string;
@@ -281,9 +294,32 @@ function MemberChip({ member }: { member: PvpMember }) {
   );
 }
 
+/**
+ * The picked lineage and how to build it: the monster is one of its own parents (allowed when no recipe applies),
+ * so its other parent's family and the two grandparent families are the choices.
+ */
+function LineageLine({ lineage, name }: { lineage: NonNullable<PvpMember["lineage"]>; name: string }) {
+  const v = lineage.values;
+  const [mine, theirs] = lineage.grandparents;
+  return (
+    <div className="mt-1.5">
+      <p>
+        <span className="font-display font-extrabold">Lineage: </span>
+        <span className="tabular-nums">
+          HP {v.hp} · MP {v.mp} · Atk {v.attack} · Def {v.defence} · Agi {v.agility} · Wis {v.wisdom}
+        </span>
+      </p>
+      <p className="text-muted">
+        Parents: {name} + any {lineage.parent} monster. Grandparents: {name} + any {mine} on the {name} side, and the{" "}
+        {lineage.parent} monster + any {theirs} on its side.
+      </p>
+    </div>
+  );
+}
+
 function MemberDetail({ member }: { member: PvpMember }) {
   const m = monster(member.id);
-  const s = member.stats;
+  const s = member.lineage?.stats ?? member.stats;
   const acts = member.actionsPerTurn;
   const accessory = member.accessory
     ? ACCESSORIES.find((a) => a.id === member.accessory)?.name
@@ -323,6 +359,7 @@ function MemberDetail({ member }: { member: PvpMember }) {
           </div>
         ))}
       </dl>
+      {member.lineage ? <LineageLine lineage={member.lineage} name={m.name} /> : null}
       <p className="mt-1.5 font-display font-extrabold">Build</p>
       {member.skills?.length ? (
         <ol className="list-decimal pl-4">
@@ -474,6 +511,11 @@ function TeamRow({ team }: { team: PvpTeam }) {
         <span className="col-span-2 flex flex-col gap-1 lg:col-span-1">
           <RateBar record={team.robin} tone="robin" />
           {team.field ? <RateBar record={team.field} tone="field" /> : null}
+          {team.lineage ? (
+            <span className="text-[11px] font-bold">
+              With lineage: {pct(team.lineage.before.rate)} → {pct(team.lineage.after.rate)} vs finalists
+            </span>
+          ) : null}
           {team.pin ? (
             <span className="w-fit rounded bg-sky-700 px-1.5 py-px font-display text-[10px] font-extrabold tracking-wide text-parchment">
               {pinLabel(team.pin)}
@@ -605,6 +647,19 @@ function PvpGuide() {
               These come from the battle simulator, not real matches, so treat them as a starting
               point.
             </p>
+            {PVP.lineagePass ? (
+              <p className="mt-2 max-w-2xl text-sm leading-relaxed">
+                {PVP.lineagePass.ranks
+                  ? "Final pass: lineage. "
+                  : `Lineage pass on the top ${PVP.lineagePass.teams} teams. `}
+                The search gives every monster a lineage of 7 on every stat, which no family tree can build: the most is 36
+                over the six stats, 10 in one. This pass gives each member a lineage you can build, picks it in battles
+                against every finalist, and shows its parents and grandparents with the build.{" "}
+                {PVP.lineagePass.ranks
+                  ? "The list's win rates and order come from a round robin with those lineages."
+                  : '"With lineage" compares the team before and after on the same games; the other figures are still the search\'s.'}
+              </p>
+            ) : null}
           </div>
           <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-2">
             <Tile value={num(PVP.eligible)} label="eligible species" />

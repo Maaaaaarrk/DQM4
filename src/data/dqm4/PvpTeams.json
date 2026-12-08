@@ -170,6 +170,13 @@
       "teams": 9
     }
   ],
+  "lineagePass": {
+    "teams": 10,
+    "field": 153,
+    "seeds": 8,
+    "ranks": false,
+    "generated": "2026-12-08T18:02:46.799Z"
+  },
   "teams": [
     {
       "rank": 1,
@@ -186,6 +193,20 @@
         "wins": 953,
         "draws": 171,
         "games": 1200
+      },
+      "lineage": {
+        "before": {
+          "rate": 0.6334,
+          "wins": 750,
+          "draws": 117,
+          "games": 1184
+        },
+        "after": {
+          "rate": 0.6622,
+          "wins": 784,
+          "draws": 99,
+          "games": 1184
+        }
       },
       "members": [
         {
@@ -247,7 +268,32 @@
               "name": "Wave of Relief",
               "share": 0.091
             }
-          ]
+          ],
+          "lineage": {
+            "target": "mp",
+            "values": {
+              "hp": 6,
+              "mp": 7,
+              "attack": 7,
+              "defence": 6,
+              "agility": 5,
+              "wisdom": 5
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Dragon"
+            ],
+            "stats": {
+              "hp": 1532,
+              "mp": 676,
+              "attack": 671,
+              "defence": 308,
+              "agility": 757,
+              "wisdom": 334
+            }
+          }
         },
         {
           "id": "xenlon",
@@ -309,7 +355,32 @@
               "name": "Wave of Relief",
               "share": 0.069
             }
-          ]
+          ],
+          "lineage": {
+            "target": "attack",
+            "values": {
+              "hp": 8,
+              "mp": 6,
+              "attack": 10,
+              "defence": 4,
+              "agility": 2,
+              "wisdom": 6
+            },
+            "family": "Dragon",
+            "parent": "???",
+            "grandparents": [
+              "Demon",
+              "Material"
+            ],
+            "stats": {
+              "hp": 1654,
+              "mp": 458,
+              "attack": 1082,
+              "defence": 489,
+              "agility": 368,
+              "wisdom": 426
+            }
+          }
         },
         {
           "id": "metal-king-slime",
@@ -370,7 +441,32 @@
               "name": "Dazzleflash",
               "share": 0.079
             }
-          ]
+          ],
+          "lineage": {
+            "target": "wisdom+agility",
+            "values": {
+              "hp": 6,
+              "mp": 3,
+              "attack": 3,
+              "defence": 6,
+              "agility": 9,
+              "wisdom": 9
+            },
+            "family": "Slime",
+            "parent": "Nature",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 806,
+              "mp": 805,
+              "attack": 323,
+              "defence": 1332,
+              "agility": 1398,
+              "wisdom": 774
+            }
+          }
         }
       ]
     },
@@ -389,6 +485,20 @@
         "wins": 885,
         "draws": 260,
         "games": 1200
+      },
+      "lineage": {
+        "before": {
+          "rate": 0.6366,
+          "wins": 769,
+          "draws": 165,
+          "games": 1208
+        },
+        "after": {
+          "rate": 0.6664,
+          "wins": 805,
+          "draws": 155,
+          "games": 1208
+        }
       },
       "members": [
         {
@@ -450,7 +560,32 @@
               "name": "Wave of Panic",
               "share": 0.107
             }
-          ]
+          ],
+          "lineage": {
+            "target": "wisdom",
+            "values": {
+              "hp": 6,
+              "mp": 2,
+              "attack": 8,
+              "defence": 6,
+              "agility": 4,
+              "wisdom": 10
+            },
+            "family": "???",
+            "parent": "Material",
+            "grandparents": [
+              "Nature",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1608,
+              "mp": 585,
+              "attack": 580,
+              "defence": 408,
+              "agility": 648,
+              "wisdom": 468
+            }
+          }
         },
         {
           "id": "gem-slime",
@@ -511,7 +646,32 @@
               "name": "Oomph",
               "share": 0.082
             }
-          ]
+          ],
+          "lineage": {
+            "target": "wisdom+agility",
+            "values": {
+              "hp": 6,
+              "mp": 3,
+              "attack": 3,
+              "defence": 6,
+              "agility": 9,
+              "wisdom": 9
+            },
+            "family": "Slime",
+            "parent": "Nature",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 844,
+              "mp": 748,
+              "attack": 511,
+              "defence": 1361,
+              "agility": 1183,
+              "wisdom": 1149
+            }
+          }
         },
         {
           "id": "xenlon",
@@ -573,7 +733,32 @@
               "name": "Wave of Relief",
               "share": 0.083
             }
-          ]
+          ],
+          "lineage": {
+            "target": "attack",
+            "values": {
+              "hp": 8,
+              "mp": 6,
+              "attack": 10,
+              "defence": 4,
+              "agility": 2,
+              "wisdom": 6
+            },
+            "family": "Dragon",
+            "parent": "???",
+            "grandparents": [
+              "Demon",
+              "Material"
+            ],
+            "stats": {
+              "hp": 1654,
+              "mp": 458,
+              "attack": 1082,
+              "defence": 489,
+              "agility": 368,
+              "wisdom": 426
+            }
+          }
         }
       ]
     },
@@ -592,6 +777,20 @@
         "wins": 823,
         "draws": 243,
         "games": 1200
+      },
+      "lineage": {
+        "before": {
+          "rate": 0.6,
+          "wins": 720,
+          "draws": 78,
+          "games": 1200
+        },
+        "after": {
+          "rate": 0.5992,
+          "wins": 719,
+          "draws": 85,
+          "games": 1200
+        }
       },
       "members": [
         {
@@ -651,7 +850,32 @@
               "name": "Dazzleflash",
               "share": 0.093
             }
-          ]
+          ],
+          "lineage": {
+            "target": "attack",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 10,
+              "defence": 6,
+              "agility": 2,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Demon",
+            "grandparents": [
+              "Dragon",
+              "Material"
+            ],
+            "stats": {
+              "hp": 1568,
+              "mp": 683,
+              "attack": 717,
+              "defence": 368,
+              "agility": 669,
+              "wisdom": 341
+            }
+          }
         },
         {
           "id": "liquid-metal-slime",
@@ -713,7 +937,32 @@
               "name": "Dazzleflash",
               "share": 0.083
             }
-          ]
+          ],
+          "lineage": {
+            "target": "mp",
+            "values": {
+              "hp": 6,
+              "mp": 7,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 5
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "Beast",
+              "Dragon"
+            ],
+            "stats": {
+              "hp": 887,
+              "mp": 781,
+              "attack": 1078,
+              "defence": 1100,
+              "agility": 919,
+              "wisdom": 665
+            }
+          }
         },
         {
           "id": "metal-slime",
@@ -772,7 +1021,32 @@
               "name": "Wave of Panic",
               "share": 0.065
             }
-          ]
+          ],
+          "lineage": {
+            "target": "attack",
+            "values": {
+              "hp": 7,
+              "mp": 6,
+              "attack": 7,
+              "defence": 5,
+              "agility": 5,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Dragon"
+            ],
+            "stats": {
+              "hp": 620,
+              "mp": 749,
+              "attack": 1139,
+              "defence": 1212,
+              "agility": 1122,
+              "wisdom": 690
+            }
+          }
         }
       ]
     },
@@ -791,6 +1065,20 @@
         "wins": 766,
         "draws": 379,
         "games": 1200
+      },
+      "lineage": {
+        "before": {
+          "rate": 0.6393,
+          "wins": 762,
+          "draws": 170,
+          "games": 1192
+        },
+        "after": {
+          "rate": 0.6015,
+          "wins": 717,
+          "draws": 172,
+          "games": 1192
+        }
       },
       "members": [
         {
@@ -850,7 +1138,32 @@
               "name": "Hellitosis",
               "share": 0.099
             }
-          ]
+          ],
+          "lineage": {
+            "target": "agility",
+            "values": {
+              "hp": 6,
+              "mp": 5,
+              "attack": 5,
+              "defence": 6,
+              "agility": 7,
+              "wisdom": 7
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Nature",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1532,
+              "mp": 657,
+              "attack": 574,
+              "defence": 408,
+              "agility": 876,
+              "wisdom": 448
+            }
+          }
         },
         {
           "id": "liquid-metal-slime",
@@ -912,7 +1225,32 @@
               "name": "Dazzleflash",
               "share": 0.069
             }
-          ]
+          ],
+          "lineage": {
+            "target": "agility",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 2,
+              "defence": 6,
+              "agility": 10,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Beast",
+            "grandparents": [
+              "Nature",
+              "Undead"
+            ],
+            "stats": {
+              "hp": 887,
+              "mp": 776,
+              "attack": 1062,
+              "defence": 1100,
+              "agility": 943,
+              "wisdom": 670
+            }
+          }
         },
         {
           "id": "metal-king-slime",
@@ -973,7 +1311,32 @@
               "name": "Oomph",
               "share": 0.092
             }
-          ]
+          ],
+          "lineage": {
+            "target": "mp",
+            "values": {
+              "hp": 6,
+              "mp": 7,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 5
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "Beast",
+              "Dragon"
+            ],
+            "stats": {
+              "hp": 890,
+              "mp": 713,
+              "attack": 435,
+              "defence": 1332,
+              "agility": 1262,
+              "wisdom": 746
+            }
+          }
         }
       ]
     },
@@ -992,6 +1355,20 @@
         "wins": 918,
         "draws": 131,
         "games": 1200
+      },
+      "lineage": {
+        "before": {
+          "rate": 0.517,
+          "wins": 608,
+          "draws": 47,
+          "games": 1176
+        },
+        "after": {
+          "rate": 0.5323,
+          "wins": 626,
+          "draws": 39,
+          "games": 1176
+        }
       },
       "members": [
         {
@@ -1054,7 +1431,32 @@
               "name": "Wave of Panic",
               "share": 0.065
             }
-          ]
+          ],
+          "lineage": {
+            "target": "attack",
+            "values": {
+              "hp": 8,
+              "mp": 6,
+              "attack": 10,
+              "defence": 4,
+              "agility": 2,
+              "wisdom": 6
+            },
+            "family": "Dragon",
+            "parent": "???",
+            "grandparents": [
+              "Demon",
+              "Material"
+            ],
+            "stats": {
+              "hp": 1694,
+              "mp": 498,
+              "attack": 1022,
+              "defence": 529,
+              "agility": 408,
+              "wisdom": 466
+            }
+          }
         },
         {
           "id": "fluffy",
@@ -1115,7 +1517,32 @@
               "name": "Tidal Wave",
               "share": 0.055
             }
-          ]
+          ],
+          "lineage": {
+            "target": "wisdom",
+            "values": {
+              "hp": 6,
+              "mp": 2,
+              "attack": 8,
+              "defence": 6,
+              "agility": 4,
+              "wisdom": 10
+            },
+            "family": "???",
+            "parent": "Material",
+            "grandparents": [
+              "Nature",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1592,
+              "mp": 569,
+              "attack": 580,
+              "defence": 408,
+              "agility": 648,
+              "wisdom": 468
+            }
+          }
         },
         {
           "id": "liquid-metal-slime",
@@ -1174,7 +1601,32 @@
               "name": "Dazzleflash",
               "share": 0.076
             }
-          ]
+          ],
+          "lineage": {
+            "target": "wisdom+agility",
+            "values": {
+              "hp": 6,
+              "mp": 3,
+              "attack": 3,
+              "defence": 6,
+              "agility": 9,
+              "wisdom": 9
+            },
+            "family": "Slime",
+            "parent": "Nature",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 725,
+              "mp": 634,
+              "attack": 1044,
+              "defence": 1311,
+              "agility": 1062,
+              "wisdom": 853
+            }
+          }
         }
       ]
     },
@@ -1193,6 +1645,20 @@
         "wins": 839,
         "draws": 305,
         "games": 1200
+      },
+      "lineage": {
+        "before": {
+          "rate": 0.5227,
+          "wins": 623,
+          "draws": 219,
+          "games": 1192
+        },
+        "after": {
+          "rate": 0.5193,
+          "wins": 619,
+          "draws": 201,
+          "games": 1192
+        }
       },
       "members": [
         {
@@ -1252,7 +1718,32 @@
               "name": "Magic Burst",
               "share": 0.118
             }
-          ]
+          ],
+          "lineage": {
+            "target": "wisdom+agility",
+            "values": {
+              "hp": 6,
+              "mp": 3,
+              "attack": 5,
+              "defence": 6,
+              "agility": 7,
+              "wisdom": 9
+            },
+            "family": "???",
+            "parent": "Nature",
+            "grandparents": [
+              "Beast",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1592,
+              "mp": 579,
+              "attack": 574,
+              "defence": 408,
+              "agility": 876,
+              "wisdom": 462
+            }
+          }
         },
         {
           "id": "metal-king-slime",
@@ -1313,7 +1804,32 @@
               "name": "Oomph",
               "share": 0.079
             }
-          ]
+          ],
+          "lineage": {
+            "target": "agility",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 2,
+              "defence": 6,
+              "agility": 10,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Beast",
+            "grandparents": [
+              "Nature",
+              "Undead"
+            ],
+            "stats": {
+              "hp": 890,
+              "mp": 707,
+              "attack": 419,
+              "defence": 1332,
+              "agility": 1309,
+              "wisdom": 753
+            }
+          }
         },
         {
           "id": "metal-slime",
@@ -1372,7 +1888,32 @@
               "name": "Wave of Panic",
               "share": 0.036
             }
-          ]
+          ],
+          "lineage": {
+            "target": "mp",
+            "values": {
+              "hp": 6,
+              "mp": 7,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 5
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "Beast",
+              "Dragon"
+            ],
+            "stats": {
+              "hp": 619,
+              "mp": 750,
+              "attack": 1138,
+              "defence": 1215,
+              "agility": 1124,
+              "wisdom": 688
+            }
+          }
         },
         {
           "id": "liquid-metal-slime",
@@ -1431,7 +1972,32 @@
               "name": "Attack",
               "share": 0.043
             }
-          ]
+          ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 725,
+              "mp": 647,
+              "attack": 1157,
+              "defence": 1251,
+              "agility": 1042,
+              "wisdom": 776
+            }
+          }
         }
       ]
     },
@@ -1450,6 +2016,20 @@
         "wins": 842,
         "draws": 211,
         "games": 1200
+      },
+      "lineage": {
+        "before": {
+          "rate": 0.5715,
+          "wins": 695,
+          "draws": 136,
+          "games": 1216
+        },
+        "after": {
+          "rate": 0.5995,
+          "wins": 729,
+          "draws": 116,
+          "games": 1216
+        }
       },
       "members": [
         {
@@ -1508,7 +2088,32 @@
               "name": "Maelstrom",
               "share": 0.045
             }
-          ]
+          ],
+          "lineage": {
+            "target": "attack",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 10,
+              "defence": 6,
+              "agility": 2,
+              "wisdom": 6
+            },
+            "family": "Demon",
+            "parent": "???",
+            "grandparents": [
+              "Dragon",
+              "Material"
+            ],
+            "stats": {
+              "hp": 1597,
+              "mp": 310,
+              "attack": 647,
+              "defence": 897,
+              "agility": 335,
+              "wisdom": 537
+            }
+          }
         },
         {
           "id": "xenlon",
@@ -1570,7 +2175,32 @@
               "name": "Wave of Panic",
               "share": 0.111
             }
-          ]
+          ],
+          "lineage": {
+            "target": "attack",
+            "values": {
+              "hp": 8,
+              "mp": 6,
+              "attack": 10,
+              "defence": 4,
+              "agility": 2,
+              "wisdom": 6
+            },
+            "family": "Dragon",
+            "parent": "???",
+            "grandparents": [
+              "Demon",
+              "Material"
+            ],
+            "stats": {
+              "hp": 1654,
+              "mp": 458,
+              "attack": 1082,
+              "defence": 489,
+              "agility": 368,
+              "wisdom": 426
+            }
+          }
         },
         {
           "id": "fluffy",
@@ -1629,7 +2259,32 @@
               "name": "Disruptive Wave",
               "share": 0.157
             }
-          ]
+          ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1592,
+              "mp": 607,
+              "attack": 563,
+              "defence": 408,
+              "agility": 867,
+              "wisdom": 441
+            }
+          }
         }
       ]
     },
@@ -1649,6 +2304,20 @@
         "wins": 732,
         "draws": 312,
         "games": 1200
+      },
+      "lineage": {
+        "before": {
+          "rate": 0.5207,
+          "wins": 629,
+          "draws": 163,
+          "games": 1208
+        },
+        "after": {
+          "rate": 0.5166,
+          "wins": 624,
+          "draws": 164,
+          "games": 1208
+        }
       },
       "members": [
         {
@@ -1710,7 +2379,32 @@
               "name": "Confusing Twist",
               "share": 0.073
             }
-          ]
+          ],
+          "lineage": {
+            "target": "wisdom+agility",
+            "values": {
+              "hp": 6,
+              "mp": 3,
+              "attack": 5,
+              "defence": 6,
+              "agility": 7,
+              "wisdom": 9
+            },
+            "family": "???",
+            "parent": "Nature",
+            "grandparents": [
+              "Beast",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1532,
+              "mp": 639,
+              "attack": 554,
+              "defence": 408,
+              "agility": 676,
+              "wisdom": 462
+            }
+          }
         },
         {
           "id": "nokturnus",
@@ -1774,7 +2468,32 @@
               "name": "Black Breath",
               "share": 0.083
             }
-          ]
+          ],
+          "lineage": {
+            "target": "attack",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 10,
+              "defence": 6,
+              "agility": 2,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Demon",
+            "grandparents": [
+              "Dragon",
+              "Material"
+            ],
+            "stats": {
+              "hp": 2065,
+              "mp": 460,
+              "attack": 1091,
+              "defence": 554,
+              "agility": 477,
+              "wisdom": 566
+            }
+          }
         },
         {
           "id": "metal-king-slime",
@@ -1821,7 +2540,32 @@
               "name": "Selflessness",
               "share": 1
             }
-          ]
+          ],
+          "lineage": {
+            "target": "agility",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 2,
+              "defence": 6,
+              "agility": 10,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Beast",
+            "grandparents": [
+              "Nature",
+              "Undead"
+            ],
+            "stats": {
+              "hp": 1130,
+              "mp": 647,
+              "attack": 435,
+              "defence": 1672,
+              "agility": 1369,
+              "wisdom": 753
+            }
+          }
         }
       ]
     },
@@ -1840,6 +2584,20 @@
         "wins": 782,
         "draws": 193,
         "games": 1200
+      },
+      "lineage": {
+        "before": {
+          "rate": 0.5118,
+          "wins": 606,
+          "draws": 66,
+          "games": 1184
+        },
+        "after": {
+          "rate": 0.5,
+          "wins": 592,
+          "draws": 61,
+          "games": 1184
+        }
       },
       "members": [
         {
@@ -1902,7 +2660,32 @@
               "name": "Wave of Panic",
               "share": 0.109
             }
-          ]
+          ],
+          "lineage": {
+            "target": "attack",
+            "values": {
+              "hp": 8,
+              "mp": 6,
+              "attack": 10,
+              "defence": 4,
+              "agility": 2,
+              "wisdom": 6
+            },
+            "family": "Dragon",
+            "parent": "???",
+            "grandparents": [
+              "Demon",
+              "Material"
+            ],
+            "stats": {
+              "hp": 1714,
+              "mp": 458,
+              "attack": 1042,
+              "defence": 489,
+              "agility": 368,
+              "wisdom": 426
+            }
+          }
         },
         {
           "id": "fluffy",
@@ -1961,7 +2744,32 @@
               "name": "Oomphle",
               "share": 0.045
             }
-          ]
+          ],
+          "lineage": {
+            "target": "agility",
+            "values": {
+              "hp": 6,
+              "mp": 5,
+              "attack": 5,
+              "defence": 6,
+              "agility": 7,
+              "wisdom": 7
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Nature",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1592,
+              "mp": 597,
+              "attack": 554,
+              "defence": 408,
+              "agility": 876,
+              "wisdom": 464
+            }
+          }
         },
         {
           "id": "nokturnus",
@@ -2022,7 +2830,32 @@
               "name": "Oomph",
               "share": 0.094
             }
-          ]
+          ],
+          "lineage": {
+            "target": "attack",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 10,
+              "defence": 6,
+              "agility": 2,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Demon",
+            "grandparents": [
+              "Dragon",
+              "Material"
+            ],
+            "stats": {
+              "hp": 1610,
+              "mp": 273,
+              "attack": 810,
+              "defence": 904,
+              "agility": 424,
+              "wisdom": 514
+            }
+          }
         }
       ]
     },
@@ -2041,6 +2874,20 @@
         "wins": 852,
         "draws": 281,
         "games": 1200
+      },
+      "lineage": {
+        "before": {
+          "rate": 0.4992,
+          "wins": 607,
+          "draws": 190,
+          "games": 1216
+        },
+        "after": {
+          "rate": 0.4729,
+          "wins": 575,
+          "draws": 198,
+          "games": 1216
+        }
       },
       "members": [
         {
@@ -2102,7 +2949,32 @@
               "name": "Prezing",
               "share": 0.066
             }
-          ]
+          ],
+          "lineage": {
+            "target": "mp",
+            "values": {
+              "hp": 6,
+              "mp": 7,
+              "attack": 7,
+              "defence": 6,
+              "agility": 5,
+              "wisdom": 5
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Dragon"
+            ],
+            "stats": {
+              "hp": 1592,
+              "mp": 616,
+              "attack": 571,
+              "defence": 408,
+              "agility": 657,
+              "wisdom": 434
+            }
+          }
         },
         {
           "id": "metal-king-slime",
@@ -2163,7 +3035,32 @@
               "name": "Oomph",
               "share": 0.089
             }
-          ]
+          ],
+          "lineage": {
+            "target": "wisdom",
+            "values": {
+              "hp": 8,
+              "mp": 2,
+              "attack": 6,
+              "defence": 4,
+              "agility": 6,
+              "wisdom": 10
+            },
+            "family": "Slime",
+            "parent": "???",
+            "grandparents": [
+              "Material",
+              "Nature"
+            ],
+            "stats": {
+              "hp": 906,
+              "mp": 683,
+              "attack": 435,
+              "defence": 1308,
+              "agility": 1262,
+              "wisdom": 781
+            }
+          }
         },
         {
           "id": "xenlon",
@@ -2222,7 +3119,32 @@
               "name": "Wave of Panic",
               "share": 0.054
             }
-          ]
+          ],
+          "lineage": {
+            "target": "attack",
+            "values": {
+              "hp": 8,
+              "mp": 6,
+              "attack": 10,
+              "defence": 4,
+              "agility": 2,
+              "wisdom": 6
+            },
+            "family": "Dragon",
+            "parent": "???",
+            "grandparents": [
+              "Demon",
+              "Material"
+            ],
+            "stats": {
+              "hp": 1571,
+              "mp": 437,
+              "attack": 1256,
+              "defence": 629,
+              "agility": 479,
+              "wisdom": 584
+            }
+          }
         },
         {
           "id": "liquid-metal-slime",
@@ -2281,7 +3203,32 @@
               "name": "Attack",
               "share": 0.032
             }
-          ]
+          ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 725,
+              "mp": 647,
+              "attack": 1117,
+              "defence": 1251,
+              "agility": 1102,
+              "wisdom": 776
+            }
+          }
         }
       ]
     },

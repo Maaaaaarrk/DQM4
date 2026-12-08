@@ -529,8 +529,8 @@ function BursterSwitch({ pick, onPick }: { pick: BursterPick; onPick: (pick: Bur
     );
   };
   return (
-    <div role="group" aria-label="Burster" className="mt-1.5 flex flex-wrap gap-1.5">
-      {button("universal", "Universal", null)}
+    <div role="group" aria-label="Boss family you are fighting" className="mt-1.5 flex flex-wrap gap-1.5">
+      {button("universal", "Universal (any boss)", null)}
       {FARM.families.map((row) => button(row.family, familyLabel(row.family), row.family))}
     </div>
   );
@@ -671,10 +671,14 @@ function FarmingBattle() {
           Team Bonus or lower the boss's resistances, then the burster spends the whole gauge on Magic Burst. Every
           member is small and carries MP Booster IV and III. The three supports are the same for every boss: the best
           three small supports the simulator found, each with a different first move. Only the burster's accessory changes: the Universal
-          burster carries no bane, so it fits every boss family, and when you know the boss's family, pick it: the
+          burster carries no bane, so it fits every boss family. When you know the boss's family, pick it under "Which boss are you fighting?": the
           burster wears that family's bane plus one other trait. One accessory can't carry the same trait twice.
         </p>
-        <h2 className="mt-3 font-display text-xs font-extrabold tracking-widest text-chrome/70">Burster</h2>
+        <h2 className="mt-3 font-display text-xs font-extrabold tracking-widest text-chrome/70">Which boss are you fighting?</h2>
+        <p className="mt-1 text-xs">
+          Pick the family of the boss in your farming battle. The burster's accessory changes to that family's bane.
+          Pick Universal if you don't know the family, or the boss changes from battle to battle.
+        </p>
         <BursterSwitch pick={pick} onPick={setPick} />
         <p className="mt-3 font-display text-base font-extrabold">
           {familyRow

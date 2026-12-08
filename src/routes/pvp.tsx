@@ -33,6 +33,8 @@ type PvpMember = {
   personality?: string | null;
   accessory: string | null;
   accessoryTraits?: string[];
+  /** Moves turned off in the game's action list, so the AI never picks them. */
+  actionsOff?: string[];
   stats: Stats;
   actionsPerTurn: { min: number; max: number };
   traits: string[];
@@ -42,6 +44,8 @@ type WinRecord = { rate: number; wins: number | null; draws: number | null; game
 type PvpTeam = {
   rank: number;
   score: number;
+  /** The pin rule that kept this lineup in the final round: selfless, metal, or species@size. */
+  pin?: string;
   robin: WinRecord & { rounds: number };
   field: WinRecord | null;
   members: PvpMember[];
@@ -51,6 +55,9 @@ type Pvp = {
   /** own: each monster plays its own skill only. full: any skills, personality, crown, and workshop traits. */
   mode?: "own" | "full";
   title?: string;
+  /** A run still being checked: the page says so in a banner. */
+  draft?: boolean;
+  rules?: { oneHitSkills: boolean; chanceColumn: "ally" | "network"; pins?: { name: string; count: number }[] | null };
   eligible: number | null;
   process?: {
     name: string;
@@ -126,6 +133,19 @@ function RoleTag({ role }: { role: Role }) {
 
 function hasSelfless(team: PvpTeam) {
   return team.members.some((m) => m.variant === "selfless");
+}
+
+const METALS = new Set(["metal-slime", "liquid-metal-slime", "metal-king-slime", "gem-slime"]);
+function isMetalOnly(team: PvpTeam) {
+  return team.members.every((m) => METALS.has(m.id) && m.variant !== "selfless");
+}
+
+/** A pin rule's name for people: why this lineup was kept in the final round. */
+function pinLabel(pin: string) {
+  if (pin === "selfless") return "Kept in the final: Selfless slime";
+  if (pin === "metal") return "Kept in the final: metal slimes only";
+  const [id, size] = pin.split("@");
+  return `Kept in the final: ${monster(id)?.name ?? id}${size === "L" ? " (large)" : size === "S" ? " (small)" : ""}`;
 }
 
 function Tile({ value, label, wide }: { value: React.ReactNode; label: string; wide?: boolean }) {
@@ -281,6 +301,12 @@ function MemberDetail({ member }: { member: PvpMember }) {
           {member.accessoryTraits?.length ? ` {${member.accessoryTraits.join(", ")}}` : ""}
         </p>
       ) : null}
+      {member.actionsOff?.length ? (
+        <p className="mt-1">
+          <span className="font-display font-extrabold">Turned off: </span>
+          {member.actionsOff.join(", ")}
+        </p>
+      ) : null}
       {member.topActions.length ? (
         <>
           <p className="mt-1.5 font-display font-extrabold">Most used</p>
@@ -323,6 +349,11 @@ function TeamRow({ team }: { team: PvpTeam }) {
         <span className="col-span-2 flex flex-col gap-1 lg:col-span-1">
           <RateBar record={team.robin} tone="robin" />
           {team.field ? <RateBar record={team.field} tone="field" /> : null}
+          {team.pin ? (
+            <span className="w-fit rounded bg-sky-700 px-1.5 py-px font-display text-[10px] font-extrabold tracking-wide text-parchment">
+              {pinLabel(team.pin)}
+            </span>
+          ) : null}
           <span className="text-[11px] font-bold text-muted">
             vs finalists · vs field · {team.robin.rounds} rounds avg · score {pct(team.score)} ·{" "}
             {open ? "hide" : "show"} builds
@@ -367,14 +398,14 @@ function Bars({ rows }: { rows: { id: string; label: string; n: number }[] }) {
   );
 }
 
-type Filter = "all" | "selfless" | "plain";
+type Filter = "all" | "selfless" | "plain" | "metal";
 
 function PvpGuide() {
   const [filter, setFilter] = useState<Filter>("all");
   const shown = useMemo(
     () =>
       PVP.teams.filter((t) =>
-        filter === "all" ? true : filter === "selfless" ? hasSelfless(t) : !hasSelfless(t),
+        filter === "all" ? true : filter === "selfless" ? hasSelfless(t) : filter === "metal" ? isMetalOnly(t) : !hasSelfless(t),
       ),
     [filter],
   );
@@ -408,7 +439,8 @@ function PvpGuide() {
       label: "Without Selfless",
       count: PVP.teams.filter((t) => !hasSelfless(t)).length,
     },
-  ];
+    { key: "metal", label: "Metal slimes only", count: PVP.teams.filter(isMetalOnly).length },
+  ].filter((f) => f.key !== "metal" || f.count > 0) as { key: Filter; label: string; count: number }[];
 
   return (
     <div className="flex min-h-screen flex-col bg-chrome text-ink">
@@ -418,11 +450,25 @@ function PvpGuide() {
         </Link>
       </header>
 
+      {PVP.draft ? (
+        <div role="note" className="border-b-4 border-red-900 bg-red-700 px-4 py-3 text-parchment">
+          <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-3 gap-y-1">
+            <span className="rounded bg-parchment px-2 py-0.5 font-display text-sm font-extrabold tracking-widest text-red-800">
+              DRAFT
+            </span>
+            <p className="text-sm font-bold leading-snug md:text-base">
+              Work in progress. This list comes from a new simulator run that is still being checked, and the
+              teams, builds, and rankings will change. Don't treat it as final.
+            </p>
+          </div>
+        </div>
+      ) : null}
+
       <section className="border-b-4 border-gold bg-chrome px-4 py-6 text-parchment md:py-8">
         <div className="mx-auto grid max-w-6xl gap-5 lg:grid-cols-[1fr_28rem]">
           <div>
             <p className="font-display text-xs font-extrabold tracking-widest text-gold/80">
-              Experimental · battle simulator
+              {PVP.draft ? "Draft · battle simulator" : "Experimental · battle simulator"}
             </p>
             <h1 className="mt-1 font-display text-3xl font-extrabold leading-tight text-gold md:text-5xl">
               {PVP.title ?? "Top PvP teams"}
@@ -502,9 +548,13 @@ function PvpGuide() {
             </p>
             <p className="mt-2">
               <b className="font-extrabold">Still being checked.</b> Every monster on both sides acts in
-              its own agility order, as in game. This run uses the offline chance for traits, but online
-              battles may use a separate trait chance that is often far higher, for example 40% instead
-              of 4% for Poisonous Touch. The list can shift once that is confirmed.
+              its own agility order, as in game.{" "}
+              {PVP.rules?.chanceColumn === "network"
+                ? "Traits and skills use the online chance the game stores for network battles (for example 40% instead of 4% for Poisonous Touch)."
+                : "This run uses the offline chance for traits, but online battles may use a separate trait chance that is often far higher, for example 40% instead of 4% for Poisonous Touch. The list can shift once that is confirmed."}{" "}
+              {PVP.rules?.oneHitSkills
+                ? "One-hit skills (Whack, Thwack, Death Dance and the like) are allowed. Each monster's action list can have moves turned off, as in game."
+                : "Skills that can kill outright on a roll are left off."}
             </p>
           </section>
 

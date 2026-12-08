@@ -148,6 +148,24 @@ function pinLabel(pin: string) {
   return `Kept in the final: ${monster(id)?.name ?? id}${size === "L" ? " (large)" : size === "S" ? " (small)" : ""}`;
 }
 
+/** English skill set name → its key, for the Skills page's ?skill= link. */
+const SKILL_KEY_BY_NAME = new Map(Object.entries(SKILLS).map(([key, s]) => [s.name, key]));
+
+/** A skill set name that opens its card on the Skills page; plain text if the name is unknown. */
+function SkillLink({ name }: { name: string }) {
+  const key = SKILL_KEY_BY_NAME.get(name);
+  if (!key) return <>{name}</>;
+  return (
+    <Link
+      to="/skills"
+      search={{ skill: key }}
+      className="underline decoration-gold decoration-2 underline-offset-2 hover:decoration-chrome"
+    >
+      {name}
+    </Link>
+  );
+}
+
 function Tile({ value, label, wide }: { value: React.ReactNode; label: string; wide?: boolean }) {
   return (
     <div
@@ -270,25 +288,36 @@ function MemberDetail({ member }: { member: PvpMember }) {
         <ol className="list-decimal pl-4">
           {member.skills.map((skill, index) => (
             <li key={`${skill}-${index}`}>
-              {skill}
+              <SkillLink name={skill} />
               {index === 0 && member.ownSkill !== false ? (
                 <span className="text-muted"> · own skill</span>
               ) : null}
             </li>
           ))}
         </ol>
+      ) : member.variant === "selfless" ? (
+        <p>Selflessness only</p>
       ) : (
         <p>
-          {member.variant === "selfless"
-            ? "Selflessness only"
-            : [
-                (m.skill ? SKILLS[m.skill]?.name : null) ?? "Own skill",
-                ...member.boosters.map((b) => SKILLS[b]?.name ?? b),
-              ].join(", ")}
+          {[m.skill ?? "Own skill", ...member.boosters].map((key, index) => (
+            <span key={`${key}-${index}`}>
+              {index ? ", " : ""}
+              <SkillLink name={SKILLS[key]?.name ?? key} />
+            </span>
+          ))}
         </p>
       )}
       {member.ownSkill === false ? (
-        <p className="text-muted">Own skill dropped for a third skill.</p>
+        <p className="text-muted">
+          Doesn't keep its own skill
+          {m.skill && SKILLS[m.skill] ? (
+            <>
+              {" "}
+              (<SkillLink name={SKILLS[m.skill].name} />)
+            </>
+          ) : null}
+          : all three skills are inherited.
+        </p>
       ) : null}
       {member.variant === "selfless" && member.skills?.length ? (
         <p className="text-muted">Casts only Selflessness.</p>
@@ -301,10 +330,10 @@ function MemberDetail({ member }: { member: PvpMember }) {
           {member.accessoryTraits?.length ? ` {${member.accessoryTraits.join(", ")}}` : ""}
         </p>
       ) : null}
-      {member.actionsOff?.length ? (
+      {member.actionsOff ? (
         <p className="mt-1">
           <span className="font-display font-extrabold">Turned off: </span>
-          {member.actionsOff.join(", ")}
+          {member.actionsOff.length ? member.actionsOff.join(", ") : "nothing, it uses every move"}
         </p>
       ) : null}
       {member.topActions.length ? (

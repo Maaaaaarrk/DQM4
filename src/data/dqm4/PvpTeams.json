@@ -209,6 +209,7 @@
             "Bossesbane",
             "Sizzmeister"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1556,
             "mp": 676,
@@ -269,6 +270,7 @@
             "Auto-Cadabra",
             "Unhealthy Advantage"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1624,
             "mp": 467,
@@ -330,6 +332,7 @@
             "Bossesbane",
             "Detox"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 814,
             "mp": 829,
@@ -409,6 +412,7 @@
             "Spiky Skin",
             "Saving Grace"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1632,
             "mp": 632,
@@ -469,6 +473,7 @@
             "Bossesbane",
             "Detox"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 855,
             "mp": 785,
@@ -529,6 +534,7 @@
             "Bossesbane",
             "Spiky Skin"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1624,
             "mp": 467,
@@ -609,6 +615,7 @@
             "Bossesbane",
             "Detox"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1592,
             "mp": 692,
@@ -667,6 +674,7 @@
             "Auto-Cadabra",
             "Unhealthy Advantage"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 894,
             "mp": 781,
@@ -728,6 +736,7 @@
             "Rando-Mister",
             "Rando-Oomph"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 620,
             "mp": 750,
@@ -805,6 +814,7 @@
             "Bossesbane",
             "Sizzmeister"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1556,
             "mp": 676,
@@ -863,6 +873,7 @@
             "Auto-Cadabra",
             "Unhealthy Advantage"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 894,
             "mp": 781,
@@ -924,6 +935,7 @@
             "Bossesbane",
             "Detox"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 898,
             "mp": 713,
@@ -1003,6 +1015,7 @@
             "Bossesbane",
             "Spiky Skin"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1664,
             "mp": 507,
@@ -1064,6 +1077,7 @@
             "Spiky Skin",
             "Saving Grace"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1616,
             "mp": 616,
@@ -1124,6 +1138,7 @@
             "Rando-Muster",
             "Detox"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 731,
             "mp": 651,
@@ -1201,6 +1216,7 @@
             "Spiky Skin",
             "Saving Grace"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1616,
             "mp": 616,
@@ -1259,6 +1275,7 @@
             "Bossesbane",
             "Detox"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 898,
             "mp": 713,
@@ -1319,6 +1336,7 @@
             "Rando-Mister",
             "Rando-Oomph"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 620,
             "mp": 750,
@@ -1377,6 +1395,7 @@
             "Rando-Muster",
             "Detox"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 731,
             "mp": 651,
@@ -1454,6 +1473,7 @@
             "Rando-Mister",
             "Spiky Skin"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1614,
             "mp": 315,
@@ -1511,6 +1531,7 @@
             "Bossesbane",
             "Spiky Skin"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1624,
             "mp": 467,
@@ -1572,6 +1593,7 @@
             "Spiky Skin",
             "Saving Grace"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1616,
             "mp": 616,
@@ -1650,6 +1672,7 @@
             "Bossesbane",
             "Sizzmeister"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1556,
             "mp": 676,
@@ -1710,6 +1733,7 @@
             "Rando-Mister",
             "Rando-Muster"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 2100,
             "mp": 469,
@@ -1773,6 +1797,7 @@
             "Rando-Mister",
             "Defensive Impulse"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1138,
             "mp": 653,
@@ -1838,6 +1863,7 @@
             "Bossesbane",
             "Spiky Skin"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1684,
             "mp": 467,
@@ -1899,6 +1925,7 @@
             "Spiky Skin",
             "Saving Grace"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1616,
             "mp": 616,
@@ -1957,6 +1984,7 @@
             "Rando-Mister",
             "Spiky Skin"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1633,
             "mp": 279,
@@ -2036,6 +2064,7 @@
             "Spiky Skin",
             "Saving Grace"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1616,
             "mp": 616,
@@ -2096,6 +2125,7 @@
             "Bossesbane",
             "Detox"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 898,
             "mp": 713,
@@ -2156,6 +2186,7 @@
             "Rando-Mister",
             "Rando-Oomph"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1542,
             "mp": 445,
@@ -2214,6 +2245,7 @@
             "Rando-Muster",
             "Detox"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 731,
             "mp": 651,
@@ -2291,6 +2323,7 @@
             "Bossesbane",
             "Sizzmeister"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1556,
             "mp": 676,
@@ -2351,6 +2384,7 @@
             "Bossesbane",
             "Spiky Skin"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1684,
             "mp": 467,
@@ -2412,6 +2446,7 @@
             "Rando-Mister",
             "Defensive Impulse"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1038,
             "mp": 653,
@@ -2479,6 +2514,7 @@
             "Rando-Mister",
             "Spiky Skin"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1633,
             "mp": 279,
@@ -2539,6 +2575,7 @@
             "Rando-Mister",
             "Defensive Impulse"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1138,
             "mp": 653,
@@ -2593,6 +2630,7 @@
             "Bossesbane",
             "Rando-Oomph"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1845,
             "mp": 369,
@@ -2736,6 +2774,7 @@
             "Spiky Skin",
             "Saving Grace"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1616,
             "mp": 616,
@@ -2794,6 +2833,7 @@
             "Rando-Mister",
             "Rando-Oomph"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1642,
             "mp": 445,
@@ -2871,6 +2911,7 @@
             "Spiky Skin",
             "Saving Grace"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1616,
             "mp": 616,
@@ -2992,6 +3033,7 @@
             "Rando-Muster",
             "Detox"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 731,
             "mp": 751,
@@ -3069,6 +3111,7 @@
             "Rando-Mister",
             "Defensive Impulse"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1038,
             "mp": 653,
@@ -3116,6 +3159,7 @@
             "Rando-Mister",
             "Rando-Muster"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1333,
             "mp": 379,
@@ -3176,6 +3220,7 @@
             "Bossesbane",
             "Spiky Skin"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1684,
             "mp": 467,
@@ -3256,6 +3301,7 @@
             "Bossesbane",
             "Spiky Skin"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1684,
             "mp": 467,
@@ -3317,6 +3363,7 @@
             "Spiky Skin",
             "Saving Grace"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1680,
             "mp": 744,
@@ -3379,6 +3426,7 @@
             "Rando-Muster",
             "Detox"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 620,
             "mp": 850,
@@ -3456,6 +3504,7 @@
             "Bossesbane",
             "Spiky Skin"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1684,
             "mp": 467,
@@ -3517,6 +3566,7 @@
             "Bossesbane",
             "Sizzmeister"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1556,
             "mp": 676,
@@ -3577,6 +3627,7 @@
             "Heaven-Sent",
             "Detox"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1666,
             "mp": 247,
@@ -3657,6 +3708,7 @@
             "Rando-Mister",
             "Rando-Oomph"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1642,
             "mp": 445,
@@ -3715,6 +3767,7 @@
             "Spiky Skin",
             "Saving Grace"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1616,
             "mp": 616,
@@ -3773,6 +3826,7 @@
             "Rando-Mister",
             "Defensive Impulse"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1038,
             "mp": 653,
@@ -3820,6 +3874,7 @@
             "Rando-Mister",
             "Rando-Muster"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1333,
             "mp": 379,
@@ -3897,6 +3952,7 @@
             "Bossesbane",
             "Spiky Skin"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1684,
             "mp": 467,
@@ -3958,6 +4014,7 @@
             "Rando-Mister",
             "Rando-Muster"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1333,
             "mp": 379,
@@ -4018,6 +4075,7 @@
             "Rando-Mister",
             "Detox"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 999,
             "mp": 753,
@@ -4087,6 +4145,7 @@
             "Spiky Skin",
             "Saving Grace"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1616,
             "mp": 616,
@@ -4147,6 +4206,7 @@
             "Bossesbane",
             "Detox"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 898,
             "mp": 713,
@@ -4207,6 +4267,7 @@
             "Rando-Mister",
             "Rando-Oomph"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1642,
             "mp": 445,
@@ -4265,6 +4326,7 @@
             "Rando-Muster",
             "Detox"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 620,
             "mp": 850,
@@ -4342,6 +4404,7 @@
             "Spiky Skin",
             "Saving Grace"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1616,
             "mp": 616,
@@ -4400,6 +4463,7 @@
             "Rando-Mister",
             "Spiky Skin"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1634,
             "mp": 335,
@@ -4460,6 +4524,7 @@
             "Bossesbane",
             "Spiky Skin"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1684,
             "mp": 467,
@@ -4541,6 +4606,7 @@
             "Rando-Mister",
             "Spiky Skin"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1410,
             "mp": 544,
@@ -4599,6 +4665,7 @@
             "Rando-Mister",
             "Defensive Impulse"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1038,
             "mp": 653,
@@ -4646,6 +4713,7 @@
             "Bossesbane",
             "Spiky Skin"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1805,
             "mp": 369,
@@ -4727,6 +4795,7 @@
             "Auto-Cadabra",
             "Unhealthy Advantage"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 994,
             "mp": 781,
@@ -4788,6 +4857,7 @@
             "Bossesbane",
             "Detox"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 898,
             "mp": 713,
@@ -4848,6 +4918,7 @@
             "Rando-Mister",
             "Rando-Oomph"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 720,
             "mp": 750,
@@ -4925,6 +4996,7 @@
             "Rando-Mister",
             "Rando-Oomph"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1642,
             "mp": 445,
@@ -4983,6 +5055,7 @@
             "Bossesbane",
             "Sizzmeister"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1556,
             "mp": 676,
@@ -5043,6 +5116,7 @@
             "Auto-Cadabra",
             "Unhealthy Advantage"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 994,
             "mp": 781,
@@ -5123,6 +5197,7 @@
             "Bossesbane",
             "Spiky Skin"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1684,
             "mp": 467,
@@ -5184,6 +5259,7 @@
             "Bossesbane",
             "Sizzmeister"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1556,
             "mp": 676,
@@ -5244,6 +5320,7 @@
             "Unhealthy Advantage",
             "Rando-Mister"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1395,
             "mp": 495,
@@ -5321,6 +5398,7 @@
             "Spiky Skin",
             "Detox"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1466,
             "mp": 402,
@@ -5380,6 +5458,7 @@
             "Rando-Mister",
             "Defensive Impulse"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1138,
             "mp": 653,
@@ -5426,6 +5505,7 @@
             "Bossesbane",
             "Spiky Skin"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1805,
             "mp": 369,
@@ -5507,6 +5587,7 @@
             "Auto-Cadabra",
             "Unhealthy Advantage"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 994,
             "mp": 781,
@@ -5568,6 +5649,7 @@
             "Bossesbane",
             "Sizzmeister"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 835,
             "mp": 785,
@@ -5628,6 +5710,7 @@
             "Rando-Mister",
             "Rando-Oomph"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 720,
             "mp": 750,
@@ -5705,6 +5788,7 @@
             "Spiky Skin",
             "Saving Grace"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1616,
             "mp": 616,
@@ -5826,6 +5910,7 @@
             "Rando-Muster",
             "Detox"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 778,
             "mp": 753,
@@ -5966,6 +6051,7 @@
             "Bossesbane",
             "Spiky Skin"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1684,
             "mp": 467,
@@ -6047,6 +6133,7 @@
             "Bossesbane",
             "Detox"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1592,
             "mp": 692,
@@ -6105,6 +6192,7 @@
             "Rando-Mister",
             "Rando-Muster"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1333,
             "mp": 379,
@@ -6163,6 +6251,7 @@
             "Rando-Muster",
             "Detox"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 731,
             "mp": 751,
@@ -6221,6 +6310,7 @@
             "Rando-Mister",
             "Defensive Impulse"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1202,
             "mp": 781,
@@ -6290,6 +6380,7 @@
             "Bossesbane",
             "Spiky Skin"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1805,
             "mp": 369,
@@ -6351,6 +6442,7 @@
             "Bossesbane",
             "Sizzmeister"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1556,
             "mp": 676,
@@ -6411,6 +6503,7 @@
             "Rando-Mister",
             "Defensive Impulse"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1138,
             "mp": 653,
@@ -6476,6 +6569,7 @@
             "Rando-Mister",
             "Defensive Impulse"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1138,
             "mp": 653,
@@ -6522,6 +6616,7 @@
             "Evasive Impulse",
             "Detox"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1478,
             "mp": 661,
@@ -6580,6 +6675,7 @@
             "Bossesbane",
             "Spiky Skin"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1805,
             "mp": 369,
@@ -6660,6 +6756,7 @@
             "Spiky Skin",
             "Saving Grace"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1616,
             "mp": 616,
@@ -6718,6 +6815,7 @@
             "Demonsbane",
             "Naturesbane"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1478,
             "mp": 470,
@@ -6777,6 +6875,7 @@
             "Bossesbane",
             "Spiky Skin"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1684,
             "mp": 467,
@@ -6858,6 +6957,7 @@
             "Frizzmeister",
             "Demonsbane"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1098,
             "mp": 886,
@@ -6921,6 +7021,7 @@
             "Rando-Muster",
             "Detox"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 731,
             "mp": 751,
@@ -6979,6 +7080,7 @@
             "Rando-Mister",
             "Rando-Oomph"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 720,
             "mp": 750,
@@ -7057,6 +7159,7 @@
             "Auto-Cadabra",
             "Unhealthy Advantage"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 994,
             "mp": 781,
@@ -7118,6 +7221,7 @@
             "Frizzmeister",
             "Demonsbane"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1082,
             "mp": 870,
@@ -7201,6 +7305,7 @@
             "Rando-Mister",
             "Rando-Muster"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1333,
             "mp": 379,
@@ -7261,6 +7366,7 @@
             "Rando-Mister",
             "Detox"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 999,
             "mp": 753,
@@ -7311,6 +7417,7 @@
             "Bossesbane",
             "Spiky Skin"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1805,
             "mp": 369,
@@ -7393,6 +7500,7 @@
             "Bossesbane",
             "Spiky Skin"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1684,
             "mp": 467,
@@ -7454,6 +7562,7 @@
             "Spiky Skin",
             "Saving Grace"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1680,
             "mp": 744,
@@ -7516,6 +7625,7 @@
             "Rando-Mister",
             "Rando-Muster"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1625,
             "mp": 374,
@@ -7595,6 +7705,7 @@
             "Rando-Mister",
             "Detox"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 935,
             "mp": 625,
@@ -7649,6 +7760,7 @@
             "Bossesbane",
             "Spiky Skin"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1805,
             "mp": 369,
@@ -7710,6 +7822,7 @@
             "Bossesbane",
             "Detox"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1388,
             "mp": 538,
@@ -7790,6 +7903,7 @@
             "Frizzmeister",
             "Bossesbane"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1089,
             "mp": 859,
@@ -7853,6 +7967,7 @@
             "Rando-Mister",
             "Rando-Oomph"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 720,
             "mp": 750,
@@ -7911,6 +8026,7 @@
             "Rando-Muster",
             "Detox"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 731,
             "mp": 751,
@@ -7988,6 +8104,7 @@
             "Rando-Mister",
             "Defensive Impulse"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1202,
             "mp": 781,
@@ -8038,6 +8155,7 @@
             "Bossesbane",
             "Spiky Skin"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1805,
             "mp": 369,
@@ -8099,6 +8217,7 @@
             "Bossesbane",
             "Detox"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1388,
             "mp": 554,
@@ -8176,6 +8295,7 @@
             "Rando-Mister",
             "Rando-Muster"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1546,
             "mp": 314,
@@ -8234,6 +8354,7 @@
             "Spiky Skin",
             "Saving Grace"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1616,
             "mp": 616,
@@ -8292,6 +8413,7 @@
             "Bossesbane",
             "Spiky Skin"
           ],
+          "actionsOff": [],
           "stats": {
             "hp": 1684,
             "mp": 467,

@@ -119,6 +119,55 @@ const DATA = jointData as { rule: string; rounds: number; seeds: number; familie
 const SHOWN_FAMILIES = ["unknown"];
 /** The online boss behind each family's stand-in, when known. */
 const BOSS_NAMES: Record<string, string> = { unknown: "Robbin' 'Ood" };
+/** The online bosses' stats from observed battles (the simulator fights with these). */
+const BOSS_INFO: Record<string, { id: string; level: number; stats: [string, number][] }> = {
+  unknown: {
+    id: "robbin-ood",
+    level: 99,
+    stats: [
+      ["HP", 2329470],
+      ["MP", 9999],
+      ["Atk", 987],
+      ["Def", 480],
+      ["Agi", 528],
+      ["Wis", 366],
+    ],
+  },
+};
+
+function BossTile({ familyKey }: { familyKey: string }) {
+  const info = BOSS_INFO[familyKey];
+  if (!info) return null;
+  const row = monster(info.id);
+  return (
+    <div className="mt-2 flex flex-wrap items-center gap-3 rounded-xl border-2 border-gold/50 bg-parchment p-3">
+      <span className="flex size-16 shrink-0 items-center justify-center rounded-xl border-2 border-gold/60 bg-parchment-deep/40">
+        <MonsterSprite id={row.id} family={row.family} size={56} alt="" />
+      </span>
+      <div className="min-w-0">
+        <Link to="/monster" search={{ monster: row.id }} className="font-display text-lg font-extrabold leading-tight hover:underline">
+          <MonsterName id={row.id} />
+        </Link>
+        <p className="mt-1 flex items-center gap-1.5 text-xs font-bold">
+          <span className="rounded bg-size-badge px-1 font-display text-[10px] font-extrabold text-white" title="Large">
+            L
+          </span>
+          <FamilyIcon family={row.family} size="sm" />
+          <RankBadge rank={row.rank} />
+          <span>{`Lv. ${info.level}`}</span>
+        </p>
+      </div>
+      <dl className="grid grid-cols-3 gap-x-4 gap-y-0.5 text-xs sm:grid-cols-6">
+        {info.stats.map(([label, value]) => (
+          <div key={label} className="flex justify-between gap-2">
+            <dt className="font-bold">{label}</dt>
+            <dd className="font-extrabold tabular-nums">{value.toLocaleString("en-US")}</dd>
+          </div>
+        ))}
+      </dl>
+    </div>
+  );
+}
 const FAMILIES = DATA.families.filter((row) => SHOWN_FAMILIES.includes(row.key));
 
 type FarmMember = Member & { hp: number; mp: number };
@@ -173,12 +222,22 @@ const FARM = farmData as unknown as {
 
 /** Challenge battles: the support + Attacker duo for long fights. Farming battles: one Magic Burst on round 1. */
 type Mode = "challenge" | "farm";
+type ChallengeSearch = { family: string; mode?: Mode; attacker?: string; bane?: BaneChoice; show?: string };
 
 export const Route = createFileRoute("/joint")({
-  validateSearch: (search: Record<string, unknown>): { family: string; mode?: Mode } => {
+  // attacker, bane, and show (the ticked teams, 1-based as listed) make a picked comparison shareable as a link.
+  validateSearch: (search: Record<string, unknown>): ChallengeSearch => {
     const requested = typeof search.family === "string" ? search.family : "";
     const family = FAMILIES.some((row) => row.key === requested) ? requested : (FAMILIES[0]?.key ?? "unknown");
-    return search.mode === "farm" ? { family, mode: "farm" } : { family };
+    if (search.mode === "farm") return { family, mode: "farm" };
+    const text = (v: unknown) => (typeof v === "string" || typeof v === "number" ? String(v) : undefined);
+    const bane = text(search.bane);
+    return {
+      family,
+      ...(text(search.attacker) ? { attacker: text(search.attacker) } : {}),
+      ...(bane === "two" || bane === "attacker" || bane === "none" ? { bane } : {}),
+      ...(text(search.show) ? { show: text(search.show) } : {}),
+    };
   },
   component: JointBattle,
 });
@@ -348,7 +407,9 @@ function MemberCard({ member, role, attacker, lineageLabel }: { member: Member; 
 }
 
 function SupportName({ option }: { option: SupportOption }) {
-  return option.support.map((m, index) => (
+  // A player's build is a complete team: name every member, its own Attacker included.
+  const members = option.source ? [...option.support, option.attacker] : option.support;
+  return members.map((m, index) => (
     <span key={`${m.id}-${index}`}>
       {index > 0 ? " + " : null}
       <MonsterName id={m.id} />
@@ -489,7 +550,7 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
     <section className="flex flex-col gap-3 rounded-3xl border-2 border-gold/50 bg-parchment-deep/30 p-3 sm:p-4">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div>
-          <p className="font-display text-xs font-extrabold tracking-widest text-chrome/70">{`Support option ${place}`}</p>
+          <p className="font-display text-xs font-extrabold tracking-widest text-chrome/70">{option.source ? `Full team ${place}` : `Support option ${place}`}</p>
           <h3 className="font-display text-xl font-extrabold text-chrome">
             <SupportName option={option} />
             {option.popular ? <PopularTag /> : null}
@@ -497,7 +558,7 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
             {option.banePair ? <BanePairTag /> : null}
           </h3>
           <p className="text-sm font-bold text-chrome">
-            {`${millions(option.damage)}* room damage · Team Bonus ×${option.bonus.toFixed(1)}`}
+            {`${millions(option.damage)}* room damage, all four parties (about ${millions(option.damage / 4)} from one party) · Team Bonus ×${option.bonus.toFixed(1)}`}
           </p>
           {SHOW_SWITCH && option.flip ? (
             <p className="mt-1 text-sm font-extrabold text-chrome">{`Support tactic: ${flipText(option.flip.from)}.`}</p>
@@ -513,6 +574,7 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
                   {". "}
                 </>
               ) : null}
+              {"A complete team of its own: it doesn't use the Attacker picked above. "}
               {option.source.seen || !option.source.url
                 ? "The skills and personalities are a real player's, from observed battles. Crowns and workshop traits weren't observed, so they were tuned in the simulator."
                 : "Personality, crowns, and workshop traits were not given, so they were tuned in the simulator the same way as the other teams."}
@@ -964,12 +1026,13 @@ const BANE_CHOICES: { key: BaneChoice; label: string; body: string }[] = [
 ];
 
 function JointBattle() {
-  const { family, mode = "challenge" } = Route.useSearch();
+  const search = Route.useSearch();
+  const { family, mode = "challenge" } = search;
   const navigate = useNavigate({ from: "/joint" });
   const pickMode = (next: Mode) =>
     void navigate({ search: (prev) => (next === "farm" ? { ...prev, mode: "farm" } : { family: prev.family ?? family }), replace: true, resetScroll: false });
   const current = FAMILIES.find((row) => row.key === family) ?? FAMILIES[0];
-  const [bane, setBane] = useState<BaneChoice>("two");
+  const bane: BaneChoice = search.bane ?? "two";
   /** A family's options for one Attacker under a bane choice, best first. Families not yet re-simmed keep two banes. */
   const shown = (row: FamilyRow, id: string, choice = bane) =>
     optionsFor(row, id)
@@ -980,25 +1043,34 @@ function JointBattle() {
     attacker,
     places: defaultPlaces(shown(row, attacker, choice)),
   });
-  const [picked, setPicked] = useState(() => fresh(current));
-  const state = picked.family === current.key ? picked : fresh(current);
-  const { attacker, places } = state;
+  // The picked Attacker, bane choice, and ticked teams live in the URL, so a comparison can be shared as a link.
+  const attacker = search.attacker && current.attackers.includes(search.attacker) ? search.attacker : defaultAttacker(current);
+  const listed = shown(current, attacker);
+  const fromLink = (search.show ?? "")
+    .split(",")
+    .map((n) => Number(n) - 1)
+    .filter((n) => Number.isInteger(n) && n >= 0 && n < listed.length);
+  const places = search.show != null && fromLink.length ? [...new Set(fromLink)].sort((a, b) => a - b) : fresh(current, attacker).places;
+  const setSearch = (next: Partial<ChallengeSearch>) =>
+    void navigate({
+      search: (prev) => {
+        const merged = { ...prev, ...next } as Record<string, unknown>;
+        for (const k of Object.keys(merged)) if (merged[k] === undefined) delete merged[k];
+        return merged as ChallengeSearch;
+      },
+      replace: true,
+      resetScroll: false,
+    });
   const hasBanes = current.options.every((option) => option.banes);
   const choice: BaneChoice = hasBanes ? bane : "two";
   const options = shown(current, attacker);
-  const pickBane = (next: BaneChoice) => {
-    setBane(next);
-    setPicked(fresh(current, attacker, next));
-  };
-  const pick = (key: string) => {
-    const row = FAMILIES.find((item) => item.key === key) ?? current;
-    setPicked(fresh(row));
+  const pickBane = (next: BaneChoice) => setSearch({ bane: next === "two" ? undefined : next, show: undefined });
+  const pick = (key: string) =>
     void navigate({ search: { family: key, ...(mode === "farm" ? { mode } : {}) }, replace: true, resetScroll: false });
-  };
-  const pickAttacker = (id: string) => setPicked(fresh(current, id));
+  const pickAttacker = (id: string) => setSearch({ attacker: id, show: undefined });
   const toggle = (place: number) => {
-    const next = places.includes(place) ? places.filter((p) => p !== place) : [...places, place].sort();
-    setPicked({ ...state, places: next });
+    const next = places.includes(place) ? places.filter((p) => p !== place) : [...places, place].sort((a, b) => a - b);
+    setSearch({ show: next.map((n) => n + 1).join(",") });
   };
 
   return (
@@ -1061,6 +1133,7 @@ function JointBattle() {
                 );
               })}
             </div>
+            <BossTile familyKey={current.key} />
             <h2 className="mt-3 font-display text-xs font-extrabold tracking-widest text-chrome/70">
               {`${TRAITS[plainBane(current)]?.name ?? "Bane"} on the accessories`}
             </h2>
@@ -1165,8 +1238,9 @@ function JointBattle() {
                         <SupportName option={option} />
                         {option.popular ? <PopularTag /> : null}
                         {option.banePair ? <BanePairTag /> : null}
+                        {option.source ? <SourceTag /> : null}
                       </span>
-                      <span className="block text-xs font-bold opacity-80">{`${millions(option.damage)}* room damage`}</span>
+                      <span className="block text-xs font-bold opacity-80">{`${millions(option.damage)}* room damage${option.source ? " · full team" : ""}`}</span>
                     </span>
                   </button>
                 );
@@ -1221,10 +1295,9 @@ function JointBattle() {
                   <li key={`${row.key}-${id}`}>
                     <button
                       type="button"
-                      onClick={() => {
-                        pick(row.key);
-                        setPicked(fresh(row, id));
-                      }}
+                      onClick={() =>
+                        void navigate({ search: { family: row.key, attacker: id }, replace: true, resetScroll: false })
+                      }
                       aria-pressed={on}
                       aria-label={`Show the ${row.label} teams with ${attackerRow.name}`}
                       className={cn(

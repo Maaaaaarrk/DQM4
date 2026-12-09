@@ -60,12 +60,16 @@ type PvpTeam = {
   field: WinRecord | null;
   /** Lineage pass: the same games vs every finalist, at the search's flat lineage (before) and the picked lineage (after). */
   lineage?: { before: WinRecord; after: WinRecord };
+  /** observed mode: average win rate against the observed teams that beat us. */
+  lostTo?: number | null;
   members: PvpMember[];
 };
 type Pvp = {
   generated: string | null;
   /** own: each monster plays its own skill only. full: any skills, personality, crown, and workshop traits. */
-  mode?: "own" | "full";
+  mode?: "own" | "full" | "observed";
+  /** observed mode: the ranked matches and teams the list was tested against. */
+  observed?: { matches: number; teams: number; lossWeight: number; candidates: number; tuned: number; seeds: number; battles: number; seconds: number };
   title?: string;
   /** Which monsters the run took in, when it is not every species. */
   scope?: string;
@@ -100,6 +104,7 @@ type Pvp = {
 };
 const PVP = pvpData as unknown as Pvp;
 const FULL = PVP.mode === "full";
+const OBSERVED = PVP.mode === "observed";
 
 /** Not linked from the home page: the simulator's PvP ranking is still experimental. */
 export const Route = createFileRoute("/pvp")({
@@ -561,7 +566,9 @@ function TeamRow({ team }: { team: PvpTeam }) {
             </span>
           ) : null}
           <span className="text-[11px] font-bold text-muted">
-            vs finalists · vs field · {team.robin.rounds} rounds avg · score {pct(team.score)} ·{" "}
+            {OBSERVED
+              ? `vs observed teams${team.lostTo != null ? ` · ${pct(team.lostTo)} vs the teams that beat us` : ""} · `
+              : `vs finalists · vs field · ${team.robin.rounds} rounds avg · score ${pct(team.score)} · `}
             {open ? "hide" : "show"} builds
           </span>
         </span>
@@ -679,6 +686,11 @@ function PvpGuide() {
             <h1 className="mt-1 font-display text-3xl font-extrabold leading-tight text-gold md:text-5xl">
               {PVP.title ?? "Top PvP teams"}
             </h1>
+            {OBSERVED && PVP.observed ? (
+              <p className="mt-3 max-w-2xl text-sm leading-relaxed">
+                {`Built from what ranked players actually run. We played ${num(PVP.observed.matches)} ranked matches and recorded every opposing team: ${num(PVP.observed.teams)} different lineups with their monsters, skills, personalities and plus values. Each team below was then played against all of them in the battle simulator, with the teams that beat us counted ${PVP.observed.lossWeight === 2 ? "twice" : `${PVP.observed.lossWeight} times`}. Opponents are assumed to wear the common meta crown with the bane for the tested team's main family, since that is what the field showed. These come from the battle simulator, so treat them as a strong starting point, not a guarantee.`}
+              </p>
+            ) : (
             <p className="mt-3 max-w-2xl text-sm leading-relaxed">
               {FULL
                 ? `${PVP.scope ?? `Every monster is in: all ${num(PVP.eligible)} species of every rank, the ??? family and four-parent monsters included.`} Every monster gets a full build: any three skills (its own kept or dropped), a personality, a crown, and two different Accessory Workshop traits, each chosen in battles. `
@@ -686,6 +698,7 @@ function PvpGuide() {
               These come from the battle simulator, not real matches, so treat them as a starting
               point.
             </p>
+            )}
             {PVP.lineagePass ? (
               <p className="mt-2 max-w-2xl text-sm leading-relaxed">
                 {PVP.lineagePass.ranks
@@ -700,6 +713,28 @@ function PvpGuide() {
               </p>
             ) : null}
           </div>
+          {OBSERVED && PVP.observed ? (
+          <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-2">
+            <Tile value={num(PVP.observed.matches)} label="ranked matches observed" />
+            <Tile value={num(PVP.observed.teams)} label="different opposing teams" />
+            <Tile value={num(PVP.observed.candidates)} label={`teams tested, the best ${PVP.observed.tuned} retuned against the field`} />
+            <Tile value={num(PVP.observed.battles)} label="battles simulated" />
+            <Tile
+              wide
+              value={
+                <span className="text-lg md:text-xl">
+                  {best.members.map((m, index) => (
+                    <span key={`${m.id}-${index}`}>
+                      {index > 0 ? " + " : null}
+                      <MonsterName id={m.id} />
+                    </span>
+                  ))}
+                </span>
+              }
+              label={`#1: ${pct(best.robin.rate)} wins against the observed teams`}
+            />
+          </div>
+          ) : (
           <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-2">
             <Tile value={num(PVP.eligible)} label="eligible species" />
             <Tile
@@ -738,6 +773,7 @@ function PvpGuide() {
               label={`#1: ${pct(best.robin.wins != null ? best.robin.wins / best.robin.games : best.robin.rate)} wins against the finalists`}
             />
           </div>
+          )}
         </div>
       </section>
 
@@ -745,12 +781,20 @@ function PvpGuide() {
         <div className="mx-auto flex max-w-6xl flex-col gap-4 text-chrome">
           <section className="rounded-2xl border-2 border-gold/50 bg-parchment-deep/40 p-4 text-sm leading-relaxed">
             <h2 className="font-display text-xl font-extrabold">How to read it</h2>
+            {OBSERVED ? (
+              <p className="mt-1">
+                Green is the win rate against every team observed in ranked, with the teams that beat us counted twice.
+                Under it is the win rate against just the teams that beat us. Tap a team for each monster's stats,
+                skills, crown, traits, and most-used moves.
+              </p>
+            ) : (
             <p className="mt-1">
               Green is the win rate against the other finalists, gold against random teams built
               from the finalists' monsters; the hatched part is draws. The score is 70% the first
               and 30% the second, with a draw counted as a loss. Tap a team for each monster's
               stats, skills, traits, and most-used moves.
             </p>
+            )}
             <p className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1">
               <span className="flex items-center gap-1">
                 <RoleTag role="attack" /> deals damage
@@ -797,7 +841,7 @@ function PvpGuide() {
           </div>
 
           <p className="text-sm text-muted">
-            {`These ${num(PVP.teams.length)} teams are every distinct team from the final round. The final round held ${num(st.finalTeams)} teams, but most of them were the same monsters with different builds, so each team is listed once with its best build.`}
+            {OBSERVED ? `These ${num(PVP.teams.length)} teams are each distinct lineup tested, best first. The top ones were retuned (skills, moves, personality, crown, and workshop traits) against the observed teams.` : `These ${num(PVP.teams.length)} teams are every distinct team from the final round. The final round held ${num(st.finalTeams)} teams, but most of them were the same monsters with different builds, so each team is listed once with its best build.`}
           </p>
 
           <ol className="flex flex-col gap-2.5">
@@ -814,13 +858,13 @@ function PvpGuide() {
               <p className="mb-3 text-sm text-muted">{`Appearances across the top ${Math.min(25, PVP.teams.length)} teams.`}</p>
               <Bars rows={popular} />
             </div>
-            <div>
+            {OBSERVED ? null : <div>
               <h2 className="font-display text-2xl font-extrabold">Final round appearances</h2>
               <p className="mb-3 text-sm text-muted">
                 {`Appearances across all ${num(st.finalTeams)} teams in the final round. The search tries far more teams than reach the top, so this shows who the strong teams lean on.`}
               </p>
               <Bars rows={finalRows} />
-            </div>
+            </div>}
           </section>
 
           {shown.some((team) => team.rank > 25) ? (
@@ -915,10 +959,16 @@ function PvpGuide() {
 
           <section className="rounded-2xl border-2 border-gold/50 bg-parchment/80 p-4 text-sm leading-relaxed">
             <h2 className="font-display text-2xl font-extrabold">
-              {FULL ? "Rules and limits" : "How this list was made"}
+              {FULL || OBSERVED ? "Rules and limits" : "How this list was made"}
             </h2>
             <ul className="mt-2 list-disc space-y-1.5 pl-5">
-              {!FULL ? (
+              {OBSERVED ? (
+                <li>
+                  <b className="font-extrabold">Tested against real opponents.</b>{" "}
+                  {`Every team plays each observed opposing team ${num(PVP.observed?.seeds)} times. Opponents fight with the skills, personality, and plus value seen in the match; their crowns are not visible, so each is given the meta crown (Crown of Strength) with the bane for the tested team's main family, the setting that matched our real results best.`}
+                </li>
+              ) : null}
+              {!FULL && !OBSERVED ? (
                 <>
                   <li>
                     <b className="font-extrabold">Every build against every build.</b>{" "}

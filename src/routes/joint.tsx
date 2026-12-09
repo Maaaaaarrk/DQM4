@@ -424,11 +424,18 @@ function defaultAttacker(row: FamilyRow) {
   return row.options.find((option) => !option.banePair)?.attacker.id ?? row.attacker;
 }
 
+/** A full team with its own plan (Snappy Comeback) is its own Attacker choice: "role:<slug>" in the picker and URL. */
+const roleKey = (role: string) => `role-${role.toLowerCase().replace(/[^a-z]+/g, "-").replace(/^-|-$/g, "")}`;
+const roleOf = (option: SupportOption) => (option.source && option.attackerRole ? roleKey(option.attackerRole) : null);
+
+/** The Attacker choices: the family's bane Attackers, then each full-team plan. */
+function attackerChoices(row: FamilyRow) {
+  const roles = [...new Map(row.options.flatMap((o) => (roleOf(o) ? [[roleOf(o)!, o.attackerRole!] as const] : []))).entries()];
+  return [...row.attackers.map((id) => ({ key: id, role: null as string | null })), ...roles.map(([key, role]) => ({ key, role }))];
+}
+
 function optionsFor(row: FamilyRow, attacker: string) {
-  // A player's build with its own Attacker (not one of the family's bane Attackers) is listed under every Attacker.
-  return row.options.filter(
-    (option) => option.attacker.id === attacker || (option.source && !row.attackers.includes(option.attacker.id)),
-  );
+  return row.options.filter((option) => (roleOf(option) ? roleOf(option) === attacker : option.attacker.id === attacker));
 }
 
 /** The best option and the popular pick, so the page opens on the comparison people ask about. */
@@ -1044,7 +1051,7 @@ function JointBattle() {
     places: defaultPlaces(shown(row, attacker, choice)),
   });
   // The picked Attacker, bane choice, and ticked teams live in the URL, so a comparison can be shared as a link.
-  const attacker = search.attacker && current.attackers.includes(search.attacker) ? search.attacker : defaultAttacker(current);
+  const attacker = search.attacker && attackerChoices(current).some((c) => c.key === search.attacker) ? search.attacker : defaultAttacker(current);
   const listed = shown(current, attacker);
   const fromLink = (search.show ?? "")
     .split(",")
@@ -1169,14 +1176,15 @@ function JointBattle() {
                 These teams wear the bane on every accessory. The Attacker-only and no-bane figures come with this family's next re-sim.
               </p>
             )}
-            {current.attackers.length > 1 ? (
+            {attackerChoices(current).length > 1 ? (
               <>
                 <h2 className="mt-3 font-display text-xs font-extrabold tracking-widest text-chrome/70">Attacker</h2>
-                <div role="group" aria-label="Attacker" className="mt-1.5 grid gap-1.5 sm:grid-cols-2">
-                  {current.attackers.map((id) => {
+                <div role="group" aria-label="Attacker" className="mt-1.5 grid gap-1.5 sm:grid-cols-3">
+                  {attackerChoices(current).map(({ key: id, role }) => {
                     const on = id === attacker;
-                    const row = monster(id);
                     const best = shown(current, id)[0];
+                    // A full-team plan shows its last member (the card it calls the Snappy Comeback one).
+                    const row = monster(role ? (best?.attacker.id ?? current.attackers[0]) : id);
                     return (
                       <button
                         key={id}
@@ -1191,10 +1199,12 @@ function JointBattle() {
                         <MonsterSprite id={row.id} family={row.family} size={36} alt="" />
                         <span className="min-w-0">
                           <span className="block font-display text-sm font-extrabold leading-tight">
-                            <MonsterName id={row.id} />
+                            {role ? role : <MonsterName id={row.id} />}
                           </span>
                           <span className="block text-xs font-bold opacity-80">
-                            {`Rank ${row.rank} · best ${best ? millions(best.damage) : "—"}`}
+                            {role
+                              ? `Full teams · best ${best ? millions(best.damage) : "—"}`
+                              : `Rank ${row.rank} · best ${best ? millions(best.damage) : "—"}`}
                           </span>
                         </span>
                       </button>
@@ -1202,7 +1212,7 @@ function JointBattle() {
                   })}
                 </div>
                 <p className="mt-1.5 text-xs">
-                  {`The supports were searched with ${monster(current.attackers[0]).name} and replayed with ${current.attackers.length > 2 ? "the others" : "the other"} on the same seeds.`}
+                  {`The supports were searched with ${monster(current.attackers[0]).name} and replayed with ${current.attackers.length > 2 ? "the others" : "the other"} on the same seeds. Full teams from observed battles have their own choice.`}
                 </p>
               </>
             ) : null}

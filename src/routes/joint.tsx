@@ -4,7 +4,9 @@ import { Check, Swords, Users } from "lucide-react";
 import jointData from "@/data/dqm4/JointBattle.json";
 import farmData from "@/data/dqm4/FarmBattle.json";
 import { FamilyIcon, familyLabel } from "@/components/family-icon";
+import { LineageTree, type Lineage } from "@/components/lineage-tree";
 import { MonsterSprite } from "@/components/monster-sprite";
+import { RankBadge } from "@/components/rank-badge";
 import { SiteFooter } from "@/components/site-footer";
 import { SynthlineWordmark } from "@/components/synthline-wordmark";
 import { ACCESSORIES, CRAFT_TRAITS } from "@/lib/accessories";
@@ -22,6 +24,8 @@ type Member = {
   personality: string;
   accessory: string | null;
   accessoryTraits: string[];
+  /** A buildable lineage (tools/battle/joint-lineage.mjs): simulated for challenge teams, the most MP for farming. */
+  lineage?: Lineage;
 };
 
 type SupportOption = {
@@ -41,6 +45,8 @@ type SupportOption = {
   banePair?: boolean;
   /** When the support should start attacking too: it heals and buffs only before round `from` (null: never attack). */
   flip?: Flip;
+  /** The lineage search's final: room damage with the picked lineages and with the most even ones (same seeds). */
+  lineageDamage?: { tuned: number; even: number; seeds: number };
   /** The same team with the family's plain bane only on the Attacker's accessory, and on no accessory. */
   banes?: Record<"attacker" | "none", { damage: number; error: number; bonus: number; flip: Flip }>;
 };
@@ -215,7 +221,7 @@ function personalityChips(name: string) {
 
 const underline = "underline decoration-gold decoration-2 underline-offset-2 hover:decoration-chrome";
 
-function MemberCard({ member, role, attacker }: { member: Member; role: string; attacker?: boolean }) {
+function MemberCard({ member, role, attacker, lineageLabel }: { member: Member; role: string; attacker?: boolean; lineageLabel?: string }) {
   const row = monster(member.id);
   const { slug, chips } = personalityChips(member.personality);
   const accessory = ACCESSORIES.find((item) => item.id === member.accessory);
@@ -239,8 +245,15 @@ function MemberCard({ member, role, attacker }: { member: Member; role: string; 
           >
             <MonsterName id={row.id} />
           </Link>
-          <span className="block text-xs font-bold text-parchment">
-            {`${member.size === "L" ? "Large" : "Small"} · rank ${row.rank}`}
+          <span className="mt-1 flex items-center gap-1.5">
+            <span
+              className="rounded bg-size-badge px-1 font-display text-[10px] font-extrabold text-white"
+              title={member.size === "L" ? "Large" : "Small"}
+            >
+              {member.size}
+            </span>
+            <FamilyIcon family={row.family} size="sm" />
+            <RankBadge rank={row.rank} />
           </span>
         </div>
       </div>
@@ -287,6 +300,7 @@ function MemberCard({ member, role, attacker }: { member: Member; role: string; 
         </ol>
 
         <div className="mt-auto flex flex-col gap-1.5">
+          {member.lineage ? <LineageTree lineage={member.lineage} member={row} label={lineageLabel} /> : null}
           <p>
             <span className="font-display font-extrabold">Accessory: </span>
             {accessory ? (
@@ -490,8 +504,20 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
         ))}
         <MemberCard member={option.attacker} role={`Attacker · ${TRAITS[family.bane]?.name ?? ""}`} attacker />
       </div>
+      {option.lineageDamage ? <LineageNote damage={option.lineageDamage} /> : null}
       {SHOW_SWITCH ? <FlipTable option={option} /> : null}
     </section>
+  );
+}
+
+function LineageNote({ damage }: { damage: NonNullable<SupportOption["lineageDamage"]> }) {
+  const gain = damage.even > 0 ? (damage.tuned / damage.even - 1) * 100 : 0;
+  return (
+    <p className="text-xs font-bold text-chrome">
+      {gain >= 0.5
+        ? `Lineages: each member's lineage was picked by simulating this team against the boss. They deal ${gain.toFixed(1)}% more room damage than the most even lineage on every member (${damage.seeds} runs each).`
+        : `Lineages: each member's lineage was tested by simulating this team against the boss. No other buildable lineage beat the most even one by enough to matter (${damage.seeds} runs each).`}
+    </p>
   );
 }
 
@@ -728,9 +754,10 @@ function FarmingBattle() {
         </div>
         <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
           {supports.map((member, index) => (
-            <MemberCard key={member.id} member={member} role={`Support ${index + 1}`} />
+            <MemberCard key={member.id} member={member} role={`Support ${index + 1}`} lineageLabel="Lineage (most MP)" />
           ))}
           <MemberCard
+            lineageLabel="Lineage (most MP)"
             member={bursterMember}
             role={familyRow ? `Burster · ${familyLabel(familyRow.family)} bosses` : "Burster · Universal"}
             attacker

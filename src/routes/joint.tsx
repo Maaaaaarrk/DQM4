@@ -31,6 +31,10 @@ type Member = {
 type SupportOption = {
   /** The support most players use (Archeagle Michelos), tuned the same way as the search's picks. */
   popular: boolean;
+  /** A team from outside the search (a player's build), tuned and simulated the same way as the searched ones. */
+  source?: { label: string; url: string; seen?: boolean };
+  /** The last card's label when it isn't the family's bane Attacker (a player's build with another plan). */
+  attackerRole?: string;
   damage: number;
   error: number;
   bonus: number;
@@ -105,6 +109,8 @@ type FamilyRow = {
   rules?: "retail";
   /** Every support was required to know Omniheal and Zing or Kazing. */
   healRule?: boolean;
+  /** Rules added to this family's stand-in where the real online boss is known to differ (tools/battle/coop.mjs). */
+  bossRules?: { massacre?: { level: number; damage: number } } | null;
   options: SupportOption[];
 };
 
@@ -354,14 +360,19 @@ function defaultAttacker(row: FamilyRow) {
 }
 
 function optionsFor(row: FamilyRow, attacker: string) {
-  return row.options.filter((option) => option.attacker.id === attacker);
+  // A player's build with its own Attacker (not one of the family's bane Attackers) is listed under every Attacker.
+  return row.options.filter(
+    (option) => option.attacker.id === attacker || (option.source && !row.attackers.includes(option.attacker.id)),
+  );
 }
 
 /** The best option and the popular pick, so the page opens on the comparison people ask about. */
 function defaultPlaces(options: SupportOption[]) {
   const popular = options.findIndex((option) => option.popular);
   const pair = options.findIndex((option) => option.banePair);
-  return [...new Set([0, ...(popular >= 0 ? [popular] : []), ...(pair >= 0 ? [pair] : [])])].sort();
+  // Players' builds are shown from the start, next to the best searched one.
+  const players = options.flatMap((option, index) => (option.source ? [index] : []));
+  return [...new Set([0, ...(popular >= 0 ? [popular] : []), ...(pair >= 0 ? [pair] : []), ...players])].sort((a, b) => a - b);
 }
 
 function BanePairTag() {
@@ -425,6 +436,14 @@ function FlipTable({ option }: { option: SupportOption }) {
   );
 }
 
+function SourceTag() {
+  return (
+    <span className="ml-1.5 inline-block rounded-md bg-focus px-1.5 py-0.5 align-middle font-display text-[11px] font-extrabold leading-none text-focus-fg">
+      Player's build
+    </span>
+  );
+}
+
 function PopularTag() {
   return (
     <span className="ml-1.5 inline-block rounded-md bg-red-800 px-1.5 py-0.5 align-middle font-display text-[11px] font-extrabold leading-none text-parchment">
@@ -470,6 +489,7 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
           <h3 className="font-display text-xl font-extrabold text-chrome">
             <SupportName option={option} />
             {option.popular ? <PopularTag /> : null}
+            {option.source ? <SourceTag /> : null}
             {option.banePair ? <BanePairTag /> : null}
           </h3>
           <p className="text-sm font-bold text-chrome">
@@ -477,6 +497,22 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
           </p>
           {SHOW_SWITCH && option.flip ? (
             <p className="mt-1 text-sm font-extrabold text-chrome">{`Support tactic: ${flipText(option.flip.from)}.`}</p>
+          ) : null}
+          {option.source ? (
+            <p className="mt-1 text-xs font-bold text-chrome">
+              {option.source.url ? (
+                <>
+                  {"From "}
+                  <a href={option.source.url} target="_blank" rel="noreferrer" className={underline}>
+                    this video
+                  </a>
+                  {". "}
+                </>
+              ) : null}
+              {option.source.seen || !option.source.url
+                ? "The skills and personalities are a real player's, seen in one of our joint battles. Crowns and workshop traits can't be seen, so they were tuned in the simulator."
+                : "Personality, crowns, and workshop traits were not given, so they were tuned in the simulator the same way as the other teams."}
+            </p>
           ) : null}
           {option.banePair ? (
             <p className="mt-1 text-xs font-bold text-chrome">
@@ -498,11 +534,11 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
           Open in team planner
         </Link>
       </div>
-      <div className={cn("grid gap-4", two ? "lg:grid-cols-3" : "md:grid-cols-2")}>
+      <div className={cn("grid gap-4", option.support.length > 2 ? "md:grid-cols-2 xl:grid-cols-4" : two ? "lg:grid-cols-3" : "md:grid-cols-2")}>
         {option.support.map((member, index) => (
           <MemberCard key={`${member.id}-${index}`} member={member} role={two ? `Support ${index + 1}` : "Support"} />
         ))}
-        <MemberCard member={option.attacker} role={`Attacker · ${TRAITS[family.bane]?.name ?? ""}`} attacker />
+        <MemberCard member={option.attacker} role={option.attackerRole ?? `Attacker · ${TRAITS[family.bane]?.name ?? ""}`} attacker />
       </div>
       {option.lineageDamage ? <LineageNote damage={option.lineageDamage} /> : null}
       {SHOW_SWITCH ? <FlipTable option={option} /> : null}
@@ -516,7 +552,7 @@ function LineageNote({ damage }: { damage: NonNullable<SupportOption["lineageDam
     <p className="text-xs font-bold text-chrome">
       {gain >= 0.5
         ? `Lineages: each member's lineage was picked by simulating this team against the boss. They deal ${gain.toFixed(1)}% more room damage than the most even lineage on every member (${damage.seeds} runs each).`
-        : `Lineages: each member's lineage was tested by simulating this team against the boss. No other buildable lineage beat the most even one by enough to matter (${damage.seeds} runs each).`}
+        : `Lineages: each member's lineage was tested by simulating this team against the boss. The lineages shown and the most even lineage on every member deal about the same damage, within 0.5% (${damage.seeds} runs each).`}
     </p>
   );
 }
@@ -995,6 +1031,11 @@ function JointBattle() {
                 Keep the supports on heals and buffs until the Team Bonus is high, then switch them to attacking.
               </strong>
             </p>
+            {current.bossRules?.massacre ? (
+              <p className="mt-2">
+                {`This family's boss also uses Massacre: once each time it is enraged at rage level ${current.bossRules.massacre.level} or higher, it hits every party for ${current.bossRules.massacre.damage.toLocaleString("en-US")} damage. That is what a player's video and our own games showed, since the move isn't in the game files. Teams that fall to it sit out until they come back, and monsters with Snappy Comeback hit the boss back as they fall.`}
+              </p>
+            ) : null}
             <h2 className="mt-3 font-display text-xs font-extrabold tracking-widest text-chrome/70">Boss family</h2>
             <div role="group" aria-label="Boss family" className="mt-1.5 flex flex-wrap gap-1.5">
               {FAMILIES.map((row) => {

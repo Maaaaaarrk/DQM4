@@ -32,7 +32,8 @@ type SupportOption = {
   /** The support most players use (Archeagle Michelos), tuned the same way as the search's picks. */
   popular: boolean;
   /** A team from outside the search (a player's build), tuned and simulated the same way as the searched ones. */
-  source?: { label: string; url: string; seen?: boolean };
+  /** swapped: the bane Attacker this copy replaced with the other one (same skills and gear). */
+  source?: { label: string; url: string; seen?: boolean; swapped?: string };
   /** The last card's label when it isn't the family's bane Attacker (a player's build with another plan). */
   attackerRole?: string;
   damage: number;
@@ -435,7 +436,12 @@ function attackerChoices(row: FamilyRow) {
 }
 
 function optionsFor(row: FamilyRow, attacker: string) {
-  return row.options.filter((option) => (roleOf(option) ? roleOf(option) === attacker : option.attacker.id === attacker));
+  return row.options.filter((option) => {
+    if (roleOf(option) === attacker) return true;
+    if (!roleOf(option) && option.attacker.id === attacker) return true;
+    // A player's full team is also listed under any bane Attacker it includes (a small Skeleton Swordsman, say).
+    return Boolean(option.source) && [...option.support, option.attacker].some((m) => m.id === attacker);
+  });
 }
 
 /** The best option and the popular pick, so the page opens on the comparison people ask about. */
@@ -582,6 +588,9 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
                 </>
               ) : null}
               {"A complete team of its own: it doesn't use the Attacker picked above. "}
+              {option.source.swapped
+                ? `This copy puts Sugarstar Slime in the ${monster(option.source.swapped).name}'s place, with the same skills and gear. `
+                : null}
               {option.source.seen || !option.source.url
                 ? "The skills and personalities are a real player's, from observed battles. Crowns and workshop traits weren't observed, so they were tuned in the simulator."
                 : "Personality, crowns, and workshop traits were not given, so they were tuned in the simulator the same way as the other teams."}

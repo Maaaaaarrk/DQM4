@@ -939,6 +939,19 @@ function PvpGuide() {
                   {`Every team plays each observed opposing team ${num(PVP.observed?.seeds)} times. Opponents fight with the skills, personality, and plus value seen in the match; their crowns are not visible, so each is given the meta crown (Crown of Strength) with the bane for the tested team's main family, the setting that matched our real results best.`}
                 </li>
               ) : null}
+              {OBSERVED ? (
+                <li>
+                  <b className="font-extrabold">Shields play as shields.</b> An opponent seen casting Selflessness only
+                  casts Selflessness. So does every Sham Hatwitch that can learn it, since players run it that way. A
+                  team with a Fuzzy that can cast Selflessness is played both ways, half the time each.
+                </li>
+              ) : null}
+              {OBSERVED ? (
+                <li>
+                  <b className="font-extrabold">On-hit traits roll once an action.</b> Weedy Touch and the touch traits
+                  get one roll for a whole attack, however many times it hits (a Hit Squad attack is one action).
+                </li>
+              ) : null}
               {!FULL && !OBSERVED ? (
                 <>
                   <li>

@@ -858,10 +858,12 @@ function PvpGuide() {
               <p className="mb-3 text-sm text-muted">{`Appearances across the top ${Math.min(25, PVP.teams.length)} teams.`}</p>
               <Bars rows={popular} />
             </div>
-            {OBSERVED ? null : <div>
-              <h2 className="font-display text-2xl font-extrabold">Final round appearances</h2>
+            {<div>
+              <h2 className="font-display text-2xl font-extrabold">{OBSERVED ? "Appearances in every team tested" : "Final round appearances"}</h2>
               <p className="mb-3 text-sm text-muted">
-                {`Appearances across all ${num(st.finalTeams)} teams in the final round. The search tries far more teams than reach the top, so this shows who the strong teams lean on.`}
+                {OBSERVED
+                  ? `Appearances across all ${num(PVP.observed?.candidates)} teams tested against the observed field, so this shows who the strong teams lean on.`
+                  : `Appearances across all ${num(st.finalTeams)} teams in the final round. The search tries far more teams than reach the top, so this shows who the strong teams lean on.`}
               </p>
               <Bars rows={finalRows} />
             </div>}
@@ -880,11 +882,30 @@ function PvpGuide() {
             </>
           ) : null}
 
-          {FULL && PVP.process?.length ? (
+          {(FULL || OBSERVED) && PVP.process?.length ? (
             <section className="rounded-2xl border-2 border-gold/50 bg-parchment/80 p-4 text-sm leading-relaxed">
               <h2 className="font-display text-2xl font-extrabold">
                 How the builds and teams were found
               </h2>
+              {OBSERVED && PVP.observed ? (
+              <ul className="mt-2 list-disc space-y-1.5 pl-5">
+                <li>
+                  <b className="font-extrabold">Observe.</b>{" "}
+                  {`${num(PVP.observed.matches)} ranked matches, recording every opposing team: ${num(PVP.observed.teams)} different lineups with their monsters, skills, personalities and plus values. Teams that beat us count ${PVP.observed.lossWeight === 2 ? "twice" : `${PVP.observed.lossWeight} times`}.`}
+                </li>
+                <li>
+                  <b className="font-extrabold">Screen.</b> Every team from the full PvP search plays every observed team.
+                </li>
+                <li>
+                  <b className="font-extrabold">Retune.</b>{" "}
+                  {`The best ${PVP.observed.tuned} retune their skills, moves, personality, crown, and workshop traits against the observed teams, twice over. A change only stays when it wins clearly on the same battles.`}
+                </li>
+                <li>
+                  <b className="font-extrabold">Final.</b>{" "}
+                  {`Every team, retuned or not, plays each observed team ${num(PVP.observed.seeds)} times.`}
+                </li>
+              </ul>
+              ) : (
               <ul className="mt-2 list-disc space-y-1.5 pl-5">
                 <li>
                   <b className="font-extrabold">Screen.</b>{" "}
@@ -910,6 +931,7 @@ function PvpGuide() {
                   {`The best teams of both searches, ${num(st.finalTeams)} once repeats are merged, retune their skills and builds inside the team, then play each other both ways, ${num(st.seeds)} times a pairing, plus ${num(st.field)} random teams.`}
                 </li>
               </ul>
+              )}
               <div className="mt-3 overflow-x-auto">
                 <table className="w-full min-w-[30rem] border-collapse text-left text-xs">
                   <thead className="font-display font-extrabold text-muted">

@@ -32,7 +32,64 @@
     "battles": 3684664,
     "finalBattles": 3684664
   },
-  "process": [],
+  "process": [
+    {
+      "name": "screen 63 teams against every observed team",
+      "battles": 57204,
+      "seconds": 17,
+      "changed": null,
+      "teams": null
+    },
+    {
+      "name": "retune Scruffy S + The Darkling L + Fluffy S",
+      "battles": 587554,
+      "seconds": 178,
+      "changed": null,
+      "teams": null
+    },
+    {
+      "name": "retune Fluffy S + Chiron L + Lucifus, the Fallen Eagle S",
+      "battles": 475325,
+      "seconds": 144,
+      "changed": null,
+      "teams": null
+    },
+    {
+      "name": "retune Fluffy S + The Darkling L + Quartzer Pounder S",
+      "battles": 670076,
+      "seconds": 203,
+      "changed": null,
+      "teams": null
+    },
+    {
+      "name": "retune Fluffy S + The Darkling L + Gem Slime S",
+      "battles": 653572,
+      "seconds": 198,
+      "changed": null,
+      "teams": null
+    },
+    {
+      "name": "retune Jasper Unbound S + Fluffy S + Chiron L",
+      "battles": 452219,
+      "seconds": 137,
+      "changed": null,
+      "teams": null
+    },
+    {
+      "name": "retune Nimzo S + Fluffy S + The Darkling L",
+      "battles": 600758,
+      "seconds": 182,
+      "changed": null,
+      "teams": null
+    },
+    {
+      "name": "final: all 69 teams, 12 games against each observed team",
+      "battles": 187956,
+      "seconds": 44,
+      "changed": null,
+      "teams": null
+    }
+  ],
   "teams": [
     {
       "rank": 1,
@@ -88,6 +145,31 @@
             "Personal Grudge",
             "Auto-Restora"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1344,
+              "mp": 463,
+              "attack": 934,
+              "defence": 540,
+              "agility": 789,
+              "wisdom": 661
+            }
+          },
           "topActions": [
             {
               "name": "Armour Harmer",
@@ -147,6 +229,31 @@
             "Zinger Zongwriter",
             "Benefaction"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1532,
+              "mp": 539,
+              "attack": 563,
+              "defence": 308,
+              "agility": 1107,
+              "wisdom": 441
+            }
+          },
           "topActions": [
             {
               "name": "Magic Burst",
@@ -209,6 +316,31 @@
             "Last Legs",
             "Parting Gift"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Demon",
+            "parent": "Slime",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1661,
+              "mp": 694,
+              "attack": 1020,
+              "defence": 320,
+              "agility": 455,
+              "wisdom": 630
+            }
+          },
           "topActions": [
             {
               "name": "Confusing Twist",
@@ -283,6 +415,31 @@
             "Zinger Zongwriter",
             "Benefaction"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1548,
+              "mp": 583,
+              "attack": 571,
+              "defence": 308,
+              "agility": 867,
+              "wisdom": 457
+            }
+          },
           "topActions": [
             {
               "name": "Magic Burst",
@@ -351,6 +508,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1422,
+              "mp": 510,
+              "attack": 1052,
+              "defence": 948,
+              "agility": 540,
+              "wisdom": 535
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -412,6 +594,31 @@
             "Auto-Restora",
             "Ultra Woosh Ward"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1611,
+              "mp": 374,
+              "attack": 717,
+              "defence": 452,
+              "agility": 655,
+              "wisdom": 589
+            }
+          },
           "topActions": [
             {
               "name": "Right as Rain",
@@ -488,6 +695,31 @@
             "Ultra Crafty Zammer",
             "Personal Grudge"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1329,
+              "mp": 376,
+              "attack": 506,
+              "defence": 496,
+              "agility": 736,
+              "wisdom": 659
+            }
+          },
           "topActions": [
             {
               "name": "Buffer Zone",
@@ -551,6 +783,31 @@
             "Ultra Splish Ward",
             "Auto-Cadabra"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1532,
+              "mp": 607,
+              "attack": 571,
+              "defence": 408,
+              "agility": 867,
+              "wisdom": 517
+            }
+          },
           "topActions": [
             {
               "name": "Magic Burst",
@@ -617,6 +874,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1442,
+              "mp": 470,
+              "attack": 1012,
+              "defence": 568,
+              "agility": 700,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -695,6 +977,31 @@
             "Ultra Splish Ward",
             "Auto-Cadabra"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1532,
+              "mp": 667,
+              "attack": 671,
+              "defence": 308,
+              "agility": 967,
+              "wisdom": 357
+            }
+          },
           "topActions": [
             {
               "name": "Magic Burst",
@@ -757,6 +1064,31 @@
             "Last Legs",
             "Parting Gift"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Demon",
+            "parent": "Slime",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1473,
+              "mp": 794,
+              "attack": 1160,
+              "defence": 320,
+              "agility": 495,
+              "wisdom": 530
+            }
+          },
           "topActions": [
             {
               "name": "Confusing Twist",
@@ -817,6 +1149,31 @@
             "Hit Squad x2",
             "Insta-Bounce"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1532,
+              "mp": 386,
+              "attack": 607,
+              "defence": 673,
+              "agility": 507,
+              "wisdom": 607
+            }
+          },
           "topActions": [
             {
               "name": "Right as Rain",
@@ -891,6 +1248,31 @@
             "Sobering Slap",
             "Personal Grudge"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1355,
+              "mp": 651,
+              "attack": 778,
+              "defence": 446,
+              "agility": 662,
+              "wisdom": 606
+            }
+          },
           "topActions": [
             {
               "name": "Confusing Twist",
@@ -953,6 +1335,31 @@
             "Last Legs",
             "Parting Gift"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Demon",
+            "parent": "Slime",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1661,
+              "mp": 694,
+              "attack": 1060,
+              "defence": 320,
+              "agility": 395,
+              "wisdom": 630
+            }
+          },
           "topActions": [
             {
               "name": "Confusing Twist",
@@ -1014,6 +1421,31 @@
             "Ultra Splish Ward",
             "Auto-Cadabra"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1532,
+              "mp": 567,
+              "attack": 571,
+              "defence": 308,
+              "agility": 1067,
+              "wisdom": 457
+            }
+          },
           "topActions": [
             {
               "name": "Magic Burst",
@@ -1089,6 +1521,31 @@
             "Benefaction",
             "Auto-Restora"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1548,
+              "mp": 623,
+              "attack": 663,
+              "defence": 308,
+              "agility": 1007,
+              "wisdom": 341
+            }
+          },
           "topActions": [
             {
               "name": "Oomph",
@@ -1151,6 +1608,31 @@
             "Last Legs",
             "Parting Gift"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Demon",
+            "parent": "Slime",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1567,
+              "mp": 794,
+              "attack": 1060,
+              "defence": 220,
+              "agility": 595,
+              "wisdom": 530
+            }
+          },
           "topActions": [
             {
               "name": "Armour Harmer",
@@ -1223,6 +1705,31 @@
             "Close Scraper",
             "Auto-Restora"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 382,
+              "mp": 676,
+              "attack": 632,
+              "defence": 1301,
+              "agility": 1039,
+              "wisdom": 1106
+            }
+          },
           "topActions": [
             {
               "name": "Confusing Twist",
@@ -1300,6 +1807,31 @@
             "Ultra Sizz Ward",
             "Irresistant Strike"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1504,
+              "mp": 463,
+              "attack": 690,
+              "defence": 540,
+              "agility": 589,
+              "wisdom": 761
+            }
+          },
           "topActions": [
             {
               "name": "Black Light",
@@ -1360,6 +1892,31 @@
             "Benefaction",
             "Auto-Restora"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1548,
+              "mp": 683,
+              "attack": 563,
+              "defence": 408,
+              "agility": 867,
+              "wisdom": 441
+            }
+          },
           "topActions": [
             {
               "name": "Dazzleflash",
@@ -1427,6 +1984,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1382,
+              "mp": 470,
+              "attack": 1012,
+              "defence": 568,
+              "agility": 760,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -1509,6 +2091,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1382,
+              "mp": 470,
+              "attack": 1072,
+              "defence": 508,
+              "agility": 760,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -1571,6 +2178,31 @@
             "Ultra Clear Thinker",
             "Auto-Restora"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 331,
+              "mp": 716,
+              "attack": 532,
+              "defence": 1569,
+              "agility": 1139,
+              "wisdom": 1106
+            }
+          },
           "topActions": [
             {
               "name": "Selflessness",
@@ -1619,6 +2251,31 @@
             "Last Legs",
             "Ultra Tough Customer"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1282,
+              "mp": 372,
+              "attack": 544,
+              "defence": 434,
+              "agility": 716,
+              "wisdom": 366
+            }
+          },
           "topActions": [
             {
               "name": "Uncharity Ball",
@@ -1693,6 +2350,31 @@
             "Sobering Slap",
             "Personal Grudge"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1571,
+              "mp": 667,
+              "attack": 518,
+              "defence": 386,
+              "agility": 662,
+              "wisdom": 706
+            }
+          },
           "topActions": [
             {
               "name": "Prezing",
@@ -1752,6 +2434,31 @@
             "Zinger Zongwriter",
             "Benefaction"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1532,
+              "mp": 667,
+              "attack": 563,
+              "defence": 408,
+              "agility": 867,
+              "wisdom": 441
+            }
+          },
           "topActions": [
             {
               "name": "Blessed Breath",
@@ -1819,6 +2526,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1382,
+              "mp": 470,
+              "attack": 1012,
+              "defence": 568,
+              "agility": 760,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -1895,6 +2627,31 @@
             "Ultra Splish Ward",
             "Auto-Cadabra"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1532,
+              "mp": 667,
+              "attack": 571,
+              "defence": 408,
+              "agility": 867,
+              "wisdom": 457
+            }
+          },
           "topActions": [
             {
               "name": "Magic Burst",
@@ -1957,6 +2714,31 @@
             "Ultra Splish Ward",
             "Auto-Cadabra"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1545,
+              "mp": 242,
+              "attack": 740,
+              "defence": 695,
+              "agility": 611,
+              "wisdom": 810
+            }
+          },
           "topActions": [
             {
               "name": "Oomph",
@@ -2024,6 +2806,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1382,
+              "mp": 470,
+              "attack": 1012,
+              "defence": 568,
+              "agility": 760,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -2097,6 +2904,31 @@
             "Strangely Alluring",
             "Wizardly Waft"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Dragon",
+            "parent": "Nature",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1325,
+              "mp": 442,
+              "attack": 500,
+              "defence": 462,
+              "agility": 723,
+              "wisdom": 603
+            }
+          },
           "topActions": [
             {
               "name": "Oomph",
@@ -2164,6 +2996,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1382,
+              "mp": 502,
+              "attack": 1012,
+              "defence": 568,
+              "agility": 576,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -2229,6 +3086,31 @@
             "Ultra Antitoxidant",
             "Ultra Bang Ward"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 479,
+              "mp": 803,
+              "attack": 451,
+              "defence": 1272,
+              "agility": 1222,
+              "wisdom": 813
+            }
+          },
           "topActions": [
             {
               "name": "Selflessness",
@@ -2290,6 +3172,31 @@
             "Tactical Trooper",
             "Ultra Crafty Splasher"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Demon",
+            "parent": "Slime",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1413,
+              "mp": 426,
+              "attack": 614,
+              "defence": 497,
+              "agility": 659,
+              "wisdom": 537
+            }
+          },
           "topActions": [
             {
               "name": "Kasplashle",
@@ -2357,6 +3264,31 @@
             "Ultra Fidget",
             "Ultra Sizz Ward"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 440,
+              "mp": 547,
+              "attack": 451,
+              "defence": 1432,
+              "agility": 1222,
+              "wisdom": 813
+            }
+          },
           "topActions": [
             {
               "name": "Selflessness",
@@ -2412,6 +3344,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1382,
+              "mp": 470,
+              "attack": 1012,
+              "defence": 568,
+              "agility": 760,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -2487,6 +3444,31 @@
             "Last Legs",
             "Ultra Tough Customer"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1322,
+              "mp": 312,
+              "attack": 584,
+              "defence": 474,
+              "agility": 756,
+              "wisdom": 406
+            }
+          },
           "topActions": [
             {
               "name": "Uncharity Ball",
@@ -2554,6 +3536,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1382,
+              "mp": 470,
+              "attack": 1012,
+              "defence": 568,
+              "agility": 760,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -2614,6 +3621,31 @@
             "Ultra Crafty Debilitator",
             "Ultra Fidget"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 517,
+              "mp": 547,
+              "attack": 451,
+              "defence": 1304,
+              "agility": 1230,
+              "wisdom": 813
+            }
+          },
           "topActions": [
             {
               "name": "Selflessness",
@@ -2684,6 +3716,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1382,
+              "mp": 470,
+              "attack": 1012,
+              "defence": 568,
+              "agility": 760,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -2745,6 +3802,31 @@
             "Auto-Restora",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 334,
+              "mp": 716,
+              "attack": 532,
+              "defence": 1449,
+              "agility": 1139,
+              "wisdom": 1106
+            }
+          },
           "topActions": [
             {
               "name": "Selflessness",
@@ -2793,6 +3875,31 @@
             "Ultra Crafty Sizzer",
             "Ultra Tough Customer"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Nature",
+            "parent": "Dragon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1347,
+              "mp": 515,
+              "attack": 459,
+              "defence": 361,
+              "agility": 644,
+              "wisdom": 624
+            }
+          },
           "topActions": [
             {
               "name": "Uncharity Ball",
@@ -2869,6 +3976,31 @@
             "Ultra Splish Ward",
             "Auto-Cadabra"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1532,
+              "mp": 567,
+              "attack": 571,
+              "defence": 308,
+              "agility": 867,
+              "wisdom": 457
+            }
+          },
           "topActions": [
             {
               "name": "Magic Burst",
@@ -2931,6 +4063,31 @@
             "Ultra Woosh Ward",
             "Auto-Restora"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1368,
+              "mp": 441,
+              "attack": 462,
+              "defence": 556,
+              "agility": 675,
+              "wisdom": 881
+            }
+          },
           "topActions": [
             {
               "name": "Oomph",
@@ -2998,6 +4155,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1382,
+              "mp": 470,
+              "attack": 1072,
+              "defence": 968,
+              "agility": 500,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -3080,6 +4262,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1422,
+              "mp": 510,
+              "attack": 1052,
+              "defence": 948,
+              "agility": 540,
+              "wisdom": 535
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -3141,6 +4348,31 @@
             "Ultra Splish Ward",
             "Auto-Cadabra"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1432,
+              "mp": 767,
+              "attack": 471,
+              "defence": 408,
+              "agility": 767,
+              "wisdom": 457
+            }
+          },
           "topActions": [
             {
               "name": "Magic Burst",
@@ -3200,6 +4432,31 @@
             "Rando-Relief",
             "Bigger Upper"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1289,
+              "mp": 611,
+              "attack": 662,
+              "defence": 852,
+              "agility": 644,
+              "wisdom": 873
+            }
+          },
           "topActions": [
             {
               "name": "Kazing",
@@ -3274,6 +4531,31 @@
             "Major Downer",
             "Stupefying Skin"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Dragon",
+            "parent": "Nature",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1318,
+              "mp": 387,
+              "attack": 886,
+              "defence": 456,
+              "agility": 574,
+              "wisdom": 463
+            }
+          },
           "topActions": [
             {
               "name": "Right as Rain",
@@ -3341,6 +4623,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1382,
+              "mp": 470,
+              "attack": 1012,
+              "defence": 568,
+              "agility": 760,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -3401,6 +4708,31 @@
             "Rando-Mister",
             "Ultra Woosh Ward"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Dragon",
+            "parent": "Nature",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1425,
+              "mp": 442,
+              "attack": 492,
+              "defence": 862,
+              "agility": 623,
+              "wisdom": 603
+            }
+          },
           "topActions": [
             {
               "name": "Uncharity Ball",
@@ -3476,6 +4808,31 @@
             "Ultra Crafty Debilitator",
             "Ultra Fidget"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 517,
+              "mp": 547,
+              "attack": 451,
+              "defence": 1304,
+              "agility": 1230,
+              "wisdom": 813
+            }
+          },
           "topActions": [
             {
               "name": "Selflessness",
@@ -3531,6 +4888,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1382,
+              "mp": 470,
+              "attack": 1012,
+              "defence": 568,
+              "agility": 760,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -3592,6 +4974,31 @@
             "Ultra Splish Ward",
             "Auto-Cadabra"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1370,
+              "mp": 373,
+              "attack": 756,
+              "defence": 904,
+              "agility": 625,
+              "wisdom": 514
+            }
+          },
           "topActions": [
             {
               "name": "Oomph",
@@ -3667,6 +5074,31 @@
             "Ultra Crafty Debilitator",
             "Ultra Fidget"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 517,
+              "mp": 547,
+              "attack": 451,
+              "defence": 1304,
+              "agility": 1230,
+              "wisdom": 813
+            }
+          },
           "topActions": [
             {
               "name": "Selflessness",
@@ -3714,6 +5146,31 @@
             "Sobering Slap",
             "Personal Grudge"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1455,
+              "mp": 767,
+              "attack": 518,
+              "defence": 386,
+              "agility": 862,
+              "wisdom": 706
+            }
+          },
           "topActions": [
             {
               "name": "Prezing",
@@ -3787,6 +5244,31 @@
             "Ultra Splish Ward",
             "Auto-Cadabra"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Beast",
+            "parent": "???",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1676,
+              "mp": 472,
+              "attack": 940,
+              "defence": 468,
+              "agility": 285,
+              "wisdom": 322
+            }
+          },
           "topActions": [
             {
               "name": "Confusing Twist",
@@ -3863,6 +5345,31 @@
             "Ultra Splish Ward",
             "Auto-Cadabra"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1532,
+              "mp": 667,
+              "attack": 571,
+              "defence": 408,
+              "agility": 867,
+              "wisdom": 457
+            }
+          },
           "topActions": [
             {
               "name": "Magic Burst",
@@ -3930,6 +5437,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1382,
+              "mp": 470,
+              "attack": 1012,
+              "defence": 568,
+              "agility": 760,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -3990,6 +5522,31 @@
             "Ultra Crafty Zapper",
             "Ultra Woosh Ward"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Beast",
+            "parent": "???",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1809,
+              "mp": 286,
+              "attack": 540,
+              "defence": 974,
+              "agility": 456,
+              "wisdom": 512
+            }
+          },
           "topActions": [
             {
               "name": "Uncharity Ball",
@@ -4065,6 +5622,31 @@
             "Benefaction",
             "Auto-Restora"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1548,
+              "mp": 683,
+              "attack": 563,
+              "defence": 408,
+              "agility": 867,
+              "wisdom": 441
+            }
+          },
           "topActions": [
             {
               "name": "Dazzleflash",
@@ -4125,6 +5707,31 @@
             "Strong Starter",
             "Ultra Woosh Ward"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Demon",
+            "parent": "Slime",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1327,
+              "mp": 290,
+              "attack": 693,
+              "defence": 751,
+              "agility": 565,
+              "wisdom": 509
+            }
+          },
           "topActions": [
             {
               "name": "Uncharity Ball",
@@ -4192,6 +5799,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1382,
+              "mp": 470,
+              "attack": 1012,
+              "defence": 568,
+              "agility": 760,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -4265,6 +5897,31 @@
             "Major Downer",
             "Ultra Crafty Sleeper"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Undead",
+            "parent": "Material",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1386,
+              "mp": 536,
+              "attack": 536,
+              "defence": 526,
+              "agility": 787,
+              "wisdom": 698
+            }
+          },
           "topActions": [
             {
               "name": "Oomph",
@@ -4332,6 +5989,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1382,
+              "mp": 470,
+              "attack": 1012,
+              "defence": 568,
+              "agility": 760,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -4392,6 +6074,31 @@
             "Ultra Crafty Debilitator",
             "Ultra Fidget"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 517,
+              "mp": 547,
+              "attack": 451,
+              "defence": 1304,
+              "agility": 1230,
+              "wisdom": 813
+            }
+          },
           "topActions": [
             {
               "name": "Selflessness",
@@ -4456,6 +6163,31 @@
             "Ultra Splish Ward",
             "Auto-Cadabra"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1532,
+              "mp": 667,
+              "attack": 571,
+              "defence": 408,
+              "agility": 867,
+              "wisdom": 457
+            }
+          },
           "topActions": [
             {
               "name": "Magic Burst",
@@ -4516,6 +6248,31 @@
             "Major Downer",
             "Ultra Woosh Ward"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Beast",
+            "parent": "???",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1555,
+              "mp": 255,
+              "attack": 626,
+              "defence": 1005,
+              "agility": 607,
+              "wisdom": 519
+            }
+          },
           "topActions": [
             {
               "name": "Uncharity Ball",
@@ -4583,6 +6340,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1382,
+              "mp": 470,
+              "attack": 1012,
+              "defence": 568,
+              "agility": 760,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -4659,6 +6441,31 @@
             "Ultra Splish Ward",
             "Auto-Cadabra"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1532,
+              "mp": 667,
+              "attack": 571,
+              "defence": 408,
+              "agility": 867,
+              "wisdom": 457
+            }
+          },
           "topActions": [
             {
               "name": "Magic Burst",
@@ -4726,6 +6533,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1382,
+              "mp": 470,
+              "attack": 1012,
+              "defence": 568,
+              "agility": 760,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -4786,6 +6618,31 @@
             "Rando-Mister",
             "Ultra Woosh Ward"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Dragon",
+            "parent": "Nature",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1425,
+              "mp": 442,
+              "attack": 492,
+              "defence": 862,
+              "agility": 623,
+              "wisdom": 603
+            }
+          },
           "topActions": [
             {
               "name": "Uncharity Ball",
@@ -4861,6 +6718,31 @@
             "Benefaction",
             "Auto-Restora"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1548,
+              "mp": 683,
+              "attack": 563,
+              "defence": 408,
+              "agility": 867,
+              "wisdom": 441
+            }
+          },
           "topActions": [
             {
               "name": "Dazzleflash",
@@ -4922,6 +6804,31 @@
             "Auto-Restora",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 334,
+              "mp": 716,
+              "attack": 532,
+              "defence": 1449,
+              "agility": 1139,
+              "wisdom": 1106
+            }
+          },
           "topActions": [
             {
               "name": "Selflessness",
@@ -4977,6 +6884,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1382,
+              "mp": 470,
+              "attack": 1012,
+              "defence": 568,
+              "agility": 760,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -5059,6 +6991,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1382,
+              "mp": 470,
+              "attack": 1150,
+              "defence": 508,
+              "agility": 500,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -5120,6 +7077,31 @@
             "Auto-Restora",
             "Ultra Woosh Ward"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1561,
+              "mp": 258,
+              "attack": 728,
+              "defence": 695,
+              "agility": 611,
+              "wisdom": 810
+            }
+          },
           "topActions": [
             {
               "name": "Oomph",
@@ -5183,6 +7165,31 @@
             "Ultra Crack Ward",
             "Ultra Splish Ward"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 384,
+              "mp": 844,
+              "attack": 532,
+              "defence": 1401,
+              "agility": 1139,
+              "wisdom": 1106
+            }
+          },
           "topActions": [
             {
               "name": "Selflessness",
@@ -5244,6 +7251,31 @@
             "Strangely Alluring",
             "Wizardly Waft"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Dragon",
+            "parent": "Nature",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1325,
+              "mp": 442,
+              "attack": 492,
+              "defence": 462,
+              "agility": 723,
+              "wisdom": 603
+            }
+          },
           "topActions": [
             {
               "name": "Uncharity Ball",
@@ -5311,6 +7343,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1382,
+              "mp": 470,
+              "attack": 1012,
+              "defence": 568,
+              "agility": 760,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -5370,6 +7427,31 @@
             "Ultra Crafty Paralyser",
             "Rando-Mister"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Nature",
+            "parent": "Dragon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1434,
+              "mp": 340,
+              "attack": 647,
+              "defence": 759,
+              "agility": 750,
+              "wisdom": 417
+            }
+          },
           "topActions": [
             {
               "name": "Dazzleflash",
@@ -5447,6 +7529,31 @@
             "Ultra Sizz Ward",
             "Irresistant Strike"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1504,
+              "mp": 463,
+              "attack": 690,
+              "defence": 540,
+              "agility": 589,
+              "wisdom": 761
+            }
+          },
           "topActions": [
             {
               "name": "Black Light",
@@ -5514,6 +7621,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1382,
+              "mp": 470,
+              "attack": 1012,
+              "defence": 568,
+              "agility": 760,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -5574,6 +7706,31 @@
             "Rando-Mister",
             "Ultra Woosh Ward"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Dragon",
+            "parent": "Nature",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1425,
+              "mp": 442,
+              "attack": 492,
+              "defence": 862,
+              "agility": 623,
+              "wisdom": 603
+            }
+          },
           "topActions": [
             {
               "name": "Uncharity Ball",
@@ -5648,6 +7805,31 @@
             "Major Downer",
             "Stupefying Skin"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Dragon",
+            "parent": "Nature",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1318,
+              "mp": 387,
+              "attack": 886,
+              "defence": 456,
+              "agility": 574,
+              "wisdom": 463
+            }
+          },
           "topActions": [
             {
               "name": "Confusing Twist",
@@ -5707,6 +7889,31 @@
             "Zinger Zongwriter",
             "Benefaction"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1548,
+              "mp": 683,
+              "attack": 563,
+              "defence": 408,
+              "agility": 867,
+              "wisdom": 441
+            }
+          },
           "topActions": [
             {
               "name": "Right as Rain",
@@ -5769,6 +7976,31 @@
             "Last Legs",
             "Parting Gift"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Demon",
+            "parent": "Slime",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1473,
+              "mp": 794,
+              "attack": 1160,
+              "defence": 320,
+              "agility": 495,
+              "wisdom": 530
+            }
+          },
           "topActions": [
             {
               "name": "Confusing Twist",
@@ -5843,6 +8075,31 @@
             "Major Downer",
             "Stupefying Skin"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Dragon",
+            "parent": "Nature",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1318,
+              "mp": 387,
+              "attack": 886,
+              "defence": 456,
+              "agility": 574,
+              "wisdom": 463
+            }
+          },
           "topActions": [
             {
               "name": "Confusing Twist",
@@ -5904,6 +8161,31 @@
             "Ultra Splish Ward",
             "Auto-Cadabra"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1532,
+              "mp": 667,
+              "attack": 571,
+              "defence": 408,
+              "agility": 867,
+              "wisdom": 457
+            }
+          },
           "topActions": [
             {
               "name": "Magic Burst",
@@ -5966,6 +8248,31 @@
             "Rando-Disrupt",
             "Indefensibly Ignorant"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1865,
+              "mp": 560,
+              "attack": 1331,
+              "defence": 554,
+              "agility": 621,
+              "wisdom": 466
+            }
+          },
           "topActions": [
             {
               "name": "Confusing Twist",
@@ -6044,6 +8351,31 @@
             "Ultra Frizz Ward",
             "Ultra Crag Ward"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 533,
+              "mp": 675,
+              "attack": 451,
+              "defence": 1272,
+              "agility": 1222,
+              "wisdom": 813
+            }
+          },
           "topActions": [
             {
               "name": "Selflessness",
@@ -6091,6 +8423,31 @@
             "Rando-Oomph",
             "Insta-Bounce"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1319,
+              "mp": 373,
+              "attack": 743,
+              "defence": 1025,
+              "agility": 585,
+              "wisdom": 307
+            }
+          },
           "topActions": [
             {
               "name": "Critical Gambit",
@@ -6158,6 +8515,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1382,
+              "mp": 470,
+              "attack": 1012,
+              "defence": 568,
+              "agility": 760,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -6233,6 +8615,31 @@
             "Rando-Mister",
             "Ultra Crag Ward"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1571,
+              "mp": 324,
+              "attack": 636,
+              "defence": 813,
+              "agility": 393,
+              "wisdom": 446
+            }
+          },
           "topActions": [
             {
               "name": "Uncharity Ball",
@@ -6300,6 +8707,31 @@
             "Ultra Fidget",
             "Ultra Sizz Ward"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 440,
+              "mp": 547,
+              "attack": 451,
+              "defence": 1432,
+              "agility": 1222,
+              "wisdom": 813
+            }
+          },
           "topActions": [
             {
               "name": "Selflessness",
@@ -6355,6 +8787,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1382,
+              "mp": 470,
+              "attack": 1012,
+              "defence": 568,
+              "agility": 760,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -6430,6 +8887,31 @@
             "Personal Grudge",
             "Auto-Restora"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1504,
+              "mp": 463,
+              "attack": 674,
+              "defence": 540,
+              "agility": 789,
+              "wisdom": 761
+            }
+          },
           "topActions": [
             {
               "name": "Right as Rain",
@@ -6491,6 +8973,31 @@
             "Ultra Splish Ward",
             "Auto-Cadabra"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1532,
+              "mp": 667,
+              "attack": 563,
+              "defence": 408,
+              "agility": 867,
+              "wisdom": 441
+            }
+          },
           "topActions": [
             {
               "name": "Right as Rain",
@@ -6553,6 +9060,31 @@
             "Rando-Disrupt",
             "Indefensibly Ignorant"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1865,
+              "mp": 560,
+              "attack": 1331,
+              "defence": 554,
+              "agility": 621,
+              "wisdom": 466
+            }
+          },
           "topActions": [
             {
               "name": "Confusing Twist",
@@ -6628,6 +9160,31 @@
             "Benefaction",
             "Auto-Restora"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1548,
+              "mp": 683,
+              "attack": 563,
+              "defence": 408,
+              "agility": 867,
+              "wisdom": 441
+            }
+          },
           "topActions": [
             {
               "name": "Right as Rain",
@@ -6697,6 +9254,31 @@
             "Ultra Crag Ward",
             "Ultra Bang Ward"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 453,
+              "mp": 675,
+              "attack": 451,
+              "defence": 1272,
+              "agility": 1222,
+              "wisdom": 813
+            }
+          },
           "topActions": [
             {
               "name": "Selflessness",
@@ -6747,6 +9329,31 @@
             "Rando-Disrupt",
             "Indefensibly Ignorant"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1865,
+              "mp": 560,
+              "attack": 1331,
+              "defence": 554,
+              "agility": 621,
+              "wisdom": 466
+            }
+          },
           "topActions": [
             {
               "name": "Confusing Twist",
@@ -6823,6 +9430,31 @@
             "Ultra Splish Ward",
             "Auto-Cadabra"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1532,
+              "mp": 667,
+              "attack": 563,
+              "defence": 408,
+              "agility": 867,
+              "wisdom": 441
+            }
+          },
           "topActions": [
             {
               "name": "Magic Burst",
@@ -6885,6 +9517,31 @@
             "Rando-Disrupt",
             "Indefensibly Ignorant"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1865,
+              "mp": 560,
+              "attack": 1331,
+              "defence": 554,
+              "agility": 621,
+              "wisdom": 466
+            }
+          },
           "topActions": [
             {
               "name": "Confusing Twist",
@@ -6958,6 +9615,31 @@
             "Ultra Sizz Ward",
             "Irresistant Strike"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 312,
+              "mp": 776,
+              "attack": 548,
+              "defence": 1301,
+              "agility": 1139,
+              "wisdom": 1106
+            }
+          },
           "topActions": [
             {
               "name": "Confusing Twist",
@@ -7033,6 +9715,31 @@
             "Benefaction",
             "Auto-Restora"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1548,
+              "mp": 683,
+              "attack": 563,
+              "defence": 408,
+              "agility": 867,
+              "wisdom": 441
+            }
+          },
           "topActions": [
             {
               "name": "Dazzleflash",
@@ -7100,6 +9807,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1382,
+              "mp": 470,
+              "attack": 1012,
+              "defence": 568,
+              "agility": 760,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -7163,6 +9895,31 @@
             "Ultra Crack Ward",
             "Ultra Splish Ward"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Beast",
+            "parent": "???",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1667,
+              "mp": 397,
+              "attack": 574,
+              "defence": 523,
+              "agility": 452,
+              "wisdom": 644
+            }
+          },
           "topActions": [
             {
               "name": "Right as Rain",
@@ -7245,6 +10002,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1382,
+              "mp": 470,
+              "attack": 1012,
+              "defence": 568,
+              "agility": 760,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -7305,6 +10087,31 @@
             "Naked Ambition",
             "Ultra Woosh Ward"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1355,
+              "mp": 688,
+              "attack": 417,
+              "defence": 480,
+              "agility": 705,
+              "wisdom": 751
+            }
+          },
           "topActions": [
             {
               "name": "Uncharity Ball",
@@ -7365,6 +10172,31 @@
             "Ultra Crafty Debilitator",
             "Ultra Fidget"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 517,
+              "mp": 547,
+              "attack": 451,
+              "defence": 1304,
+              "agility": 1230,
+              "wisdom": 813
+            }
+          },
           "topActions": [
             {
               "name": "Selflessness",
@@ -7441,6 +10273,31 @@
             "Ultra Clear Thinker",
             "Auto-Restora"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1428,
+              "mp": 601,
+              "attack": 562,
+              "defence": 456,
+              "agility": 615,
+              "wisdom": 729
+            }
+          },
           "topActions": [
             {
               "name": "Confusing Twist",
@@ -7503,6 +10360,31 @@
             "Rando-Disrupt",
             "Indefensibly Ignorant"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1865,
+              "mp": 560,
+              "attack": 1331,
+              "defence": 554,
+              "agility": 621,
+              "wisdom": 466
+            }
+          },
           "topActions": [
             {
               "name": "Confusing Twist",
@@ -7564,6 +10446,31 @@
             "Ultra Splish Ward",
             "Auto-Cadabra"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1532,
+              "mp": 667,
+              "attack": 563,
+              "defence": 408,
+              "agility": 867,
+              "wisdom": 441
+            }
+          },
           "topActions": [
             {
               "name": "Magic Burst",
@@ -7640,6 +10547,31 @@
             "Ultra Splish Ward",
             "Auto-Cadabra"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1532,
+              "mp": 667,
+              "attack": 571,
+              "defence": 408,
+              "agility": 867,
+              "wisdom": 457
+            }
+          },
           "topActions": [
             {
               "name": "Magic Burst",
@@ -7707,6 +10639,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1398,
+              "mp": 486,
+              "attack": 812,
+              "defence": 968,
+              "agility": 560,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -7767,6 +10724,31 @@
             "Big Bully",
             "Ultra Woosh Ward"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Undead",
+            "parent": "Material",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1507,
+              "mp": 251,
+              "attack": 595,
+              "defence": 947,
+              "agility": 389,
+              "wisdom": 665
+            }
+          },
           "topActions": [
             {
               "name": "Uncharity Ball",
@@ -7843,6 +10825,31 @@
             "Ultra Splish Ward",
             "Auto-Cadabra"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1532,
+              "mp": 667,
+              "attack": 571,
+              "defence": 408,
+              "agility": 867,
+              "wisdom": 457
+            }
+          },
           "topActions": [
             {
               "name": "Magic Burst",
@@ -7910,6 +10917,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1382,
+              "mp": 470,
+              "attack": 1012,
+              "defence": 568,
+              "agility": 760,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -7970,6 +11002,31 @@
             "Rando-Mister",
             "Ultra Crag Ward"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1571,
+              "mp": 324,
+              "attack": 636,
+              "defence": 813,
+              "agility": 393,
+              "wisdom": 446
+            }
+          },
           "topActions": [
             {
               "name": "Right as Rain",
@@ -8046,6 +11103,31 @@
             "Ultra Splish Ward",
             "Auto-Cadabra"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1532,
+              "mp": 667,
+              "attack": 571,
+              "defence": 408,
+              "agility": 867,
+              "wisdom": 457
+            }
+          },
           "topActions": [
             {
               "name": "Magic Burst",
@@ -8108,6 +11190,31 @@
             "Rando-Disrupt",
             "Indefensibly Ignorant"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1865,
+              "mp": 560,
+              "attack": 1331,
+              "defence": 554,
+              "agility": 621,
+              "wisdom": 466
+            }
+          },
           "topActions": [
             {
               "name": "Confusing Twist",
@@ -8170,6 +11277,31 @@
             "Ace Evader",
             "Auto-Restora"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 321,
+              "mp": 749,
+              "attack": 638,
+              "defence": 1215,
+              "agility": 1184,
+              "wisdom": 790
+            }
+          },
           "topActions": [
             {
               "name": "Oomph",
@@ -8247,6 +11379,31 @@
             "Auto-Cadabra",
             "Auto-Restora"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1532,
+              "mp": 715,
+              "attack": 563,
+              "defence": 408,
+              "agility": 867,
+              "wisdom": 489
+            }
+          },
           "topActions": [
             {
               "name": "Oomph",
@@ -8310,6 +11467,31 @@
             "Ultra Frizz Ward",
             "Ultra Crag Ward"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 533,
+              "mp": 675,
+              "attack": 451,
+              "defence": 1272,
+              "agility": 1222,
+              "wisdom": 813
+            }
+          },
           "topActions": [
             {
               "name": "Selflessness",
@@ -8365,6 +11547,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1398,
+              "mp": 486,
+              "attack": 1012,
+              "defence": 568,
+              "agility": 560,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -8452,6 +11659,31 @@
             "Close Scraper",
             "Auto-Restora"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 312,
+              "mp": 776,
+              "attack": 532,
+              "defence": 1301,
+              "agility": 1139,
+              "wisdom": 1106
+            }
+          },
           "topActions": [
             {
               "name": "Bad Hand",
@@ -8511,6 +11743,31 @@
             "Major Downer",
             "Stupefying Skin"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Dragon",
+            "parent": "Nature",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1318,
+              "mp": 387,
+              "attack": 886,
+              "defence": 456,
+              "agility": 574,
+              "wisdom": 463
+            }
+          },
           "topActions": [
             {
               "name": "Uncharity Ball",
@@ -8578,6 +11835,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1382,
+              "mp": 470,
+              "attack": 1012,
+              "defence": 568,
+              "agility": 760,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -8652,6 +11934,31 @@
             "Zinger Zongwriter",
             "Benefaction"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1532,
+              "mp": 667,
+              "attack": 563,
+              "defence": 408,
+              "agility": 867,
+              "wisdom": 441
+            }
+          },
           "topActions": [
             {
               "name": "Buffer Zone",
@@ -8711,6 +12018,31 @@
             "Major Downer",
             "Stupefying Skin"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Dragon",
+            "parent": "Nature",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1378,
+              "mp": 387,
+              "attack": 826,
+              "defence": 396,
+              "agility": 634,
+              "wisdom": 463
+            }
+          },
           "topActions": [
             {
               "name": "Confusing Twist",
@@ -8778,6 +12110,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1382,
+              "mp": 470,
+              "attack": 1012,
+              "defence": 968,
+              "agility": 560,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -8853,6 +12210,31 @@
             "Benefaction",
             "Auto-Restora"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1548,
+              "mp": 683,
+              "attack": 563,
+              "defence": 408,
+              "agility": 867,
+              "wisdom": 441
+            }
+          },
           "topActions": [
             {
               "name": "Dazzleflash",
@@ -8920,6 +12302,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1398,
+              "mp": 486,
+              "attack": 912,
+              "defence": 908,
+              "agility": 500,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -8978,6 +12385,31 @@
             "Auto-Restora",
             "Ultra Woosh Ward"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1669,
+              "mp": 348,
+              "attack": 482,
+              "defence": 538,
+              "agility": 695,
+              "wisdom": 728
+            }
+          },
           "topActions": [
             {
               "name": "Uncharity Ball",
@@ -9056,6 +12488,31 @@
             "Supreme Sidestepper",
             "Ultra Tough Customer"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1490,
+              "mp": 638,
+              "attack": 509,
+              "defence": 508,
+              "agility": 526,
+              "wisdom": 578
+            }
+          },
           "topActions": [
             {
               "name": "Prezing",
@@ -9123,6 +12580,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1382,
+              "mp": 470,
+              "attack": 1012,
+              "defence": 568,
+              "agility": 760,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -9198,6 +12680,31 @@
             "Benefaction",
             "Auto-Restora"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1548,
+              "mp": 683,
+              "attack": 563,
+              "defence": 408,
+              "agility": 867,
+              "wisdom": 441
+            }
+          },
           "topActions": [
             {
               "name": "Dazzleflash",
@@ -9261,6 +12768,31 @@
             "Ultra Crack Ward",
             "Ultra Splish Ward"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1700,
+              "mp": 550,
+              "attack": 402,
+              "defence": 844,
+              "agility": 262,
+              "wisdom": 582
+            }
+          },
           "topActions": [
             {
               "name": "Right as Rain",
@@ -9328,6 +12860,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1458,
+              "mp": 486,
+              "attack": 872,
+              "defence": 908,
+              "agility": 500,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -9405,6 +12962,31 @@
             "Rando-Disrupt",
             "Indefensibly Ignorant"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1925,
+              "mp": 560,
+              "attack": 1231,
+              "defence": 554,
+              "agility": 681,
+              "wisdom": 466
+            }
+          },
           "topActions": [
             {
               "name": "Confusing Twist",
@@ -9472,6 +13054,31 @@
             "Ultra Crack Ward",
             "Ultra Splish Ward"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1582,
+              "mp": 606,
+              "attack": 509,
+              "defence": 248,
+              "agility": 986,
+              "wisdom": 518
+            }
+          },
           "topActions": [
             {
               "name": "Prezing",
@@ -9548,6 +13155,31 @@
             "Ultra Splish Ward",
             "Auto-Cadabra"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1532,
+              "mp": 667,
+              "attack": 571,
+              "defence": 408,
+              "agility": 867,
+              "wisdom": 457
+            }
+          },
           "topActions": [
             {
               "name": "Magic Burst",
@@ -9615,6 +13247,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1398,
+              "mp": 486,
+              "attack": 812,
+              "defence": 968,
+              "agility": 560,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -9674,6 +13331,31 @@
             "Ultra Crafty Splasher",
             "Auto-Restora"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Demon",
+            "parent": "Slime",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1397,
+              "mp": 410,
+              "attack": 614,
+              "defence": 497,
+              "agility": 659,
+              "wisdom": 537
+            }
+          },
           "topActions": [
             {
               "name": "Seasplitter",
@@ -9751,6 +13433,31 @@
             "Ultra Crafty Banger",
             "Last Legs"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 405,
+              "mp": 976,
+              "attack": 478,
+              "defence": 1000,
+              "agility": 1179,
+              "wisdom": 830
+            }
+          },
           "topActions": [
             {
               "name": "Kaboomle",
@@ -9814,6 +13521,31 @@
             "Ultra Crafty Zapper",
             "Auto-Restora"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 397,
+              "mp": 890,
+              "attack": 561,
+              "defence": 1069,
+              "agility": 1089,
+              "wisdom": 695
+            }
+          },
           "topActions": [
             {
               "name": "Uncharity Ball",
@@ -9893,6 +13625,31 @@
             "Ultra Splish Ward",
             "Auto-Cadabra"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1925,
+              "mp": 560,
+              "attack": 1031,
+              "defence": 554,
+              "agility": 681,
+              "wisdom": 466
+            }
+          },
           "topActions": [
             {
               "name": "Confusing Twist",
@@ -9954,6 +13711,31 @@
             "Ultra Splish Ward",
             "Auto-Cadabra"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1532,
+              "mp": 667,
+              "attack": 563,
+              "defence": 408,
+              "agility": 867,
+              "wisdom": 441
+            }
+          },
           "topActions": [
             {
               "name": "Magic Burst",
@@ -10014,6 +13796,31 @@
             "Ultra Crafty Sizzer",
             "Ultra Tough Customer"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Nature",
+            "parent": "Dragon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1379,
+              "mp": 499,
+              "attack": 459,
+              "defence": 921,
+              "agility": 644,
+              "wisdom": 624
+            }
+          },
           "topActions": [
             {
               "name": "Prezing",
@@ -10091,6 +13898,31 @@
             "Close Scraper",
             "Rando-Relief"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 377,
+              "mp": 859,
+              "attack": 528,
+              "defence": 1144,
+              "agility": 1002,
+              "wisdom": 973
+            }
+          },
           "topActions": [
             {
               "name": "Uncharity Ball",
@@ -10155,6 +13987,31 @@
             "Ultra Splish Ward",
             "Auto-Cadabra"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 405,
+              "mp": 976,
+              "attack": 478,
+              "defence": 1000,
+              "agility": 979,
+              "wisdom": 830
+            }
+          },
           "topActions": [
             {
               "name": "Kaboomle",
@@ -10229,6 +14086,31 @@
             "Rando-Mister",
             "Benefaction"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1325,
+              "mp": 623,
+              "attack": 332,
+              "defence": 422,
+              "agility": 663,
+              "wisdom": 803
+            }
+          },
           "topActions": [
             {
               "name": "Bad Hand",
@@ -10289,6 +14171,31 @@
             "Benefaction",
             "Auto-Restora"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1548,
+              "mp": 683,
+              "attack": 563,
+              "defence": 408,
+              "agility": 867,
+              "wisdom": 441
+            }
+          },
           "topActions": [
             {
               "name": "Dazzleflash",
@@ -10356,6 +14263,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1398,
+              "mp": 486,
+              "attack": 812,
+              "defence": 968,
+              "agility": 560,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -10443,6 +14375,31 @@
             "Close Scraper",
             "Auto-Restora"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 312,
+              "mp": 776,
+              "attack": 532,
+              "defence": 1301,
+              "agility": 1139,
+              "wisdom": 1106
+            }
+          },
           "topActions": [
             {
               "name": "Kacraggle",
@@ -10507,6 +14464,31 @@
             "Ultra Splish Ward",
             "Auto-Cadabra"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 405,
+              "mp": 976,
+              "attack": 478,
+              "defence": 1000,
+              "agility": 979,
+              "wisdom": 830
+            }
+          },
           "topActions": [
             {
               "name": "Kaboomle",
@@ -10567,6 +14549,31 @@
             "Ultra Crafty Debilitator",
             "Ultra Splish Ward"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 348,
+              "mp": 647,
+              "attack": 455,
+              "defence": 1272,
+              "agility": 1362,
+              "wisdom": 753
+            }
+          },
           "topActions": [
             {
               "name": "Magic Burst",
@@ -10649,6 +14656,31 @@
             "Ultra Crack Ward",
             "Ultra Splish Ward"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1582,
+              "mp": 606,
+              "attack": 509,
+              "defence": 248,
+              "agility": 786,
+              "wisdom": 518
+            }
+          },
           "topActions": [
             {
               "name": "Uncharity Ball",
@@ -10710,6 +14742,31 @@
             "Rando-Muster",
             "Über Slimesbane"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Dragon",
+            "parent": "Nature",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1775,
+              "mp": 294,
+              "attack": 559,
+              "defence": 301,
+              "agility": 1069,
+              "wisdom": 299
+            }
+          },
           "topActions": [
             {
               "name": "Hold Fire",
@@ -10786,6 +14843,31 @@
             "Ultra Splish Ward",
             "Auto-Cadabra"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Dragon",
+            "parent": "Nature",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1166,
+              "mp": 452,
+              "attack": 462,
+              "defence": 311,
+              "agility": 1003,
+              "wisdom": 502
+            }
+          },
           "topActions": [
             {
               "name": "Maelstrom",
@@ -10853,6 +14935,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1398,
+              "mp": 486,
+              "attack": 812,
+              "defence": 968,
+              "agility": 560,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -10925,6 +15032,31 @@
             "Close Scraper",
             "Auto-Restora"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 312,
+              "mp": 776,
+              "attack": 532,
+              "defence": 1301,
+              "agility": 1139,
+              "wisdom": 1106
+            }
+          },
           "topActions": [
             {
               "name": "Bad Hand",
@@ -11000,6 +15132,31 @@
             "Benefaction",
             "Auto-Restora"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1548,
+              "mp": 683,
+              "attack": 563,
+              "defence": 408,
+              "agility": 867,
+              "wisdom": 441
+            }
+          },
           "topActions": [
             {
               "name": "Dazzleflash",
@@ -11067,6 +15224,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1398,
+              "mp": 486,
+              "attack": 812,
+              "defence": 968,
+              "agility": 560,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -11129,6 +15311,31 @@
             "Ace Evader",
             "Auto-Restora"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 363,
+              "mp": 749,
+              "attack": 638,
+              "defence": 1215,
+              "agility": 1184,
+              "wisdom": 790
+            }
+          },
           "topActions": [
             {
               "name": "Cremate",
@@ -11206,6 +15413,31 @@
             "Strong Starter",
             "Benefaction"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Dragon",
+            "parent": "Nature",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1516,
+              "mp": 428,
+              "attack": 489,
+              "defence": 401,
+              "agility": 868,
+              "wisdom": 391
+            }
+          },
           "topActions": [
             {
               "name": "Hold Fire",
@@ -11270,6 +15502,31 @@
             "Ultra Splish Ward",
             "Auto-Cadabra"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1925,
+              "mp": 560,
+              "attack": 1031,
+              "defence": 554,
+              "agility": 681,
+              "wisdom": 466
+            }
+          },
           "topActions": [
             {
               "name": "Confusing Twist",
@@ -11352,6 +15609,31 @@
             "Ultra Antitoxidant",
             "Ultra Clear Thinker"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Material",
+            "parent": "Undead",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1398,
+              "mp": 486,
+              "attack": 812,
+              "defence": 968,
+              "agility": 560,
+              "wisdom": 495
+            }
+          },
           "topActions": [
             {
               "name": "Attack",
@@ -11412,6 +15694,31 @@
             "Benefaction",
             "Auto-Restora"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "???",
+            "parent": "Beast",
+            "grandparents": [
+              "Demon",
+              "Slime"
+            ],
+            "stats": {
+              "hp": 1548,
+              "mp": 683,
+              "attack": 563,
+              "defence": 408,
+              "agility": 867,
+              "wisdom": 441
+            }
+          },
           "topActions": [
             {
               "name": "Right as Rain",
@@ -11471,6 +15778,31 @@
             "Ultra Crafty Paralyser",
             "Rando-Mister"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Nature",
+            "parent": "Dragon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 1418,
+              "mp": 324,
+              "attack": 647,
+              "defence": 759,
+              "agility": 750,
+              "wisdom": 417
+            }
+          },
           "topActions": [
             {
               "name": "Prezing",
@@ -11545,6 +15877,31 @@
             "Rando-Accel",
             "Ultra Crafty Banger"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 363,
+              "mp": 647,
+              "attack": 657,
+              "defence": 1711,
+              "agility": 1042,
+              "wisdom": 876
+            }
+          },
           "topActions": [
             {
               "name": "Kaboomle",
@@ -11605,6 +15962,31 @@
             "Ultra Crafty Debilitator",
             "Ultra Splish Ward"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 348,
+              "mp": 647,
+              "attack": 455,
+              "defence": 1272,
+              "agility": 1362,
+              "wisdom": 753
+            }
+          },
           "topActions": [
             {
               "name": "Magic Burst",
@@ -11668,6 +16050,31 @@
             "Ultra Crafty Zapper",
             "Auto-Restora"
           ],
+          "lineage": {
+            "target": "even",
+            "values": {
+              "hp": 6,
+              "mp": 6,
+              "attack": 6,
+              "defence": 6,
+              "agility": 6,
+              "wisdom": 6
+            },
+            "family": "Slime",
+            "parent": "Demon",
+            "grandparents": [
+              "???",
+              "Beast"
+            ],
+            "stats": {
+              "hp": 397,
+              "mp": 890,
+              "attack": 561,
+              "defence": 1069,
+              "agility": 1089,
+              "wisdom": 695
+            }
+          },
           "topActions": [
             {
               "name": "Cremate",
@@ -11690,5 +16097,81 @@
       ]
     }
   ],
-  "finalCounts": []
+  "finalCounts": [
+    {
+      "id": "chiron",
+      "selfless": false,
+      "n": 44
+    },
+    {
+      "id": "fluffy",
+      "selfless": false,
+      "n": 43
+    },
+    {
+      "id": "metal-king-slime",
+      "selfless": false,
+      "n": 14
+    },
+    {
+      "id": "gem-slime",
+      "selfless": false,
+      "n": 12
+    },
+    {
+      "id": "nokturnus",
+      "selfless": false,
+      "n": 10
+    },
+    {
+      "id": "the-darkling",
+      "selfless": false,
+      "n": 9
+    },
+    {
+      "id": "nimzo",
+      "selfless": false,
+      "n": 5
+    },
+    {
+      "id": "pixie-dragon",
+      "selfless": false,
+      "n": 5
+    },
+    {
+      "id": "crowgre",
+      "selfless": false,
+      "n": 5
+    },
+    {
+      "id": "scruffy",
+      "selfless": false,
+      "n": 4
+    },
+    {
+      "id": "the-archeagle-lucifus",
+      "selfless": false,
+      "n": 4
+    },
+    {
+      "id": "metal-slime",
+      "selfless": false,
+      "n": 4
+    },
+    {
+      "id": "liquid-metal-slime",
+      "selfless": false,
+      "n": 4
+    },
+    {
+      "id": "lucifus-the-fallen-eagle",
+      "selfless": false,
+      "n": 2
+    },
+    {
+      "id": "jasper-unbound",
+      "selfless": false,
+      "n": 2
+    }
+  ]
 }

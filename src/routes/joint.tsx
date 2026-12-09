@@ -115,7 +115,11 @@ type FamilyRow = {
 };
 
 const DATA = jointData as { rule: string; rounds: number; seeds: number; families: FamilyRow[] };
-const FAMILIES = DATA.families;
+/** Challenge bosses shown for now: only Robbin' 'Ood (???), simulated with its stats from observed battles. */
+const SHOWN_FAMILIES = ["unknown"];
+/** The online boss behind each family's stand-in, when known. */
+const BOSS_NAMES: Record<string, string> = { unknown: "Robbin' 'Ood" };
+const FAMILIES = DATA.families.filter((row) => SHOWN_FAMILIES.includes(row.key));
 
 type FarmMember = Member & { hp: number; mp: number };
 /** rank: the species' place among every species scored; rows between listed ranks are left out. */
@@ -510,7 +514,7 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
                 </>
               ) : null}
               {option.source.seen || !option.source.url
-                ? "The skills and personalities are a real player's, seen in one of our joint battles. Crowns and workshop traits can't be seen, so they were tuned in the simulator."
+                ? "The skills and personalities are a real player's, from observed battles. Crowns and workshop traits weren't observed, so they were tuned in the simulator."
                 : "Personality, crowns, and workshop traits were not given, so they were tuned in the simulator the same way as the other teams."}
             </p>
           ) : null}
@@ -1020,24 +1024,24 @@ function JointBattle() {
             <p className="mt-2">
               Two monsters fill the four party slots: a large Attacker, and one large support or two small ones. The
               Attacker is the large monster whose Über …bane trait matches the boss's family. When two monsters carry
-              that bane, pick either one. Pick the boss's family, then pick one or more supports to compare them: the
+              that bane, pick either one. Pick one or more supports to compare them: the
               three best the simulator found, and Archeagle Michelos, the support most players use, tuned the same way.{" "}
               {current.healRule
                 ? "Every support knows Omniheal and Zing or Kazing. "
                 : "This family is searched again soon so that every support knows Omniheal and Zing or Kazing; its current picks may lack them. "}
-              The online bosses aren't in the game files, so the stand-in boss is a damage dummy: compare the teams by
-              damage, not by how much HP they lose.{" "}
+              Robbin' 'Ood isn't in the game files, so the simulator uses his attack, defence, agility, and wisdom from
+              observed battles. Compare the teams by damage, not by how much HP they lose.{" "}
               <strong className="font-extrabold">
                 Keep the supports on heals and buffs until the Team Bonus is high, then switch them to attacking.
               </strong>
             </p>
             {current.bossRules?.massacre ? (
               <p className="mt-2">
-                {`This family's boss also uses Massacre: once each time it is enraged at rage level ${current.bossRules.massacre.level} or higher, it hits every party for ${current.bossRules.massacre.damage.toLocaleString("en-US")} damage. That is what a player's video and our own games showed, since the move isn't in the game files. Teams that fall to it sit out until they come back, and monsters with Snappy Comeback hit the boss back as they fall.`}
+                {`This family's boss also uses Massacre: once each time it is enraged at rage level ${current.bossRules.massacre.level} or higher, it hits every party for ${current.bossRules.massacre.damage.toLocaleString("en-US")} damage. That comes from observed battles, since the move isn't in the game files. Teams that fall to it sit out until they come back, and monsters with Snappy Comeback hit the boss back as they fall.`}
               </p>
             ) : null}
-            <h2 className="mt-3 font-display text-xs font-extrabold tracking-widest text-chrome/70">Boss family</h2>
-            <div role="group" aria-label="Boss family" className="mt-1.5 flex flex-wrap gap-1.5">
+            <h2 className="mt-3 font-display text-xs font-extrabold tracking-widest text-chrome/70">Boss</h2>
+            <div role="group" aria-label="Boss" className="mt-1.5 flex flex-wrap gap-1.5">
               {FAMILIES.map((row) => {
                 const on = row.key === current.key;
                 return (
@@ -1052,7 +1056,7 @@ function JointBattle() {
                     )}
                   >
                     <FamilyIcon family={familyOf(row)} size="sm" />
-                    {row.label}
+                    {BOSS_NAMES[row.key] ?? row.label}
                   </button>
                 );
               })}
@@ -1268,6 +1272,9 @@ function JointBattle() {
           )}
         </div>
       </main>
+      <p className="bg-chrome px-3 pt-2 text-center text-xs font-bold text-parchment/80">
+        Robbin' 'Ood's stats and moves, players' builds, and the Team Bonus curve come from observed battles.
+      </p>
       <SiteFooter />
     </div>
   );

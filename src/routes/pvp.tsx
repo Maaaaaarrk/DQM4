@@ -666,7 +666,7 @@ function PvpGuide() {
           <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-2">
             <Tile value={num(PVP.observed.matches)} label="ranked matches observed" />
             <Tile value={num(PVP.observed.teams)} label="different opposing teams" />
-            <Tile value={num(PVP.observed.candidates)} label={`teams tested, the best ${PVP.observed.tuned} retuned against the field`} />
+            <Tile value={num(PVP.observed.candidates)} label={PVP.observed.tuned ? `teams tested, the best ${PVP.observed.tuned} retuned against the field` : "teams tested: the observed teams themselves and the earlier list"} />
             <Tile value={num(PVP.observed.battles)} label="battles simulated" />
             <Tile
               wide
@@ -732,7 +732,7 @@ function PvpGuide() {
             <h2 className="font-display text-xl font-extrabold">How to read it</h2>
             {OBSERVED ? (
               <p className="mt-1">
-                Green is the win rate against every team observed in ranked, with the teams that beat us counted twice.
+                {`Green is the win rate against every team observed in ranked${PVP.observed?.lossWeight === 2 ? ", with the teams that beat us counted twice" : ", each counted by how often it was met"}.`}
                 Under it is the win rate against just the teams that beat us. Tap a team for each monster's stats,
                 skills, crown, traits, and most-used moves.
               </p>
@@ -790,7 +790,7 @@ function PvpGuide() {
           </div>
 
           <p className="text-sm text-muted">
-            {OBSERVED ? `These ${num(PVP.teams.length)} teams are each distinct lineup tested, best first. The top ones were retuned (skills, moves, personality, crown, and workshop traits) against the observed teams.` : `These ${num(PVP.teams.length)} teams are every distinct team from the final round. The final round held ${num(st.finalTeams)} teams, but most of them were the same monsters with different builds, so each team is listed once with its best build.`}
+            {OBSERVED ? `These ${num(PVP.teams.length)} teams are each distinct lineup tested, best first: the observed teams themselves and the teams of the earlier list, which keep the skills, personality, crown, and workshop traits they were tuned with.` : `These ${num(PVP.teams.length)} teams are every distinct team from the final round. The final round held ${num(st.finalTeams)} teams, but most of them were the same monsters with different builds, so each team is listed once with its best build.`}
           </p>
 
           <ol className="flex flex-col gap-2.5">
@@ -843,15 +843,18 @@ function PvpGuide() {
                   {`${num(PVP.observed.matches)} ranked matches, recording every opposing team: ${num(PVP.observed.teams)} different lineups with their monsters, skills, personalities and plus values.${PVP.observed.lossWeight > 1 ? ` Teams that beat us count ${PVP.observed.lossWeight === 2 ? "twice" : `${PVP.observed.lossWeight} times`}.` : " Each counts by how often it was met."}`}
                 </li>
                 <li>
-                  <b className="font-extrabold">Screen.</b> Every team from the full PvP search plays every observed team.
+                  <b className="font-extrabold">Screen.</b> Every observed team, and every team of the earlier list, plays every
+                  observed team. Observed teams wear the common meta crown, since their crowns weren't observed.
                 </li>
+                {PVP.observed.tuned ? (
                 <li>
                   <b className="font-extrabold">Retune.</b>{" "}
                   {`The best ${PVP.observed.tuned} retune their skills, moves, personality, crown, and workshop traits against the observed teams, twice over. A change only stays when it wins clearly on the same battles.`}
                 </li>
+                ) : null}
                 <li>
                   <b className="font-extrabold">Final.</b>{" "}
-                  {`Every team, retuned or not, plays each observed team ${num(PVP.observed.seeds)} times.`}
+                  {`Every team plays each observed team ${num(PVP.observed.seeds)} times.`}
                 </li>
               </ul>
               ) : (

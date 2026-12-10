@@ -594,15 +594,22 @@ function Bars({ rows }: { rows: { id: string; label: string; n: number }[] }) {
   );
 }
 
-type Filter = "all" | "selfless" | "plain" | "metal";
+type Filter = "all" | "selfless" | "plain" | "metal" | "generated" | "observed";
+
+const FILTERS: Record<Filter, (t: PvpTeam) => boolean> = {
+  all: () => true,
+  selfless: hasSelfless,
+  plain: (t) => !hasSelfless(t),
+  metal: isMetalOnly,
+  generated: (t) => t.origin === "generated",
+  observed: (t) => t.origin === "observed",
+};
 
 function PvpGuide() {
   const [filter, setFilter] = useState<Filter>("all");
   const shown = useMemo(
     () =>
-      PVP.teams.filter((t) =>
-        filter === "all" ? true : filter === "selfless" ? hasSelfless(t) : filter === "metal" ? isMetalOnly(t) : !hasSelfless(t),
-      ),
+      PVP.teams.filter(FILTERS[filter]),
     [filter],
   );
   const best = PVP.teams[0];
@@ -636,7 +643,10 @@ function PvpGuide() {
       count: PVP.teams.filter((t) => !hasSelfless(t)).length,
     },
     { key: "metal", label: "Metal slimes only", count: PVP.teams.filter(isMetalOnly).length },
-  ].filter((f) => f.key !== "metal" || f.count > 0) as { key: Filter; label: string; count: number }[];
+    // Role-bank runs: teams the search generated (GEN) and teams seen in ranked (OBS).
+    { key: "generated", label: "Generated", count: PVP.teams.filter(FILTERS.generated).length },
+    { key: "observed", label: "Observed", count: PVP.teams.filter(FILTERS.observed).length },
+  ].filter((f) => !["metal", "generated", "observed"].includes(f.key) || f.count > 0) as { key: Filter; label: string; count: number }[];
 
   return (
     <div className="flex min-h-screen flex-col bg-chrome text-ink">

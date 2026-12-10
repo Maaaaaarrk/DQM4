@@ -62,7 +62,6 @@ export function LineageTree({ lineage, member, label = "Lineage" }: { lineage: L
         <div>{fam(lineage.parent)}</div>
         <div>{fam(theirs)}</div>
       </div>
-      <p className="mt-0.5 text-[10px] text-muted">Any monster of a family works: keep the left one as the child, no recipe needed.</p>
     </div>
   );
 }

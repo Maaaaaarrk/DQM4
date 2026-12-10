@@ -188,7 +188,7 @@ function isMetalOnly(team: PvpTeam) {
 
 /** A pin rule's name for people: why this lineup was kept in the final round. */
 function pinLabel(pin: string) {
-  if (pin === "selfless") return "Kept in the final: Selfless slime";
+  if (pin === "selfless") return "Kept in the final: Selfless";
   if (pin === "metal") return "Kept in the final: metal slimes only";
   const [id, size] = pin.split("@");
   return `Kept in the final: ${monster(id)?.name ?? id}${size === "L" ? " (large)" : size === "S" ? " (small)" : ""}`;
@@ -627,7 +627,7 @@ function PvpGuide() {
     { key: "all", label: "All teams", count: PVP.teams.length },
     {
       key: "selfless",
-      label: "With a Selfless slime",
+      label: "With Selfless",
       count: PVP.teams.filter(hasSelfless).length,
     },
     {

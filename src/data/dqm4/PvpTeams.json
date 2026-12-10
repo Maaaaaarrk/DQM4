@@ -98,16 +98,16 @@
         "attacker",
         "attacker"
       ],
-      "score": 0.874,
+      "score": 0.8784,
       "robin": {
-        "rate": 0.874,
+        "rate": 0.8784,
         "wins": null,
         "draws": null,
         "games": 2220,
         "rounds": 0
       },
       "field": null,
-      "lostTo": 0.8127,
+      "lostTo": 0.8262,
       "members": [
         {
           "id": "fluffy",
@@ -116,14 +116,14 @@
           "variant": "selfless",
           "role": "support",
           "skills": [
-            "Fluffy",
-            "Altruist",
-            "Agility Booster IV"
+            "Protector",
+            "Agility Booster IV",
+            "Agility Booster III"
           ],
-          "ownSkill": true,
+          "ownSkill": false,
           "boosters": [
-            "Altruist",
-            "Agility Booster IV"
+            "Agility Booster IV",
+            "Agility Booster III"
           ],
           "personality": "Hotspur",
           "accessory": "crown-of-agility",
@@ -133,11 +133,11 @@
           ],
           "actionsOff": [],
           "stats": {
-            "hp": 1532,
+            "hp": 1572,
             "mp": 497,
             "attack": 554,
-            "defence": 308,
-            "agility": 1116,
+            "defence": 348,
+            "agility": 1196,
             "wisdom": 448
           },
           "actionsPerTurn": {
@@ -147,7 +147,8 @@
           "traits": [
             "Strangely Alluring",
             "Zinger Zongwriter",
-            "Benefaction"
+            "Benefaction",
+            "Ultra Tough Customer"
           ],
           "lineage": {
             "target": "even",
@@ -166,11 +167,11 @@
               "Slime"
             ],
             "stats": {
-              "hp": 1532,
+              "hp": 1572,
               "mp": 497,
               "attack": 554,
-              "defence": 308,
-              "agility": 1116,
+              "defence": 348,
+              "agility": 1196,
               "wisdom": 448
             }
           },
@@ -251,19 +252,19 @@
           "topActions": [
             {
               "name": "Frost Fangs",
-              "share": 0.291
+              "share": 0.269
             },
             {
               "name": "Right as Rain",
-              "share": 0.184
+              "share": 0.212
             },
             {
               "name": "Seasplitter",
-              "share": 0.155
+              "share": 0.173
             },
             {
               "name": "Multislash",
-              "share": 0.117
+              "share": 0.154
             }
           ]
         },
@@ -339,19 +340,19 @@
           "topActions": [
             {
               "name": "Pinpoint Punch",
-              "share": 0.392
+              "share": 0.399
             },
             {
               "name": "Wave of Relief",
-              "share": 0.084
+              "share": 0.098
+            },
+            {
+              "name": "Disruptive Wave",
+              "share": 0.098
             },
             {
               "name": "Helm Splitter",
-              "share": 0.084
-            },
-            {
-              "name": "Right as Rain",
-              "share": 0.084
+              "share": 0.098
             }
           ]
         }

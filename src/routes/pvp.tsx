@@ -637,7 +637,7 @@ function PvpGuide() {
             </h1>
             {OBSERVED && PVP.observed ? (
               <p className="mt-3 max-w-2xl text-sm leading-relaxed">
-                {`Built from what ranked players actually run. We played ${num(PVP.observed.matches)} ranked matches and recorded every opposing team: ${num(PVP.observed.teams)} different lineups with their monsters, skills, personalities and plus values. Each team below was then played against all of them in the battle simulator, with the teams that beat us counted ${PVP.observed.lossWeight === 2 ? "twice" : `${PVP.observed.lossWeight} times`}. Opponents are assumed to wear the common meta crown with the bane for the tested team's main family, since that is what the field showed. These come from the battle simulator, so treat them as a strong starting point, not a guarantee.`}
+                {`Built from what ranked players actually run. We played ${num(PVP.observed.matches)} ranked matches and recorded every opposing team: ${num(PVP.observed.teams)} different lineups with their monsters, skills, personalities and plus values. Each team below was then played against all of them in the battle simulator${PVP.observed.lossWeight > 1 ? `, with the teams that beat us counted ${PVP.observed.lossWeight === 2 ? "twice" : `${PVP.observed.lossWeight} times`}` : ", each counted by how often it was met"}. Opponents are assumed to wear the common meta crown with the bane for the tested team's main family, since that is what the field showed. These come from the battle simulator, so treat them as a strong starting point, not a guarantee.`}
               </p>
             ) : (
             <p className="mt-3 max-w-2xl text-sm leading-relaxed">
@@ -840,7 +840,7 @@ function PvpGuide() {
               <ul className="mt-2 list-disc space-y-1.5 pl-5">
                 <li>
                   <b className="font-extrabold">Observe.</b>{" "}
-                  {`${num(PVP.observed.matches)} ranked matches, recording every opposing team: ${num(PVP.observed.teams)} different lineups with their monsters, skills, personalities and plus values. Teams that beat us count ${PVP.observed.lossWeight === 2 ? "twice" : `${PVP.observed.lossWeight} times`}.`}
+                  {`${num(PVP.observed.matches)} ranked matches, recording every opposing team: ${num(PVP.observed.teams)} different lineups with their monsters, skills, personalities and plus values.${PVP.observed.lossWeight > 1 ? ` Teams that beat us count ${PVP.observed.lossWeight === 2 ? "twice" : `${PVP.observed.lossWeight} times`}.` : " Each counts by how often it was met."}`}
                 </li>
                 <li>
                   <b className="font-extrabold">Screen.</b> Every team from the full PvP search plays every observed team.
@@ -943,13 +943,21 @@ function PvpGuide() {
                 <li>
                   <b className="font-extrabold">Shields play as shields.</b> An opponent seen casting Selflessness only
                   casts Selflessness. So does every Sham Hatwitch that can learn it, since players run it that way. A
-                  team with a Fuzzy that can cast Selflessness is played both ways, half the time each.
+                  team with a Fluffy, Gem Slime, or metal slime that can cast Selflessness is played both ways: once
+                  with Selflessness turned off, once with that monster on Selflessness only.
                 </li>
               ) : null}
               {OBSERVED ? (
                 <li>
                   <b className="font-extrabold">On-hit traits roll once an action.</b> Weedy Touch and the touch traits
                   get one roll for a whole attack, however many times it hits (a Hit Squad attack is one action).
+                </li>
+              ) : null}
+              {OBSERVED ? (
+                <li>
+                  <b className="font-extrabold">No draws.</b> A battle still going after round 10 goes to the side with
+                  more knockouts. A monster revived and knocked out again counts each time. Equal knockouts go to the
+                  side with more HP left.
                 </li>
               ) : null}
               {!FULL && !OBSERVED ? (

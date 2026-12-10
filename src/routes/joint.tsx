@@ -1117,8 +1117,9 @@ function JointBattle() {
               {current.healRule
                 ? "Every support knows Omniheal and Zing or Kazing. "
                 : "This family is searched again soon so that every support knows Omniheal and Zing or Kazing; its current picks may lack them. "}
-              Robbin' 'Ood isn't in the game files, so the simulator uses his attack, defence, agility, and wisdom from
-              observed battles. Compare the teams by damage, not by how much HP they lose.{" "}
+              Robbin' 'Ood isn't in the game files, so the simulator uses his stats and the moves he was seen using (Super
+              Flame Slash, Super Helm Splitter, Falcon Slash, Hatchet Man) from observed battles. His attacks on a party
+              hit every monster in it. Compare the teams by damage, not by how much HP they lose.{" "}
               <strong className="font-extrabold">
                 Keep the supports on heals and buffs until the Team Bonus is high, then switch them to attacking.
               </strong>

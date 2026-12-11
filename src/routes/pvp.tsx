@@ -804,7 +804,8 @@ function PvpGuide() {
             </p>
             <p className="mt-2">
               <b className="font-extrabold">Still being checked.</b> Every monster on both sides acts in
-              its own agility order, as in game.{" "}
+              its own agility order, as in game, except that Selflessness goes first. Selflessness takes only
+              hits aimed at one monster; moves that hit the whole team still reach everyone.{" "}
               {PVP.rules?.chanceColumn === "network"
                 ? "Traits and skills use the online chance the game stores for network battles (for example 40% instead of 4% for Poisonous Touch)."
                 : "This run uses the offline chance for traits, but online battles may use a separate trait chance that is often far higher, for example 40% instead of 4% for Poisonous Touch. The list can shift once that is confirmed."}{" "}

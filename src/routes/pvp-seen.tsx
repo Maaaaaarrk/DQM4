@@ -1,3 +1,4 @@
+import type React from "react";
 import { useMemo, useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import seenData from "@/data/dqm4/PvpSeen.json";
@@ -239,7 +240,8 @@ function Choice<T extends string>({
 }: {
   label: string;
   value: T;
-  options: { key: T; label: string }[];
+  /** label: text or icons; name: the accessible name when the label is icons. */
+  options: { key: T; label: React.ReactNode; name?: string }[];
   onChange: (key: T) => void;
 }) {
   return (
@@ -250,6 +252,8 @@ function Choice<T extends string>({
           key={o.key}
           type="button"
           aria-pressed={value === o.key}
+          aria-label={o.name}
+          title={o.name}
           onClick={() => onChange(o.key)}
           className={cn(
             "rounded-lg border-2 px-3 py-1.5 font-display text-sm font-extrabold",
@@ -292,7 +296,17 @@ function PvpSeen() {
   const ourRows = (SEEN.ours ?? []).filter((t) => ourTeam === "all" || t.key === ourTeam);
   const teamOptions = [
     { key: "all", label: "All" },
-    ...(SEEN.ours ?? []).map((t) => ({ key: t.key, label: t.members.map((m) => monster(m.id).name).join(" + ") })),
+    ...(SEEN.ours ?? []).map((t) => ({
+      key: t.key,
+      name: t.members.map((m) => monster(m.id).name).join(" + "),
+      label: (
+        <span className="flex items-center gap-0.5">
+          {t.members.map((m, i) => (
+            <MonsterSprite key={`${m.id}-${i}`} id={m.id} family={monster(m.id).family} size={28} alt="" />
+          ))}
+        </span>
+      ),
+    })),
   ];
   return (
     <div className="flex min-h-screen flex-col bg-chrome text-ink">

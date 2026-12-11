@@ -144,13 +144,7 @@ function PvpSeen() {
           <p className="font-display text-xs font-extrabold tracking-widest text-gold/80">Ranked · observed battles</p>
           <h1 className="mt-1 font-display text-3xl font-extrabold leading-tight text-gold md:text-5xl">PvP teams seen</h1>
           <p className="mt-3 max-w-3xl text-sm leading-relaxed md:text-base">
-            {`Every opposing team from ${num(SEEN.matches)} observed ranked battles, ${SEEN.from} to ${SEEN.to}: ${num(SEEN.teams)} different lineups, most seen first. A team is its monsters; the same monsters with different skills count as one team. Open a team for each monster's skill sets and how often each was seen on it.`}
-          </p>
-          <p className="mt-2 text-sm">
-            <Link to="/pvp" className="underline decoration-gold decoration-2 underline-offset-2 hover:text-gold">
-              Top PvP teams
-            </Link>{" "}
-            · the battle simulator's best teams against these.
+            {`Every opposing team from ${num(SEEN.matches)} observed ranked battles: ${num(SEEN.teams)} different lineups, most seen first. A team is its monsters; the same monsters with different skills count as one team. Open a team for each monster's skill sets and how often each was seen on it.`}
           </p>
         </div>
       </section>

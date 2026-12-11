@@ -12,7 +12,24 @@ import { cn } from "@/lib/utils";
 
 type SeenMember = { id: string; skills: { name: string; share: number }[] };
 type SeenTeam = { species: string[]; seen: number; beatUs: number; members: SeenMember[] };
-type Seen = { matches: number; teams: number; from: string; to: string; list: SeenTeam[] };
+type OurMember = {
+  id: string;
+  size: string;
+  plus: number;
+  personality: string;
+  skills: string[];
+  accessory: string;
+  traits: string[];
+};
+type Seen = {
+  matches: number;
+  teams: number;
+  from: string;
+  to: string;
+  /** Our own team, shown as row 0, with its record in the observed battles. */
+  ours?: { wins: number; losses: number; members: OurMember[] };
+  list: SeenTeam[];
+};
 
 const SEEN = seenData as unknown as Seen;
 
@@ -85,6 +102,63 @@ function MemberSkills({ member }: { member: SeenMember }) {
         ))}
       </ul>
     </div>
+  );
+}
+
+/** Row 0: our own team, its record, and each member's full build. */
+function OurRow({ ours }: { ours: NonNullable<Seen["ours"]> }) {
+  const [open, setOpen] = useState(false);
+  const games = ours.wins + ours.losses;
+  return (
+    <li className="rounded-2xl border-2 border-gold bg-parchment-deep/50 p-2.5 sm:p-3">
+      <button
+        type="button"
+        aria-expanded={open}
+        onClick={() => setOpen((v) => !v)}
+        className="grid w-full grid-cols-[2.5rem_1fr] items-center gap-2 text-left lg:grid-cols-[2.5rem_1fr_11rem]"
+      >
+        <span className="text-center font-display text-2xl font-extrabold text-rank">0</span>
+        <span className="grid gap-1.5 sm:grid-cols-2 xl:grid-cols-4">
+          {ours.members.map((m, i) => (
+            <MemberChip key={`${m.id}-${i}`} id={m.id} />
+          ))}
+        </span>
+        <span className="col-span-2 flex flex-col gap-0.5 lg:col-span-1">
+          <span className="font-display text-lg font-extrabold">Our team</span>
+          <span className="text-[11px] font-bold text-muted">
+            {num(ours.wins)}W {num(ours.losses)}L{games ? ` · ${pct(ours.wins / games)} wins` : ""} ·{" "}
+            {open ? "hide" : "show"} builds
+          </span>
+        </span>
+      </button>
+      {open ? (
+        <div className="mt-2 grid gap-2 sm:grid-cols-2 xl:grid-cols-4">
+          {ours.members.map((m, i) => (
+            <div key={`${m.id}-${i}`} className="rounded-xl border-2 border-gold/40 bg-parchment/70 p-3 text-xs leading-relaxed">
+              <Link to="/monster" search={{ monster: m.id }} className="font-display text-sm font-extrabold hover:underline">
+                <MonsterName id={m.id} />
+              </Link>
+              <p className="text-muted">
+                {m.size === "L" ? "Large" : "Small"} · +{m.plus} · {m.personality}
+              </p>
+              <p className="mt-1 font-display font-extrabold">Skill sets</p>
+              <ol className="list-decimal pl-4">
+                {m.skills.map((name) => (
+                  <li key={name}>
+                    <SkillLink name={name} />
+                  </li>
+                ))}
+              </ol>
+              <p className="mt-1">
+                <span className="font-display font-extrabold">Accessory: </span>
+                {m.accessory}
+                {m.traits.length ? ` {${m.traits.join(", ")}}` : ""}
+              </p>
+            </div>
+          ))}
+        </div>
+      ) : null}
+    </li>
   );
 }
 
@@ -163,6 +237,7 @@ function PvpSeen() {
             {num(shown.length)} of {num(SEEN.teams)} teams
           </p>
           <ol className="grid gap-2">
+            {SEEN.ours && !query.trim() ? <OurRow ours={SEEN.ours} /> : null}
             {shown.map(({ team, place }) => (
               <TeamRow key={team.species.join(",")} team={team} place={place} />
             ))}

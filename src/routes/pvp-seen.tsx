@@ -23,7 +23,8 @@ type OurMember = {
   accessory?: string;
   traits?: string[];
 };
-type OurTeam = { current: boolean; wins: number; losses: number; members: OurMember[] };
+/** peak: the highest rank the team reached. */
+type OurTeam = { current: boolean; wins: number; losses: number; peak?: string | null; members: OurMember[] };
 type Seen = {
   matches: number;
   teams: number;
@@ -144,6 +145,7 @@ function OurRow({ ours }: { ours: OurTeam }) {
         <span className="col-span-2 flex flex-col gap-0.5 lg:col-span-1">
           <span className="font-display text-lg font-extrabold">{ours.current ? "Our team" : "Our earlier team"}</span>
           <WinBar share={games ? ours.wins / games : 0} tone="ours" />
+          {ours.peak ? <span className="text-[11px] font-bold">Highest rank: {ours.peak}</span> : null}
           <span className="text-[11px] font-bold text-muted">
             {num(ours.wins)}W {num(ours.losses)}L · {open ? "hide" : "show"}
           </span>

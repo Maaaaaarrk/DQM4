@@ -324,7 +324,8 @@ function MemberChip({ member }: { member: PvpMember }) {
   );
 }
 
-function MemberDetail({ member }: { member: PvpMember }) {
+/** observed: a team seen in ranked. Its real lineage and accessory weren't seen, so they are not shown. */
+function MemberDetail({ member, observed }: { member: PvpMember; observed?: boolean }) {
   const m = monster(member.id);
   const s = member.lineage?.stats ?? member.stats;
   const acts = member.actionsPerTurn;
@@ -366,7 +367,7 @@ function MemberDetail({ member }: { member: PvpMember }) {
           </div>
         ))}
       </dl>
-      {member.lineage ? <LineageTree lineage={member.lineage} member={m} /> : null}
+      {member.lineage && !observed ? <LineageTree lineage={member.lineage} member={m} /> : null}
       <p className="mt-1.5 font-display font-extrabold">Build</p>
       {member.skills?.length ? (
         <ol className="list-decimal pl-4">
@@ -401,7 +402,7 @@ function MemberDetail({ member }: { member: PvpMember }) {
           {personalityChanges(member.personality) ? `, ${personalityChanges(member.personality)}` : ""}
         </p>
       ) : null}
-      {accessory && member.accessory ? (
+      {accessory && member.accessory && !observed ? (
         <p className="mt-1">
           <span className="font-display font-extrabold">Accessory: </span>
           <Link to="/accessories" search={{ item: member.accessory }} className={LINK}>
@@ -559,7 +560,7 @@ function TeamRow({ team }: { team: PvpTeam }) {
       {open ? (
         <div className="mt-2 grid gap-2 sm:grid-cols-2 xl:grid-cols-4">
           {team.members.map((m, index) => (
-            <MemberDetail key={`${m.id}-${index}`} member={m} />
+            <MemberDetail key={`${m.id}-${index}`} member={m} observed={team.origin === "observed"} />
           ))}
         </div>
       ) : null}
@@ -682,6 +683,16 @@ function PvpGuide() {
             {OBSERVED && PVP.observed ? (
               <p className="mt-3 max-w-2xl text-sm leading-relaxed">
                 {`Built from what ranked players actually run. We played ${num(PVP.observed.matches)} ranked matches and recorded every opposing team: ${num(PVP.observed.teams)} different lineups with their monsters, skills, personalities and plus values. Each team below was then played against all of them in the battle simulator${PVP.observed.lossWeight > 1 ? `, with the teams that beat us counted ${PVP.observed.lossWeight === 2 ? "twice" : `${PVP.observed.lossWeight} times`}` : ", each counted by how often it was met"}. Opponents are assumed to wear the common meta crown with the bane for the tested team's main family, since that is what the field showed. These come from the battle simulator, so treat them as a strong starting point, not a guarantee.`}
+              </p>
+            ) : null}
+            {OBSERVED ? (
+              <p className="mt-2 max-w-2xl text-sm leading-relaxed">
+                Observed teams (OBS) show the skills, personality and plus seen in ranked; their lineage and
+                accessory weren't seen, so they aren't shown.{" "}
+                <Link to="/pvp-seen" className="underline decoration-gold decoration-2 underline-offset-2 hover:text-gold">
+                  Every team seen in ranked
+                </Link>
+                , most seen first, with each monster's skill sets.
               </p>
             ) : (
             <p className="mt-3 max-w-2xl text-sm leading-relaxed">

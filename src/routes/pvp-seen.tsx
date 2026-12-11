@@ -1,0 +1,181 @@
+import { useMemo, useState } from "react";
+import { createFileRoute, Link } from "@tanstack/react-router";
+import seenData from "@/data/dqm4/PvpSeen.json";
+import { FamilyIcon } from "@/components/family-icon";
+import { MonsterName } from "@/components/monster-name";
+import { MonsterSprite } from "@/components/monster-sprite";
+import { RankBadge } from "@/components/rank-badge";
+import { SiteFooter } from "@/components/site-footer";
+import { SynthlineWordmark } from "@/components/synthline-wordmark";
+import { monster, SKILLS } from "@/lib/monsters";
+import { cn } from "@/lib/utils";
+
+type SeenMember = { id: string; skills: { name: string; share: number }[] };
+type SeenTeam = { species: string[]; seen: number; beatUs: number; members: SeenMember[] };
+type Seen = { matches: number; teams: number; from: string; to: string; list: SeenTeam[] };
+
+const SEEN = seenData as unknown as Seen;
+
+/** Not linked from the home page, like the PvP list. */
+export const Route = createFileRoute("/pvp-seen")({
+  component: PvpSeen,
+});
+
+const num = (value: number) => value.toLocaleString("en-US");
+const pct = (value: number) => `${Math.round(value * 100)}%`;
+
+/** English skill set name → its key, for the Skills page's ?skill= link. */
+const SKILL_KEY_BY_NAME = new Map(Object.entries(SKILLS).map(([key, s]) => [s.name, key]));
+
+function SkillLink({ name }: { name: string }) {
+  const key = SKILL_KEY_BY_NAME.get(name);
+  if (!key) return <>{name}</>;
+  return (
+    <Link
+      to="/skills"
+      search={{ skill: key }}
+      className="underline decoration-gold decoration-2 underline-offset-2 hover:decoration-chrome"
+    >
+      {name}
+    </Link>
+  );
+}
+
+function MemberChip({ id }: { id: string }) {
+  const m = monster(id);
+  return (
+    <div className="flex min-w-0 items-center gap-2 rounded-lg bg-parchment-deep/70 py-1.5 pl-1.5 pr-2">
+      <MonsterSprite id={m.id} family={m.family} size={40} alt="" />
+      <div className="min-w-0">
+        <p className="font-display text-sm font-extrabold leading-tight">
+          <MonsterName id={m.id} />
+        </p>
+        <p className="mt-1 flex items-center gap-1.5">
+          <FamilyIcon family={m.family} size="sm" />
+          <RankBadge rank={m.rank} />
+        </p>
+      </div>
+    </div>
+  );
+}
+
+/** Each skill set seen on this monster, with the share of sightings that had it. */
+function MemberSkills({ member }: { member: SeenMember }) {
+  return (
+    <div className="rounded-xl border-2 border-gold/40 bg-parchment/70 p-3 text-xs leading-relaxed">
+      <Link to="/monster" search={{ monster: member.id }} className="font-display text-sm font-extrabold hover:underline">
+        <MonsterName id={member.id} />
+      </Link>
+      <p className="mt-1 font-display font-extrabold">Skill sets seen</p>
+      <ul className="mt-0.5 grid gap-0.5">
+        {member.skills.map((s) => (
+          <li key={s.name} className="grid grid-cols-[1fr_3rem] items-center gap-2">
+            <span className="relative overflow-hidden rounded bg-parchment-deep/60 px-1.5 py-px">
+              <span
+                className="absolute inset-y-0 left-0 bg-gold/40"
+                style={{ width: `${Math.round(s.share * 100)}%` }}
+                aria-hidden
+              />
+              <span className="relative">
+                <SkillLink name={s.name} />
+              </span>
+            </span>
+            <span className="text-right font-bold tabular-nums">{pct(s.share)}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+function TeamRow({ team, place }: { team: SeenTeam; place: number }) {
+  const [open, setOpen] = useState(false);
+  return (
+    <li className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/30 p-2.5 sm:p-3">
+      <button
+        type="button"
+        aria-expanded={open}
+        onClick={() => setOpen((v) => !v)}
+        className="grid w-full grid-cols-[2.5rem_1fr] items-center gap-2 text-left lg:grid-cols-[2.5rem_1fr_11rem]"
+      >
+        <span className="text-center font-display text-2xl font-extrabold text-rank">{place}</span>
+        <span className="grid gap-1.5 sm:grid-cols-2 xl:grid-cols-4">
+          {team.species.map((id, i) => (
+            <MemberChip key={`${id}-${i}`} id={id} />
+          ))}
+        </span>
+        <span className="col-span-2 flex flex-col gap-0.5 lg:col-span-1">
+          <span className="font-display text-lg font-extrabold">
+            Seen {num(team.seen)} {team.seen === 1 ? "time" : "times"}
+          </span>
+          <span className="text-[11px] font-bold text-muted">
+            Beat us {num(team.beatUs)} of {num(team.seen)} · {open ? "hide" : "show"} skill sets
+          </span>
+        </span>
+      </button>
+      {open ? (
+        <div className="mt-2 grid gap-2 sm:grid-cols-2 xl:grid-cols-4">
+          {team.members.map((m, i) => (
+            <MemberSkills key={`${m.id}-${i}`} member={m} />
+          ))}
+        </div>
+      ) : null}
+    </li>
+  );
+}
+
+function PvpSeen() {
+  const [query, setQuery] = useState("");
+  const shown = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    const list = SEEN.list.map((team, i) => ({ team, place: i + 1 }));
+    if (!q) return list;
+    return list.filter(({ team }) => team.species.some((id) => monster(id).name.toLowerCase().includes(q)));
+  }, [query]);
+  return (
+    <div className="flex min-h-screen flex-col bg-chrome text-ink">
+      <header className="chrome-bar flex min-h-14 flex-wrap items-center gap-2 px-3 py-2">
+        <Link to="/" className="shrink-0 hover:brightness-110" aria-label="Synthline home">
+          <SynthlineWordmark className="h-7" />
+        </Link>
+      </header>
+      <section className="border-b-4 border-gold bg-chrome px-4 py-6 text-parchment md:py-8">
+        <div className="mx-auto max-w-6xl">
+          <p className="font-display text-xs font-extrabold tracking-widest text-gold/80">Ranked · observed battles</p>
+          <h1 className="mt-1 font-display text-3xl font-extrabold leading-tight text-gold md:text-5xl">PvP teams seen</h1>
+          <p className="mt-3 max-w-3xl text-sm leading-relaxed md:text-base">
+            {`Every opposing team from ${num(SEEN.matches)} observed ranked battles, ${SEEN.from} to ${SEEN.to}: ${num(SEEN.teams)} different lineups, most seen first. A team is its monsters; the same monsters with different skills count as one team. Open a team for each monster's skill sets and how often each was seen on it.`}
+          </p>
+          <p className="mt-2 text-sm">
+            <Link to="/pvp" className="underline decoration-gold decoration-2 underline-offset-2 hover:text-gold">
+              Top PvP teams
+            </Link>{" "}
+            · the battle simulator's best teams against these.
+          </p>
+        </div>
+      </section>
+      <main className="stage-field flex-1 px-3 py-5">
+        <div className="mx-auto max-w-6xl">
+          <label className="mb-3 flex max-w-sm items-center gap-2 rounded-xl border-2 border-gold/60 bg-parchment px-3 py-1.5">
+            <span className="font-display text-xs font-extrabold tracking-widest text-muted">MONSTER</span>
+            <input
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="Filter by monster"
+              className={cn("w-full bg-transparent text-sm font-bold outline-none")}
+            />
+          </label>
+          <p className="mb-2 text-xs font-bold text-parchment">
+            {num(shown.length)} of {num(SEEN.teams)} teams
+          </p>
+          <ol className="grid gap-2">
+            {shown.map(({ team, place }) => (
+              <TeamRow key={team.species.join(",")} team={team} place={place} />
+            ))}
+          </ol>
+        </div>
+      </main>
+      <SiteFooter />
+    </div>
+  );
+}

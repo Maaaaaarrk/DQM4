@@ -11,7 +11,14 @@ import { monster, SKILLS } from "@/lib/monsters";
 import { cn } from "@/lib/utils";
 
 type SeenMember = { id: string; skills: { name: string; share: number }[] };
-type SeenTeam = { species: string[]; seen: number; beatUs: number; members: SeenMember[] };
+/** vs: per team of ours (its species, sorted, joined by ","): [times met, times it beat us]. */
+type SeenTeam = {
+  species: string[];
+  seen: number;
+  beatUs: number;
+  vs: { [ourKey: string]: [number, number] };
+  members: SeenMember[];
+};
 type OurMember = {
   id: string;
   /** Known for the current party only. */
@@ -24,7 +31,7 @@ type OurMember = {
   traits?: string[];
 };
 /** peak: the highest rank the team reached. */
-type OurTeam = { current: boolean; wins: number; losses: number; peak?: string | null; members: OurMember[] };
+type OurTeam = { key: string; current: boolean; wins: number; losses: number; peak?: string | null; members: OurMember[] };
 type Seen = {
   matches: number;
   teams: number;
@@ -119,7 +126,7 @@ function WinBar({ share, tone }: { share: number; tone: "ours" | "theirs" }) {
           style={{ width: `${share * 100}%` }}
         />
       </div>
-      <span className="w-12 shrink-0 text-right font-display text-xs font-extrabold tabular-nums">{pct(share)} W</span>
+      <span className="w-14 shrink-0 whitespace-nowrap text-right font-display text-xs font-extrabold tabular-nums">{pct(share)} W</span>
     </div>
   );
 }
@@ -221,14 +228,72 @@ function TeamRow({ team, place }: { team: SeenTeam; place: number }) {
   );
 }
 
+type Sort = "seen" | "beat";
+
+/** A segmented control in the PvP list's style. */
+function Choice<T extends string>({
+  label,
+  value,
+  options,
+  onChange,
+}: {
+  label: string;
+  value: T;
+  options: { key: T; label: string }[];
+  onChange: (key: T) => void;
+}) {
+  return (
+    <div role="group" aria-label={label} className="flex flex-wrap items-center gap-2">
+      <span className="w-20 font-display text-xs font-extrabold tracking-widest text-muted">{label.toUpperCase()}</span>
+      {options.map((o) => (
+        <button
+          key={o.key}
+          type="button"
+          aria-pressed={value === o.key}
+          onClick={() => onChange(o.key)}
+          className={cn(
+            "rounded-lg border-2 px-3 py-1.5 font-display text-sm font-extrabold",
+            value === o.key
+              ? "border-chrome bg-chrome text-gold"
+              : "border-gold bg-parchment text-chrome hover:bg-parchment-deep",
+          )}
+        >
+          {o.label}
+        </button>
+      ))}
+    </div>
+  );
+}
+
 function PvpSeen() {
   const [query, setQuery] = useState("");
+  const [sort, setSort] = useState<Sort>("seen");
+  const [ourTeam, setOurTeam] = useState<string>("all");
   const shown = useMemo(() => {
     const q = query.trim().toLowerCase();
-    const list = SEEN.list.map((team, i) => ({ team, place: i + 1 }));
-    if (!q) return list;
-    return list.filter(({ team }) => team.species.some((id) => monster(id).name.toLowerCase().includes(q)));
-  }, [query]);
+    // With one of our teams picked: only the teams it met, counted from its own matches.
+    const teams = SEEN.list
+      .map((team) => {
+        if (ourTeam === "all") return team;
+        const v = team.vs[ourTeam];
+        return v ? { ...team, seen: v[0], beatUs: v[1] } : null;
+      })
+      .filter((t): t is SeenTeam => t !== null)
+      .sort((a, b) =>
+        sort === "beat"
+          ? b.beatUs / b.seen - a.beatUs / a.seen || b.seen - a.seen
+          : b.seen - a.seen || b.beatUs / b.seen - a.beatUs / a.seen,
+      )
+      .map((team, i) => ({ team, place: i + 1 }));
+    if (!q) return teams;
+    return teams.filter(({ team }) => team.species.some((id) => monster(id).name.toLowerCase().includes(q)));
+  }, [query, sort, ourTeam]);
+  const total = ourTeam === "all" ? SEEN.teams : SEEN.list.filter((t) => t.vs[ourTeam]).length;
+  const ourRows = (SEEN.ours ?? []).filter((t) => ourTeam === "all" || t.key === ourTeam);
+  const teamOptions = [
+    { key: "all", label: "All" },
+    ...(SEEN.ours ?? []).map((t) => ({ key: t.key, label: t.members.map((m) => monster(m.id).name).join(" + ") })),
+  ];
   return (
     <div className="flex min-h-screen flex-col bg-chrome text-ink">
       <header className="chrome-bar flex min-h-14 flex-wrap items-center gap-2 px-3 py-2">
@@ -256,11 +321,23 @@ function PvpSeen() {
               className={cn("w-full bg-transparent text-sm font-bold outline-none")}
             />
           </label>
-          <p className="mb-2 text-xs font-bold text-parchment">
-            {num(shown.length)} of {num(SEEN.teams)} teams
+          <div className="mb-3 grid gap-2">
+            <Choice
+              label="Sort"
+              value={sort}
+              onChange={setSort}
+              options={[
+                { key: "seen", label: "Seen" },
+                { key: "beat", label: "% win vs us" },
+              ]}
+            />
+            <Choice label="Our team" value={ourTeam} onChange={setOurTeam} options={teamOptions} />
+          </div>
+          <p className="mb-2 text-xs font-bold text-muted">
+            {num(shown.length)} of {num(total)} teams
           </p>
           <ol className="grid gap-2">
-            {!query.trim() ? SEEN.ours?.map((t) => <OurRow key={t.members.map((m) => m.id).join(",")} ours={t} />) : null}
+            {!query.trim() ? ourRows.map((t) => <OurRow key={t.key} ours={t} />) : null}
             {shown.map(({ team, place }) => (
               <TeamRow key={team.species.join(",")} team={team} place={place} />
             ))}

@@ -26,7 +26,7 @@ English names are from [MetalKid Databases](https://github.com/MetalKid/Database
 
 ## Develop
 
-Requires Node 22.
+Requires Node 24.
 
 ```bash
 npm install

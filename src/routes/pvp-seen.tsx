@@ -1,5 +1,5 @@
 import type React from "react";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import seenData from "@/data/dqm4/PvpSeen.json";
 import { FamilyIcon } from "@/components/family-icon";
@@ -47,6 +47,9 @@ const SEEN = seenData as unknown as Seen;
 
 /** Not linked from the home page, like the PvP list. */
 export const Route = createFileRoute("/pvp-seen")({
+  /** team: a team's species ids, sorted, joined by "," (the PvP rank page links here): that row opens and scrolls into view. */
+  validateSearch: (search: Record<string, unknown>): { team?: string } =>
+    typeof search.team === "string" && search.team ? { team: search.team } : {},
   component: PvpSeen,
 });
 
@@ -192,10 +195,20 @@ function OurRow({ ours }: { ours: OurTeam }) {
   );
 }
 
-function TeamRow({ team, place }: { team: SeenTeam; place: number }) {
-  const [open, setOpen] = useState(false);
+function TeamRow({ team, place, target }: { team: SeenTeam; place: number; target?: boolean }) {
+  const [open, setOpen] = useState(Boolean(target));
+  const ref = useRef<HTMLLIElement>(null);
+  useEffect(() => {
+    if (!target) return;
+    // after the router's own scroll to the top on navigation
+    const t = window.setTimeout(() => ref.current?.scrollIntoView({ block: "center" }), 100);
+    return () => window.clearTimeout(t);
+  }, [target]);
   return (
-    <li className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/30 p-2.5 sm:p-3">
+    <li
+      ref={ref}
+      className={cn("rounded-2xl border-2 bg-parchment-deep/30 p-2.5 sm:p-3", target ? "border-chrome" : "border-gold/40")}
+    >
       <button
         type="button"
         aria-expanded={open}
@@ -270,6 +283,7 @@ function Choice<T extends string>({
 }
 
 function PvpSeen() {
+  const { team: targetTeam } = Route.useSearch();
   const [query, setQuery] = useState("");
   const [sort, setSort] = useState<Sort>("seen");
   const [ourTeam, setOurTeam] = useState<string>("all");
@@ -353,7 +367,7 @@ function PvpSeen() {
           <ol className="grid gap-2">
             {!query.trim() ? ourRows.map((t) => <OurRow key={t.key} ours={t} />) : null}
             {shown.map(({ team, place }) => (
-              <TeamRow key={team.species.join(",")} team={team} place={place} />
+              <TeamRow key={team.species.join(",")} team={team} place={place} target={team.species.join(",") === targetTeam} />
             ))}
           </ol>
         </div>

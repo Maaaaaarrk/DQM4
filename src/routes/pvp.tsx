@@ -581,7 +581,8 @@ function PvpGuide() {
               <li>
                 <b className="font-extrabold">Shields play as shields.</b> A monster seen casting Selflessness only casts
                 Selflessness. Selflessness takes moves aimed at one monster and dances; other team-wide moves still reach
-                everyone.
+                everyone. With two shields up, the first to cast takes every hit, and a dance that knocks it out lands
+                nothing more.
               </li>
               <li>
                 <b className="font-extrabold">Crag moves are set up.</b> Kacraggle and the rest of the Crag family go off at the

@@ -496,7 +496,7 @@ function PvpGuide() {
             <p className="mt-1">
               <b className="font-extrabold">Simple</b> is the win rate against every other team, each counted once.{" "}
               <b className="font-extrabold">Weighted</b> counts each opponent by how often it was met in live matches, so a team
-              seen 5 times counts 5 and a team seen once counts 1: it rewards beating what people actually run. Tap a team for
+              seen 5 times counts 5 and a team seen once counts 1, and our own team counts 10: it rewards beating what people actually run. Tap a team for
               each monster's stats, skills, personality, accessory and traits.
             </p>
           </section>

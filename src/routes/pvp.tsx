@@ -589,6 +589,10 @@ function PvpGuide() {
                 as players do: two or three set behind Selfless shields land before the other side moves.
               </li>
               <li>
+                <b className="font-extrabold">Magical Moment.</b> Its figures are read as a 60% spell crit chance at half HP
+                and 80% at a quarter, so a caster left on 1 HP lands most spells at the 999 cap, as seen in game.
+              </li>
+              <li>
                 <b className="font-extrabold">On-hit traits roll once an action.</b> Weedy Touch and the touch traits get one roll
                 for a whole attack, however many times it hits.
               </li>

@@ -591,6 +591,11 @@ function PvpGuide() {
                 rate within a few points, where the simulator's own move choice was 10 points high.
               </li>
               <li>
+                <b className="font-extrabold">Pinpoint Punch ignores traits.</b> It hits the whole enemy team past
+                Selflessness and through every trait (counters, dodges, Last Legs), except a metal slime's Metal Skin, which
+                still cuts it, as seen in live matches.
+              </li>
+              <li>
                 <b className="font-extrabold">Crag moves are set up.</b> Kacraggle and the rest of the Crag family go off at the
                 start of the next round. A monster that has one casts it whenever it is worth at least half its best other move,
                 as players do: two or three set behind Selfless shields land before the other side moves.

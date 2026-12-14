@@ -6,6 +6,7 @@ import { FamilyIcon } from "@/components/family-icon";
 import { MonsterName } from "@/components/monster-name";
 import { MonsterSprite } from "@/components/monster-sprite";
 import { RankBadge } from "@/components/rank-badge";
+import { PvpNav } from "@/components/pvp-nav";
 import { SiteFooter } from "@/components/site-footer";
 import { SynthlineWordmark } from "@/components/synthline-wordmark";
 import { monster, SKILLS } from "@/lib/monsters";
@@ -328,6 +329,7 @@ function PvpSeen() {
         <Link to="/" className="shrink-0 hover:brightness-110" aria-label="Synthline home">
           <SynthlineWordmark className="h-7" />
         </Link>
+        <PvpNav />
       </header>
       <section className="border-b-4 border-gold bg-chrome px-4 py-6 text-parchment md:py-8">
         <div className="mx-auto max-w-6xl">

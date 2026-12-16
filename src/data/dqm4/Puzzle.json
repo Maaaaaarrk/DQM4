@@ -2076,7 +2076,7 @@
   {
     "map": "wm004-dungeon00-01",
     "mode": "flip",
-    "note": "Enter from the west. Press Red, Blue, Red, Yellow, Red, Yellow, White, in that order (GameWith’s walkthrough), then head north. Blue and White are numbered; Red and Yellow each have two switches on this floor, so they carry no number. Doors start shut. A switch toggles every door of its color, and every door that pairs that color with another. A door that is already open closes. All toggles every door.",
+    "note": "Enter from the west. Press Red, Blue, Red, Yellow, Red, Yellow, White, in that order (GameWith’s walkthrough and floor map), then head north. The west Red switch is pressed first and third. Doors start shut. A switch toggles every door of its color, and every door that pairs that color with another. A door that is already open closes. All toggles every door.",
     "marks": [
       {
         "id": "door-1",
@@ -2194,7 +2194,11 @@
           "red"
         ],
         "x": 27.6,
-        "y": 51.1
+        "y": 51.1,
+        "step": [
+          1,
+          3
+        ]
       },
       {
         "id": "switch-4",
@@ -2203,7 +2207,8 @@
           "red"
         ],
         "x": 67,
-        "y": 12.5
+        "y": 12.5,
+        "step": 5
       },
       {
         "id": "switch-5",
@@ -2222,7 +2227,8 @@
           "yellow"
         ],
         "x": 72,
-        "y": 50.1
+        "y": 50.1,
+        "step": 4
       },
       {
         "id": "switch-7",
@@ -2231,14 +2237,15 @@
           "yellow"
         ],
         "x": 70.9,
-        "y": 36.8
+        "y": 36.8,
+        "step": 6
       }
     ]
   },
   {
     "map": "wm004-dungeon00-02",
     "mode": "flip",
-    "note": "Press Yellow, Red, Blue, Yellow, Blue, Blue, Red, Yellow, Red, Green, White, in that order (GameWith’s walkthrough; it says 10 switches but lists 11 presses), then take the south exit to the roof. A two-colour door opens with either colour. Green and White are numbered; the other colours have more than one switch on this floor, so they carry no number. Doors start shut. A switch toggles every door of its color, and every door that pairs that color with another. A door that is already open closes. All toggles every door.",
+    "note": "Press Yellow, Red, Blue, Yellow, Blue, Blue, Red, Yellow, Red, Green, White, in that order (GameWith’s walkthrough and floor map), then take the south exit to the roof. The middle Blue and the far-right Red are each pressed twice. A two-colour door opens with either colour. Doors start shut. A switch toggles every door of its color, and every door that pairs that color with another. A door that is already open closes. All toggles every door.",
     "marks": [
       {
         "id": "door-1",
@@ -2395,7 +2402,8 @@
           "blue"
         ],
         "x": 88.1,
-        "y": 41.9
+        "y": 41.9,
+        "step": 6
       },
       {
         "id": "switch-3",
@@ -2404,7 +2412,11 @@
           "blue"
         ],
         "x": 47.8,
-        "y": 51.9
+        "y": 51.9,
+        "step": [
+          3,
+          5
+        ]
       },
       {
         "id": "switch-4",
@@ -2423,7 +2435,8 @@
           "red"
         ],
         "x": 53,
-        "y": 20.4
+        "y": 20.4,
+        "step": 2
       },
       {
         "id": "switch-6",
@@ -2432,7 +2445,11 @@
           "red"
         ],
         "x": 88.1,
-        "y": 46.6
+        "y": 46.6,
+        "step": [
+          7,
+          9
+        ]
       },
       {
         "id": "switch-7",
@@ -2451,7 +2468,8 @@
           "yellow"
         ],
         "x": 47,
-        "y": 20.4
+        "y": 20.4,
+        "step": 1
       },
       {
         "id": "switch-9",
@@ -2460,7 +2478,8 @@
           "yellow"
         ],
         "x": 36.2,
-        "y": 15.1
+        "y": 15.1,
+        "step": 4
       },
       {
         "id": "switch-10",
@@ -2469,7 +2488,8 @@
           "yellow"
         ],
         "x": 62.7,
-        "y": 77.1
+        "y": 77.1,
+        "step": 8
       }
     ]
   },

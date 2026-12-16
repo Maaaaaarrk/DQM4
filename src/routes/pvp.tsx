@@ -579,43 +579,36 @@ function PvpGuide() {
             <h2 className="font-display text-2xl font-extrabold">Rules and limits</h2>
             <ul className="mt-2 list-disc space-y-1.5 pl-5">
               <li>
-                <b className="font-extrabold">Shields play as shields.</b> A monster seen casting Selflessness only casts
-                Selflessness. Selflessness takes moves aimed at one monster and dances; other team-wide moves still reach
-                everyone. With two shields up, the first to cast takes every hit, and a dance that knocks it out lands
-                nothing more.
+                <b className="font-extrabold">Rules matched to observed hits.</b> Damage, crits, dodges and resistances
+                follow formulas checked hit by hit against observed battles. Traits and skills use the game&apos;s online
+                chances for network battles.
               </li>
               <li>
-                <b className="font-extrabold">Monsters play the moves they were seen using.</b> Every monster seen acting in
-                live matches picks its moves by how often it used each one there, not by the simulator's own choice; a
-                monster never seen acting uses the simulator's AI. Checked against 227 live matches, this predicted our win
-                rate within a few points, where the simulator's own move choice was 10 points high.
+                <b className="font-extrabold">The game&apos;s own move choice.</b> Every monster picks its moves the way
+                the game&apos;s AI does, with its usage settings: ours as we set them, and each opponent favoring the moves
+                it was observed using. A monster seen only shielding casts only Selflessness.
               </li>
               <li>
-                <b className="font-extrabold">Pinpoint Punch ignores traits.</b> It hits the whole enemy team past
-                Selflessness and through every trait (counters, dodges, Last Legs), except a metal slime's Metal Skin, which
-                still cuts it, as seen in live matches.
+                <b className="font-extrabold">Selflessness takes every enemy hit.</b> Single-target and team-wide moves alike
+                go to the shield, which takes each hit at ×1.25. Crag moves such as Kacraggle go off at the start of the next
+                round and still reach everyone.
               </li>
               <li>
-                <b className="font-extrabold">Crag moves are set up.</b> Kacraggle and the rest of the Crag family go off at the
-                start of the next round. A monster that has one casts it whenever it is worth at least half its best other move,
-                as players do: two or three set behind Selfless shields land before the other side moves.
+                <b className="font-extrabold">Pinpoint Punch.</b> Selflessness covers it and it can be dodged. It only skips
+                the target&apos;s touch and counter traits; Metal Skin and other damage traits still count.
               </li>
               <li>
-                <b className="font-extrabold">Magical Moment.</b> Its figures are read as a 60% spell crit chance at half HP
-                and 80% at a quarter, so a caster left on 1 HP lands most spells at the 999 cap, as seen in game.
-              </li>
-              <li>
-                <b className="font-extrabold">On-hit traits roll once an action.</b> Weedy Touch and the touch traits get one roll
-                for a whole attack, however many times it hits.
+                <b className="font-extrabold">Turn order.</b> Monsters act by the kind of move first (shields and support
+                before attacks), then by agility, with a little randomness.
               </li>
               <li>
                 <b className="font-extrabold">No draws.</b> A battle still going after round 10 goes to the side with more
                 knockouts, then the side with more HP left.
               </li>
               <li>
-                <b className="font-extrabold">Simulator.</b> Every trait with a figure in the game files is modeled, and traits
-                and skills use the online chance the game stores for network battles. Figures the files do not hold are
-                assumptions, and the AI picks the best expected move, not perfect play. Treat a few points of win rate as a tie.
+                <b className="font-extrabold">Simulator.</b> Every trait with a figure in the game files is modeled. A few
+                details are still assumptions, and opponents whose settings are unknown may play differently than they
+                really do. Treat a few points of win rate as a tie.
               </li>
             </ul>
           </section>

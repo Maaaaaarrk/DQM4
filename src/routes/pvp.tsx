@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import pvpData from "@/data/dqm4/PvpTeams.json";
 import { FamilyIcon } from "@/components/family-icon";
+import { LineageTree, type Lineage } from "@/components/lineage-tree";
 import { RankBadge } from "@/components/rank-badge";
 import { MonsterName } from "@/components/monster-name";
 import { MonsterSprite } from "@/components/monster-sprite";
@@ -35,6 +36,8 @@ type PvpMember = {
   stats: Stats;
   /** Lineage per stat: HP, MP, attack, defence, agility, wisdom. */
   lineage?: number[];
+  /** The simplest family tree that gives that lineage, when one is known. */
+  lineageTree?: Lineage;
   actionsPerTurn: { min: number; max: number };
   traits: string[];
 };
@@ -192,18 +195,16 @@ function MemberDetail({ member, gearSeen }: { member: PvpMember; gearSeen: boole
       <Link to="/monster" search={{ monster: m.id }} className="font-display text-sm font-extrabold hover:underline">
         <MonsterName id={m.id} />
       </Link>
-      {member.lineage?.length === 6 ? (
-        <>
-          <p className="mt-1 font-display font-extrabold">Lineage</p>
-          <dl className="grid grid-cols-6 gap-x-2 tabular-nums">
-            {["HP", "MP", "Atk", "Def", "Agi", "Wis"].map((label, i) => (
-              <div key={label} className="contents">
-                <dt className="text-muted">{label}</dt>
-                <dd className="text-right font-bold">{member.lineage?.[i]}</dd>
-              </div>
-            ))}
-          </dl>
-        </>
+      {member.lineageTree?.parent ? (
+        <LineageTree lineage={member.lineageTree} member={m} />
+      ) : member.lineage?.length === 6 ? (
+        <p className="mt-1">
+          <span className="font-display font-extrabold">Lineage: </span>
+          <span className="tabular-nums">
+            HP {member.lineage[0]} · MP {member.lineage[1]} · Atk {member.lineage[2]} · Def {member.lineage[3]} · Agi {member.lineage[4]} · Wis{" "}
+            {member.lineage[5]}
+          </span>
+        </p>
       ) : null}
       <p className="mt-1.5 font-display font-extrabold">Skills</p>
       {member.skills.length ? (

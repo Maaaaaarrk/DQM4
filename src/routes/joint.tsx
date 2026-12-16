@@ -48,6 +48,8 @@ type SupportOption = {
   attacker: Member;
   /** Both monsters carry the family's Über bane innately (the support is the second one). */
   banePair?: boolean;
+  /** A team group with its own choice in the picker: "Two Über banes", or "Kazing + Prezing" (supports that know both). */
+  group?: string;
   /** When the support should start attacking too: it heals and buffs only before round `from` (null: never attack). */
   flip?: Flip;
   /** The lineage search's final: room damage with the picked lineages and with the most even ones (same seeds). */
@@ -108,6 +110,9 @@ type FamilyRow = {
   chanceColumn?: "network";
   /** "retail": condition lengths, resistance steps and size bonuses come from the retail battle tables. */
   rules?: "retail";
+  /** Damage follows the game's own battle code (as the PvP sim): level 99 builds, the code's damage formulas, crits,
+   *  dodge, and only the strongest bane on a monster. */
+  code?: boolean;
   /** Every support was required to know Omniheal and Zing or Kazing. */
   healRule?: boolean;
   /** Rules added to this family's stand-in where the real online boss is known to differ (tools/battle/coop.mjs). */
@@ -116,12 +121,26 @@ type FamilyRow = {
 };
 
 const DATA = jointData as { rule: string; rounds: number; seeds: number; families: FamilyRow[] };
-/** Challenge bosses shown for now: only Robbin' 'Ood (???), simulated with its stats from observed battles. */
-const SHOWN_FAMILIES = ["unknown"];
+/** Challenge bosses shown, the current one first: The True Dragonlord (Dragon), then Robbin' 'Ood (???), who has left. */
+const SHOWN_FAMILIES = ["dragon", "unknown"];
 /** The online boss behind each family's stand-in, when known. */
-const BOSS_NAMES: Record<string, string> = { unknown: "Robbin' 'Ood" };
-/** The online bosses' stats from observed battles (the simulator fights with these). */
-const BOSS_INFO: Record<string, { id: string; level: number; stats: [string, number][] }> = {
+const BOSS_NAMES: Record<string, string> = { dragon: "The True Dragonlord", unknown: "Robbin' 'Ood" };
+/** Challenge bosses no longer in the game: shown greyed, their teams kept for reference. */
+const RETIRED_BOSSES = new Set(["unknown"]);
+/** The online bosses' stats from observed battles (the simulator fights with these). Null stats: not captured yet. */
+const BOSS_INFO: Record<string, { id: string; level: number | null; stats: [string, number][] | null }> = {
+  dragon: {
+    id: "the-true-dragonlord",
+    level: 99,
+    stats: [
+      ["HP", 2110030],
+      ["MP", 9999],
+      ["Atk", 615],
+      ["Def", 632],
+      ["Agi", 452],
+      ["Wis", 613],
+    ],
+  },
   unknown: {
     id: "robbin-ood",
     level: 99,
@@ -140,8 +159,14 @@ function BossTile({ familyKey }: { familyKey: string }) {
   const info = BOSS_INFO[familyKey];
   if (!info) return null;
   const row = monster(info.id);
+  const retired = RETIRED_BOSSES.has(familyKey);
   return (
-    <div className="mt-2 flex flex-wrap items-center gap-3 rounded-xl border-2 border-gold/50 bg-parchment p-3">
+    <div
+      className={cn(
+        "mt-2 flex flex-wrap items-center gap-3 rounded-xl border-2 p-3",
+        retired ? "border-chrome/20 bg-parchment/60 text-chrome/60 grayscale" : "border-gold/50 bg-parchment",
+      )}
+    >
       <span className="flex size-16 shrink-0 items-center justify-center rounded-xl border-2 border-gold/60 bg-parchment-deep/40">
         <MonsterSprite id={row.id} family={row.family} size={56} alt="" />
       </span>
@@ -150,22 +175,32 @@ function BossTile({ familyKey }: { familyKey: string }) {
           <MonsterName id={row.id} />
         </Link>
         <p className="mt-1 flex items-center gap-1.5 text-xs font-bold">
-          <span className="rounded bg-size-badge px-1 font-display text-[10px] font-extrabold text-white" title="Large">
-            L
-          </span>
+          {info.stats ? (
+            <span className="rounded bg-size-badge px-1 font-display text-[10px] font-extrabold text-white" title="Large">
+              L
+            </span>
+          ) : null}
           <FamilyIcon family={row.family} size="sm" />
           <RankBadge rank={row.rank} />
-          <span>{`Lv. ${info.level}`}</span>
+          {info.level != null ? <span>{`Lv. ${info.level}`}</span> : null}
+          {retired ? <span className="rounded bg-chrome/15 px-1.5 font-display text-[10px] font-extrabold">No longer in the game</span> : null}
         </p>
       </div>
-      <dl className="grid grid-cols-3 gap-x-4 gap-y-0.5 text-xs sm:grid-cols-6">
-        {info.stats.map(([label, value]) => (
-          <div key={label} className="flex justify-between gap-2">
-            <dt className="font-bold">{label}</dt>
-            <dd className="font-extrabold tabular-nums">{value.toLocaleString("en-US")}</dd>
-          </div>
-        ))}
-      </dl>
+      {info.stats ? (
+        <dl className="grid grid-cols-3 gap-x-4 gap-y-0.5 text-xs sm:grid-cols-6">
+          {info.stats.map(([label, value]) => (
+            <div key={label} className="flex justify-between gap-2">
+              <dt className="font-bold">{label}</dt>
+              <dd className="font-extrabold tabular-nums">{value.toLocaleString("en-US")}</dd>
+            </div>
+          ))}
+        </dl>
+      ) : (
+        <p className="text-xs font-bold">
+          New challenge boss. Its stats and moves are being read from battles; until then its teams are the Dragon
+          stand-in's.
+        </p>
+      )}
     </div>
   );
 }
@@ -427,11 +462,12 @@ function defaultAttacker(row: FamilyRow) {
 
 /** A full team with its own plan (Snappy Comeback) is its own Attacker choice: "role:<slug>" in the picker and URL. */
 const roleKey = (role: string) => `role-${role.toLowerCase().replace(/[^a-z]+/g, "-").replace(/^-|-$/g, "")}`;
-const roleOf = (option: SupportOption) => (option.source && option.attackerRole ? roleKey(option.attackerRole) : null);
+const roleOf = (option: SupportOption) =>
+  option.group ? roleKey(option.group) : option.source && option.attackerRole ? roleKey(option.attackerRole) : null;
 
-/** The Attacker choices: the family's bane Attackers, then each full-team plan. */
+/** The Attacker choices: the family's bane Attackers, then each team group and full-team plan. */
 function attackerChoices(row: FamilyRow) {
-  const roles = [...new Map(row.options.flatMap((o) => (roleOf(o) ? [[roleOf(o)!, o.attackerRole!] as const] : []))).entries()];
+  const roles = [...new Map(row.options.flatMap((o) => (roleOf(o) ? [[roleOf(o)!, (o.group ?? o.attackerRole)!] as const] : []))).entries()];
   return [...row.attackers.map((id) => ({ key: id, role: null as string | null })), ...roles.map(([key, role]) => ({ key, role }))];
 }
 
@@ -1117,9 +1153,14 @@ function JointBattle() {
               {current.healRule
                 ? "Every support knows Omniheal and Zing or Kazing. "
                 : "This family is searched again soon so that every support knows Omniheal and Zing or Kazing; its current picks may lack them. "}
-              Robbin' 'Ood isn't in the game files, so the simulator uses his stats and the moves he was seen using (Super
-              Flame Slash, Super Helm Splitter, Falcon Slash, Hatchet Man) from observed battles. His attacks on a party
-              hit every monster in it. Compare the teams by damage, not by how much HP they lose.{" "}
+              {current.key === "unknown"
+                ? "Robbin' 'Ood isn't in the game files, so the simulator uses his stats and the moves he was seen using (Super Flame Slash, Super Helm Splitter, Falcon Slash, Hatchet Man) from observed battles. His attacks on a party hit every monster in it. "
+                : current.key === "dragon"
+                  ? current.code
+                    ? "The True Dragonlord isn't in the game files, so the simulator uses his stats and resistances read from a battle and the five moves he was seen using (Super Black Light, Super Hellitosis, Super Flamesplitter, Super Scathing Comet, Super Hold Fire). His attacks hit every monster in each party: a room whose supports cast no breath barrier was wiped by round 3. "
+                    : "The True Dragonlord isn't in the game files. His stats above were read from a battle, but these teams still fight the Dragon stand-in (the Category S arena boss with Dragon family resistances) until the Dragon family is simulated again with them. "
+                  : ""}
+              Compare the teams by damage, not by how much HP they lose.{" "}
               <strong className="font-extrabold">
                 Keep the supports on heals and buffs until the Team Bonus is high, then switch them to attacking.
               </strong>
@@ -1133,19 +1174,23 @@ function JointBattle() {
             <div role="group" aria-label="Boss" className="mt-1.5 flex flex-wrap gap-1.5">
               {FAMILIES.map((row) => {
                 const on = row.key === current.key;
+                const retired = RETIRED_BOSSES.has(row.key);
                 return (
                   <button
                     key={row.key}
                     type="button"
                     aria-pressed={on}
                     onClick={() => pick(row.key)}
+                    title={retired ? "No longer in the game" : undefined}
                     className={cn(
                       "inline-flex min-h-11 items-center gap-2 rounded-lg border-2 px-3 font-display text-sm font-extrabold transition",
                       on ? "border-chrome bg-chrome text-gold" : "border-chrome/40 bg-parchment text-chrome hover:border-chrome",
+                      retired && "opacity-60 grayscale",
                     )}
                   >
                     <FamilyIcon family={familyOf(row)} size="sm" />
                     {BOSS_NAMES[row.key] ?? row.label}
+                    {retired ? <span className="text-[10px] font-bold opacity-80">(gone)</span> : null}
                   </button>
                 );
               })}
@@ -1213,7 +1258,7 @@ function JointBattle() {
                           </span>
                           <span className="block text-xs font-bold opacity-80">
                             {role
-                              ? `Full teams · best ${best ? millions(best.damage) : "—"}`
+                              ? `${best?.group ? "Teams" : "Full teams"} · best ${best ? millions(best.damage) : "—"}`
                               : `Rank ${row.rank} · best ${best ? millions(best.damage) : "—"}`}
                           </span>
                         </span>
@@ -1223,6 +1268,12 @@ function JointBattle() {
                 </div>
                 <p className="mt-1.5 text-xs">
                   {`The supports were searched with ${monster(current.attackers[0]).name} and replayed with ${current.attackers.length > 2 ? "the others" : "the other"} on the same seeds. Full teams from observed battles have their own choice.`}
+                  {current.options.some((o) => o.group === "Two Über banes")
+                    ? " Two Über banes: both monsters carry the family's Über bane, and one of them supports."
+                    : ""}
+                  {current.options.some((o) => o.group === "Kazing + Prezing")
+                    ? " Kazing + Prezing: the support knows both, so a party can bring a fallen monster back and keep an auto-revive up against a boss that wipes parties."
+                    : ""}
                 </p>
               </>
             ) : null}
@@ -1345,11 +1396,25 @@ function JointBattle() {
 
           <p className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-xs leading-relaxed text-chrome">
             {`These come from the battle simulator: a room of four copies of the party over ${DATA.rounds} rounds, ${DATA.seeds} runs each. `}
-            The online bosses are not in the game files, so each family uses a stand-in: the Category S arena boss with that
-            family and Robbin' 'Ood's resistances. The game's trait table marks banes as not merged, so the simulator
-            multiplies them: an innate Über ×3 and a plain bane at ×2 on the accessory make ×6. If they only add up in game, the plain bane
-            is worth less. A monster can carry Attack Booster III and Attack Booster IV at the same time. An accessory can't
-            carry the same trait twice, though two different banes fit, and an accessory bane stacks with the monster's own.
+            {current.code ? (
+              <>
+                The online boss is not in the game files, so the simulator plays the Category S arena boss with this
+                boss's stats, resistances and observed moves. Damage follows the game's own battle code, as on the PvP
+                page: level 99 builds, its damage formulas, critical hits and dodges, and only the strongest bane on a
+                monster. An Über bane (×3) is not raised by a plain bane on the same monster's accessory, so the plain
+                bane only pays on monsters without an Über bane. A monster can carry Attack Booster III and Attack
+                Booster IV at the same time. An accessory can't carry the same trait twice.
+              </>
+            ) : (
+              <>
+                The online bosses are not in the game files, so each family uses a stand-in: the Category S arena boss
+                with that family and Robbin' 'Ood's resistances. The game's trait table marks banes as not merged, so the
+                simulator multiplies them: an innate Über ×3 and a plain bane at ×2 on the accessory make ×6. If they
+                only add up in game, the plain bane is worth less. A monster can carry Attack Booster III and Attack
+                Booster IV at the same time. An accessory can't carry the same trait twice, though two different banes
+                fit, and an accessory bane stacks with the monster's own.
+              </>
+            )}
             {current.turnOrder === "steps"
               ? ` Turn order (${current.label}): each round the teams act in agility order (every party and the boss is a team). Within a team, all buffs, debuffs and heals go first, then all attacks, then HP/MP restoration and leech, each step in agility order.`
               : ` Turn order (${current.label}): this family still uses the older model, where every monster acts in its own agility order. It moves to the team-by-team order at its next re-sim.`}
@@ -1366,7 +1431,7 @@ function JointBattle() {
         </div>
       </main>
       <p className="bg-chrome px-3 pt-2 text-center text-xs font-bold text-parchment/80">
-        Robbin' 'Ood's stats and moves, players' builds, and the Team Bonus curve come from observed battles.
+        Challenge bosses' stats and moves, players' builds, and the Team Bonus curve come from observed battles.
       </p>
       <SiteFooter />
     </div>

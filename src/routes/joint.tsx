@@ -204,7 +204,8 @@ function BossTile({ familyKey }: { familyKey: string }) {
     </div>
   );
 }
-const FAMILIES = DATA.families.filter((row) => SHOWN_FAMILIES.includes(row.key));
+// In SHOWN_FAMILIES order, so the current boss is listed first and is the page's default.
+const FAMILIES = SHOWN_FAMILIES.flatMap((key) => DATA.families.filter((row) => row.key === key));
 
 type FarmMember = Member & { hp: number; mp: number };
 /** rank: the species' place among every species scored; rows between listed ranks are left out. */

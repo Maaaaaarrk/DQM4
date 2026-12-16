@@ -1,7 +1,7 @@
 import { useMemo, useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import pvpData from "@/data/dqm4/PvpTeams.json";
-import { FamilyIcon, familyLabel } from "@/components/family-icon";
+import { FamilyIcon } from "@/components/family-icon";
 import { RankBadge } from "@/components/rank-badge";
 import { MonsterName } from "@/components/monster-name";
 import { MonsterSprite } from "@/components/monster-sprite";
@@ -33,6 +33,8 @@ type PvpMember = {
   accessory: string | null;
   accessoryTraits: string[];
   stats: Stats;
+  /** Lineage per stat: HP, MP, attack, defence, agility, wisdom. */
+  lineage?: number[];
   actionsPerTurn: { min: number; max: number };
   traits: string[];
 };
@@ -183,8 +185,6 @@ function MemberChip({ member }: { member: PvpMember }) {
 
 function MemberDetail({ member, gearSeen }: { member: PvpMember; gearSeen: boolean }) {
   const m = monster(member.id);
-  const s = member.stats;
-  const acts = member.actionsPerTurn;
   const accessory = member.accessory ? ACCESSORIES.find((a) => a.id === member.accessory)?.name : null;
   const { monsterTraits, skillTraits } = traitSources(member);
   return (
@@ -192,28 +192,19 @@ function MemberDetail({ member, gearSeen }: { member: PvpMember; gearSeen: boole
       <Link to="/monster" search={{ monster: m.id }} className="font-display text-sm font-extrabold hover:underline">
         <MonsterName id={m.id} />
       </Link>
-      <p className="text-muted">
-        {member.size === "L" ? "Large" : "Small"}
-        {member.size !== member.defaultSize ? " (not its default)" : ""} · {familyLabel(m.family)} rank {m.rank} ·{" "}
-        {acts.min === acts.max ? `${acts.max} action${acts.max > 1 ? "s" : ""}` : `${acts.min}–${acts.max} actions`} a turn
-      </p>
-      <dl className="mt-1 grid grid-cols-6 gap-x-2 tabular-nums">
-        {(
-          [
-            ["HP", s.hp],
-            ["MP", s.mp],
-            ["Atk", s.attack],
-            ["Def", s.defence],
-            ["Agi", s.agility],
-            ["Wis", s.wisdom],
-          ] as const
-        ).map(([label, value]) => (
-          <div key={label} className="contents">
-            <dt className="text-muted">{label}</dt>
-            <dd className="text-right font-bold">{value}</dd>
-          </div>
-        ))}
-      </dl>
+      {member.lineage?.length === 6 ? (
+        <>
+          <p className="mt-1 font-display font-extrabold">Lineage</p>
+          <dl className="grid grid-cols-6 gap-x-2 tabular-nums">
+            {["HP", "MP", "Atk", "Def", "Agi", "Wis"].map((label, i) => (
+              <div key={label} className="contents">
+                <dt className="text-muted">{label}</dt>
+                <dd className="text-right font-bold">{member.lineage?.[i]}</dd>
+              </div>
+            ))}
+          </dl>
+        </>
+      ) : null}
       <p className="mt-1.5 font-display font-extrabold">Skills</p>
       {member.skills.length ? (
         <ol className="list-decimal pl-4">

@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { createFileRoute, Link, useRouter } from "@tanstack/react-router";
 import { PuzzleNote } from "@/components/puzzle-overlay";
 import { BushNumber, GrassIcon, MapMarkToggle, MapView, PuzzleHintToggle, type MapMarks, type MapPin } from "@/components/zone-map";
+import { MapZoom } from "@/components/map-zoom";
 import { SiteFooter } from "@/components/site-footer";
 import { SynthlineWordmark } from "@/components/synthline-wordmark";
 import { GAME_MAPS, mapById } from "@/lib/game-maps";
@@ -195,6 +196,8 @@ function MapsPage() {
   const [selectedKey, setSelectedKey] = useState<string | null>(null);
   const [marks, setMarks] = useState<MapMarks>("portrait");
   const [hints, setHints] = useState(true);
+  // The key and filters above the map: open on wide screens, folded on phones so the map gets the room.
+  const [panel, setPanel] = useState(() => typeof window === "undefined" || window.matchMedia("(min-width: 1024px)").matches);
   const [shown, setShown] = useState<Set<string> | null>(null);
   const [when, setWhen] = useState<When>("all");
   const [scoutsOnly, setScoutsOnly] = useState(true);
@@ -375,11 +378,44 @@ function MapsPage() {
           role="dialog"
           aria-modal="true"
           aria-label={search.area || open.title}
-          className="fixed inset-0 z-50 grid grid-rows-[auto_auto_auto_minmax(0,1fr)] gap-2 bg-chrome p-3"
+          className="fixed inset-0 z-50 flex flex-col gap-2 bg-chrome p-2 sm:p-3"
         >
-            <div className="flex items-center justify-between gap-3">
-              <h2 className="min-w-0 font-display text-base font-extrabold text-gold">{search.area || open.title}</h2>
-              <div className="flex shrink-0 items-center gap-2">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h2 className="min-w-0 font-display text-sm font-extrabold leading-tight text-gold sm:text-base">{search.area || open.title}</h2>
+              <div className="flex min-w-0 flex-wrap items-center gap-2">
+                <button
+                  type="button"
+                  aria-expanded={panel}
+                  aria-controls="map-panel"
+                  onClick={() => setPanel((v) => !v)}
+                  className={cn(
+                    "shrink-0 rounded-lg border-2 border-gold px-3 py-1 font-display text-sm font-extrabold",
+                    panel ? "bg-gold text-chrome" : "text-gold",
+                  )}
+                >
+                  {panel ? "Hide filters" : "Filters"}
+                </button>
+                {panel ? null : (
+                  // With the filters folded: one tap clears every pin for the bare map, and brings them all back.
+                  <button
+                    type="button"
+                    aria-pressed={noneOn}
+                    onClick={() => {
+                      if (noneOn) setShown(new Set(chipIds));
+                      else {
+                        setShown(new Set());
+                        setSelectedId(null);
+                        setSelectedKey(null);
+                      }
+                    }}
+                    className={cn(
+                      "shrink-0 rounded-lg border-2 border-gold px-3 py-1 font-display text-sm font-extrabold",
+                      noneOn ? "bg-gold text-chrome" : "text-gold",
+                    )}
+                  >
+                    {noneOn ? "Show monsters" : "No monsters"}
+                  </button>
+                )}
                 <MapMarkToggle value={marks} onChange={setMarks} />
                 <PuzzleHintToggle value={hints} onChange={setHints} />
                 <button
@@ -392,6 +428,8 @@ function MapsPage() {
                 </button>
               </div>
             </div>
+            {panel ? (
+            <div id="map-panel" className="flex max-h-[45vh] min-h-0 shrink-0 flex-col gap-2 overflow-auto">
             <p className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs font-bold text-parchment">
               <span className="inline-flex items-center gap-1">
                 <GrassIcon className="size-4" />
@@ -422,7 +460,7 @@ function MapsPage() {
                 </span>
               ) : null}
             </p>
-            <div className="min-h-0 max-h-56 overflow-auto lg:max-h-none">
+            <div className="min-h-0">
               <div className="flex flex-wrap items-center gap-2">
                 <div role="group" aria-label="Monsters" className="inline-flex rounded-md border-2 border-gold p-0.5">
                   <button
@@ -560,8 +598,13 @@ function MapsPage() {
                 </p>
               ) : null}
             </div>
-            <div className="grid min-h-0 min-w-0 place-items-center" style={{ containerType: "size" }}>
+            </div>
+            ) : null}
+            <div className="relative min-h-0 min-w-0 flex-1" style={{ containerType: "size" }}>
+              <MapZoom>
+              {(zoom) => (
               <MapView
+                zoom={zoom}
                 src={open.src}
                 markers={open.markers}
                 labels={open.labels}
@@ -578,6 +621,8 @@ function MapsPage() {
                   setSelectedId(id);
                 }}
               />
+              )}
+              </MapZoom>
             </div>
         </div>
       ) : null}

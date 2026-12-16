@@ -603,6 +603,7 @@ export function MapView({
   fit = false,
   marks = "portrait",
   hints = true,
+  zoom = 1,
 }: {
   src: string;
   markers: readonly MapMarker[];
@@ -613,6 +614,8 @@ export function MapView({
   fit?: boolean;
   marks?: MapMarks;
   hints?: boolean;
+  /** With fit: the map's width as a multiple of the fitted size. The pins keep their size, so zooming spreads them out. */
+  zoom?: number;
 }) {
   const puzzle = compact || !hints ? null : puzzleForSrc(src);
   const placed = puzzle
@@ -622,7 +625,7 @@ export function MapView({
     <div>
       <div
         className="relative mx-auto overflow-hidden rounded-xl border-2 border-gold-ring bg-chrome"
-        style={fit ? { width: "min(100cqw, 100cqh)", aspectRatio: "1" } : undefined}
+        style={fit ? { width: zoom === 1 ? "min(100cqw, 100cqh)" : `calc(min(100cqw, 100cqh) * ${zoom})`, aspectRatio: "1" } : undefined}
       >
       <img src={publicAsset(src)} alt="" className={cn("block", fit ? "h-full w-full" : "w-full")} />
       {/* The picture sets the frame size. A size container on this frame collapses that picture. */}

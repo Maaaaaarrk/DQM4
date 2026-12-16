@@ -43,6 +43,7 @@ function markLabel(mark: PuzzleMark): string {
   if (mark.kind === "door" && !(mark.colors ?? []).length) return "Door";
   if (mark.step === null) return "Switch with no stored number";
   if (typeof mark.step === "number") return `Step ${mark.step}`;
+  if (Array.isArray(mark.step)) return `Steps ${mark.step.join(" and ")}`;
   const colors = mark.colors ?? [];
   const name = colors.map((color) => COLOR_LABEL[color]).join(" and ");
   return `${name} ${mark.kind}`;
@@ -56,7 +57,7 @@ export function PuzzleNote({ puzzle }: { puzzle: Puzzle }) {
       {puzzle.mode === "flip"
         ? "Circles are switches and squares are doors. A number is the press order. A door that is already open closes when its color is pressed again. Select one to see the marks that share its colors."
         : puzzle.mode === "order"
-          ? "Press the numbered switches in that order."
+          ? "Use the numbered marks in that order."
           : null}
       {puzzle.mode === "flip" ? (
         <span className="mt-1 flex flex-wrap gap-x-3 gap-y-1">
@@ -118,7 +119,9 @@ export function PuzzleMarks({
         const on = picked?.id === mark.id;
         const lit = picked ? (puzzle.mode === "order" ? true : shares(picked.colors ?? [], mark.colors ?? [])) : true;
         const colors = mark.colors ?? [];
-        const numbered = typeof mark.step === "number";
+        const numbered = typeof mark.step === "number" || Array.isArray(mark.step);
+        const stepText = Array.isArray(mark.step) ? mark.step.join("·") : String(mark.step);
+        const wide = Array.isArray(mark.step) && mark.step.length > 1;
         const ring = colors[0] ? BORDER[colors[0]] : "border-gold";
         const face = cn(
           "border-2 border-chrome",
@@ -146,12 +149,12 @@ export function PuzzleMarks({
               face,
               on && "ring-2 ring-gold",
             )}
-            style={{ left: `${mark.x}%`, top: `${mark.y}%`, width: numbered ? "2.6%" : "1.8%" }}
+            style={{ left: `${mark.x}%`, top: `${mark.y}%`, width: wide ? "4.2%" : numbered ? "2.6%" : "1.8%", ...(wide ? { aspectRatio: "auto", height: "2.6%" } : {}) }}
           >
             {colors.length > 1
               ? colors.map((color) => <span key={color} className={cn("h-full flex-1", FILL[color])} />)
               : null}
-            {numbered ? <span className="leading-none text-[62cqmin]">{mark.step}</span> : null}
+            {numbered ? <span className="leading-none text-[62cqmin]">{stepText}</span> : null}
           </button>
         );
       })}

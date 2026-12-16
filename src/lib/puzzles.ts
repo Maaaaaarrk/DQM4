@@ -6,7 +6,8 @@ export type PuzzleMark = {
   id: string;
   kind: "switch" | "door" | "chest" | "key" | "stairs" | "battle" | "block";
   colors?: PuzzleColor[];
-  step?: number | null;
+  /** Press order; a list when the same switch is pressed more than once. null: no stored number. */
+  step?: number | number[] | null;
   x: number;
   y: number;
 };

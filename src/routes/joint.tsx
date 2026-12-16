@@ -39,6 +39,10 @@ type SupportOption = {
   damage: number;
   error: number;
   bonus: number;
+  /** The median round the room (four copies of the party) first deals the boss's full HP: the round it wins. Null:
+   *  under half the runs get there within the round limit. winShare: the share of runs that win at all. */
+  winRound?: number | null;
+  winShare?: number;
   wipes: number;
   /** Mean HP the party lost per run, revives refilling the gauge in between. */
   hpLost: number;
@@ -55,13 +59,21 @@ type SupportOption = {
   /** The lineage search's final: room damage with the picked lineages and with the most even ones (same seeds). */
   lineageDamage?: { tuned: number; even: number; seeds: number };
   /** The same team with the family's plain bane only on the Attacker's accessory, and on no accessory. */
-  banes?: Record<"attacker" | "none", { damage: number; error: number; bonus: number; flip: Flip }>;
+  banes?: Record<"attacker" | "none", { damage: number; error: number; bonus: number; winRound?: number | null; winShare?: number; flip: Flip }>;
 };
 
 type Flip = { from: number | null; rows: { from: number | null; damage: number; bonus: number }[] };
 
 /** Where the family's plain bane goes: every accessory (as searched), only the Attacker's, or none. */
 type BaneChoice = "two" | "attacker" | "none";
+
+/** When a room of four copies of this party beats the boss (his real HP): " · wins in round 5", or not within the limit. */
+function winText(option: SupportOption, short = false) {
+  if (option.winShare == null) return "";
+  if (option.winRound == null) return short ? " · no win in 10" : " · doesn't win within 10 rounds";
+  const share = option.winShare < 0.95 ? ` (${Math.round(option.winShare * 100)}% of runs win)` : "";
+  return short ? ` · wins R${option.winRound}` : ` · wins in round ${option.winRound}${share}`;
+}
 
 /** The option as the bane choice leaves it: the bane taken off the accessories it no longer sits on, and its figures. */
 function withBanes(option: SupportOption, choice: BaneChoice, family: FamilyRow): SupportOption {
@@ -74,6 +86,8 @@ function withBanes(option: SupportOption, choice: BaneChoice, family: FamilyRow)
     damage: figures.damage,
     error: figures.error,
     bonus: figures.bonus,
+    winRound: figures.winRound,
+    winShare: figures.winShare,
     flip: figures.flip,
     support: option.support.map(strip),
     attacker: choice === "none" ? strip(option.attacker) : option.attacker,
@@ -608,7 +622,7 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
             {option.banePair ? <BanePairTag /> : null}
           </h3>
           <p className="text-sm font-bold text-chrome">
-            {`${millions(option.damage)}* room damage, all four parties (about ${millions(option.damage / 4)} from one party) · Team Bonus ×${option.bonus.toFixed(1)}`}
+            {`${millions(option.damage)}* room damage, all four parties (about ${millions(option.damage / 4)} from one party)${winText(option)} · Team Bonus ×${option.bonus.toFixed(1)}`}
           </p>
           {SHOW_SWITCH && option.flip ? (
             <p className="mt-1 text-sm font-extrabold text-chrome">{`Support tactic: ${flipText(option.flip.from)}.`}</p>
@@ -1312,7 +1326,7 @@ function JointBattle() {
                         {option.banePair ? <BanePairTag /> : null}
                         {option.source ? <SourceTag /> : null}
                       </span>
-                      <span className="block text-xs font-bold opacity-80">{`${millions(option.damage)}* room damage${option.source ? " · full team" : ""}`}</span>
+                      <span className="block text-xs font-bold opacity-80">{`${millions(option.damage)}* room damage${winText(option, true)}${option.source ? " · full team" : ""}`}</span>
                     </span>
                   </button>
                 );
@@ -1397,6 +1411,9 @@ function JointBattle() {
 
           <p className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-xs leading-relaxed text-chrome">
             {`These come from the battle simulator: a room of four copies of the party over ${DATA.rounds} rounds, ${DATA.seeds} runs each. `}
+            {current.options.some((o) => o.winShare != null)
+              ? "The boss refills when he falls so every team plays all 10 rounds; \"wins in round N\" is the median round the room first deals his full HP. A real room mixes different parties, so it wins sooner or later than that. "
+              : ""}
             {current.code ? (
               <>
                 The online boss is not in the game files, so the simulator plays the Category S arena boss with this

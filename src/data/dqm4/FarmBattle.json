@@ -6,10 +6,10 @@
   "turnOrder": "steps",
   "chanceColumn": "network",
   "rules": "retail",
-  "burst": 54421,
-  "error": 474,
-  "bonus": 3.03,
-  "partyMp": 5786,
+  "burst": 29505,
+  "error": 108,
+  "bonus": 2.54,
+  "partyMp": 5820,
   "burster": {
     "id": "gangleclaw",
     "size": "S",
@@ -38,11 +38,32 @@
         "wisdom": 5
       },
       "family": "Nature",
-      "parent": "Dragon",
-      "grandparents": [
-        "Beast",
-        "Demon"
-      ],
+      "tree": {
+        "parents": [
+          {
+            "family": "Nature",
+            "id": "gangleclaw"
+          },
+          {
+            "family": "Dragon"
+          }
+        ],
+        "grandparents": [
+          {
+            "family": "Nature",
+            "id": "gangleclaw"
+          },
+          {
+            "family": "Beast"
+          },
+          {
+            "family": "Dragon"
+          },
+          {
+            "family": "Demon"
+          }
+        ]
+      },
       "stats": {
         "hp": 1428,
         "mp": 1320
@@ -78,11 +99,32 @@
           "wisdom": 5
         },
         "family": "Slime",
-        "parent": "Demon",
-        "grandparents": [
-          "Beast",
-          "Dragon"
-        ],
+        "tree": {
+          "parents": [
+            {
+              "family": "Slime",
+              "id": "jester-slime"
+            },
+            {
+              "family": "Demon"
+            }
+          ],
+          "grandparents": [
+            {
+              "family": "Slime",
+              "id": "jester-slime"
+            },
+            {
+              "family": "Beast"
+            },
+            {
+              "family": "Demon"
+            },
+            {
+              "family": "Dragon"
+            }
+          ]
+        },
         "stats": {
           "hp": 1355,
           "mp": 1585
@@ -104,27 +146,50 @@
         "自動MP回復",
         "自動HP回復"
       ],
-      "hp": 1329,
-      "mp": 1376,
+      "hp": 1370,
+      "mp": 1397,
       "lineage": {
         "target": "mp",
         "values": {
-          "hp": 6,
-          "mp": 7,
-          "attack": 7,
-          "defence": 6,
-          "agility": 5,
-          "wisdom": 5
+          "hp": 8,
+          "mp": 10,
+          "attack": 6,
+          "defence": 4,
+          "agility": 6,
+          "wisdom": 2
         },
         "family": "???",
-        "parent": "Beast",
-        "grandparents": [
-          "Demon",
-          "Dragon"
-        ],
+        "tree": {
+          "parents": [
+            {
+              "family": "Dragon",
+              "id": "indignus"
+            },
+            {
+              "family": "Undead",
+              "id": "tyriant"
+            }
+          ],
+          "grandparents": [
+            {
+              "family": "Dragon",
+              "id": "indignus"
+            },
+            {
+              "family": "Beast"
+            },
+            {
+              "family": "Undead",
+              "id": "tyriant"
+            },
+            {
+              "family": "Demon"
+            }
+          ]
+        },
         "stats": {
-          "hp": 1329,
-          "mp": 1376
+          "hp": 1370,
+          "mp": 1397
         }
       }
     },
@@ -156,11 +221,32 @@
           "wisdom": 2
         },
         "family": "Demon",
-        "parent": "Beast",
-        "grandparents": [
-          "Dragon",
-          "Undead"
-        ],
+        "tree": {
+          "parents": [
+            {
+              "family": "Demon",
+              "id": "the-time-being"
+            },
+            {
+              "family": "Beast"
+            }
+          ],
+          "grandparents": [
+            {
+              "family": "Demon",
+              "id": "the-time-being"
+            },
+            {
+              "family": "Dragon"
+            },
+            {
+              "family": "Beast"
+            },
+            {
+              "family": "Undead"
+            }
+          ]
+        },
         "stats": {
           "hp": 1249,
           "mp": 1518
@@ -169,6 +255,68 @@
     }
   ],
   "ranking": [
+    {
+      "id": "the-time-being",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "慈愛",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "自動HP回復"
+      ],
+      "hp": 1249,
+      "mp": 1518,
+      "rank": 1,
+      "burst": 29856,
+      "lineage": {
+        "target": "mp",
+        "values": {
+          "hp": 4,
+          "mp": 10,
+          "attack": 6,
+          "defence": 8,
+          "agility": 6,
+          "wisdom": 2
+        },
+        "family": "Demon",
+        "tree": {
+          "parents": [
+            {
+              "family": "Demon",
+              "id": "the-time-being"
+            },
+            {
+              "family": "Beast"
+            }
+          ],
+          "grandparents": [
+            {
+              "family": "Demon",
+              "id": "the-time-being"
+            },
+            {
+              "family": "Dragon"
+            },
+            {
+              "family": "Beast"
+            },
+            {
+              "family": "Undead"
+            }
+          ]
+        },
+        "stats": {
+          "hp": 1249,
+          "mp": 1518
+        }
+      }
+    },
     {
       "id": "jester-slime",
       "size": "S",
@@ -186,8 +334,8 @@
       ],
       "hp": 1355,
       "mp": 1585,
-      "rank": 1,
-      "burst": 54421,
+      "rank": 2,
+      "burst": 29775,
       "lineage": {
         "target": "mp",
         "values": {
@@ -199,14 +347,97 @@
           "wisdom": 5
         },
         "family": "Slime",
-        "parent": "Demon",
-        "grandparents": [
-          "Beast",
-          "Dragon"
-        ],
+        "tree": {
+          "parents": [
+            {
+              "family": "Slime",
+              "id": "jester-slime"
+            },
+            {
+              "family": "Demon"
+            }
+          ],
+          "grandparents": [
+            {
+              "family": "Slime",
+              "id": "jester-slime"
+            },
+            {
+              "family": "Beast"
+            },
+            {
+              "family": "Demon"
+            },
+            {
+              "family": "Dragon"
+            }
+          ]
+        },
         "stats": {
           "hp": 1355,
           "mp": 1585
+        }
+      }
+    },
+    {
+      "id": "metal-king-slime",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "魔の手",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "弱体化ブレイク小"
+      ],
+      "hp": 348,
+      "mp": 1545,
+      "rank": 3,
+      "burst": 29510,
+      "lineage": {
+        "target": "mp",
+        "values": {
+          "hp": 6,
+          "mp": 7,
+          "attack": 6,
+          "defence": 6,
+          "agility": 6,
+          "wisdom": 5
+        },
+        "family": "Slime",
+        "tree": {
+          "parents": [
+            {
+              "family": "Slime",
+              "id": "metal-king-slime"
+            },
+            {
+              "family": "Demon"
+            }
+          ],
+          "grandparents": [
+            {
+              "family": "Slime",
+              "id": "metal-king-slime"
+            },
+            {
+              "family": "Beast"
+            },
+            {
+              "family": "Demon"
+            },
+            {
+              "family": "Dragon"
+            }
+          ]
+        },
+        "stats": {
+          "hp": 348,
+          "mp": 1545
         }
       }
     },
@@ -225,111 +456,52 @@
         "自動MP回復",
         "自動HP回復"
       ],
-      "hp": 1329,
-      "mp": 1376,
-      "rank": 2,
-      "burst": 54421,
+      "hp": 1370,
+      "mp": 1397,
+      "rank": 4,
+      "burst": 29505,
       "lineage": {
         "target": "mp",
         "values": {
-          "hp": 6,
-          "mp": 7,
-          "attack": 7,
-          "defence": 6,
-          "agility": 5,
-          "wisdom": 5
+          "hp": 8,
+          "mp": 10,
+          "attack": 6,
+          "defence": 4,
+          "agility": 6,
+          "wisdom": 2
         },
         "family": "???",
-        "parent": "Beast",
-        "grandparents": [
-          "Demon",
-          "Dragon"
-        ],
-        "stats": {
-          "hp": 1329,
-          "mp": 1376
-        }
-      }
-    },
-    {
-      "id": "the-time-being",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "慈愛",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "自動HP回復"
-      ],
-      "hp": 1249,
-      "mp": 1518,
-      "rank": 3,
-      "burst": 54421,
-      "lineage": {
-        "target": "mp",
-        "values": {
-          "hp": 4,
-          "mp": 10,
-          "attack": 6,
-          "defence": 8,
-          "agility": 6,
-          "wisdom": 2
+        "tree": {
+          "parents": [
+            {
+              "family": "Dragon",
+              "id": "indignus"
+            },
+            {
+              "family": "Undead",
+              "id": "tyriant"
+            }
+          ],
+          "grandparents": [
+            {
+              "family": "Dragon",
+              "id": "indignus"
+            },
+            {
+              "family": "Beast"
+            },
+            {
+              "family": "Undead",
+              "id": "tyriant"
+            },
+            {
+              "family": "Demon"
+            }
+          ]
         },
-        "family": "Demon",
-        "parent": "Beast",
-        "grandparents": [
-          "Dragon",
-          "Undead"
-        ],
         "stats": {
-          "hp": 1249,
-          "mp": 1518
-        }
-      }
-    },
-    {
-      "id": "gracos",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "賢者",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "自動HP回復"
-      ],
-      "hp": 1264,
-      "mp": 1323,
-      "rank": 4,
-      "burst": 54291,
-      "lineage": {
-        "target": "mp",
-        "values": {
-          "hp": 4,
-          "mp": 10,
-          "attack": 6,
-          "defence": 8,
-          "agility": 6,
-          "wisdom": 2
-        },
-        "family": "Demon",
-        "parent": "Beast",
-        "grandparents": [
-          "Dragon",
-          "Undead"
-        ],
-        "stats": {
-          "hp": 1264,
-          "mp": 1323
+          "hp": 1370,
+          "mp": 1397
         }
       }
     },
@@ -351,7 +523,7 @@
       "hp": 1283,
       "mp": 1343,
       "rank": 5,
-      "burst": 53990,
+      "burst": 29187,
       "lineage": {
         "target": "mp",
         "values": {
@@ -363,11 +535,32 @@
           "wisdom": 2
         },
         "family": "Demon",
-        "parent": "Beast",
-        "grandparents": [
-          "Dragon",
-          "Undead"
-        ],
+        "tree": {
+          "parents": [
+            {
+              "family": "Demon",
+              "id": "belial"
+            },
+            {
+              "family": "Beast"
+            }
+          ],
+          "grandparents": [
+            {
+              "family": "Demon",
+              "id": "belial"
+            },
+            {
+              "family": "Dragon"
+            },
+            {
+              "family": "Beast"
+            },
+            {
+              "family": "Undead"
+            }
+          ]
+        },
         "stats": {
           "hp": 1283,
           "mp": 1343
@@ -375,48 +568,7 @@
       }
     },
     {
-      "id": "phoenix",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "賢者",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "自動HP回復"
-      ],
-      "hp": 1271,
-      "mp": 1337,
-      "rank": 6,
-      "burst": 53983,
-      "lineage": {
-        "target": "mp",
-        "values": {
-          "hp": 5,
-          "mp": 7,
-          "attack": 6,
-          "defence": 7,
-          "agility": 6,
-          "wisdom": 5
-        },
-        "family": "Nature",
-        "parent": "Dragon",
-        "grandparents": [
-          "Beast",
-          "Demon"
-        ],
-        "stats": {
-          "hp": 1271,
-          "mp": 1337
-        }
-      }
-    },
-    {
-      "id": "metal-king-slime",
+      "id": "the-darkling",
       "size": "S",
       "innate": false,
       "skills": [
@@ -430,420 +582,10 @@
         "自動MP回復",
         "弱体化ブレイク小"
       ],
-      "hp": 348,
-      "mp": 1545,
-      "rank": 7,
-      "burst": 53966,
-      "lineage": {
-        "target": "mp",
-        "values": {
-          "hp": 6,
-          "mp": 7,
-          "attack": 6,
-          "defence": 6,
-          "agility": 6,
-          "wisdom": 5
-        },
-        "family": "Slime",
-        "parent": "Demon",
-        "grandparents": [
-          "Beast",
-          "Dragon"
-        ],
-        "stats": {
-          "hp": 348,
-          "mp": 1545
-        }
-      }
-    },
-    {
-      "id": "overkilling-machine",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "賢者",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "自動HP回復"
-      ],
-      "hp": 1214,
-      "mp": 1307,
-      "rank": 8,
-      "burst": 53883,
-      "lineage": {
-        "target": "mp",
-        "values": {
-          "hp": 5,
-          "mp": 7,
-          "attack": 6,
-          "defence": 7,
-          "agility": 6,
-          "wisdom": 5
-        },
-        "family": "Material",
-        "parent": "Undead",
-        "grandparents": [
-          "Beast",
-          "Demon"
-        ],
-        "stats": {
-          "hp": 1214,
-          "mp": 1307
-        }
-      }
-    },
-    {
-      "id": "uberkilling-machine",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "賢者",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "自動HP回復"
-      ],
-      "hp": 1227,
-      "mp": 1254,
-      "rank": 9,
-      "burst": 53777,
-      "lineage": {
-        "target": "mp",
-        "values": {
-          "hp": 5,
-          "mp": 7,
-          "attack": 6,
-          "defence": 7,
-          "agility": 6,
-          "wisdom": 5
-        },
-        "family": "Material",
-        "parent": "Undead",
-        "grandparents": [
-          "Beast",
-          "Demon"
-        ],
-        "stats": {
-          "hp": 1227,
-          "mp": 1254
-        }
-      }
-    },
-    {
-      "id": "frighturn",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "賢者",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "自動HP回復"
-      ],
-      "hp": 1286,
-      "mp": 1307,
-      "rank": 10,
-      "burst": 53729,
-      "lineage": {
-        "target": "mp",
-        "values": {
-          "hp": 5,
-          "mp": 7,
-          "attack": 6,
-          "defence": 7,
-          "agility": 6,
-          "wisdom": 5
-        },
-        "family": "Material",
-        "parent": "Undead",
-        "grandparents": [
-          "Beast",
-          "Demon"
-        ],
-        "stats": {
-          "hp": 1286,
-          "mp": 1307
-        }
-      }
-    },
-    {
-      "id": "dark-sabrecat",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "賢者",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "自動HP回復"
-      ],
-      "hp": 1263,
-      "mp": 1198,
-      "rank": 11,
-      "burst": 53649,
-      "lineage": {
-        "target": "mp",
-        "values": {
-          "hp": 4,
-          "mp": 10,
-          "attack": 6,
-          "defence": 8,
-          "agility": 6,
-          "wisdom": 2
-        },
-        "family": "Beast",
-        "parent": "Demon",
-        "grandparents": [
-          "Dragon",
-          "Undead"
-        ],
-        "stats": {
-          "hp": 1263,
-          "mp": 1198
-        }
-      }
-    },
-    {
-      "id": "murdaw",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "賢者",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "自動HP回復"
-      ],
-      "hp": 1368,
-      "mp": 1305,
-      "rank": 12,
-      "burst": 53548,
-      "lineage": {
-        "target": "mp",
-        "values": {
-          "hp": 6,
-          "mp": 7,
-          "attack": 7,
-          "defence": 6,
-          "agility": 5,
-          "wisdom": 5
-        },
-        "family": "???",
-        "parent": "Beast",
-        "grandparents": [
-          "Demon",
-          "Dragon"
-        ],
-        "stats": {
-          "hp": 1368,
-          "mp": 1305
-        }
-      }
-    },
-    {
-      "id": "skullrider",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "賢者",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "自動HP回復"
-      ],
-      "hp": 1268,
-      "mp": 1283,
-      "rank": 13,
-      "burst": 53546,
-      "lineage": {
-        "target": "mp",
-        "values": {
-          "hp": 6,
-          "mp": 10,
-          "attack": 4,
-          "defence": 6,
-          "agility": 8,
-          "wisdom": 2
-        },
-        "family": "Undead",
-        "parent": "Beast",
-        "grandparents": [
-          "Demon",
-          "Dragon"
-        ],
-        "stats": {
-          "hp": 1268,
-          "mp": 1283
-        }
-      }
-    },
-    {
-      "id": "slime-knight",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "賢者",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "自動HP回復"
-      ],
-      "hp": 1204,
-      "mp": 1272,
-      "rank": 14,
-      "burst": 53441,
-      "lineage": {
-        "target": "mp",
-        "values": {
-          "hp": 6,
-          "mp": 7,
-          "attack": 6,
-          "defence": 6,
-          "agility": 6,
-          "wisdom": 5
-        },
-        "family": "Slime",
-        "parent": "Demon",
-        "grandparents": [
-          "Beast",
-          "Dragon"
-        ],
-        "stats": {
-          "hp": 1204,
-          "mp": 1272
-        }
-      }
-    },
-    {
-      "id": "equinox",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "賢者",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "自動HP回復"
-      ],
-      "hp": 1245,
-      "mp": 1313,
-      "rank": 15,
-      "burst": 53347,
-      "lineage": {
-        "target": "mp",
-        "values": {
-          "hp": 4,
-          "mp": 10,
-          "attack": 6,
-          "defence": 8,
-          "agility": 6,
-          "wisdom": 2
-        },
-        "family": "Beast",
-        "parent": "Demon",
-        "grandparents": [
-          "Dragon",
-          "Undead"
-        ],
-        "stats": {
-          "hp": 1245,
-          "mp": 1313
-        }
-      }
-    },
-    {
-      "id": "bone-baron",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "賢者",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "自動HP回復"
-      ],
-      "hp": 1287,
-      "mp": 1278,
-      "rank": 16,
-      "burst": 53343,
-      "lineage": {
-        "target": "mp",
-        "values": {
-          "hp": 6,
-          "mp": 10,
-          "attack": 4,
-          "defence": 6,
-          "agility": 8,
-          "wisdom": 2
-        },
-        "family": "Undead",
-        "parent": "Beast",
-        "grandparents": [
-          "Demon",
-          "Dragon"
-        ],
-        "stats": {
-          "hp": 1287,
-          "mp": 1278
-        }
-      }
-    },
-    {
-      "id": "lieutenant-goresby-purrvis",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "賢者",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "自動HP回復"
-      ],
-      "hp": 1113,
-      "mp": 1302,
-      "rank": 17,
-      "burst": 53323,
+      "hp": 1266,
+      "mp": 1594,
+      "rank": 6,
+      "burst": 29179,
       "lineage": {
         "target": "mp",
         "values": {
@@ -855,342 +597,35 @@
           "wisdom": 2
         },
         "family": "Demon",
-        "parent": "Beast",
-        "grandparents": [
-          "Dragon",
-          "Undead"
-        ],
-        "stats": {
-          "hp": 1113,
-          "mp": 1302
-        }
-      }
-    },
-    {
-      "id": "slaughtomaton",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "賢者",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "自動HP回復"
-      ],
-      "hp": 1368,
-      "mp": 1258,
-      "rank": 18,
-      "burst": 53296,
-      "lineage": {
-        "target": "mp",
-        "values": {
-          "hp": 5,
-          "mp": 7,
-          "attack": 6,
-          "defence": 7,
-          "agility": 6,
-          "wisdom": 5
+        "tree": {
+          "parents": [
+            {
+              "family": "Demon",
+              "id": "the-darkling"
+            },
+            {
+              "family": "Beast"
+            }
+          ],
+          "grandparents": [
+            {
+              "family": "Demon",
+              "id": "the-darkling"
+            },
+            {
+              "family": "Dragon"
+            },
+            {
+              "family": "Beast"
+            },
+            {
+              "family": "Undead"
+            }
+          ]
         },
-        "family": "Material",
-        "parent": "Undead",
-        "grandparents": [
-          "Beast",
-          "Demon"
-        ],
         "stats": {
-          "hp": 1368,
-          "mp": 1258
-        }
-      }
-    },
-    {
-      "id": "corvus",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "賢者",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "自動HP回復"
-      ],
-      "hp": 1368,
-      "mp": 1225,
-      "rank": 19,
-      "burst": 53286,
-      "lineage": {
-        "target": "mp",
-        "values": {
-          "hp": 6,
-          "mp": 7,
-          "attack": 7,
-          "defence": 6,
-          "agility": 5,
-          "wisdom": 5
-        },
-        "family": "???",
-        "parent": "Beast",
-        "grandparents": [
-          "Demon",
-          "Dragon"
-        ],
-        "stats": {
-          "hp": 1368,
-          "mp": 1225
-        }
-      }
-    },
-    {
-      "id": "tyriant",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "賢者",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "自動HP回復"
-      ],
-      "hp": 1287,
-      "mp": 1292,
-      "rank": 20,
-      "burst": 53283,
-      "lineage": {
-        "target": "mp",
-        "values": {
-          "hp": 6,
-          "mp": 10,
-          "attack": 4,
-          "defence": 6,
-          "agility": 8,
-          "wisdom": 2
-        },
-        "family": "Undead",
-        "parent": "Beast",
-        "grandparents": [
-          "Demon",
-          "Dragon"
-        ],
-        "stats": {
-          "hp": 1287,
-          "mp": 1292
-        }
-      }
-    },
-    {
-      "id": "demon-at-arms",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "賢者",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "自動HP回復"
-      ],
-      "hp": 1278,
-      "mp": 1258,
-      "rank": 21,
-      "burst": 53237,
-      "lineage": {
-        "target": "mp",
-        "values": {
-          "hp": 6,
-          "mp": 10,
-          "attack": 4,
-          "defence": 6,
-          "agility": 8,
-          "wisdom": 2
-        },
-        "family": "Undead",
-        "parent": "Beast",
-        "grandparents": [
-          "Demon",
-          "Dragon"
-        ],
-        "stats": {
-          "hp": 1278,
-          "mp": 1258
-        }
-      }
-    },
-    {
-      "id": "night-knight",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "賢者",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "自動HP回復"
-      ],
-      "hp": 1307,
-      "mp": 1261,
-      "rank": 22,
-      "burst": 53232,
-      "lineage": {
-        "target": "mp",
-        "values": {
-          "hp": 6,
-          "mp": 10,
-          "attack": 4,
-          "defence": 6,
-          "agility": 8,
-          "wisdom": 2
-        },
-        "family": "Undead",
-        "parent": "Beast",
-        "grandparents": [
-          "Demon",
-          "Dragon"
-        ],
-        "stats": {
-          "hp": 1307,
-          "mp": 1261
-        }
-      }
-    },
-    {
-      "id": "liquid-metal-slime",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "魔の手",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "弱体化ブレイク小"
-      ],
-      "hp": 334,
-      "mp": 1543,
-      "rank": 23,
-      "burst": 53211,
-      "lineage": {
-        "target": "mp",
-        "values": {
-          "hp": 6,
-          "mp": 7,
-          "attack": 6,
-          "defence": 6,
-          "agility": 6,
-          "wisdom": 5
-        },
-        "family": "Slime",
-        "parent": "Demon",
-        "grandparents": [
-          "Beast",
-          "Dragon"
-        ],
-        "stats": {
-          "hp": 334,
-          "mp": 1543
-        }
-      }
-    },
-    {
-      "id": "serket",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "賢者",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "自動HP回復"
-      ],
-      "hp": 1247,
-      "mp": 1268,
-      "rank": 24,
-      "burst": 53168,
-      "lineage": {
-        "target": "mp",
-        "values": {
-          "hp": 5,
-          "mp": 7,
-          "attack": 6,
-          "defence": 7,
-          "agility": 6,
-          "wisdom": 5
-        },
-        "family": "Nature",
-        "parent": "Dragon",
-        "grandparents": [
-          "Beast",
-          "Demon"
-        ],
-        "stats": {
-          "hp": 1247,
-          "mp": 1268
-        }
-      }
-    },
-    {
-      "id": "the-winter-queen",
-      "size": "S",
-      "innate": false,
-      "skills": [
-        "賢者",
-        "MPアップ４",
-        "MPアップ３"
-      ],
-      "personality": "Visionary",
-      "accessory": "crown-of-magic",
-      "accessoryTraits": [
-        "自動MP回復",
-        "自動HP回復"
-      ],
-      "hp": 1396,
-      "mp": 1248,
-      "rank": 25,
-      "burst": 53135,
-      "lineage": {
-        "target": "mp",
-        "values": {
-          "hp": 5,
-          "mp": 7,
-          "attack": 6,
-          "defence": 7,
-          "agility": 6,
-          "wisdom": 5
-        },
-        "family": "Material",
-        "parent": "Undead",
-        "grandparents": [
-          "Beast",
-          "Demon"
-        ],
-        "stats": {
-          "hp": 1396,
-          "mp": 1248
+          "hp": 1266,
+          "mp": 1594
         }
       }
     },
@@ -1211,8 +646,8 @@
       ],
       "hp": 290,
       "mp": 1617,
-      "rank": 29,
-      "burst": 53086,
+      "rank": 7,
+      "burst": 29159,
       "lineage": {
         "target": "mp",
         "values": {
@@ -1224,11 +659,32 @@
           "wisdom": 5
         },
         "family": "Slime",
-        "parent": "Demon",
-        "grandparents": [
-          "Beast",
-          "Dragon"
-        ],
+        "tree": {
+          "parents": [
+            {
+              "family": "Slime",
+              "id": "gem-slime"
+            },
+            {
+              "family": "Demon"
+            }
+          ],
+          "grandparents": [
+            {
+              "family": "Slime",
+              "id": "gem-slime"
+            },
+            {
+              "family": "Beast"
+            },
+            {
+              "family": "Demon"
+            },
+            {
+              "family": "Dragon"
+            }
+          ]
+        },
         "stats": {
           "hp": 290,
           "mp": 1617
@@ -1252,8 +708,8 @@
       ],
       "hp": 296,
       "mp": 1602,
-      "rank": 33,
-      "burst": 52984,
+      "rank": 8,
+      "burst": 29086,
       "lineage": {
         "target": "mp",
         "values": {
@@ -1265,11 +721,32 @@
           "wisdom": 5
         },
         "family": "Slime",
-        "parent": "Demon",
-        "grandparents": [
-          "Beast",
-          "Dragon"
-        ],
+        "tree": {
+          "parents": [
+            {
+              "family": "Slime",
+              "id": "metal-slime"
+            },
+            {
+              "family": "Demon"
+            }
+          ],
+          "grandparents": [
+            {
+              "family": "Slime",
+              "id": "metal-slime"
+            },
+            {
+              "family": "Beast"
+            },
+            {
+              "family": "Demon"
+            },
+            {
+              "family": "Dragon"
+            }
+          ]
+        },
         "stats": {
           "hp": 296,
           "mp": 1602
@@ -1277,7 +754,751 @@
       }
     },
     {
-      "id": "the-darkling",
+      "id": "gracos",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "自動HP回復"
+      ],
+      "hp": 1264,
+      "mp": 1323,
+      "rank": 9,
+      "burst": 29081,
+      "lineage": {
+        "target": "mp",
+        "values": {
+          "hp": 4,
+          "mp": 10,
+          "attack": 6,
+          "defence": 8,
+          "agility": 6,
+          "wisdom": 2
+        },
+        "family": "Demon",
+        "tree": {
+          "parents": [
+            {
+              "family": "Demon",
+              "id": "gracos"
+            },
+            {
+              "family": "Beast"
+            }
+          ],
+          "grandparents": [
+            {
+              "family": "Demon",
+              "id": "gracos"
+            },
+            {
+              "family": "Dragon"
+            },
+            {
+              "family": "Beast"
+            },
+            {
+              "family": "Undead"
+            }
+          ]
+        },
+        "stats": {
+          "hp": 1264,
+          "mp": 1323
+        }
+      }
+    },
+    {
+      "id": "phoenix",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "自動HP回復"
+      ],
+      "hp": 1271,
+      "mp": 1337,
+      "rank": 10,
+      "burst": 29016,
+      "lineage": {
+        "target": "mp",
+        "values": {
+          "hp": 5,
+          "mp": 7,
+          "attack": 6,
+          "defence": 7,
+          "agility": 6,
+          "wisdom": 5
+        },
+        "family": "Nature",
+        "tree": {
+          "parents": [
+            {
+              "family": "Nature",
+              "id": "phoenix"
+            },
+            {
+              "family": "Dragon"
+            }
+          ],
+          "grandparents": [
+            {
+              "family": "Nature",
+              "id": "phoenix"
+            },
+            {
+              "family": "Beast"
+            },
+            {
+              "family": "Dragon"
+            },
+            {
+              "family": "Demon"
+            }
+          ]
+        },
+        "stats": {
+          "hp": 1271,
+          "mp": 1337
+        }
+      }
+    },
+    {
+      "id": "equinox",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "自動HP回復"
+      ],
+      "hp": 1245,
+      "mp": 1313,
+      "rank": 11,
+      "burst": 29005,
+      "lineage": {
+        "target": "mp",
+        "values": {
+          "hp": 4,
+          "mp": 10,
+          "attack": 6,
+          "defence": 8,
+          "agility": 6,
+          "wisdom": 2
+        },
+        "family": "Beast",
+        "tree": {
+          "parents": [
+            {
+              "family": "Beast",
+              "id": "equinox"
+            },
+            {
+              "family": "Demon"
+            }
+          ],
+          "grandparents": [
+            {
+              "family": "Beast",
+              "id": "equinox"
+            },
+            {
+              "family": "Dragon"
+            },
+            {
+              "family": "Demon"
+            },
+            {
+              "family": "Undead"
+            }
+          ]
+        },
+        "stats": {
+          "hp": 1245,
+          "mp": 1313
+        }
+      }
+    },
+    {
+      "id": "murdaw",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "自動HP回復"
+      ],
+      "hp": 1368,
+      "mp": 1305,
+      "rank": 12,
+      "burst": 28999,
+      "lineage": {
+        "target": "mp",
+        "values": {
+          "hp": 6,
+          "mp": 7,
+          "attack": 7,
+          "defence": 6,
+          "agility": 5,
+          "wisdom": 5
+        },
+        "family": "???",
+        "tree": {
+          "parents": [
+            {
+              "family": "???",
+              "id": "murdaw"
+            },
+            {
+              "family": "Beast"
+            }
+          ],
+          "grandparents": [
+            {
+              "family": "???",
+              "id": "murdaw"
+            },
+            {
+              "family": "Demon"
+            },
+            {
+              "family": "Beast"
+            },
+            {
+              "family": "Dragon"
+            }
+          ]
+        },
+        "stats": {
+          "hp": 1368,
+          "mp": 1305
+        }
+      }
+    },
+    {
+      "id": "frighturn",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "自動HP回復"
+      ],
+      "hp": 1286,
+      "mp": 1307,
+      "rank": 13,
+      "burst": 28992,
+      "lineage": {
+        "target": "mp",
+        "values": {
+          "hp": 5,
+          "mp": 7,
+          "attack": 6,
+          "defence": 7,
+          "agility": 6,
+          "wisdom": 5
+        },
+        "family": "Material",
+        "tree": {
+          "parents": [
+            {
+              "family": "Material",
+              "id": "frighturn"
+            },
+            {
+              "family": "Undead"
+            }
+          ],
+          "grandparents": [
+            {
+              "family": "Material",
+              "id": "frighturn"
+            },
+            {
+              "family": "Beast"
+            },
+            {
+              "family": "Undead"
+            },
+            {
+              "family": "Demon"
+            }
+          ]
+        },
+        "stats": {
+          "hp": 1286,
+          "mp": 1307
+        }
+      }
+    },
+    {
+      "id": "lieutenant-goresby-purrvis",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "自動HP回復"
+      ],
+      "hp": 1113,
+      "mp": 1302,
+      "rank": 14,
+      "burst": 28887,
+      "lineage": {
+        "target": "mp",
+        "values": {
+          "hp": 4,
+          "mp": 10,
+          "attack": 6,
+          "defence": 8,
+          "agility": 6,
+          "wisdom": 2
+        },
+        "family": "Demon",
+        "tree": {
+          "parents": [
+            {
+              "family": "Demon",
+              "id": "lieutenant-goresby-purrvis"
+            },
+            {
+              "family": "Beast"
+            }
+          ],
+          "grandparents": [
+            {
+              "family": "Demon",
+              "id": "lieutenant-goresby-purrvis"
+            },
+            {
+              "family": "Dragon"
+            },
+            {
+              "family": "Beast"
+            },
+            {
+              "family": "Undead"
+            }
+          ]
+        },
+        "stats": {
+          "hp": 1113,
+          "mp": 1302
+        }
+      }
+    },
+    {
+      "id": "tyriant",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "自動HP回復"
+      ],
+      "hp": 1287,
+      "mp": 1292,
+      "rank": 15,
+      "burst": 28885,
+      "lineage": {
+        "target": "mp",
+        "values": {
+          "hp": 6,
+          "mp": 10,
+          "attack": 4,
+          "defence": 6,
+          "agility": 8,
+          "wisdom": 2
+        },
+        "family": "Undead",
+        "tree": {
+          "parents": [
+            {
+              "family": "Undead",
+              "id": "tyriant"
+            },
+            {
+              "family": "Beast"
+            }
+          ],
+          "grandparents": [
+            {
+              "family": "Undead",
+              "id": "tyriant"
+            },
+            {
+              "family": "Demon"
+            },
+            {
+              "family": "Beast"
+            },
+            {
+              "family": "Dragon"
+            }
+          ]
+        },
+        "stats": {
+          "hp": 1287,
+          "mp": 1292
+        }
+      }
+    },
+    {
+      "id": "bone-baron",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "自動HP回復"
+      ],
+      "hp": 1287,
+      "mp": 1278,
+      "rank": 16,
+      "burst": 28865,
+      "lineage": {
+        "target": "mp",
+        "values": {
+          "hp": 6,
+          "mp": 10,
+          "attack": 4,
+          "defence": 6,
+          "agility": 8,
+          "wisdom": 2
+        },
+        "family": "Undead",
+        "tree": {
+          "parents": [
+            {
+              "family": "Undead",
+              "id": "bone-baron"
+            },
+            {
+              "family": "Beast"
+            }
+          ],
+          "grandparents": [
+            {
+              "family": "Undead",
+              "id": "bone-baron"
+            },
+            {
+              "family": "Demon"
+            },
+            {
+              "family": "Beast"
+            },
+            {
+              "family": "Dragon"
+            }
+          ]
+        },
+        "stats": {
+          "hp": 1287,
+          "mp": 1278
+        }
+      }
+    },
+    {
+      "id": "skullrider",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "自動HP回復"
+      ],
+      "hp": 1268,
+      "mp": 1283,
+      "rank": 17,
+      "burst": 28857,
+      "lineage": {
+        "target": "mp",
+        "values": {
+          "hp": 6,
+          "mp": 10,
+          "attack": 4,
+          "defence": 6,
+          "agility": 8,
+          "wisdom": 2
+        },
+        "family": "Undead",
+        "tree": {
+          "parents": [
+            {
+              "family": "Undead",
+              "id": "skullrider"
+            },
+            {
+              "family": "Beast"
+            }
+          ],
+          "grandparents": [
+            {
+              "family": "Undead",
+              "id": "skullrider"
+            },
+            {
+              "family": "Demon"
+            },
+            {
+              "family": "Beast"
+            },
+            {
+              "family": "Dragon"
+            }
+          ]
+        },
+        "stats": {
+          "hp": 1268,
+          "mp": 1283
+        }
+      }
+    },
+    {
+      "id": "overkilling-machine",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "自動HP回復"
+      ],
+      "hp": 1214,
+      "mp": 1307,
+      "rank": 18,
+      "burst": 28833,
+      "lineage": {
+        "target": "mp",
+        "values": {
+          "hp": 5,
+          "mp": 7,
+          "attack": 6,
+          "defence": 7,
+          "agility": 6,
+          "wisdom": 5
+        },
+        "family": "Material",
+        "tree": {
+          "parents": [
+            {
+              "family": "Material",
+              "id": "overkilling-machine"
+            },
+            {
+              "family": "Undead"
+            }
+          ],
+          "grandparents": [
+            {
+              "family": "Material",
+              "id": "overkilling-machine"
+            },
+            {
+              "family": "Beast"
+            },
+            {
+              "family": "Undead"
+            },
+            {
+              "family": "Demon"
+            }
+          ]
+        },
+        "stats": {
+          "hp": 1214,
+          "mp": 1307
+        }
+      }
+    },
+    {
+      "id": "serket",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "自動HP回復"
+      ],
+      "hp": 1247,
+      "mp": 1268,
+      "rank": 19,
+      "burst": 28822,
+      "lineage": {
+        "target": "mp",
+        "values": {
+          "hp": 5,
+          "mp": 7,
+          "attack": 6,
+          "defence": 7,
+          "agility": 6,
+          "wisdom": 5
+        },
+        "family": "Nature",
+        "tree": {
+          "parents": [
+            {
+              "family": "Nature",
+              "id": "serket"
+            },
+            {
+              "family": "Dragon"
+            }
+          ],
+          "grandparents": [
+            {
+              "family": "Nature",
+              "id": "serket"
+            },
+            {
+              "family": "Beast"
+            },
+            {
+              "family": "Dragon"
+            },
+            {
+              "family": "Demon"
+            }
+          ]
+        },
+        "stats": {
+          "hp": 1247,
+          "mp": 1268
+        }
+      }
+    },
+    {
+      "id": "slime-knight",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "自動HP回復"
+      ],
+      "hp": 1204,
+      "mp": 1272,
+      "rank": 20,
+      "burst": 28802,
+      "lineage": {
+        "target": "mp",
+        "values": {
+          "hp": 6,
+          "mp": 7,
+          "attack": 6,
+          "defence": 6,
+          "agility": 6,
+          "wisdom": 5
+        },
+        "family": "Slime",
+        "tree": {
+          "parents": [
+            {
+              "family": "Slime",
+              "id": "slime-knight"
+            },
+            {
+              "family": "Demon"
+            }
+          ],
+          "grandparents": [
+            {
+              "family": "Slime",
+              "id": "slime-knight"
+            },
+            {
+              "family": "Beast"
+            },
+            {
+              "family": "Demon"
+            },
+            {
+              "family": "Dragon"
+            }
+          ]
+        },
+        "stats": {
+          "hp": 1204,
+          "mp": 1272
+        }
+      }
+    },
+    {
+      "id": "liquid-metal-slime",
       "size": "S",
       "innate": false,
       "skills": [
@@ -1291,10 +1512,448 @@
         "自動MP回復",
         "弱体化ブレイク小"
       ],
-      "hp": 1266,
-      "mp": 1594,
-      "rank": 44,
-      "burst": 52568,
+      "hp": 334,
+      "mp": 1543,
+      "rank": 21,
+      "burst": 28796,
+      "lineage": {
+        "target": "mp",
+        "values": {
+          "hp": 6,
+          "mp": 7,
+          "attack": 6,
+          "defence": 6,
+          "agility": 6,
+          "wisdom": 5
+        },
+        "family": "Slime",
+        "tree": {
+          "parents": [
+            {
+              "family": "Slime",
+              "id": "liquid-metal-slime"
+            },
+            {
+              "family": "Demon"
+            }
+          ],
+          "grandparents": [
+            {
+              "family": "Slime",
+              "id": "liquid-metal-slime"
+            },
+            {
+              "family": "Beast"
+            },
+            {
+              "family": "Demon"
+            },
+            {
+              "family": "Dragon"
+            }
+          ]
+        },
+        "stats": {
+          "hp": 334,
+          "mp": 1543
+        }
+      }
+    },
+    {
+      "id": "uberkilling-machine",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "自動HP回復"
+      ],
+      "hp": 1227,
+      "mp": 1254,
+      "rank": 22,
+      "burst": 28791,
+      "lineage": {
+        "target": "mp",
+        "values": {
+          "hp": 5,
+          "mp": 7,
+          "attack": 6,
+          "defence": 7,
+          "agility": 6,
+          "wisdom": 5
+        },
+        "family": "Material",
+        "tree": {
+          "parents": [
+            {
+              "family": "Material",
+              "id": "uberkilling-machine"
+            },
+            {
+              "family": "Undead"
+            }
+          ],
+          "grandparents": [
+            {
+              "family": "Material",
+              "id": "uberkilling-machine"
+            },
+            {
+              "family": "Beast"
+            },
+            {
+              "family": "Undead"
+            },
+            {
+              "family": "Demon"
+            }
+          ]
+        },
+        "stats": {
+          "hp": 1227,
+          "mp": 1254
+        }
+      }
+    },
+    {
+      "id": "night-knight",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "自動HP回復"
+      ],
+      "hp": 1307,
+      "mp": 1261,
+      "rank": 23,
+      "burst": 28769,
+      "lineage": {
+        "target": "mp",
+        "values": {
+          "hp": 6,
+          "mp": 10,
+          "attack": 4,
+          "defence": 6,
+          "agility": 8,
+          "wisdom": 2
+        },
+        "family": "Undead",
+        "tree": {
+          "parents": [
+            {
+              "family": "Undead",
+              "id": "night-knight"
+            },
+            {
+              "family": "Beast"
+            }
+          ],
+          "grandparents": [
+            {
+              "family": "Undead",
+              "id": "night-knight"
+            },
+            {
+              "family": "Demon"
+            },
+            {
+              "family": "Beast"
+            },
+            {
+              "family": "Dragon"
+            }
+          ]
+        },
+        "stats": {
+          "hp": 1307,
+          "mp": 1261
+        }
+      }
+    },
+    {
+      "id": "demon-at-arms",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "自動HP回復"
+      ],
+      "hp": 1278,
+      "mp": 1258,
+      "rank": 24,
+      "burst": 28737,
+      "lineage": {
+        "target": "mp",
+        "values": {
+          "hp": 6,
+          "mp": 10,
+          "attack": 4,
+          "defence": 6,
+          "agility": 8,
+          "wisdom": 2
+        },
+        "family": "Undead",
+        "tree": {
+          "parents": [
+            {
+              "family": "Undead",
+              "id": "demon-at-arms"
+            },
+            {
+              "family": "Beast"
+            }
+          ],
+          "grandparents": [
+            {
+              "family": "Undead",
+              "id": "demon-at-arms"
+            },
+            {
+              "family": "Demon"
+            },
+            {
+              "family": "Beast"
+            },
+            {
+              "family": "Dragon"
+            }
+          ]
+        },
+        "stats": {
+          "hp": 1278,
+          "mp": 1258
+        }
+      }
+    },
+    {
+      "id": "slaughtomaton",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "自動HP回復"
+      ],
+      "hp": 1368,
+      "mp": 1258,
+      "rank": 25,
+      "burst": 28736,
+      "lineage": {
+        "target": "mp",
+        "values": {
+          "hp": 5,
+          "mp": 7,
+          "attack": 6,
+          "defence": 7,
+          "agility": 6,
+          "wisdom": 5
+        },
+        "family": "Material",
+        "tree": {
+          "parents": [
+            {
+              "family": "Material",
+              "id": "slaughtomaton"
+            },
+            {
+              "family": "Undead"
+            }
+          ],
+          "grandparents": [
+            {
+              "family": "Material",
+              "id": "slaughtomaton"
+            },
+            {
+              "family": "Beast"
+            },
+            {
+              "family": "Undead"
+            },
+            {
+              "family": "Demon"
+            }
+          ]
+        },
+        "stats": {
+          "hp": 1368,
+          "mp": 1258
+        }
+      }
+    },
+    {
+      "id": "the-winter-queen",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "自動HP回復"
+      ],
+      "hp": 1396,
+      "mp": 1248,
+      "rank": 26,
+      "burst": 28692,
+      "lineage": {
+        "target": "mp",
+        "values": {
+          "hp": 5,
+          "mp": 7,
+          "attack": 6,
+          "defence": 7,
+          "agility": 6,
+          "wisdom": 5
+        },
+        "family": "Material",
+        "tree": {
+          "parents": [
+            {
+              "family": "Material",
+              "id": "the-winter-queen"
+            },
+            {
+              "family": "Undead"
+            }
+          ],
+          "grandparents": [
+            {
+              "family": "Material",
+              "id": "the-winter-queen"
+            },
+            {
+              "family": "Beast"
+            },
+            {
+              "family": "Undead"
+            },
+            {
+              "family": "Demon"
+            }
+          ]
+        },
+        "stats": {
+          "hp": 1396,
+          "mp": 1248
+        }
+      }
+    },
+    {
+      "id": "corvus",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "自動HP回復"
+      ],
+      "hp": 1305,
+      "mp": 1229,
+      "rank": 27,
+      "burst": 28602,
+      "lineage": {
+        "target": "mp",
+        "values": {
+          "hp": 3,
+          "mp": 8,
+          "attack": 8,
+          "defence": 5,
+          "agility": 0,
+          "wisdom": 0
+        },
+        "family": "???",
+        "tree": {
+          "parents": [
+            {
+              "family": "Dragon",
+              "id": "barbarus"
+            },
+            {
+              "family": "Demon",
+              "id": "lieutenant-goreham-hogg"
+            }
+          ],
+          "grandparents": [
+            {
+              "family": "Dragon",
+              "id": "barbarus"
+            },
+            {
+              "family": "Demon",
+              "id": "lieutenant-goresby-purrvis"
+            },
+            {
+              "family": "Demon",
+              "id": "lieutenant-goreham-hogg"
+            },
+            {
+              "family": "Demon",
+              "id": "lieutenant-hootingham-gore"
+            }
+          ]
+        },
+        "stats": {
+          "hp": 1305,
+          "mp": 1229
+        }
+      }
+    },
+    {
+      "id": "dark-sabrecat",
+      "size": "S",
+      "innate": false,
+      "skills": [
+        "賢者",
+        "MPアップ４",
+        "MPアップ３"
+      ],
+      "personality": "Visionary",
+      "accessory": "crown-of-magic",
+      "accessoryTraits": [
+        "自動MP回復",
+        "自動HP回復"
+      ],
+      "hp": 1263,
+      "mp": 1198,
+      "rank": 28,
+      "burst": 28422,
       "lineage": {
         "target": "mp",
         "values": {
@@ -1305,15 +1964,36 @@
           "agility": 6,
           "wisdom": 2
         },
-        "family": "Demon",
-        "parent": "Beast",
-        "grandparents": [
-          "Dragon",
-          "Undead"
-        ],
+        "family": "Beast",
+        "tree": {
+          "parents": [
+            {
+              "family": "Beast",
+              "id": "dark-sabrecat"
+            },
+            {
+              "family": "Demon"
+            }
+          ],
+          "grandparents": [
+            {
+              "family": "Beast",
+              "id": "dark-sabrecat"
+            },
+            {
+              "family": "Dragon"
+            },
+            {
+              "family": "Demon"
+            },
+            {
+              "family": "Undead"
+            }
+          ]
+        },
         "stats": {
-          "hp": 1266,
-          "mp": 1594
+          "hp": 1263,
+          "mp": 1198
         }
       }
     },
@@ -1333,28 +2013,52 @@
         "自動HP回復"
       ],
       "hp": 1466,
-      "mp": 1407,
-      "rank": 62,
-      "burst": 51327,
+      "mp": 1415,
+      "rank": 29,
+      "burst": 28203,
       "lineage": {
         "target": "mp",
         "values": {
           "hp": 6,
-          "mp": 7,
-          "attack": 7,
+          "mp": 8,
+          "attack": 6,
           "defence": 6,
-          "agility": 5,
-          "wisdom": 5
+          "agility": 6,
+          "wisdom": 4
         },
         "family": "???",
-        "parent": "Beast",
-        "grandparents": [
-          "Demon",
-          "Dragon"
-        ],
+        "tree": {
+          "parents": [
+            {
+              "family": "Beast",
+              "id": "greater-platypink"
+            },
+            {
+              "family": "???",
+              "id": "klashmi"
+            }
+          ],
+          "grandparents": [
+            {
+              "family": "Beast",
+              "id": "greater-platypink"
+            },
+            {
+              "family": "Dragon"
+            },
+            {
+              "family": "Demon",
+              "id": "vampire-succubat"
+            },
+            {
+              "family": "Undead",
+              "id": "mariella"
+            }
+          ]
+        },
         "stats": {
           "hp": 1466,
-          "mp": 1407
+          "mp": 1415
         }
       }
     }
@@ -1390,27 +2094,48 @@
             "wisdom": 5
           },
           "family": "Nature",
-          "parent": "Dragon",
-          "grandparents": [
-            "Beast",
-            "Demon"
-          ],
+          "tree": {
+            "parents": [
+              {
+                "family": "Nature",
+                "id": "gangleclaw"
+              },
+              {
+                "family": "Dragon"
+              }
+            ],
+            "grandparents": [
+              {
+                "family": "Nature",
+                "id": "gangleclaw"
+              },
+              {
+                "family": "Beast"
+              },
+              {
+                "family": "Dragon"
+              },
+              {
+                "family": "Demon"
+              }
+            ]
+          },
           "stats": {
             "hp": 1428,
             "mp": 1320
           }
         }
       },
-      "burst": 118599,
-      "universal": 60791,
+      "burst": 116659,
+      "universal": 59555,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 101039
+          "burst": 102598
         },
         {
           "id": "bomboulder",
-          "burst": 92752
+          "burst": 96312
         }
       ],
       "turnOrder": "steps",
@@ -1452,27 +2177,48 @@
             "wisdom": 5
           },
           "family": "Nature",
-          "parent": "Dragon",
-          "grandparents": [
-            "Beast",
-            "Demon"
-          ],
+          "tree": {
+            "parents": [
+              {
+                "family": "Nature",
+                "id": "gangleclaw"
+              },
+              {
+                "family": "Dragon"
+              }
+            ],
+            "grandparents": [
+              {
+                "family": "Nature",
+                "id": "gangleclaw"
+              },
+              {
+                "family": "Beast"
+              },
+              {
+                "family": "Dragon"
+              },
+              {
+                "family": "Demon"
+              }
+            ]
+          },
           "stats": {
             "hp": 1428,
             "mp": 1320
           }
         }
       },
-      "burst": 118599,
-      "universal": 60791,
+      "burst": 120175,
+      "universal": 62356,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 101039
+          "burst": 102784
         },
         {
           "id": "bomboulder",
-          "burst": 92752
+          "burst": 98738
         }
       ],
       "turnOrder": "steps",
@@ -1514,27 +2260,48 @@
             "wisdom": 5
           },
           "family": "Nature",
-          "parent": "Dragon",
-          "grandparents": [
-            "Beast",
-            "Demon"
-          ],
+          "tree": {
+            "parents": [
+              {
+                "family": "Nature",
+                "id": "gangleclaw"
+              },
+              {
+                "family": "Dragon"
+              }
+            ],
+            "grandparents": [
+              {
+                "family": "Nature",
+                "id": "gangleclaw"
+              },
+              {
+                "family": "Beast"
+              },
+              {
+                "family": "Dragon"
+              },
+              {
+                "family": "Demon"
+              }
+            ]
+          },
           "stats": {
             "hp": 1428,
             "mp": 1320
           }
         }
       },
-      "burst": 118599,
-      "universal": 60791,
+      "burst": 120175,
+      "universal": 62356,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 101039
+          "burst": 102784
         },
         {
           "id": "bomboulder",
-          "burst": 92752
+          "burst": 98738
         }
       ],
       "turnOrder": "steps",
@@ -1576,27 +2343,48 @@
             "wisdom": 5
           },
           "family": "Nature",
-          "parent": "Dragon",
-          "grandparents": [
-            "Beast",
-            "Demon"
-          ],
+          "tree": {
+            "parents": [
+              {
+                "family": "Nature",
+                "id": "gangleclaw"
+              },
+              {
+                "family": "Dragon"
+              }
+            ],
+            "grandparents": [
+              {
+                "family": "Nature",
+                "id": "gangleclaw"
+              },
+              {
+                "family": "Beast"
+              },
+              {
+                "family": "Dragon"
+              },
+              {
+                "family": "Demon"
+              }
+            ]
+          },
           "stats": {
             "hp": 1428,
             "mp": 1320
           }
         }
       },
-      "burst": 118599,
-      "universal": 60791,
+      "burst": 120175,
+      "universal": 62356,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 101039
+          "burst": 102784
         },
         {
           "id": "bomboulder",
-          "burst": 92752
+          "burst": 98738
         }
       ],
       "turnOrder": "steps",
@@ -1638,27 +2426,48 @@
             "wisdom": 5
           },
           "family": "Nature",
-          "parent": "Dragon",
-          "grandparents": [
-            "Beast",
-            "Demon"
-          ],
+          "tree": {
+            "parents": [
+              {
+                "family": "Nature",
+                "id": "gangleclaw"
+              },
+              {
+                "family": "Dragon"
+              }
+            ],
+            "grandparents": [
+              {
+                "family": "Nature",
+                "id": "gangleclaw"
+              },
+              {
+                "family": "Beast"
+              },
+              {
+                "family": "Dragon"
+              },
+              {
+                "family": "Demon"
+              }
+            ]
+          },
           "stats": {
             "hp": 1428,
             "mp": 1320
           }
         }
       },
-      "burst": 118599,
-      "universal": 60791,
+      "burst": 120175,
+      "universal": 62356,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 101039
+          "burst": 102784
         },
         {
           "id": "bomboulder",
-          "burst": 92752
+          "burst": 98738
         }
       ],
       "turnOrder": "steps",
@@ -1700,27 +2509,48 @@
             "wisdom": 5
           },
           "family": "Nature",
-          "parent": "Dragon",
-          "grandparents": [
-            "Beast",
-            "Demon"
-          ],
+          "tree": {
+            "parents": [
+              {
+                "family": "Nature",
+                "id": "gangleclaw"
+              },
+              {
+                "family": "Dragon"
+              }
+            ],
+            "grandparents": [
+              {
+                "family": "Nature",
+                "id": "gangleclaw"
+              },
+              {
+                "family": "Beast"
+              },
+              {
+                "family": "Dragon"
+              },
+              {
+                "family": "Demon"
+              }
+            ]
+          },
           "stats": {
             "hp": 1428,
             "mp": 1320
           }
         }
       },
-      "burst": 118599,
-      "universal": 60791,
+      "burst": 120175,
+      "universal": 62356,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 101039
+          "burst": 102784
         },
         {
           "id": "bomboulder",
-          "burst": 92752
+          "burst": 98738
         }
       ],
       "turnOrder": "steps",
@@ -1762,27 +2592,48 @@
             "wisdom": 5
           },
           "family": "Nature",
-          "parent": "Dragon",
-          "grandparents": [
-            "Beast",
-            "Demon"
-          ],
+          "tree": {
+            "parents": [
+              {
+                "family": "Nature",
+                "id": "gangleclaw"
+              },
+              {
+                "family": "Dragon"
+              }
+            ],
+            "grandparents": [
+              {
+                "family": "Nature",
+                "id": "gangleclaw"
+              },
+              {
+                "family": "Beast"
+              },
+              {
+                "family": "Dragon"
+              },
+              {
+                "family": "Demon"
+              }
+            ]
+          },
           "stats": {
             "hp": 1428,
             "mp": 1320
           }
         }
       },
-      "burst": 118599,
-      "universal": 60791,
+      "burst": 120175,
+      "universal": 62356,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 101039
+          "burst": 102784
         },
         {
           "id": "bomboulder",
-          "burst": 92752
+          "burst": 98738
         }
       ],
       "turnOrder": "steps",
@@ -1824,27 +2675,48 @@
             "wisdom": 5
           },
           "family": "Nature",
-          "parent": "Dragon",
-          "grandparents": [
-            "Beast",
-            "Demon"
-          ],
+          "tree": {
+            "parents": [
+              {
+                "family": "Nature",
+                "id": "gangleclaw"
+              },
+              {
+                "family": "Dragon"
+              }
+            ],
+            "grandparents": [
+              {
+                "family": "Nature",
+                "id": "gangleclaw"
+              },
+              {
+                "family": "Beast"
+              },
+              {
+                "family": "Dragon"
+              },
+              {
+                "family": "Demon"
+              }
+            ]
+          },
           "stats": {
             "hp": 1428,
             "mp": 1320
           }
         }
       },
-      "burst": 118599,
-      "universal": 60791,
+      "burst": 120175,
+      "universal": 62356,
       "runnersUp": [
         {
           "id": "black-dragon",
-          "burst": 101039
+          "burst": 102784
         },
         {
           "id": "bomboulder",
-          "burst": 92752
+          "burst": 98738
         }
       ],
       "turnOrder": "steps",
@@ -1898,7 +2770,7 @@
           "Insulatle"
         ]
       },
-      "burst": 56167,
+      "burst": 30186,
       "recommended": false,
       "picked": []
     },
@@ -1959,7 +2831,7 @@
           "Oomphle"
         ]
       },
-      "burst": 55633,
+      "burst": 29981,
       "recommended": true,
       "picked": [
         "賢者"
@@ -2011,7 +2883,7 @@
         "エスターク": [],
         "邪黒鳥テペル２": []
       },
-      "burst": 55633,
+      "burst": 29924,
       "recommended": true,
       "picked": [
         "魔の手"
@@ -2065,7 +2937,7 @@
           "Prezing"
         ]
       },
-      "burst": 55633,
+      "burst": 29505,
       "recommended": true,
       "picked": [
         "慈愛"
@@ -2116,7 +2988,7 @@
           "Mist Me"
         ]
       },
-      "burst": 53872,
+      "burst": 29472,
       "recommended": false,
       "picked": []
     },
@@ -2181,7 +3053,7 @@
           "Kabuff"
         ]
       },
-      "burst": 53248,
+      "burst": 29533,
       "recommended": false,
       "picked": []
     },
@@ -2237,7 +3109,7 @@
           "Insulate"
         ]
       },
-      "burst": 53105,
+      "burst": 29614,
       "recommended": false,
       "picked": []
     },
@@ -2282,7 +3154,7 @@
           "Accelerate"
         ]
       },
-      "burst": 51860,
+      "burst": 29329,
       "recommended": false,
       "picked": []
     },
@@ -2397,7 +3269,7 @@
           "Oomph"
         ]
       },
-      "burst": 49377,
+      "burst": 29740,
       "recommended": false,
       "picked": []
     },
@@ -2450,7 +3322,7 @@
           "Buff"
         ]
       },
-      "burst": 48341,
+      "burst": 29383,
       "recommended": false,
       "picked": []
     },
@@ -2472,7 +3344,7 @@
           "Acceleratle"
         ]
       },
-      "burst": 48022,
+      "burst": 29020,
       "recommended": false,
       "picked": []
     },
@@ -2512,7 +3384,7 @@
           "Buffer Zone"
         ]
       },
-      "burst": 47974,
+      "burst": 29631,
       "recommended": false,
       "picked": []
     },
@@ -2569,7 +3441,7 @@
           "Dodgy Dance"
         ]
       },
-      "burst": 44010,
+      "burst": 29401,
       "recommended": false,
       "picked": []
     }
@@ -2610,5 +3482,11 @@
       "battles": 134476
     }
   },
-  "rankedSpecies": 63
+  "rankedSpecies": 63,
+  "resim": {
+    "seeds": 200,
+    "battles": 642000,
+    "seconds": 257,
+    "generated": "2026-12-12T15:42:51.587Z"
+  }
 }

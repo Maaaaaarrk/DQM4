@@ -10102,6 +10102,398 @@
         },
         {
           "popular": false,
+          "damage": 7043860,
+          "error": 125018,
+          "bonus": 30.35,
+          "wipes": 0.05,
+          "hpLost": 3349,
+          "partyHp": 4438,
+          "support": [
+            {
+              "id": "metal-slime-knight",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "わたぼう",
+                "全体回復"
+              ],
+              "personality": "Drudge",
+              "accessory": "crown-of-animation",
+              "accessoryTraits": [
+                "ドラゴンキラー",
+                "休みブレイク小"
+              ],
+              "lineage": {
+                "target": "even",
+                "values": {
+                  "hp": 6,
+                  "mp": 6,
+                  "attack": 6,
+                  "defence": 6,
+                  "agility": 6,
+                  "wisdom": 6
+                },
+                "family": "Slime",
+                "tree": {
+                  "parents": [
+                    {
+                      "family": "Slime",
+                      "id": "metal-slime-knight"
+                    },
+                    {
+                      "family": "Demon"
+                    }
+                  ],
+                  "grandparents": [
+                    {
+                      "family": "Slime",
+                      "id": "metal-slime-knight"
+                    },
+                    {
+                      "family": "???"
+                    },
+                    {
+                      "family": "Demon"
+                    },
+                    {
+                      "family": "Beast"
+                    }
+                  ]
+                },
+                "stats": {
+                  "hp": 1512,
+                  "mp": 300,
+                  "attack": 543,
+                  "defence": 608,
+                  "agility": 388,
+                  "wisdom": 368
+                }
+              }
+            },
+            {
+              "id": "slime-knight",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "わたぼう",
+                "全体回復"
+              ],
+              "personality": "Daredevil",
+              "accessory": "crown-of-greatness",
+              "accessoryTraits": [
+                "ドラゴンキラー",
+                "ときどきバイキルト"
+              ],
+              "lineage": {
+                "target": "even",
+                "values": {
+                  "hp": 6,
+                  "mp": 6,
+                  "attack": 6,
+                  "defence": 6,
+                  "agility": 6,
+                  "wisdom": 6
+                },
+                "family": "Slime",
+                "tree": {
+                  "parents": [
+                    {
+                      "family": "Slime",
+                      "id": "slime-knight"
+                    },
+                    {
+                      "family": "Demon"
+                    }
+                  ],
+                  "grandparents": [
+                    {
+                      "family": "Slime",
+                      "id": "slime-knight"
+                    },
+                    {
+                      "family": "???"
+                    },
+                    {
+                      "family": "Demon"
+                    },
+                    {
+                      "family": "Beast"
+                    }
+                  ]
+                },
+                "stats": {
+                  "hp": 1244,
+                  "mp": 452,
+                  "attack": 665,
+                  "defence": 474,
+                  "agility": 574,
+                  "wisdom": 437
+                }
+              }
+            }
+          ],
+          "attacker": {
+            "id": "tyrannoceratops",
+            "size": "L",
+            "innate": false,
+            "skills": [
+              "クラッシャー",
+              "攻撃力アップ４",
+              "攻撃力アップ３"
+            ],
+            "personality": "Trailblazer",
+            "accessory": "crown-of-strength",
+            "accessoryTraits": [
+              "ドラゴンキラー",
+              "ファイターズハイ"
+            ],
+            "lineage": {
+              "target": "even",
+              "values": {
+                "hp": 6,
+                "mp": 6,
+                "attack": 6,
+                "defence": 6,
+                "agility": 6,
+                "wisdom": 6
+              },
+              "family": "Dragon",
+              "tree": {
+                "parents": [
+                  {
+                    "family": "Dragon",
+                    "id": "tyrannoceratops"
+                  },
+                  {
+                    "family": "Nature"
+                  }
+                ],
+                "grandparents": [
+                  {
+                    "family": "Dragon",
+                    "id": "tyrannoceratops"
+                  },
+                  {
+                    "family": "???"
+                  },
+                  {
+                    "family": "Nature"
+                  },
+                  {
+                    "family": "Beast"
+                  }
+                ]
+              },
+              "stats": {
+                "hp": 1682,
+                "mp": 500,
+                "attack": 1173,
+                "defence": 605,
+                "agility": 357,
+                "wisdom": 248
+              }
+            }
+          },
+          "flip": {
+            "from": 1,
+            "rows": [
+              {
+                "from": 1,
+                "damage": 7043860,
+                "bonus": 30.35
+              },
+              {
+                "from": 2,
+                "damage": 6993510,
+                "bonus": 30.05
+              },
+              {
+                "from": 3,
+                "damage": 6109233,
+                "bonus": 28.02
+              },
+              {
+                "from": 4,
+                "damage": 5837745,
+                "bonus": 27.19
+              },
+              {
+                "from": 5,
+                "damage": 5127470,
+                "bonus": 25.44
+              },
+              {
+                "from": 6,
+                "damage": 4953945,
+                "bonus": 24.73
+              },
+              {
+                "from": 7,
+                "damage": 4552779,
+                "bonus": 23.07
+              },
+              {
+                "from": 8,
+                "damage": 4111979,
+                "bonus": 21.27
+              },
+              {
+                "from": 9,
+                "damage": 3856959,
+                "bonus": 19.71
+              },
+              {
+                "from": 10,
+                "damage": 3574037,
+                "bonus": 18.67
+              },
+              {
+                "from": null,
+                "damage": 3202016,
+                "bonus": 16.92
+              }
+            ]
+          },
+          "lineageDamage": {
+            "tuned": 7225253,
+            "even": 7225253,
+            "seeds": 96
+          },
+          "banes": {
+            "attacker": {
+              "damage": 6214025,
+              "error": 107218,
+              "bonus": 30.99,
+              "flip": {
+                "from": 1,
+                "rows": [
+                  {
+                    "from": 1,
+                    "damage": 6214025,
+                    "bonus": 30.99
+                  },
+                  {
+                    "from": 2,
+                    "damage": 5931309,
+                    "bonus": 30.57
+                  },
+                  {
+                    "from": 3,
+                    "damage": 5397715,
+                    "bonus": 28.66
+                  },
+                  {
+                    "from": 4,
+                    "damage": 5035040,
+                    "bonus": 27.3
+                  },
+                  {
+                    "from": 5,
+                    "damage": 4442214,
+                    "bonus": 25.46
+                  },
+                  {
+                    "from": 6,
+                    "damage": 4353832,
+                    "bonus": 24.92
+                  },
+                  {
+                    "from": 7,
+                    "damage": 3991301,
+                    "bonus": 23.11
+                  },
+                  {
+                    "from": 8,
+                    "damage": 3748118,
+                    "bonus": 21.53
+                  },
+                  {
+                    "from": 9,
+                    "damage": 3491546,
+                    "bonus": 19.71
+                  },
+                  {
+                    "from": 10,
+                    "damage": 3313037,
+                    "bonus": 18.6
+                  },
+                  {
+                    "from": null,
+                    "damage": 3150864,
+                    "bonus": 16.82
+                  }
+                ]
+              }
+            },
+            "none": {
+              "damage": 6036807,
+              "error": 93043,
+              "bonus": 30.92,
+              "flip": {
+                "from": 1,
+                "rows": [
+                  {
+                    "from": 1,
+                    "damage": 6036807,
+                    "bonus": 30.92
+                  },
+                  {
+                    "from": 2,
+                    "damage": 5808904,
+                    "bonus": 30.48
+                  },
+                  {
+                    "from": 3,
+                    "damage": 5369718,
+                    "bonus": 28.84
+                  },
+                  {
+                    "from": 4,
+                    "damage": 4987046,
+                    "bonus": 27.42
+                  },
+                  {
+                    "from": 5,
+                    "damage": 4406081,
+                    "bonus": 25.63
+                  },
+                  {
+                    "from": 6,
+                    "damage": 4147406,
+                    "bonus": 24.67
+                  },
+                  {
+                    "from": 7,
+                    "damage": 3797848,
+                    "bonus": 22.87
+                  },
+                  {
+                    "from": 8,
+                    "damage": 3586621,
+                    "bonus": 21.32
+                  },
+                  {
+                    "from": 9,
+                    "damage": 3395979,
+                    "bonus": 19.65
+                  },
+                  {
+                    "from": 10,
+                    "damage": 3212414,
+                    "bonus": 18.56
+                  },
+                  {
+                    "from": null,
+                    "damage": 3071407,
+                    "bonus": 16.81
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "popular": false,
           "damage": 6920262,
           "error": 175832,
           "bonus": 29.37,
@@ -10880,398 +11272,6 @@
                     "from": null,
                     "damage": 3403118,
                     "bonus": 16.66
-                  }
-                ]
-              }
-            }
-          }
-        },
-        {
-          "popular": false,
-          "damage": 6772496,
-          "error": 115131,
-          "bonus": 30.2,
-          "wipes": 0.06,
-          "hpLost": 3376,
-          "partyHp": 4438,
-          "support": [
-            {
-              "id": "metal-slime-knight",
-              "size": "S",
-              "innate": true,
-              "skills": [
-                "わたぼう",
-                "全体回復"
-              ],
-              "personality": "Drudge",
-              "accessory": "crown-of-animation",
-              "accessoryTraits": [
-                "ドラゴンキラー",
-                "休みブレイク小"
-              ],
-              "lineage": {
-                "target": "even",
-                "values": {
-                  "hp": 6,
-                  "mp": 6,
-                  "attack": 6,
-                  "defence": 6,
-                  "agility": 6,
-                  "wisdom": 6
-                },
-                "family": "Slime",
-                "tree": {
-                  "parents": [
-                    {
-                      "family": "Slime",
-                      "id": "metal-slime-knight"
-                    },
-                    {
-                      "family": "Demon"
-                    }
-                  ],
-                  "grandparents": [
-                    {
-                      "family": "Slime",
-                      "id": "metal-slime-knight"
-                    },
-                    {
-                      "family": "???"
-                    },
-                    {
-                      "family": "Demon"
-                    },
-                    {
-                      "family": "Beast"
-                    }
-                  ]
-                },
-                "stats": {
-                  "hp": 1512,
-                  "mp": 300,
-                  "attack": 543,
-                  "defence": 608,
-                  "agility": 388,
-                  "wisdom": 368
-                }
-              }
-            },
-            {
-              "id": "slime-knight",
-              "size": "S",
-              "innate": true,
-              "skills": [
-                "わたぼう",
-                "全体回復"
-              ],
-              "personality": "Professional",
-              "accessory": "crown-of-greatness",
-              "accessoryTraits": [
-                "ドラゴンキラー",
-                "ときどきバイキルト"
-              ],
-              "lineage": {
-                "target": "even",
-                "values": {
-                  "hp": 6,
-                  "mp": 6,
-                  "attack": 6,
-                  "defence": 6,
-                  "agility": 6,
-                  "wisdom": 6
-                },
-                "family": "Slime",
-                "tree": {
-                  "parents": [
-                    {
-                      "family": "Slime",
-                      "id": "slime-knight"
-                    },
-                    {
-                      "family": "Demon"
-                    }
-                  ],
-                  "grandparents": [
-                    {
-                      "family": "Slime",
-                      "id": "slime-knight"
-                    },
-                    {
-                      "family": "???"
-                    },
-                    {
-                      "family": "Demon"
-                    },
-                    {
-                      "family": "Beast"
-                    }
-                  ]
-                },
-                "stats": {
-                  "hp": 1244,
-                  "mp": 452,
-                  "attack": 565,
-                  "defence": 574,
-                  "agility": 474,
-                  "wisdom": 537
-                }
-              }
-            }
-          ],
-          "attacker": {
-            "id": "tyrannoceratops",
-            "size": "L",
-            "innate": false,
-            "skills": [
-              "クラッシャー",
-              "攻撃力アップ４",
-              "攻撃力アップ３"
-            ],
-            "personality": "Trailblazer",
-            "accessory": "crown-of-strength",
-            "accessoryTraits": [
-              "ドラゴンキラー",
-              "ファイターズハイ"
-            ],
-            "lineage": {
-              "target": "even",
-              "values": {
-                "hp": 6,
-                "mp": 6,
-                "attack": 6,
-                "defence": 6,
-                "agility": 6,
-                "wisdom": 6
-              },
-              "family": "Dragon",
-              "tree": {
-                "parents": [
-                  {
-                    "family": "Dragon",
-                    "id": "tyrannoceratops"
-                  },
-                  {
-                    "family": "Nature"
-                  }
-                ],
-                "grandparents": [
-                  {
-                    "family": "Dragon",
-                    "id": "tyrannoceratops"
-                  },
-                  {
-                    "family": "???"
-                  },
-                  {
-                    "family": "Nature"
-                  },
-                  {
-                    "family": "Beast"
-                  }
-                ]
-              },
-              "stats": {
-                "hp": 1682,
-                "mp": 500,
-                "attack": 1173,
-                "defence": 605,
-                "agility": 357,
-                "wisdom": 248
-              }
-            }
-          },
-          "flip": {
-            "from": 1,
-            "rows": [
-              {
-                "from": 1,
-                "damage": 6772496,
-                "bonus": 30.2
-              },
-              {
-                "from": 2,
-                "damage": 6419613,
-                "bonus": 29.41
-              },
-              {
-                "from": 3,
-                "damage": 5988391,
-                "bonus": 28.16
-              },
-              {
-                "from": 4,
-                "damage": 5615632,
-                "bonus": 27.03
-              },
-              {
-                "from": 5,
-                "damage": 5122488,
-                "bonus": 25.63
-              },
-              {
-                "from": 6,
-                "damage": 4810816,
-                "bonus": 24.62
-              },
-              {
-                "from": 7,
-                "damage": 4439647,
-                "bonus": 23.02
-              },
-              {
-                "from": 8,
-                "damage": 4133760,
-                "bonus": 21.41
-              },
-              {
-                "from": 9,
-                "damage": 3775466,
-                "bonus": 19.63
-              },
-              {
-                "from": 10,
-                "damage": 3550147,
-                "bonus": 18.8
-              },
-              {
-                "from": null,
-                "damage": 3240421,
-                "bonus": 17.01
-              }
-            ]
-          },
-          "lineageDamage": {
-            "tuned": 6978833,
-            "even": 6978833,
-            "seeds": 96
-          },
-          "banes": {
-            "attacker": {
-              "damage": 5833979,
-              "error": 110417,
-              "bonus": 30.53,
-              "flip": {
-                "from": 2,
-                "rows": [
-                  {
-                    "from": 1,
-                    "damage": 5758767,
-                    "bonus": 30.42
-                  },
-                  {
-                    "from": 2,
-                    "damage": 5833979,
-                    "bonus": 30.53
-                  },
-                  {
-                    "from": 3,
-                    "damage": 5382767,
-                    "bonus": 28.76
-                  },
-                  {
-                    "from": 4,
-                    "damage": 5029075,
-                    "bonus": 27.46
-                  },
-                  {
-                    "from": 5,
-                    "damage": 4571069,
-                    "bonus": 25.77
-                  },
-                  {
-                    "from": 6,
-                    "damage": 4311932,
-                    "bonus": 24.88
-                  },
-                  {
-                    "from": 7,
-                    "damage": 3923829,
-                    "bonus": 22.99
-                  },
-                  {
-                    "from": 8,
-                    "damage": 3733253,
-                    "bonus": 21.52
-                  },
-                  {
-                    "from": 9,
-                    "damage": 3531510,
-                    "bonus": 19.81
-                  },
-                  {
-                    "from": 10,
-                    "damage": 3350527,
-                    "bonus": 18.75
-                  },
-                  {
-                    "from": null,
-                    "damage": 3264462,
-                    "bonus": 17.03
-                  }
-                ]
-              }
-            },
-            "none": {
-              "damage": 5676502,
-              "error": 99326,
-              "bonus": 30.44,
-              "flip": {
-                "from": 2,
-                "rows": [
-                  {
-                    "from": 1,
-                    "damage": 5518479,
-                    "bonus": 30.23
-                  },
-                  {
-                    "from": 2,
-                    "damage": 5676502,
-                    "bonus": 30.44
-                  },
-                  {
-                    "from": 3,
-                    "damage": 5255517,
-                    "bonus": 28.91
-                  },
-                  {
-                    "from": 4,
-                    "damage": 4858316,
-                    "bonus": 27.33
-                  },
-                  {
-                    "from": 5,
-                    "damage": 4427187,
-                    "bonus": 25.66
-                  },
-                  {
-                    "from": 6,
-                    "damage": 4202724,
-                    "bonus": 24.81
-                  },
-                  {
-                    "from": 7,
-                    "damage": 3782730,
-                    "bonus": 22.9
-                  },
-                  {
-                    "from": 8,
-                    "damage": 3620495,
-                    "bonus": 21.45
-                  },
-                  {
-                    "from": 9,
-                    "damage": 3401317,
-                    "bonus": 19.68
-                  },
-                  {
-                    "from": 10,
-                    "damage": 3205744,
-                    "bonus": 18.55
-                  },
-                  {
-                    "from": null,
-                    "damage": 3119902,
-                    "bonus": 16.92
                   }
                 ]
               }
@@ -14657,11 +14657,11 @@
         },
         {
           "popular": true,
-          "damage": 3843897,
-          "error": 66040,
-          "bonus": 19.31,
-          "wipes": 0.14,
-          "hpLost": 5703,
+          "damage": 3855080,
+          "error": 66380,
+          "bonus": 19.33,
+          "wipes": 0.18,
+          "hpLost": 5682,
           "partyHp": 3139,
           "support": [
             {
@@ -14679,14 +14679,14 @@
                 "ちからため"
               ],
               "lineage": {
-                "target": "wisdom",
+                "target": "mp",
                 "values": {
                   "hp": 6,
-                  "mp": 2,
-                  "attack": 8,
+                  "mp": 7,
+                  "attack": 7,
                   "defence": 6,
-                  "agility": 4,
-                  "wisdom": 10
+                  "agility": 5,
+                  "wisdom": 5
                 },
                 "family": "???",
                 "tree": {
@@ -14696,7 +14696,7 @@
                       "id": "the-archeagle-michelos"
                     },
                     {
-                      "family": "Material"
+                      "family": "Beast"
                     }
                   ],
                   "grandparents": [
@@ -14705,23 +14705,23 @@
                       "id": "the-archeagle-michelos"
                     },
                     {
-                      "family": "Nature"
+                      "family": "Demon"
                     },
                     {
-                      "family": "Material"
+                      "family": "Beast"
                     },
                     {
-                      "family": "Slime"
+                      "family": "Dragon"
                     }
                   ]
                 },
                 "stats": {
                   "hp": 1494,
-                  "mp": 581,
-                  "attack": 616,
+                  "mp": 623,
+                  "attack": 608,
                   "defence": 298,
-                  "agility": 593,
-                  "wisdom": 539
+                  "agility": 601,
+                  "wisdom": 493
                 }
               }
             }
@@ -14793,193 +14793,193 @@
             "rows": [
               {
                 "from": 1,
-                "damage": 3108159,
-                "bonus": 24.18
+                "damage": 3072522,
+                "bonus": 24.06
               },
               {
                 "from": 2,
-                "damage": 3127510,
-                "bonus": 24.44
+                "damage": 3047288,
+                "bonus": 24.21
               },
               {
                 "from": 3,
-                "damage": 3219078,
-                "bonus": 23.77
+                "damage": 3144315,
+                "bonus": 23.72
               },
               {
                 "from": 4,
-                "damage": 3393875,
-                "bonus": 23.18
+                "damage": 3283998,
+                "bonus": 23.06
               },
               {
                 "from": 5,
-                "damage": 3260009,
-                "bonus": 22.22
+                "damage": 3260423,
+                "bonus": 22.23
               },
               {
                 "from": 6,
-                "damage": 3230121,
-                "bonus": 21.66
+                "damage": 3163492,
+                "bonus": 21.58
               },
               {
                 "from": 7,
-                "damage": 3584628,
-                "bonus": 21.09
+                "damage": 3471396,
+                "bonus": 21
               },
               {
                 "from": 8,
-                "damage": 3642321,
-                "bonus": 20.1
+                "damage": 3614274,
+                "bonus": 20.08
               },
               {
                 "from": 9,
-                "damage": 3843897,
-                "bonus": 19.31
+                "damage": 3855080,
+                "bonus": 19.33
               },
               {
                 "from": 10,
-                "damage": 3696220,
-                "bonus": 18.65
+                "damage": 3687689,
+                "bonus": 18.63
               },
               {
                 "from": null,
-                "damage": 3712316,
+                "damage": 3707723,
                 "bonus": 17.66
               }
             ]
           },
           "lineageDamage": {
-            "tuned": 3218843,
-            "even": 2921289,
+            "tuned": 3842242,
+            "even": 3808036,
             "seeds": 96
           },
           "banes": {
             "attacker": {
-              "damage": 3677316,
-              "error": 45627,
-              "bonus": 17.63,
+              "damage": 3652012,
+              "error": 45739,
+              "bonus": 17.57,
               "flip": {
                 "from": null,
                 "rows": [
                   {
                     "from": 1,
-                    "damage": 2613301,
-                    "bonus": 23.81
+                    "damage": 2470507,
+                    "bonus": 23.52
                   },
                   {
                     "from": 2,
-                    "damage": 2523327,
-                    "bonus": 23.83
+                    "damage": 2428617,
+                    "bonus": 23.66
                   },
                   {
                     "from": 3,
-                    "damage": 2673699,
-                    "bonus": 23.41
+                    "damage": 2586681,
+                    "bonus": 23.31
                   },
                   {
                     "from": 4,
-                    "damage": 2668713,
-                    "bonus": 22.67
+                    "damage": 2604165,
+                    "bonus": 22.5
                   },
                   {
                     "from": 5,
-                    "damage": 2791576,
-                    "bonus": 21.99
+                    "damage": 2708498,
+                    "bonus": 21.87
                   },
                   {
                     "from": 6,
-                    "damage": 2756856,
-                    "bonus": 21.47
+                    "damage": 2697737,
+                    "bonus": 21.44
                   },
                   {
                     "from": 7,
-                    "damage": 3049468,
-                    "bonus": 20.99
+                    "damage": 2999649,
+                    "bonus": 20.86
                   },
                   {
                     "from": 8,
-                    "damage": 3337540,
-                    "bonus": 20.3
+                    "damage": 3290801,
+                    "bonus": 20.18
                   },
                   {
                     "from": 9,
-                    "damage": 3500081,
-                    "bonus": 19.38
+                    "damage": 3473037,
+                    "bonus": 19.33
                   },
                   {
                     "from": 10,
-                    "damage": 3461815,
-                    "bonus": 18.56
+                    "damage": 3451291,
+                    "bonus": 18.48
                   },
                   {
                     "from": null,
-                    "damage": 3677316,
-                    "bonus": 17.63
+                    "damage": 3652012,
+                    "bonus": 17.57
                   }
                 ]
               }
             },
             "none": {
-              "damage": 3559349,
-              "error": 45264,
-              "bonus": 17.55,
+              "damage": 3571611,
+              "error": 42809,
+              "bonus": 17.58,
               "flip": {
                 "from": null,
                 "rows": [
                   {
                     "from": 1,
-                    "damage": 2488951,
-                    "bonus": 23.74
+                    "damage": 2422715,
+                    "bonus": 23.56
                   },
                   {
                     "from": 2,
-                    "damage": 2410548,
-                    "bonus": 23.62
+                    "damage": 2346701,
+                    "bonus": 23.55
                   },
                   {
                     "from": 3,
-                    "damage": 2616784,
-                    "bonus": 23.4
+                    "damage": 2451468,
+                    "bonus": 23.1
                   },
                   {
                     "from": 4,
-                    "damage": 2605799,
-                    "bonus": 22.6
+                    "damage": 2560226,
+                    "bonus": 22.56
                   },
                   {
                     "from": 5,
-                    "damage": 2706712,
-                    "bonus": 21.9
+                    "damage": 2695527,
+                    "bonus": 21.89
                   },
                   {
                     "from": 6,
-                    "damage": 2615222,
-                    "bonus": 21.39
+                    "damage": 2640830,
+                    "bonus": 21.44
                   },
                   {
                     "from": 7,
-                    "damage": 2977641,
-                    "bonus": 20.94
+                    "damage": 2904389,
+                    "bonus": 20.84
                   },
                   {
                     "from": 8,
-                    "damage": 3144641,
-                    "bonus": 20.09
+                    "damage": 3178528,
+                    "bonus": 20.11
                   },
                   {
                     "from": 9,
-                    "damage": 3430810,
-                    "bonus": 19.38
+                    "damage": 3423475,
+                    "bonus": 19.42
                   },
                   {
                     "from": 10,
-                    "damage": 3457463,
-                    "bonus": 18.58
+                    "damage": 3478601,
+                    "bonus": 18.6
                   },
                   {
                     "from": null,
-                    "damage": 3559349,
-                    "bonus": 17.55
+                    "damage": 3571611,
+                    "bonus": 17.58
                   }
                 ]
               }
@@ -14988,11 +14988,11 @@
         },
         {
           "popular": true,
-          "damage": 3843897,
-          "error": 66040,
-          "bonus": 19.31,
-          "wipes": 0.14,
-          "hpLost": 5703,
+          "damage": 3855080,
+          "error": 66380,
+          "bonus": 19.33,
+          "wipes": 0.18,
+          "hpLost": 5682,
           "partyHp": 3139,
           "support": [
             {
@@ -15010,14 +15010,14 @@
                 "ちからため"
               ],
               "lineage": {
-                "target": "wisdom",
+                "target": "mp",
                 "values": {
                   "hp": 6,
-                  "mp": 2,
-                  "attack": 8,
+                  "mp": 7,
+                  "attack": 7,
                   "defence": 6,
-                  "agility": 4,
-                  "wisdom": 10
+                  "agility": 5,
+                  "wisdom": 5
                 },
                 "family": "???",
                 "tree": {
@@ -15027,7 +15027,7 @@
                       "id": "the-archeagle-michelos"
                     },
                     {
-                      "family": "Material"
+                      "family": "Beast"
                     }
                   ],
                   "grandparents": [
@@ -15036,23 +15036,23 @@
                       "id": "the-archeagle-michelos"
                     },
                     {
-                      "family": "Nature"
+                      "family": "Demon"
                     },
                     {
-                      "family": "Material"
+                      "family": "Beast"
                     },
                     {
-                      "family": "Slime"
+                      "family": "Dragon"
                     }
                   ]
                 },
                 "stats": {
                   "hp": 1494,
-                  "mp": 581,
-                  "attack": 616,
+                  "mp": 623,
+                  "attack": 608,
                   "defence": 298,
-                  "agility": 593,
-                  "wisdom": 539
+                  "agility": 601,
+                  "wisdom": 493
                 }
               }
             }
@@ -15124,194 +15124,194 @@
             "rows": [
               {
                 "from": 1,
-                "damage": 3108159,
-                "bonus": 24.18
+                "damage": 3072522,
+                "bonus": 24.06
               },
               {
                 "from": 2,
-                "damage": 3127510,
-                "bonus": 24.44
+                "damage": 3047288,
+                "bonus": 24.21
               },
               {
                 "from": 3,
-                "damage": 3219078,
-                "bonus": 23.77
+                "damage": 3144315,
+                "bonus": 23.72
               },
               {
                 "from": 4,
-                "damage": 3393875,
-                "bonus": 23.18
+                "damage": 3283998,
+                "bonus": 23.06
               },
               {
                 "from": 5,
-                "damage": 3260009,
-                "bonus": 22.22
+                "damage": 3260423,
+                "bonus": 22.23
               },
               {
                 "from": 6,
-                "damage": 3230121,
-                "bonus": 21.66
+                "damage": 3163492,
+                "bonus": 21.58
               },
               {
                 "from": 7,
-                "damage": 3584628,
-                "bonus": 21.09
+                "damage": 3471396,
+                "bonus": 21
               },
               {
                 "from": 8,
-                "damage": 3642321,
-                "bonus": 20.1
+                "damage": 3614274,
+                "bonus": 20.08
               },
               {
                 "from": 9,
-                "damage": 3843897,
-                "bonus": 19.31
+                "damage": 3855080,
+                "bonus": 19.33
               },
               {
                 "from": 10,
-                "damage": 3696220,
-                "bonus": 18.65
+                "damage": 3687689,
+                "bonus": 18.63
               },
               {
                 "from": null,
-                "damage": 3712316,
+                "damage": 3707723,
                 "bonus": 17.66
               }
             ]
           },
           "group": "Kazing + Prezing",
           "lineageDamage": {
-            "tuned": 3218843,
-            "even": 2921289,
+            "tuned": 3842242,
+            "even": 3808036,
             "seeds": 96
           },
           "banes": {
             "attacker": {
-              "damage": 3677316,
-              "error": 45627,
-              "bonus": 17.63,
+              "damage": 3652012,
+              "error": 45739,
+              "bonus": 17.57,
               "flip": {
                 "from": null,
                 "rows": [
                   {
                     "from": 1,
-                    "damage": 2613301,
-                    "bonus": 23.81
+                    "damage": 2470507,
+                    "bonus": 23.52
                   },
                   {
                     "from": 2,
-                    "damage": 2523327,
-                    "bonus": 23.83
+                    "damage": 2428617,
+                    "bonus": 23.66
                   },
                   {
                     "from": 3,
-                    "damage": 2673699,
-                    "bonus": 23.41
+                    "damage": 2586681,
+                    "bonus": 23.31
                   },
                   {
                     "from": 4,
-                    "damage": 2668713,
-                    "bonus": 22.67
+                    "damage": 2604165,
+                    "bonus": 22.5
                   },
                   {
                     "from": 5,
-                    "damage": 2791576,
-                    "bonus": 21.99
+                    "damage": 2708498,
+                    "bonus": 21.87
                   },
                   {
                     "from": 6,
-                    "damage": 2756856,
-                    "bonus": 21.47
+                    "damage": 2697737,
+                    "bonus": 21.44
                   },
                   {
                     "from": 7,
-                    "damage": 3049468,
-                    "bonus": 20.99
+                    "damage": 2999649,
+                    "bonus": 20.86
                   },
                   {
                     "from": 8,
-                    "damage": 3337540,
-                    "bonus": 20.3
+                    "damage": 3290801,
+                    "bonus": 20.18
                   },
                   {
                     "from": 9,
-                    "damage": 3500081,
-                    "bonus": 19.38
+                    "damage": 3473037,
+                    "bonus": 19.33
                   },
                   {
                     "from": 10,
-                    "damage": 3461815,
-                    "bonus": 18.56
+                    "damage": 3451291,
+                    "bonus": 18.48
                   },
                   {
                     "from": null,
-                    "damage": 3677316,
-                    "bonus": 17.63
+                    "damage": 3652012,
+                    "bonus": 17.57
                   }
                 ]
               }
             },
             "none": {
-              "damage": 3559349,
-              "error": 45264,
-              "bonus": 17.55,
+              "damage": 3571611,
+              "error": 42809,
+              "bonus": 17.58,
               "flip": {
                 "from": null,
                 "rows": [
                   {
                     "from": 1,
-                    "damage": 2488951,
-                    "bonus": 23.74
+                    "damage": 2422715,
+                    "bonus": 23.56
                   },
                   {
                     "from": 2,
-                    "damage": 2410548,
-                    "bonus": 23.62
+                    "damage": 2346701,
+                    "bonus": 23.55
                   },
                   {
                     "from": 3,
-                    "damage": 2616784,
-                    "bonus": 23.4
+                    "damage": 2451468,
+                    "bonus": 23.1
                   },
                   {
                     "from": 4,
-                    "damage": 2605799,
-                    "bonus": 22.6
+                    "damage": 2560226,
+                    "bonus": 22.56
                   },
                   {
                     "from": 5,
-                    "damage": 2706712,
-                    "bonus": 21.9
+                    "damage": 2695527,
+                    "bonus": 21.89
                   },
                   {
                     "from": 6,
-                    "damage": 2615222,
-                    "bonus": 21.39
+                    "damage": 2640830,
+                    "bonus": 21.44
                   },
                   {
                     "from": 7,
-                    "damage": 2977641,
-                    "bonus": 20.94
+                    "damage": 2904389,
+                    "bonus": 20.84
                   },
                   {
                     "from": 8,
-                    "damage": 3144641,
-                    "bonus": 20.09
+                    "damage": 3178528,
+                    "bonus": 20.11
                   },
                   {
                     "from": 9,
-                    "damage": 3430810,
-                    "bonus": 19.38
+                    "damage": 3423475,
+                    "bonus": 19.42
                   },
                   {
                     "from": 10,
-                    "damage": 3457463,
-                    "bonus": 18.58
+                    "damage": 3478601,
+                    "bonus": 18.6
                   },
                   {
                     "from": null,
-                    "damage": 3559349,
-                    "bonus": 17.55
+                    "damage": 3571611,
+                    "bonus": 17.58
                   }
                 ]
               }
@@ -16125,8 +16125,8 @@
       "resim": {
         "seeds": 150,
         "battles": 84150,
-        "seconds": 225,
-        "generated": "2026-12-16T16:11:08.856Z"
+        "seconds": 217,
+        "generated": "2026-12-16T16:49:40.590Z"
       }
     },
     {

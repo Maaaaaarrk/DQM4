@@ -32,8 +32,17 @@ type OurMember = {
   accessory?: string;
   traits?: string[];
 };
-/** peak: the highest rank the team reached. */
-type OurTeam = { key: string; current: boolean; wins: number; losses: number; peak?: string | null; members: OurMember[] };
+/** peak: the highest rank the team reached. build: its main skill set. off: moves set never to be used in game. */
+type OurTeam = {
+  key: string;
+  current: boolean;
+  wins: number;
+  losses: number;
+  peak?: string | null;
+  build?: string | null;
+  off?: string[];
+  members: OurMember[];
+};
 type Seen = {
   matches: number;
   teams: number;
@@ -156,6 +165,7 @@ function OurRow({ ours }: { ours: OurTeam }) {
         </span>
         <span className="col-span-2 flex flex-col gap-0.5 lg:col-span-1">
           <span className="font-display text-lg font-extrabold">{ours.current ? "Our team" : "Our earlier team"}</span>
+          {ours.build ? <span className="text-[11px] font-bold">{ours.build} build</span> : null}
           <WinBar share={games ? ours.wins / games : 0} tone="ours" />
           {ours.peak ? <span className="text-[11px] font-bold">Highest rank: {ours.peak}</span> : null}
           <span className="text-[11px] font-bold text-muted">
@@ -163,6 +173,17 @@ function OurRow({ ours }: { ours: OurTeam }) {
           </span>
         </span>
       </button>
+      {open && ours.off?.length ? (
+        <p className="mt-2 text-xs leading-relaxed">
+          <span className="font-display font-extrabold">Moves set to never use: </span>
+          {ours.off.map((name, i) => (
+            <span key={name}>
+              {i ? ", " : ""}
+              <SkillLink name={name} />
+            </span>
+          ))}
+        </p>
+      ) : null}
       {open ? (
         <div className="mt-2 grid gap-2 sm:grid-cols-2 xl:grid-cols-4">
           {ours.members.map((m, i) => (
@@ -313,12 +334,13 @@ function PvpSeen() {
     { key: "all", label: "All" },
     ...(SEEN.ours ?? []).map((t) => ({
       key: t.key,
-      name: t.members.map((m) => monster(m.id).name).join(" + "),
+      name: `${t.members.map((m) => monster(m.id).name).join(" + ")}${t.build ? ` (${t.build} build)` : ""}`,
       label: (
         <span className="flex items-center gap-0.5">
           {t.members.map((m, i) => (
             <MonsterSprite key={`${m.id}-${i}`} id={m.id} family={monster(m.id).family} size={28} alt="" />
           ))}
+          {t.build ? <span className="ml-1 text-[10px] font-bold">{t.build}</span> : null}
         </span>
       ),
     })),

@@ -174,6 +174,26 @@ function pinsFor(
   });
 }
 
+/** Settings every map shares, kept in the browser: the filters panel open or folded, and monsters all or none. */
+type MapSettings = { panel?: boolean; none?: boolean };
+const SETTINGS_KEY = "synthline-map-settings";
+function loadMapSettings(): MapSettings {
+  if (typeof window === "undefined") return {};
+  try {
+    return JSON.parse(window.localStorage.getItem(SETTINGS_KEY) ?? "{}") as MapSettings;
+  } catch {
+    return {};
+  }
+}
+function saveMapSettings(patch: MapSettings) {
+  if (typeof window === "undefined") return;
+  try {
+    window.localStorage.setItem(SETTINGS_KEY, JSON.stringify({ ...loadMapSettings(), ...patch }));
+  } catch {
+    /* storage off: the settings last this visit only */
+  }
+}
+
 function MapsPage() {
   const search = Route.useSearch();
   const navigate = Route.useNavigate();
@@ -197,15 +217,29 @@ function MapsPage() {
   const [marks, setMarks] = useState<MapMarks>("portrait");
   const [hints, setHints] = useState(true);
   // The key and filters above the map: open on wide screens, folded on phones so the map gets the room.
-  const [panel, setPanel] = useState(() => typeof window === "undefined" || window.matchMedia("(min-width: 1024px)").matches);
-  const [shown, setShown] = useState<Set<string> | null>(null);
+  const [panel, setPanelState] = useState(
+    () => loadMapSettings().panel ?? (typeof window === "undefined" || window.matchMedia("(min-width: 1024px)").matches),
+  );
+  const setPanel = (update: (open: boolean) => boolean) =>
+    setPanelState((open) => {
+      const next = update(open);
+      saveMapSettings({ panel: next });
+      return next;
+    });
+  const [shown, setShownState] = useState<Set<string> | null>(null);
+  // Every map carries the monsters choice over: none stays none; all, or any partial pick, opens the next map on all.
+  const setShown = (next: Set<string> | null) => {
+    setShownState(next);
+    saveMapSettings({ none: next !== null && next.size === 0 });
+  };
   const [when, setWhen] = useState<When>("all");
   const [scoutsOnly, setScoutsOnly] = useState(true);
 
   useEffect(() => {
     setSelectedId(requested.length === 1 ? requested[0] : null);
     setSelectedKey(null);
-    setShown(null);
+    // A map opened for particular monsters shows them; otherwise the shared monsters choice applies.
+    setShownState(!requested.length && loadMapSettings().none ? new Set() : null);
     setWhen("all");
   }, [search.map, search.area, search.monsters, requested]);
 

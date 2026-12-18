@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AccessoriesRouteImport } from './routes/accessories'
 import { Route as BuildRouteImport } from './routes/build'
+import { Route as CampaignRouteImport } from './routes/campaign'
 import { Route as FourWayRouteImport } from './routes/four-way'
 import { Route as GatesRouteImport } from './routes/gates'
 import { Route as GetRouteImport } from './routes/get'
@@ -41,6 +42,11 @@ const AccessoriesRoute = AccessoriesRouteImport.update({
 const BuildRoute = BuildRouteImport.update({
   id: '/build',
   path: '/build',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CampaignRoute = CampaignRouteImport.update({
+  id: '/campaign',
+  path: '/campaign',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FourWayRoute = FourWayRouteImport.update({
@@ -123,6 +129,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/accessories': typeof AccessoriesRoute
   '/build': typeof BuildRoute
+  '/campaign': typeof CampaignRoute
   '/four-way': typeof FourWayRoute
   '/gates': typeof GatesRouteWithChildren
   '/get': typeof GetRoute
@@ -143,6 +150,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/accessories': typeof AccessoriesRoute
   '/build': typeof BuildRoute
+  '/campaign': typeof CampaignRoute
   '/four-way': typeof FourWayRoute
   '/get': typeof GetRoute
   '/joint': typeof JointRoute
@@ -163,6 +171,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/accessories': typeof AccessoriesRoute
   '/build': typeof BuildRoute
+  '/campaign': typeof CampaignRoute
   '/four-way': typeof FourWayRoute
   '/gates': typeof GatesRouteWithChildren
   '/get': typeof GetRoute
@@ -185,6 +194,7 @@ export interface FileRouteTypes {
     | '/'
     | '/accessories'
     | '/build'
+    | '/campaign'
     | '/four-way'
     | '/gates'
     | '/get'
@@ -205,6 +215,7 @@ export interface FileRouteTypes {
     | '/'
     | '/accessories'
     | '/build'
+    | '/campaign'
     | '/four-way'
     | '/get'
     | '/joint'
@@ -224,6 +235,7 @@ export interface FileRouteTypes {
     | '/'
     | '/accessories'
     | '/build'
+    | '/campaign'
     | '/four-way'
     | '/gates'
     | '/get'
@@ -245,6 +257,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AccessoriesRoute: typeof AccessoriesRoute
   BuildRoute: typeof BuildRoute
+  CampaignRoute: typeof CampaignRoute
   FourWayRoute: typeof FourWayRoute
   GatesRoute: typeof GatesRouteWithChildren
   GetRoute: typeof GetRoute
@@ -281,6 +294,13 @@ declare module '@tanstack/react-router' {
       path: '/build'
       fullPath: '/build'
       preLoaderRoute: typeof BuildRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/campaign': {
+      id: '/campaign'
+      path: '/campaign'
+      fullPath: '/campaign'
+      preLoaderRoute: typeof CampaignRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/four-way': {
@@ -407,6 +427,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AccessoriesRoute: AccessoriesRoute,
   BuildRoute: BuildRoute,
+  CampaignRoute: CampaignRoute,
   FourWayRoute: FourWayRoute,
   GatesRoute: GatesRouteWithChildren,
   GetRoute: GetRoute,

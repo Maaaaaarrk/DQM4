@@ -1,0 +1,1305 @@
+{
+  "plain": {
+    "healers": [
+      "slime-knight",
+      "ewwnicorn",
+      "phoenix"
+    ],
+    "early": [
+      {
+        "gate": "malta",
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "jargon",
+            "size": "S",
+            "route": [
+              "bobonga",
+              "archdemon",
+              "belial",
+              "gracos"
+            ]
+          },
+          {
+            "id": "cannonbrawler",
+            "size": "S",
+            "route": [
+              "ogre",
+              "hypothermion",
+              "flamethrower",
+              "crystal-harmonyx"
+            ]
+          },
+          {
+            "id": "drake-slime",
+            "size": "S",
+            "route": [
+              "dragon-slime",
+              "hades-condor",
+              "phoenix"
+            ]
+          },
+          {
+            "id": "slime-knight",
+            "size": "S",
+            "role": "healer"
+          }
+        ]
+      },
+      {
+        "gate": "taiboku",
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "garuda",
+            "size": "S",
+            "route": [
+              "hades-condor",
+              "phoenix"
+            ]
+          },
+          {
+            "id": "dragon-slime",
+            "size": "S",
+            "route": [
+              "hades-condor",
+              "phoenix"
+            ]
+          },
+          {
+            "id": "firespirit",
+            "size": "S",
+            "route": [
+              "grinferno",
+              "dragon-slime",
+              "hades-condor",
+              "phoenix"
+            ]
+          },
+          {
+            "id": "ewwnicorn",
+            "size": "S",
+            "role": "healer",
+            "route": [
+              "cureslime",
+              "king-cureslime",
+              "phoenix"
+            ]
+          }
+        ]
+      },
+      {
+        "gate": "juhyo",
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "scourgette",
+            "size": "S",
+            "route": [
+              "motley-foozler",
+              "crystal-harmonyx"
+            ]
+          },
+          {
+            "id": "scuttle-slime",
+            "size": "S",
+            "route": [
+              "flamethrower",
+              "crystal-harmonyx"
+            ]
+          },
+          {
+            "id": "dragon-slime",
+            "size": "S",
+            "route": [
+              "hades-condor",
+              "phoenix"
+            ]
+          },
+          {
+            "id": "ewwnicorn",
+            "size": "S",
+            "role": "healer",
+            "route": [
+              "cureslime",
+              "king-cureslime",
+              "phoenix"
+            ]
+          }
+        ]
+      }
+    ],
+    "later": [
+      {
+        "gate": "taiju",
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)"
+            ]
+          },
+          {
+            "id": "crystal-harmonyx",
+            "size": "S",
+            "talents": [
+              "Headturner (parent)"
+            ],
+            "skillFrom": "penny-pincher"
+          },
+          {
+            "id": "ewwnicorn",
+            "size": "S",
+            "talents": [
+              "Supersaint (own)"
+            ],
+            "role": "healer"
+          }
+        ],
+        "swap": null
+      },
+      {
+        "gate": "thespidor",
+        "clear": 0.81,
+        "perMatch": [
+          1,
+          0.81
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "crystal-harmonyx",
+            "size": "S",
+            "talents": [
+              "Headturner (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ],
+            "skillFrom": "penny-pincher"
+          },
+          {
+            "id": "phoenix",
+            "size": "S",
+            "talents": [
+              "Mystic (own)",
+              "Respirator (parent)",
+              "HP Booster IV"
+            ],
+            "skillFrom": "great-dragon",
+            "role": "healer"
+          }
+        ],
+        "swap": {
+          "clear": 0.958,
+          "perMatch": [
+            1,
+            0.958
+          ],
+          "members": [
+            {
+              "id": "gracos",
+              "size": "L",
+              "talents": [
+                "Monarch Marine (own)",
+                "HP Booster IV",
+                "HP Booster III"
+              ]
+            },
+            {
+              "id": "shivery-shrubbery",
+              "size": "S",
+              "talents": [
+                "Demoniac (own)",
+                "HP Booster IV",
+                "HP Booster III"
+              ]
+            },
+            {
+              "id": "abyss-diver",
+              "size": "S",
+              "talents": [
+                "Splash Virtuoso (parent)",
+                "HP Booster IV",
+                "HP Booster III"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "gate": "lucifus",
+        "clear": 0.735,
+        "perMatch": [
+          0.93,
+          0.79
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "crystal-harmonyx",
+            "size": "S",
+            "talents": [
+              "Headturner (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ],
+            "skillFrom": "penny-pincher"
+          },
+          {
+            "id": "phoenix",
+            "size": "S",
+            "talents": [
+              "Mystic (own)",
+              "Respirator (parent)",
+              "HP Booster IV"
+            ],
+            "skillFrom": "great-dragon",
+            "role": "healer"
+          }
+        ],
+        "swap": {
+          "clear": 0.938,
+          "perMatch": [
+            1,
+            0.938
+          ],
+          "members": [
+            {
+              "id": "gracos",
+              "size": "L",
+              "talents": [
+                "Monarch Marine (own)",
+                "HP Booster IV",
+                "HP Booster III"
+              ]
+            },
+            {
+              "id": "scallop-slime",
+              "size": "L",
+              "talents": [
+                "Splash Afficionado (own)",
+                "HP Booster IV",
+                "HP Booster III"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "gate": "rank-b",
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)"
+            ]
+          },
+          {
+            "id": "crystal-harmonyx",
+            "size": "S",
+            "talents": [
+              "Headturner (parent)"
+            ],
+            "skillFrom": "penny-pincher"
+          },
+          {
+            "id": "phoenix",
+            "size": "S",
+            "talents": [
+              "Mystic (own)",
+              "Respirator (parent)"
+            ],
+            "skillFrom": "great-dragon",
+            "role": "healer"
+          }
+        ],
+        "swap": null
+      },
+      {
+        "gate": "rank-a",
+        "clear": 0.96,
+        "perMatch": [
+          1,
+          1,
+          0.96
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)"
+            ]
+          },
+          {
+            "id": "crystal-harmonyx",
+            "size": "S",
+            "talents": [
+              "Headturner (parent)"
+            ],
+            "skillFrom": "penny-pincher"
+          },
+          {
+            "id": "phoenix",
+            "size": "S",
+            "talents": [
+              "Mystic (own)",
+              "Respirator (parent)"
+            ],
+            "skillFrom": "great-dragon",
+            "role": "healer"
+          }
+        ],
+        "swap": null
+      },
+      {
+        "gate": "rank-s",
+        "clear": 0.912,
+        "perMatch": [
+          0.97,
+          1,
+          0.94
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "crystal-harmonyx",
+            "size": "S",
+            "talents": [
+              "Headturner (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ],
+            "skillFrom": "penny-pincher"
+          },
+          {
+            "id": "phoenix",
+            "size": "S",
+            "talents": [
+              "Mystic (own)",
+              "Respirator (parent)",
+              "HP Booster IV"
+            ],
+            "skillFrom": "great-dragon",
+            "role": "healer"
+          }
+        ],
+        "swap": {
+          "clear": 1,
+          "perMatch": [
+            1,
+            1,
+            1
+          ],
+          "members": [
+            {
+              "id": "gracos",
+              "size": "L",
+              "talents": [
+                "Monarch Marine (own)",
+                "HP Booster IV",
+                "HP Booster III"
+              ]
+            },
+            {
+              "id": "purrgatroyd",
+              "size": "L",
+              "talents": [
+                "Vagabond (parent)",
+                "Attack Booster IV",
+                "Attack Booster III"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "all": 0.521
+  },
+  "metal": {
+    "healers": [
+      "slime-knight",
+      "metal-slime-knight"
+    ],
+    "early": [
+      {
+        "gate": "malta",
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "cannonbrawler",
+            "size": "S",
+            "route": [
+              "ogre",
+              "hypothermion",
+              "flamethrower",
+              "crystal-harmonyx"
+            ]
+          },
+          {
+            "id": "drake-slime",
+            "size": "S",
+            "route": [
+              "sugarstar-slime",
+              "bag-o-tricks",
+              "penny-pincher",
+              "crystal-harmonyx"
+            ]
+          },
+          {
+            "id": "slime-knight",
+            "size": "S",
+            "role": "healer",
+            "route": [
+              "metal-slime-knight"
+            ]
+          },
+          {
+            "id": "slime-stack",
+            "size": "S",
+            "route": [
+              "slime-knight",
+              "metal-slime-knight"
+            ]
+          }
+        ]
+      },
+      {
+        "gate": "taiboku",
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "metal-slime-knight",
+            "size": "S",
+            "role": "healer",
+            "route": []
+          },
+          {
+            "id": "cumaulus",
+            "size": "S",
+            "route": [
+              "hell-nino",
+              "dancing-flame",
+              "flamethrower",
+              "crystal-harmonyx"
+            ]
+          },
+          {
+            "id": "snowmangler",
+            "size": "S",
+            "route": [
+              "freezing-fog",
+              "frostburn",
+              "blizzybody",
+              "crystal-harmonyx"
+            ]
+          },
+          {
+            "id": "slimecicle",
+            "size": "S",
+            "route": [
+              "blizzybody",
+              "crystal-harmonyx"
+            ]
+          }
+        ]
+      },
+      {
+        "gate": "juhyo",
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "flamethrower",
+            "size": "S",
+            "route": [
+              "crystal-harmonyx"
+            ]
+          },
+          {
+            "id": "metal-slime-knight",
+            "size": "S",
+            "role": "healer",
+            "route": []
+          },
+          {
+            "id": "lieutenant-goresby-purrvis",
+            "size": "S"
+          },
+          {
+            "id": "scourgette",
+            "size": "S",
+            "route": [
+              "motley-foozler",
+              "crystal-harmonyx"
+            ]
+          }
+        ]
+      }
+    ],
+    "later": [
+      {
+        "gate": "taiju",
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)"
+            ]
+          },
+          {
+            "id": "crystal-harmonyx",
+            "size": "S",
+            "talents": [
+              "Headturner (parent)"
+            ],
+            "skillFrom": "penny-pincher"
+          },
+          {
+            "id": "metal-slime-knight",
+            "size": "S",
+            "talents": [
+              "Empath (own)",
+              "Good Knight (parent)"
+            ],
+            "skillFrom": "slime-knight",
+            "role": "healer"
+          }
+        ],
+        "swap": null
+      },
+      {
+        "gate": "thespidor",
+        "clear": 0.86,
+        "perMatch": [
+          1,
+          0.86
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "crystal-harmonyx",
+            "size": "S",
+            "talents": [
+              "Headturner (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ],
+            "skillFrom": "penny-pincher"
+          },
+          {
+            "id": "metal-slime-knight",
+            "size": "S",
+            "talents": [
+              "Empath (own)",
+              "Good Knight (parent)",
+              "Agility Booster IV"
+            ],
+            "skillFrom": "slime-knight",
+            "role": "healer"
+          }
+        ],
+        "swap": {
+          "clear": 0.958,
+          "perMatch": [
+            1,
+            0.958
+          ],
+          "members": [
+            {
+              "id": "gracos",
+              "size": "L",
+              "talents": [
+                "Monarch Marine (own)",
+                "Aquapothecary (parent)",
+                "Agility Booster IV"
+              ]
+            },
+            {
+              "id": "crystal-harmonyx",
+              "size": "S",
+              "talents": [
+                "Headturner (parent)",
+                "HP Booster IV",
+                "HP Booster III"
+              ]
+            },
+            {
+              "id": "frostburn",
+              "size": "S",
+              "talents": [
+                "Crack Virtuoso (parent)",
+                "HP Booster IV",
+                "HP Booster III"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "gate": "lucifus",
+        "clear": 0.912,
+        "perMatch": [
+          0.97,
+          0.94
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "crystal-harmonyx",
+            "size": "S",
+            "talents": [
+              "Headturner (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ],
+            "skillFrom": "penny-pincher"
+          },
+          {
+            "id": "metal-slime-knight",
+            "size": "S",
+            "talents": [
+              "Empath (own)",
+              "Good Knight (parent)",
+              "Agility Booster IV"
+            ],
+            "skillFrom": "slime-knight",
+            "role": "healer"
+          }
+        ],
+        "swap": {
+          "clear": 1,
+          "perMatch": [
+            1,
+            1
+          ],
+          "members": [
+            {
+              "id": "gracos",
+              "size": "L",
+              "talents": [
+                "Monarch Marine (own)",
+                "HP Booster IV",
+                "HP Booster III"
+              ]
+            },
+            {
+              "id": "wight-king",
+              "size": "L",
+              "talents": [
+                "Dark Knight (parent)",
+                "HP Booster IV",
+                "HP Booster III"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "gate": "rank-b",
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)"
+            ]
+          },
+          {
+            "id": "crystal-harmonyx",
+            "size": "S",
+            "talents": [
+              "Headturner (parent)"
+            ],
+            "skillFrom": "penny-pincher"
+          },
+          {
+            "id": "metal-slime-knight",
+            "size": "S",
+            "talents": [
+              "Empath (own)",
+              "Good Knight (parent)"
+            ],
+            "skillFrom": "slime-knight",
+            "role": "healer"
+          }
+        ],
+        "swap": null
+      },
+      {
+        "gate": "rank-a",
+        "clear": 0.98,
+        "perMatch": [
+          1,
+          1,
+          0.98
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)"
+            ]
+          },
+          {
+            "id": "crystal-harmonyx",
+            "size": "S",
+            "talents": [
+              "Headturner (parent)"
+            ],
+            "skillFrom": "penny-pincher"
+          },
+          {
+            "id": "metal-slime-knight",
+            "size": "S",
+            "talents": [
+              "Empath (own)",
+              "Good Knight (parent)"
+            ],
+            "skillFrom": "slime-knight",
+            "role": "healer"
+          }
+        ],
+        "swap": null
+      },
+      {
+        "gate": "rank-s",
+        "clear": 0.931,
+        "perMatch": [
+          0.99,
+          1,
+          0.94
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "crystal-harmonyx",
+            "size": "S",
+            "talents": [
+              "Headturner (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ],
+            "skillFrom": "penny-pincher"
+          },
+          {
+            "id": "metal-slime-knight",
+            "size": "S",
+            "talents": [
+              "Empath (own)",
+              "Good Knight (parent)",
+              "Agility Booster IV"
+            ],
+            "skillFrom": "slime-knight",
+            "role": "healer"
+          }
+        ],
+        "swap": {
+          "clear": 1,
+          "perMatch": [
+            1,
+            1,
+            1
+          ],
+          "members": [
+            {
+              "id": "gracos",
+              "size": "L",
+              "talents": [
+                "Monarch Marine (own)",
+                "Heretic (parent)",
+                "Attack Booster IV"
+              ]
+            },
+            {
+              "id": "killing-machine",
+              "size": "S",
+              "talents": [
+                "Duelist (own)",
+                "Attack Booster IV",
+                "Attack Booster III"
+              ]
+            },
+            {
+              "id": "uberkilling-machine",
+              "size": "S",
+              "talents": [
+                "Überkilling Machine (own)",
+                "Attack Booster IV",
+                "Attack Booster III"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "all": 0.716
+  },
+  "alternates": [
+    {
+      "members": [
+        {
+          "id": "gracos",
+          "size": "L",
+          "talents": [
+            "Monarch Marine (own)",
+            "HP Booster IV",
+            "HP Booster III"
+          ]
+        },
+        {
+          "id": "crystal-harmonyx",
+          "size": "S",
+          "talents": [
+            "Headturner (parent)",
+            "HP Booster IV",
+            "HP Booster III"
+          ],
+          "skillFrom": "penny-pincher"
+        },
+        {
+          "id": "mariella",
+          "size": "S",
+          "talents": [
+            "Cool Customer (own)",
+            "HP Booster IV",
+            "HP Booster III"
+          ]
+        }
+      ],
+      "all": 0.678,
+      "gates": [
+        {
+          "gate": "taiju",
+          "clear": 1
+        },
+        {
+          "gate": "thespidor",
+          "clear": 0.92
+        },
+        {
+          "gate": "lucifus",
+          "clear": 0.807
+        },
+        {
+          "gate": "rank-b",
+          "clear": 1
+        },
+        {
+          "gate": "rank-a",
+          "clear": 0.941
+        },
+        {
+          "gate": "rank-s",
+          "clear": 0.97
+        }
+      ]
+    },
+    {
+      "members": [
+        {
+          "id": "gracos",
+          "size": "L",
+          "talents": [
+            "Monarch Marine (own)",
+            "HP Booster IV",
+            "HP Booster III"
+          ]
+        },
+        {
+          "id": "hellbound-hair-raiser",
+          "size": "S",
+          "talents": [
+            "Lightning Rod (own)",
+            "HP Booster IV",
+            "HP Booster III"
+          ]
+        },
+        {
+          "id": "crystal-harmonyx",
+          "size": "S",
+          "talents": [
+            "Headturner (parent)",
+            "HP Booster IV",
+            "HP Booster III"
+          ],
+          "skillFrom": "penny-pincher"
+        }
+      ],
+      "all": 0.654,
+      "gates": [
+        {
+          "gate": "taiju",
+          "clear": 1
+        },
+        {
+          "gate": "thespidor",
+          "clear": 0.95
+        },
+        {
+          "gate": "lucifus",
+          "clear": 0.798
+        },
+        {
+          "gate": "rank-b",
+          "clear": 1
+        },
+        {
+          "gate": "rank-a",
+          "clear": 0.97
+        },
+        {
+          "gate": "rank-s",
+          "clear": 0.89
+        }
+      ]
+    },
+    {
+      "members": [
+        {
+          "id": "gracos",
+          "size": "L",
+          "talents": [
+            "Monarch Marine (own)",
+            "HP Booster IV",
+            "HP Booster III"
+          ]
+        },
+        {
+          "id": "crystal-harmonyx",
+          "size": "S",
+          "talents": [
+            "Headturner (parent)",
+            "HP Booster IV",
+            "HP Booster III"
+          ],
+          "skillFrom": "penny-pincher"
+        },
+        {
+          "id": "luminous-lampling",
+          "size": "S",
+          "talents": [
+            "Sizz Afficionado (own)",
+            "HP Booster IV",
+            "HP Booster III"
+          ]
+        }
+      ],
+      "all": 0.649,
+      "gates": [
+        {
+          "gate": "taiju",
+          "clear": 1
+        },
+        {
+          "gate": "thespidor",
+          "clear": 0.94
+        },
+        {
+          "gate": "lucifus",
+          "clear": 0.861
+        },
+        {
+          "gate": "rank-b",
+          "clear": 1
+        },
+        {
+          "gate": "rank-a",
+          "clear": 0.827
+        },
+        {
+          "gate": "rank-s",
+          "clear": 0.97
+        }
+      ]
+    },
+    {
+      "members": [
+        {
+          "id": "gracos",
+          "size": "L",
+          "talents": [
+            "Monarch Marine (own)",
+            "HP Booster IV",
+            "HP Booster III"
+          ]
+        },
+        {
+          "id": "crystal-harmonyx",
+          "size": "S",
+          "talents": [
+            "Headturner (parent)",
+            "HP Booster IV",
+            "HP Booster III"
+          ],
+          "skillFrom": "penny-pincher"
+        },
+        {
+          "id": "crowgre",
+          "size": "S",
+          "talents": [
+            "Snow Drifter (own)",
+            "Pyrotechnician (parent)",
+            "HP Booster IV"
+          ],
+          "skillFrom": "liege-lizard"
+        }
+      ],
+      "all": 0.775,
+      "gates": [
+        {
+          "gate": "taiju",
+          "clear": 1
+        },
+        {
+          "gate": "thespidor",
+          "clear": 0.99
+        },
+        {
+          "gate": "lucifus",
+          "clear": 0.806
+        },
+        {
+          "gate": "rank-b",
+          "clear": 1
+        },
+        {
+          "gate": "rank-a",
+          "clear": 0.97
+        },
+        {
+          "gate": "rank-s",
+          "clear": 1
+        }
+      ]
+    },
+    {
+      "members": [
+        {
+          "id": "gracos",
+          "size": "L",
+          "talents": [
+            "Monarch Marine (own)",
+            "HP Booster IV",
+            "HP Booster III"
+          ]
+        },
+        {
+          "id": "crystal-harmonyx",
+          "size": "S",
+          "talents": [
+            "Headturner (parent)",
+            "HP Booster IV",
+            "HP Booster III"
+          ],
+          "skillFrom": "penny-pincher"
+        },
+        {
+          "id": "king-jester-slime",
+          "size": "S",
+          "talents": [
+            "Agent Provocateur (own)",
+            "Wisdom Booster IV",
+            "Wisdom Booster III"
+          ]
+        }
+      ],
+      "all": 0.722,
+      "gates": [
+        {
+          "gate": "taiju",
+          "clear": 1
+        },
+        {
+          "gate": "thespidor",
+          "clear": 0.97
+        },
+        {
+          "gate": "lucifus",
+          "clear": 0.893
+        },
+        {
+          "gate": "rank-b",
+          "clear": 1
+        },
+        {
+          "gate": "rank-a",
+          "clear": 0.86
+        },
+        {
+          "gate": "rank-s",
+          "clear": 0.97
+        }
+      ]
+    }
+  ],
+  "trees": [
+    {
+      "id": "gracos",
+      "recipes": [
+        [
+          "merman",
+          "belial"
+        ]
+      ]
+    },
+    {
+      "id": "crystal-harmonyx",
+      "recipes": [
+        [
+          "penny-pincher",
+          "motley-foozler"
+        ],
+        [
+          "flamethrower",
+          "blizzybody"
+        ]
+      ]
+    },
+    {
+      "id": "phoenix",
+      "recipes": [
+        [
+          "hades-condor",
+          "great-dragon"
+        ],
+        [
+          "hades-condor",
+          "king-cureslime"
+        ]
+      ]
+    },
+    {
+      "id": "metal-slime-knight",
+      "recipes": [
+        [
+          "slime-knight",
+          "metal-slime"
+        ]
+      ]
+    },
+    {
+      "id": "ewwnicorn",
+      "recipes": [
+        [
+          "spiked-hare",
+          "pixie-dragon"
+        ]
+      ]
+    },
+    {
+      "id": "mariella",
+      "recipes": [
+        [
+          "dora-in-grey",
+          "crystal-harmonyx"
+        ]
+      ]
+    }
+  ]
+}

@@ -99,7 +99,15 @@ const GUIDES = [
     search: {},
     kicker: "Campaign",
     title: "Campaign gates",
-    body: "The four teleportals, then the battles with Thespidor and Lucifus, then Category B, Category A, and Category S. Each gate has its own page, with ten teams you can reach before that fight.",
+    body: "The four teleportals, then the battles with Thespidor and Lucifus, then Category B, Category A, and Category S. Each gate has its own page, with teams you can reach before that fight.",
+    icon: false,
+  },
+  {
+    to: "/campaign",
+    search: {},
+    kicker: "Campaign",
+    title: "Campaign path",
+    body: "One core team, Gracos and Crystal Harmonyx with a healer, from the fourth teleportal to Category S, and early teams that feed into it.",
     icon: false,
   },
 ] as const;

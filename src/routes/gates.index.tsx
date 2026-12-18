@@ -23,9 +23,19 @@ function GateIndex() {
               Four teleportals open the next region. Each one waits on an arena category. Two story battles
               follow them: Thespidor in the Cornucopion, then Lucifus at the end of Lament's Roost. After
               Lucifus, Category B, Category A, and Category S are on this list. The page for a gate lists
-              ten teams built from monsters you can reach by then.
+              teams built from monsters you can reach by then.
             </p>
           </section>
+          <Link
+            to="/campaign"
+            className="block rounded-2xl border-2 border-gold bg-chrome px-5 py-4 text-left shadow-[0_6px_0_rgb(0_0_0_/0.25)] transition hover:-translate-y-0.5 hover:bg-chrome-hi"
+          >
+            <span className="font-display text-xs font-extrabold tracking-widest text-gold/70">Whole campaign</span>
+            <h2 className="mt-1 font-display text-2xl font-extrabold leading-tight text-gold">Campaign path</h2>
+            <p className="mt-2 text-sm leading-relaxed text-parchment">
+              One core team from the fourth teleportal to Category S, with early teams that feed into it.
+            </p>
+          </Link>
           <ul className="flex flex-col gap-3">
             {GATES.map((gate) => (
               <li key={gate.id}>

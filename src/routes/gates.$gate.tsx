@@ -36,7 +36,7 @@ function talentLine(gate: Gate): string {
   return `Its own skill is fully unlocked, and it has no second skill. The search allows ${gate.talentPoints} talent points, which reaches the last row of every innate skill in this pool.`;
 }
 
-function levelLine(gate: Gate): string {
+function levelLine(gate: Gate, metal: boolean): string {
   const bonus = Math.max(5, Math.floor(gate.wildLevel / 10));
   const uncapped = gate.wildLevel + bonus;
   const stopped = gate.playerLevel < uncapped;
@@ -45,12 +45,13 @@ function levelLine(gate: Gate): string {
       ? `That is the highest enemy level in this class, leaving out the unused fourth slot, plus the larger of five levels and ten percent of that level. A monster cannot go past level ${gate.playerLevel}, so the teams stop there.`
       : `That is the highest enemy level in this class, leaving out the unused fourth slot, plus the larger of five levels and ten percent of that level, kept as a whole number.`
     : `That is the wild level plus the larger of five levels and ten percent of the wild level, kept as a whole number.`;
-  const level = gate.simLevel
-    ? `The suggested level is ${gate.playerLevel}. ${basis} The ten teams are level ${gate.simLevel}, a little past that, since this fight is hard at the suggested level.`
+  const simLevel = (metal ? gate.simMetalLevel : undefined) ?? gate.simLevel;
+  const level = simLevel
+    ? `The suggested level is ${gate.playerLevel}. ${basis} The ten teams are level ${simLevel}, ${metal && gate.simMetalLevel ? "since Metal Slimes make levelling quick" : "a little past that, since this fight is hard at the suggested level"}.`
     : `The ten teams are level ${gate.playerLevel}. ${basis}`;
   const size = gate.simSizes === "both" ? "Each monster can be small or large, and is Professional, which changes no stat." : "Each monster is its default size and Professional, which changes no stat.";
   const talents = gate.simBoosters
-    ? `Its own skill is fully unlocked (${gate.talentPoints} points), and it carries two booster talents: two of HP, Attack, Wisdom and Agility Booster IV.`
+    ? `Each monster has three talents, listed with it: its own skill (fully unlocked, ${gate.talentPoints} points) with one stat's Booster IV and III, its own skill with a parent's skill and a Booster IV, or a parent's skill with a Booster IV and III. A parent's skill comes from a recipe parent named as a species and found in this gate's pool. The booster is HP, Attack, Wisdom or Agility.`
     : talentLine(gate);
   return `${level} ${size} ${talents} Stats are the species cap multiplied by that stat's growth-table step at this level, then divided by the last step of the same table.`;
 }
@@ -157,7 +158,7 @@ function Member({ member }: { member: GateMember }) {
         <span className="block text-xs leading-tight">
           {`${member.rank} rank${member.size === "L" ? " · large, two slots" : ""}`}
         </span>
-        {member.boosters ? <span className="block text-xs leading-tight">{member.boosters.join(" · ")}</span> : null}
+        {member.talents ? <span className="block text-xs leading-tight">{member.talents.join(" · ")}</span> : null}
       </span>
     </Link>
   );
@@ -203,7 +204,7 @@ function GatePage() {
             <p className="mt-2">{gate.requirement}</p>
             <p className="mt-2">{gate.arena || gate.story ? gate.opens : `It opens ${gate.opens}.`}</p>
             <p className="mt-2">{wildLine(gate)}</p>
-            <p className="mt-2">{levelLine(gate)}</p>
+            <p className="mt-2">{levelLine(gate, showMetal)}</p>
             <p className="mt-2">{poolLine(gate, pool, showMetal)}</p>
             <p className="mt-2">{ringLine(gate, showMetal)}</p>
             <p className="mt-2">{gate.areas.join(" · ")}</p>
@@ -216,7 +217,7 @@ function GatePage() {
             </div>
             {teams.some((team) => team.clear != null) ? (
               <p className="text-sm leading-relaxed text-chrome">
-                {`Each team fought this gate's own ${gate.story ? "forms" : "matches"} in the battle simulator, at full health every time, with the opponents' real move tables. The rate is the chance to win them all. ${gate.simBoosters ? `Members are level ${gate.simLevel ?? gate.playerLevel} with their own talent (${gate.talentPoints} points) and the two boosters listed, small or large, and no accessory.` : `Members are level ${gate.playerLevel} with their own talent only (${gate.talentPoints} points), no other talents and no accessory.`}`}
+                {`Each team fought this gate's own ${gate.story ? "forms" : "matches"} in the battle simulator, at full health every time, with the opponents' real move tables. The rate is the chance to win them all. ${gate.simBoosters ? `Members are level ${(showMetal ? gate.simMetalLevel : undefined) ?? gate.simLevel ?? gate.playerLevel} with the three talents listed, small or large, and no accessory.` : `Members are level ${gate.playerLevel} with their own talent only (${gate.talentPoints} points), no other talents and no accessory.`}`}
               </p>
             ) : null}
             {teams.length === 0 ? (

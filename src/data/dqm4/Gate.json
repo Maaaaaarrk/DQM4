@@ -3457,56 +3457,12 @@
     ],
     "teams": [
       {
-        "score": 0.818,
-        "wins": 0.818,
-        "clear": 0.818,
-        "perMatch": [
-          0.963,
-          0.85
-        ],
-        "members": [
-          {
-            "id": "gracos",
-            "name": "Gracos",
-            "family": "demon",
-            "rank": "A",
-            "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
-            ]
-          },
-          {
-            "id": "king-jester-slime",
-            "name": "King Jester Slime",
-            "family": "slime",
-            "rank": "B",
-            "size": "S",
-            "boosters": [
-              "Wisdom Booster IV",
-              "HP Booster IV"
-            ]
-          },
-          {
-            "id": "frostburn",
-            "name": "Frostburn",
-            "family": "material",
-            "rank": "D",
-            "size": "S",
-            "boosters": [
-              "HP Booster IV",
-              "Agility Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.753,
-        "wins": 0.753,
-        "clear": 0.753,
+        "score": 0.95,
+        "wins": 0.95,
+        "clear": 0.95,
         "perMatch": [
           0.988,
-          0.762
+          0.963
         ],
         "members": [
           {
@@ -3515,9 +3471,10 @@
             "family": "demon",
             "rank": "A",
             "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           },
           {
@@ -3526,31 +3483,33 @@
             "family": "material",
             "rank": "B",
             "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
+            "talents": [
+              "Refrigerator (own)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           },
           {
-            "id": "crowgre",
-            "name": "Crowgre",
-            "family": "dragon",
+            "id": "lint-varmint",
+            "name": "Lint Varmint",
+            "family": "beast",
             "rank": "C",
             "size": "S",
-            "boosters": [
+            "talents": [
+              "Cupid (parent)",
               "Attack Booster IV",
-              "Agility Booster IV"
+              "Attack Booster III"
             ]
           }
         ]
       },
       {
-        "score": 0.719,
-        "wins": 0.719,
-        "clear": 0.719,
+        "score": 0.938,
+        "wins": 0.938,
+        "clear": 0.938,
         "perMatch": [
-          0.975,
-          0.738
+          1,
+          0.938
         ],
         "members": [
           {
@@ -3559,20 +3518,22 @@
             "family": "demon",
             "rank": "A",
             "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           },
           {
-            "id": "king-jester-slime",
-            "name": "King Jester Slime",
-            "family": "slime",
+            "id": "crystal-harmonyx",
+            "name": "Crystal Harmonyx",
+            "family": "material",
             "rank": "B",
             "size": "S",
-            "boosters": [
-              "Wisdom Booster IV",
-              "HP Booster IV"
+            "talents": [
+              "Headturner (parent)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           },
           {
@@ -3581,64 +3542,21 @@
             "family": "material",
             "rank": "E",
             "size": "S",
-            "boosters": [
+            "talents": [
+              "Sizz Afficionado (own)",
               "HP Booster IV",
-              "Agility Booster IV"
+              "HP Booster III"
             ]
           }
         ]
       },
       {
-        "score": 0.704,
-        "wins": 0.704,
-        "clear": 0.704,
-        "perMatch": [
-          0.988,
-          0.713
-        ],
-        "members": [
-          {
-            "id": "gracos",
-            "name": "Gracos",
-            "family": "demon",
-            "rank": "A",
-            "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
-            ]
-          },
-          {
-            "id": "king-jester-slime",
-            "name": "King Jester Slime",
-            "family": "slime",
-            "rank": "B",
-            "size": "S",
-            "boosters": [
-              "Wisdom Booster IV",
-              "HP Booster IV"
-            ]
-          },
-          {
-            "id": "mariella",
-            "name": "Mariella",
-            "family": "undead",
-            "rank": "A",
-            "size": "S",
-            "boosters": [
-              "Wisdom Booster IV",
-              "HP Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.662,
-        "wins": 0.662,
-        "clear": 0.662,
+        "score": 0.938,
+        "wins": 0.938,
+        "clear": 0.938,
         "perMatch": [
           1,
-          0.662
+          0.938
         ],
         "members": [
           {
@@ -3647,42 +3565,45 @@
             "family": "demon",
             "rank": "A",
             "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           },
           {
-            "id": "cumaulus",
-            "name": "Cumaulus",
-            "family": "material",
-            "rank": "G",
-            "size": "S",
-            "boosters": [
-              "Wisdom Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "frostburn",
-            "name": "Frostburn",
-            "family": "material",
+            "id": "slimecicle",
+            "name": "Slimecicle",
+            "family": "slime",
             "rank": "D",
             "size": "S",
-            "boosters": [
+            "talents": [
+              "Crack Virtuoso (parent)",
               "HP Booster IV",
-              "Agility Booster IV"
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "crystal-harmonyx",
+            "name": "Crystal Harmonyx",
+            "family": "material",
+            "rank": "B",
+            "size": "S",
+            "talents": [
+              "Headturner (parent)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           }
         ]
       },
       {
-        "score": 0.662,
-        "wins": 0.662,
-        "clear": 0.662,
+        "score": 0.925,
+        "wins": 0.925,
+        "clear": 0.925,
         "perMatch": [
-          0.963,
-          0.688
+          1,
+          0.925
         ],
         "members": [
           {
@@ -3691,20 +3612,10 @@
             "family": "demon",
             "rank": "A",
             "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
-            ]
-          },
-          {
-            "id": "king-jester-slime",
-            "name": "King Jester Slime",
-            "family": "slime",
-            "rank": "B",
-            "size": "S",
-            "boosters": [
-              "Wisdom Booster IV",
-              "HP Booster IV"
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           },
           {
@@ -3713,86 +3624,10 @@
             "family": "material",
             "rank": "B",
             "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.662,
-        "wins": 0.662,
-        "clear": 0.662,
-        "perMatch": [
-          0.963,
-          0.688
-        ],
-        "members": [
-          {
-            "id": "gracos",
-            "name": "Gracos",
-            "family": "demon",
-            "rank": "A",
-            "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
-            ]
-          },
-          {
-            "id": "luminous-lampling",
-            "name": "Luminous Lampling",
-            "family": "material",
-            "rank": "E",
-            "size": "S",
-            "boosters": [
+            "talents": [
+              "Refrigerator (own)",
               "HP Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "crowgre",
-            "name": "Crowgre",
-            "family": "dragon",
-            "rank": "C",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.637,
-        "wins": 0.637,
-        "clear": 0.637,
-        "perMatch": [
-          1,
-          0.637
-        ],
-        "members": [
-          {
-            "id": "gracos",
-            "name": "Gracos",
-            "family": "demon",
-            "rank": "A",
-            "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
-            ]
-          },
-          {
-            "id": "king-jester-slime",
-            "name": "King Jester Slime",
-            "family": "slime",
-            "rank": "B",
-            "size": "S",
-            "boosters": [
-              "Wisdom Booster IV",
-              "HP Booster IV"
+              "HP Booster III"
             ]
           },
           {
@@ -3801,20 +3636,21 @@
             "family": "material",
             "rank": "C",
             "size": "S",
-            "boosters": [
-              "Wisdom Booster IV",
-              "HP Booster IV"
+            "talents": [
+              "Headturner (own)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           }
         ]
       },
       {
-        "score": 0.626,
-        "wins": 0.626,
-        "clear": 0.626,
+        "score": 0.925,
+        "wins": 0.925,
+        "clear": 0.925,
         "perMatch": [
-          0.963,
-          0.65
+          1,
+          0.925
         ],
         "members": [
           {
@@ -3823,20 +3659,10 @@
             "family": "demon",
             "rank": "A",
             "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
-            ]
-          },
-          {
-            "id": "luminous-lampling",
-            "name": "Luminous Lampling",
-            "family": "material",
-            "rank": "E",
-            "size": "S",
-            "boosters": [
+            "talents": [
+              "Monarch Marine (own)",
               "HP Booster IV",
-              "Agility Booster IV"
+              "HP Booster III"
             ]
           },
           {
@@ -3845,20 +3671,33 @@
             "family": "material",
             "rank": "B",
             "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
+            "talents": [
+              "Refrigerator (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "shivery-shrubbery",
+            "name": "Shivery Shrubbery",
+            "family": "material",
+            "rank": "D",
+            "size": "S",
+            "talents": [
+              "Demoniac (own)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           }
         ]
       },
       {
-        "score": 0.625,
-        "wins": 0.625,
-        "clear": 0.625,
+        "score": 0.925,
+        "wins": 0.925,
+        "clear": 0.925,
         "perMatch": [
           1,
-          0.625
+          0.925
         ],
         "members": [
           {
@@ -3867,31 +3706,222 @@
             "family": "demon",
             "rank": "A",
             "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           },
           {
-            "id": "king-jester-slime",
-            "name": "King Jester Slime",
-            "family": "slime",
+            "id": "crystal-harmonyx",
+            "name": "Crystal Harmonyx",
+            "family": "material",
             "rank": "B",
             "size": "S",
-            "boosters": [
-              "Wisdom Booster IV",
-              "HP Booster IV"
+            "talents": [
+              "Headturner (parent)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           },
           {
-            "id": "overkilling-machine",
-            "name": "Overkilling Machine",
-            "family": "material",
-            "rank": "A",
+            "id": "lint-varmint",
+            "name": "Lint Varmint",
+            "family": "beast",
+            "rank": "C",
             "size": "S",
-            "boosters": [
+            "talents": [
+              "Cupid (parent)",
               "Attack Booster IV",
-              "HP Booster IV"
+              "Attack Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 0.912,
+        "wins": 0.912,
+        "clear": 0.912,
+        "perMatch": [
+          1,
+          0.912
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "name": "Gracos",
+            "family": "demon",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "penny-pincher",
+            "name": "Penny Pincher",
+            "family": "material",
+            "rank": "C",
+            "size": "S",
+            "talents": [
+              "Headturner (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "crystal-harmonyx",
+            "name": "Crystal Harmonyx",
+            "family": "material",
+            "rank": "B",
+            "size": "S",
+            "talents": [
+              "Headturner (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 0.9,
+        "wins": 0.9,
+        "clear": 0.9,
+        "perMatch": [
+          1,
+          0.9
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "name": "Gracos",
+            "family": "demon",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "snowgre",
+            "name": "Snowgre",
+            "family": "material",
+            "rank": "B",
+            "size": "S",
+            "talents": [
+              "Refrigerator (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "alarmour",
+            "name": "Alarmour",
+            "family": "material",
+            "rank": "B",
+            "size": "S",
+            "talents": [
+              "Duelist (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 0.9,
+        "wins": 0.9,
+        "clear": 0.9,
+        "perMatch": [
+          1,
+          0.9
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "name": "Gracos",
+            "family": "demon",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "crystal-harmonyx",
+            "name": "Crystal Harmonyx",
+            "family": "material",
+            "rank": "B",
+            "size": "S",
+            "talents": [
+              "Headturner (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "shivery-shrubbery",
+            "name": "Shivery Shrubbery",
+            "family": "material",
+            "rank": "D",
+            "size": "S",
+            "talents": [
+              "Demoniac (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 0.887,
+        "wins": 0.887,
+        "clear": 0.887,
+        "perMatch": [
+          1,
+          0.887
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "name": "Gracos",
+            "family": "demon",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "snowgre",
+            "name": "Snowgre",
+            "family": "material",
+            "rank": "B",
+            "size": "S",
+            "talents": [
+              "Refrigerator (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "luminous-lampling",
+            "name": "Luminous Lampling",
+            "family": "material",
+            "rank": "E",
+            "size": "S",
+            "talents": [
+              "Sizz Afficionado (own)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           }
         ]
@@ -3900,12 +3930,12 @@
     "metalPool": 506,
     "metalTeams": [
       {
-        "score": 0.665,
-        "wins": 0.665,
-        "clear": 0.665,
+        "score": 0.95,
+        "wins": 0.95,
+        "clear": 0.95,
         "perMatch": [
-          0.95,
-          0.7
+          0.988,
+          0.963
         ],
         "members": [
           {
@@ -3914,185 +3944,69 @@
             "family": "demon",
             "rank": "A",
             "size": "L",
-            "boosters": [
+            "talents": [
+              "Monarch Marine (own)",
               "HP Booster IV",
-              "Agility Booster IV"
+              "HP Booster III"
             ]
           },
           {
-            "id": "scallop-slime",
-            "name": "Scallop Slime",
-            "family": "slime",
-            "rank": "G",
-            "size": "L",
-            "boosters": [
-              "HP Booster IV",
-              "Agility Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.656,
-        "wins": 0.656,
-        "clear": 0.656,
-        "perMatch": [
-          0.938,
-          0.7
-        ],
-        "members": [
-          {
-            "id": "gracos",
-            "name": "Gracos",
-            "family": "demon",
-            "rank": "A",
-            "size": "L",
-            "boosters": [
-              "HP Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "frostburn",
-            "name": "Frostburn",
+            "id": "snowgre",
+            "name": "Snowgre",
             "family": "material",
-            "rank": "D",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "king-jester-slime",
-            "name": "King Jester Slime",
-            "family": "slime",
             "rank": "B",
             "size": "S",
-            "boosters": [
-              "Wisdom Booster IV",
-              "Agility Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.646,
-        "wins": 0.646,
-        "clear": 0.646,
-        "perMatch": [
-          0.975,
-          0.662
-        ],
-        "members": [
-          {
-            "id": "gracos",
-            "name": "Gracos",
-            "family": "demon",
-            "rank": "A",
-            "size": "L",
-            "boosters": [
+            "talents": [
+              "Refrigerator (own)",
               "HP Booster IV",
-              "Agility Booster IV"
+              "HP Booster III"
             ]
           },
           {
-            "id": "luminous-lampling",
-            "name": "Luminous Lampling",
-            "family": "material",
-            "rank": "E",
-            "size": "S",
-            "boosters": [
-              "HP Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "metal-king-slime",
-            "name": "Metal King Slime",
-            "family": "slime",
-            "rank": "B",
-            "size": "S",
-            "boosters": [
-              "HP Booster IV",
-              "Agility Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.637,
-        "wins": 0.637,
-        "clear": 0.637,
-        "perMatch": [
-          1,
-          0.637
-        ],
-        "members": [
-          {
-            "id": "skeleton-swordsman",
-            "name": "Skeleton Swordsman",
-            "family": "undead",
-            "rank": "D",
-            "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
-            ]
-          },
-          {
-            "id": "king-jester-slime",
-            "name": "King Jester Slime",
-            "family": "slime",
-            "rank": "B",
-            "size": "S",
-            "boosters": [
-              "Wisdom Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "platygoth",
-            "name": "Platygoth",
+            "id": "lint-varmint",
+            "name": "Lint Varmint",
             "family": "beast",
             "rank": "C",
             "size": "S",
-            "boosters": [
+            "talents": [
+              "Cupid (parent)",
               "Attack Booster IV",
-              "Agility Booster IV"
+              "Attack Booster III"
             ]
           }
         ]
       },
       {
-        "score": 0.617,
-        "wins": 0.617,
-        "clear": 0.617,
+        "score": 0.938,
+        "wins": 0.938,
+        "clear": 0.938,
         "perMatch": [
-          0.988,
-          0.625
+          1,
+          0.938
         ],
         "members": [
           {
-            "id": "skeleton-swordsman",
-            "name": "Skeleton Swordsman",
-            "family": "undead",
-            "rank": "D",
+            "id": "gracos",
+            "name": "Gracos",
+            "family": "demon",
+            "rank": "A",
             "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           },
           {
-            "id": "king-jester-slime",
-            "name": "King Jester Slime",
-            "family": "slime",
+            "id": "crystal-harmonyx",
+            "name": "Crystal Harmonyx",
+            "family": "material",
             "rank": "B",
             "size": "S",
-            "boosters": [
-              "Wisdom Booster IV",
-              "Agility Booster IV"
+            "talents": [
+              "Headturner (parent)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           },
           {
@@ -4101,53 +4015,21 @@
             "family": "material",
             "rank": "E",
             "size": "S",
-            "boosters": [
+            "talents": [
+              "Sizz Afficionado (own)",
               "HP Booster IV",
-              "Agility Booster IV"
+              "HP Booster III"
             ]
           }
         ]
       },
       {
-        "score": 0.606,
-        "wins": 0.606,
-        "clear": 0.606,
+        "score": 0.938,
+        "wins": 0.938,
+        "clear": 0.938,
         "perMatch": [
-          0.95,
-          0.637
-        ],
-        "members": [
-          {
-            "id": "barracuda",
-            "name": "Barracuda",
-            "family": "nature",
-            "rank": "E",
-            "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "gracos",
-            "name": "Gracos",
-            "family": "demon",
-            "rank": "A",
-            "size": "L",
-            "boosters": [
-              "HP Booster IV",
-              "Agility Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.606,
-        "wins": 0.606,
-        "clear": 0.606,
-        "perMatch": [
-          0.95,
-          0.637
+          1,
+          0.938
         ],
         "members": [
           {
@@ -4156,130 +4038,363 @@
             "family": "demon",
             "rank": "A",
             "size": "L",
-            "boosters": [
+            "talents": [
+              "Monarch Marine (own)",
               "HP Booster IV",
-              "Agility Booster IV"
+              "HP Booster III"
             ]
           },
           {
-            "id": "drakenstein",
-            "name": "Drakenstein",
-            "family": "undead",
-            "rank": "B",
-            "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.578,
-        "wins": 0.578,
-        "clear": 0.578,
-        "perMatch": [
-          0.963,
-          0.6
-        ],
-        "members": [
-          {
-            "id": "metal-slime",
-            "name": "Metal Slime",
+            "id": "slimecicle",
+            "name": "Slimecicle",
             "family": "slime",
-            "rank": "E",
-            "size": "L",
-            "boosters": [
-              "HP Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "gracos",
-            "name": "Gracos",
-            "family": "demon",
-            "rank": "A",
-            "size": "L",
-            "boosters": [
-              "HP Booster IV",
-              "Agility Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.568,
-        "wins": 0.568,
-        "clear": 0.568,
-        "perMatch": [
-          0.988,
-          0.575
-        ],
-        "members": [
-          {
-            "id": "gracos",
-            "name": "Gracos",
-            "family": "demon",
-            "rank": "A",
-            "size": "L",
-            "boosters": [
-              "HP Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "king-jester-slime",
-            "name": "King Jester Slime",
-            "family": "slime",
-            "rank": "B",
-            "size": "S",
-            "boosters": [
-              "Wisdom Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "overkilling-machine",
-            "name": "Overkilling Machine",
-            "family": "material",
-            "rank": "A",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.553,
-        "wins": 0.553,
-        "clear": 0.553,
-        "perMatch": [
-          0.963,
-          0.575
-        ],
-        "members": [
-          {
-            "id": "gracos",
-            "name": "Gracos",
-            "family": "demon",
-            "rank": "A",
-            "size": "L",
-            "boosters": [
-              "HP Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "skeleton-swordsman",
-            "name": "Skeleton Swordsman",
-            "family": "undead",
             "rank": "D",
+            "size": "S",
+            "talents": [
+              "Crack Virtuoso (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "crystal-harmonyx",
+            "name": "Crystal Harmonyx",
+            "family": "material",
+            "rank": "B",
+            "size": "S",
+            "talents": [
+              "Headturner (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 0.925,
+        "wins": 0.925,
+        "clear": 0.925,
+        "perMatch": [
+          1,
+          0.925
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "name": "Gracos",
+            "family": "demon",
+            "rank": "A",
             "size": "L",
-            "boosters": [
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "snowgre",
+            "name": "Snowgre",
+            "family": "material",
+            "rank": "B",
+            "size": "S",
+            "talents": [
+              "Refrigerator (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "penny-pincher",
+            "name": "Penny Pincher",
+            "family": "material",
+            "rank": "C",
+            "size": "S",
+            "talents": [
+              "Headturner (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 0.925,
+        "wins": 0.925,
+        "clear": 0.925,
+        "perMatch": [
+          1,
+          0.925
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "name": "Gracos",
+            "family": "demon",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "snowgre",
+            "name": "Snowgre",
+            "family": "material",
+            "rank": "B",
+            "size": "S",
+            "talents": [
+              "Refrigerator (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "shivery-shrubbery",
+            "name": "Shivery Shrubbery",
+            "family": "material",
+            "rank": "D",
+            "size": "S",
+            "talents": [
+              "Demoniac (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 0.925,
+        "wins": 0.925,
+        "clear": 0.925,
+        "perMatch": [
+          1,
+          0.925
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "name": "Gracos",
+            "family": "demon",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "crystal-harmonyx",
+            "name": "Crystal Harmonyx",
+            "family": "material",
+            "rank": "B",
+            "size": "S",
+            "talents": [
+              "Headturner (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "lint-varmint",
+            "name": "Lint Varmint",
+            "family": "beast",
+            "rank": "C",
+            "size": "S",
+            "talents": [
+              "Cupid (parent)",
               "Attack Booster IV",
-              "HP Booster IV"
+              "Attack Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 0.912,
+        "wins": 0.912,
+        "clear": 0.912,
+        "perMatch": [
+          1,
+          0.912
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "name": "Gracos",
+            "family": "demon",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "penny-pincher",
+            "name": "Penny Pincher",
+            "family": "material",
+            "rank": "C",
+            "size": "S",
+            "talents": [
+              "Headturner (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "crystal-harmonyx",
+            "name": "Crystal Harmonyx",
+            "family": "material",
+            "rank": "B",
+            "size": "S",
+            "talents": [
+              "Headturner (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 0.9,
+        "wins": 0.9,
+        "clear": 0.9,
+        "perMatch": [
+          1,
+          0.9
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "name": "Gracos",
+            "family": "demon",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "snowgre",
+            "name": "Snowgre",
+            "family": "material",
+            "rank": "B",
+            "size": "S",
+            "talents": [
+              "Refrigerator (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "alarmour",
+            "name": "Alarmour",
+            "family": "material",
+            "rank": "B",
+            "size": "S",
+            "talents": [
+              "Duelist (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 0.9,
+        "wins": 0.9,
+        "clear": 0.9,
+        "perMatch": [
+          1,
+          0.9
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "name": "Gracos",
+            "family": "demon",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "crystal-harmonyx",
+            "name": "Crystal Harmonyx",
+            "family": "material",
+            "rank": "B",
+            "size": "S",
+            "talents": [
+              "Headturner (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "shivery-shrubbery",
+            "name": "Shivery Shrubbery",
+            "family": "material",
+            "rank": "D",
+            "size": "S",
+            "talents": [
+              "Demoniac (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 0.887,
+        "wins": 0.887,
+        "clear": 0.887,
+        "perMatch": [
+          1,
+          0.887
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "name": "Gracos",
+            "family": "demon",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "snowgre",
+            "name": "Snowgre",
+            "family": "material",
+            "rank": "B",
+            "size": "S",
+            "talents": [
+              "Refrigerator (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "luminous-lampling",
+            "name": "Luminous Lampling",
+            "family": "material",
+            "rank": "E",
+            "size": "S",
+            "talents": [
+              "Sizz Afficionado (own)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           }
         ]
@@ -4391,78 +4506,24 @@
     ],
     "teams": [
       {
-        "score": 0.433,
-        "wins": 0.433,
-        "clear": 0.433,
+        "score": 0.938,
+        "wins": 0.938,
+        "clear": 0.938,
         "perMatch": [
-          0.887,
-          0.487
+          1,
+          0.938
         ],
         "members": [
           {
-            "id": "king-jester-slime",
-            "name": "King Jester Slime",
-            "family": "slime",
-            "rank": "B",
-            "size": "S",
-            "boosters": [
-              "Wisdom Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "scallop-slime",
-            "name": "Scallop Slime",
-            "family": "slime",
-            "rank": "G",
-            "size": "L",
-            "boosters": [
-              "Wisdom Booster IV",
-              "HP Booster IV"
-            ]
-          },
-          {
-            "id": "fright-knight",
-            "name": "Fright Knight",
-            "family": "undead",
-            "rank": "C",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.427,
-        "wins": 0.427,
-        "clear": 0.427,
-        "perMatch": [
-          0.95,
-          0.45
-        ],
-        "members": [
-          {
-            "id": "king-jester-slime",
-            "name": "King Jester Slime",
-            "family": "slime",
-            "rank": "B",
-            "size": "S",
-            "boosters": [
-              "Wisdom Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "tyriant",
-            "name": "Tyriant",
-            "family": "undead",
+            "id": "gracos",
+            "name": "Gracos",
+            "family": "demon",
             "rank": "A",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           },
           {
@@ -4471,284 +4532,196 @@
             "family": "slime",
             "rank": "G",
             "size": "L",
-            "boosters": [
-              "Wisdom Booster IV",
-              "HP Booster IV"
+            "talents": [
+              "Splash Afficionado (own)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           }
         ]
       },
       {
-        "score": 0.416,
-        "wins": 0.416,
-        "clear": 0.416,
+        "score": 0.825,
+        "wins": 0.825,
+        "clear": 0.825,
         "perMatch": [
-          0.925,
-          0.45
+          1,
+          0.825
         ],
         "members": [
           {
-            "id": "skeleton-swordsman",
-            "name": "Skeleton Swordsman",
-            "family": "undead",
-            "rank": "D",
+            "id": "scallop-slime",
+            "name": "Scallop Slime",
+            "family": "slime",
+            "rank": "G",
             "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
+            "talents": [
+              "Splash Afficionado (own)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           },
           {
-            "id": "platygoth",
-            "name": "Platygoth",
-            "family": "beast",
-            "rank": "C",
+            "id": "night-uipusu",
+            "name": "Will-o'-the-Whips",
+            "family": "undead",
+            "rank": "G",
             "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
+            "talents": [
+              "Frizz Virtuoso (parent)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           }
         ]
       },
       {
-        "score": 0.383,
-        "wins": 0.383,
-        "clear": 0.383,
+        "score": 0.818,
+        "wins": 0.818,
+        "clear": 0.818,
         "perMatch": [
-          0.875,
-          0.438
+          0.963,
+          0.85
         ],
         "members": [
+          {
+            "id": "gracos",
+            "name": "Gracos",
+            "family": "demon",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "drag-goof",
+            "name": "Drag-Goof",
+            "family": "dragon",
+            "rank": "E",
+            "size": "L",
+            "talents": [
+              "Splash Virtuoso (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 0.813,
+        "wins": 0.813,
+        "clear": 0.813,
+        "perMatch": [
+          1,
+          0.813
+        ],
+        "members": [
+          {
+            "id": "scallop-slime",
+            "name": "Scallop Slime",
+            "family": "slime",
+            "rank": "G",
+            "size": "L",
+            "talents": [
+              "Splash Afficionado (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
           {
             "id": "thaumatosaurus",
             "name": "Thaumatosaurus",
             "family": "dragon",
             "rank": "D",
             "size": "L",
-            "boosters": [
+            "talents": [
+              "Mariner (own)",
               "HP Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "scallop-slime",
-            "name": "Scallop Slime",
-            "family": "slime",
-            "rank": "G",
-            "size": "L",
-            "boosters": [
-              "Wisdom Booster IV",
-              "HP Booster IV"
+              "HP Booster III"
             ]
           }
         ]
       },
       {
-        "score": 0.363,
-        "wins": 0.363,
-        "clear": 0.363,
+        "score": 0.787,
+        "wins": 0.787,
+        "clear": 0.787,
         "perMatch": [
-          0.938,
-          0.388
+          1,
+          0.787
         ],
         "members": [
           {
-            "id": "scallop-slime",
-            "name": "Scallop Slime",
-            "family": "slime",
-            "rank": "G",
-            "size": "L",
-            "boosters": [
-              "Wisdom Booster IV",
-              "HP Booster IV"
-            ]
-          },
-          {
-            "id": "gracos",
-            "name": "Gracos",
-            "family": "demon",
-            "rank": "A",
-            "size": "L",
-            "boosters": [
-              "HP Booster IV",
-              "Agility Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.315,
-        "wins": 0.315,
-        "clear": 0.315,
-        "perMatch": [
-          0.787,
-          0.4
-        ],
-        "members": [
-          {
-            "id": "scallop-slime",
-            "name": "Scallop Slime",
-            "family": "slime",
-            "rank": "G",
-            "size": "L",
-            "boosters": [
-              "Wisdom Booster IV",
-              "HP Booster IV"
-            ]
-          },
-          {
-            "id": "king-jester-slime",
-            "name": "King Jester Slime",
-            "family": "slime",
+            "id": "king-squid",
+            "name": "King Squid",
+            "family": "nature",
             "rank": "B",
-            "size": "S",
-            "boosters": [
-              "Wisdom Booster IV",
-              "Agility Booster IV"
+            "size": "L",
+            "talents": [
+              "Mariner (own)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           },
           {
-            "id": "orochi",
-            "name": "Orochi",
+            "id": "scallop-slime",
+            "name": "Scallop Slime",
+            "family": "slime",
+            "rank": "G",
+            "size": "L",
+            "talents": [
+              "Splash Afficionado (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 0.787,
+        "wins": 0.787,
+        "clear": 0.787,
+        "perMatch": [
+          1,
+          0.787
+        ],
+        "members": [
+          {
+            "id": "drag-goof",
+            "name": "Drag-Goof",
             "family": "dragon",
-            "rank": "B",
-            "size": "S",
-            "boosters": [
+            "rank": "E",
+            "size": "L",
+            "talents": [
+              "Splash Virtuoso (parent)",
               "HP Booster IV",
-              "Agility Booster IV"
+              "HP Booster III"
             ]
-          }
-        ]
-      },
-      {
-        "score": 0.308,
-        "wins": 0.308,
-        "clear": 0.308,
-        "perMatch": [
-          0.85,
-          0.362
-        ],
-        "members": [
+          },
           {
             "id": "scallop-slime",
             "name": "Scallop Slime",
             "family": "slime",
             "rank": "G",
             "size": "L",
-            "boosters": [
-              "Wisdom Booster IV",
-              "HP Booster IV"
-            ]
-          },
-          {
-            "id": "king-jester-slime",
-            "name": "King Jester Slime",
-            "family": "slime",
-            "rank": "B",
-            "size": "S",
-            "boosters": [
-              "Wisdom Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "lieutenant-goresby-purrvis",
-            "name": "Lieutenant Goresby-Purrvis",
-            "family": "demon",
-            "rank": "A",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
+            "talents": [
+              "Splash Afficionado (own)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           }
         ]
       },
       {
-        "score": 0.297,
-        "wins": 0.297,
-        "clear": 0.297,
+        "score": 0.753,
+        "wins": 0.753,
+        "clear": 0.753,
         "perMatch": [
-          0.95,
-          0.313
-        ],
-        "members": [
-          {
-            "id": "scallop-slime",
-            "name": "Scallop Slime",
-            "family": "slime",
-            "rank": "G",
-            "size": "L",
-            "boosters": [
-              "Wisdom Booster IV",
-              "HP Booster IV"
-            ]
-          },
-          {
-            "id": "skeleton-swordsman",
-            "name": "Skeleton Swordsman",
-            "family": "undead",
-            "rank": "D",
-            "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.281,
-        "wins": 0.281,
-        "clear": 0.281,
-        "perMatch": [
-          0.938,
-          0.3
-        ],
-        "members": [
-          {
-            "id": "king-jester-slime",
-            "name": "King Jester Slime",
-            "family": "slime",
-            "rank": "B",
-            "size": "S",
-            "boosters": [
-              "Wisdom Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "skeleton-swordsman",
-            "name": "Skeleton Swordsman",
-            "family": "undead",
-            "rank": "D",
-            "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "lieutenant-goresby-purrvis",
-            "name": "Lieutenant Goresby-Purrvis",
-            "family": "demon",
-            "rank": "A",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.266,
-        "wins": 0.266,
-        "clear": 0.266,
-        "perMatch": [
-          0.887,
-          0.3
+          0.988,
+          0.762
         ],
         "members": [
           {
@@ -4757,20 +4730,127 @@
             "family": "demon",
             "rank": "A",
             "size": "L",
-            "boosters": [
+            "talents": [
+              "Monarch Marine (own)",
               "HP Booster IV",
-              "Agility Booster IV"
+              "HP Booster III"
             ]
           },
           {
-            "id": "platygoth",
-            "name": "Platygoth",
-            "family": "beast",
+            "id": "see-slug",
+            "name": "See Slug",
+            "family": "nature",
             "rank": "C",
             "size": "L",
-            "boosters": [
+            "talents": [
+              "Mariner (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 0.738,
+        "wins": 0.738,
+        "clear": 0.738,
+        "perMatch": [
+          1,
+          0.738
+        ],
+        "members": [
+          {
+            "id": "skeleton-swordsman",
+            "name": "Skeleton Swordsman",
+            "family": "undead",
+            "rank": "D",
+            "size": "L",
+            "talents": [
+              "Soggy Slasher (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "scallop-slime",
+            "name": "Scallop Slime",
+            "family": "slime",
+            "rank": "G",
+            "size": "L",
+            "talents": [
+              "Splash Afficionado (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 0.725,
+        "wins": 0.725,
+        "clear": 0.725,
+        "perMatch": [
+          1,
+          0.725
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "name": "Gracos",
+            "family": "demon",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "thaumatosaurus",
+            "name": "Thaumatosaurus",
+            "family": "dragon",
+            "rank": "D",
+            "size": "L",
+            "talents": [
+              "Mariner (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 0.716,
+        "wins": 0.716,
+        "clear": 0.716,
+        "perMatch": [
+          0.988,
+          0.725
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "name": "Gracos",
+            "family": "demon",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "panda-pilgrim",
+            "name": "Panda Pilgrim",
+            "family": "beast",
+            "rank": "D",
+            "size": "L",
+            "talents": [
+              "Environmentalist (parent)",
               "Attack Booster IV",
-              "Agility Booster IV"
+              "Attack Booster III"
             ]
           }
         ]
@@ -4779,144 +4859,293 @@
     "metalPool": 506,
     "metalTeams": [
       {
-        "score": 0.445,
-        "wins": 0.445,
-        "clear": 0.445,
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
         "perMatch": [
-          0.938,
-          0.475
+          1,
+          1
         ],
         "members": [
           {
-            "id": "scallop-slime",
-            "name": "Scallop Slime",
+            "id": "metal-slime",
+            "name": "Metal Slime",
             "family": "slime",
-            "rank": "G",
+            "rank": "E",
             "size": "L",
-            "boosters": [
-              "Wisdom Booster IV",
-              "HP Booster IV"
+            "talents": [
+              "Frizz Afficionado (own)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           },
           {
-            "id": "king-jester-slime",
-            "name": "King Jester Slime",
-            "family": "slime",
-            "rank": "B",
-            "size": "S",
-            "boosters": [
-              "Wisdom Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "stainless-scrapper",
-            "name": "Stainless Scrapper",
-            "family": "material",
-            "rank": "C",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.422,
-        "wins": 0.422,
-        "clear": 0.422,
-        "perMatch": [
-          0.938,
-          0.45
-        ],
-        "members": [
-          {
-            "id": "tyriant",
-            "name": "Tyriant",
-            "family": "undead",
-            "rank": "A",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "scallop-slime",
-            "name": "Scallop Slime",
-            "family": "slime",
-            "rank": "G",
-            "size": "L",
-            "boosters": [
-              "Wisdom Booster IV",
-              "HP Booster IV"
-            ]
-          },
-          {
-            "id": "king-jester-slime",
-            "name": "King Jester Slime",
-            "family": "slime",
-            "rank": "B",
-            "size": "S",
-            "boosters": [
-              "Wisdom Booster IV",
-              "Agility Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.402,
-        "wins": 0.402,
-        "clear": 0.402,
-        "perMatch": [
-          0.825,
-          0.487
-        ],
-        "members": [
-          {
-            "id": "platygoth",
-            "name": "Platygoth",
+            "id": "panda-pilgrim",
+            "name": "Panda Pilgrim",
             "family": "beast",
-            "rank": "C",
+            "rank": "D",
             "size": "L",
-            "boosters": [
+            "talents": [
+              "Environmentalist (parent)",
               "Attack Booster IV",
-              "HP Booster IV"
-            ]
-          },
-          {
-            "id": "scallop-slime",
-            "name": "Scallop Slime",
-            "family": "slime",
-            "rank": "G",
-            "size": "L",
-            "boosters": [
-              "Wisdom Booster IV",
-              "HP Booster IV"
+              "Attack Booster III"
             ]
           }
         ]
       },
       {
-        "score": 0.39,
-        "wins": 0.39,
-        "clear": 0.39,
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
         "perMatch": [
-          0.975,
-          0.4
+          1,
+          1
         ],
         "members": [
           {
-            "id": "scallop-slime",
-            "name": "Scallop Slime",
+            "id": "metal-slime",
+            "name": "Metal Slime",
             "family": "slime",
-            "rank": "G",
+            "rank": "E",
             "size": "L",
-            "boosters": [
-              "Wisdom Booster IV",
-              "HP Booster IV"
+            "talents": [
+              "Frizz Afficionado (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "robo-sun",
+            "name": "Robo'sun",
+            "family": "undead",
+            "rank": "D",
+            "size": "S",
+            "talents": [
+              "Good Knight (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S",
+            "talents": [
+              "Just Ruler (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "metal-slime",
+            "name": "Metal Slime",
+            "family": "slime",
+            "rank": "E",
+            "size": "L",
+            "talents": [
+              "Frizz Afficionado (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "drag-goof",
+            "name": "Drag-Goof",
+            "family": "dragon",
+            "rank": "E",
+            "size": "L",
+            "talents": [
+              "Splash Virtuoso (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "metal-slime",
+            "name": "Metal Slime",
+            "family": "slime",
+            "rank": "E",
+            "size": "L",
+            "talents": [
+              "Frizz Afficionado (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "crystal-harmonyx",
+            "name": "Crystal Harmonyx",
+            "family": "material",
+            "rank": "B",
+            "size": "S",
+            "talents": [
+              "Headturner (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
+            "family": "slime",
+            "rank": "B",
+            "size": "S",
+            "talents": [
+              "Just Ruler (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "metal-slime",
+            "name": "Metal Slime",
+            "family": "slime",
+            "rank": "E",
+            "size": "L",
+            "talents": [
+              "Frizz Afficionado (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "float-o-copier",
+            "name": "Float-o-Copier",
+            "family": "undead",
+            "rank": "E",
+            "size": "L",
+            "talents": [
+              "Frizz Virtuoso (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "name": "Gracos",
+            "family": "demon",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "wight-king",
+            "name": "Wight King",
+            "family": "undead",
+            "rank": "B",
+            "size": "L",
+            "talents": [
+              "Dark Knight (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 0.988,
+        "wins": 0.988,
+        "clear": 0.988,
+        "perMatch": [
+          1,
+          0.988
+        ],
+        "members": [
+          {
+            "id": "metal-slime",
+            "name": "Metal Slime",
+            "family": "slime",
+            "rank": "E",
+            "size": "L",
+            "talents": [
+              "Frizz Afficionado (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "L",
+            "talents": [
+              "Frizz Virtuoso (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 0.988,
+        "wins": 0.988,
+        "clear": 0.988,
+        "perMatch": [
+          1,
+          0.988
+        ],
+        "members": [
+          {
+            "id": "metal-slime",
+            "name": "Metal Slime",
+            "family": "slime",
+            "rank": "E",
+            "size": "L",
+            "talents": [
+              "Frizz Afficionado (own)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           },
           {
@@ -4925,262 +5154,92 @@
             "family": "undead",
             "rank": "D",
             "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
+            "talents": [
+              "Good Knight (parent)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           }
         ]
       },
       {
-        "score": 0.383,
-        "wins": 0.383,
-        "clear": 0.383,
+        "score": 0.988,
+        "wins": 0.988,
+        "clear": 0.988,
         "perMatch": [
-          0.9,
-          0.425
+          1,
+          0.988
         ],
         "members": [
           {
-            "id": "scallop-slime",
-            "name": "Scallop Slime",
-            "family": "slime",
-            "rank": "G",
+            "id": "skeleton-swordsman",
+            "name": "Skeleton Swordsman",
+            "family": "undead",
+            "rank": "D",
             "size": "L",
-            "boosters": [
-              "Wisdom Booster IV",
-              "HP Booster IV"
+            "talents": [
+              "Good Knight (parent)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           },
           {
-            "id": "king-jester-slime",
-            "name": "King Jester Slime",
-            "family": "slime",
+            "id": "wight-king",
+            "name": "Wight King",
+            "family": "undead",
             "rank": "B",
-            "size": "S",
-            "boosters": [
-              "Wisdom Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "lieutenant-goresby-purrvis",
-            "name": "Lieutenant Goresby-Purrvis",
-            "family": "demon",
-            "rank": "A",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
+            "size": "L",
+            "talents": [
+              "Dark Knight (parent)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           }
         ]
       },
       {
-        "score": 0.341,
-        "wins": 0.341,
-        "clear": 0.341,
+        "score": 0.988,
+        "wins": 0.988,
+        "clear": 0.988,
         "perMatch": [
-          0.975,
-          0.35
+          1,
+          0.988
         ],
         "members": [
           {
-            "id": "scallop-slime",
-            "name": "Scallop Slime",
-            "family": "slime",
-            "rank": "G",
-            "size": "L",
-            "boosters": [
-              "Wisdom Booster IV",
-              "HP Booster IV"
-            ]
-          },
-          {
-            "id": "king-jester-slime",
-            "name": "King Jester Slime",
+            "id": "metal-king-slime",
+            "name": "Metal King Slime",
             "family": "slime",
             "rank": "B",
             "size": "S",
-            "boosters": [
-              "Wisdom Booster IV",
-              "Agility Booster IV"
+            "talents": [
+              "Just Ruler (own)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           },
           {
-            "id": "penny-pincher",
-            "name": "Penny Pincher",
-            "family": "material",
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
             "rank": "C",
-            "size": "S",
-            "boosters": [
-              "Wisdom Booster IV",
-              "HP Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.335,
-        "wins": 0.335,
-        "clear": 0.335,
-        "perMatch": [
-          0.838,
-          0.4
-        ],
-        "members": [
-          {
-            "id": "king-jester-slime",
-            "name": "King Jester Slime",
-            "family": "slime",
-            "rank": "B",
-            "size": "S",
-            "boosters": [
-              "Wisdom Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "metal-heavy",
-            "name": "Metal Heavy",
-            "family": "material",
-            "rank": "C",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
-            ]
-          },
-          {
-            "id": "scallop-slime",
-            "name": "Scallop Slime",
-            "family": "slime",
-            "rank": "G",
             "size": "L",
-            "boosters": [
-              "Wisdom Booster IV",
-              "HP Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.334,
-        "wins": 0.334,
-        "clear": 0.334,
-        "perMatch": [
-          0.863,
-          0.388
-        ],
-        "members": [
-          {
-            "id": "king-jester-slime",
-            "name": "King Jester Slime",
-            "family": "slime",
-            "rank": "B",
-            "size": "S",
-            "boosters": [
-              "Wisdom Booster IV",
-              "Agility Booster IV"
+            "talents": [
+              "Frizz Virtuoso (parent)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           },
           {
-            "id": "gracos",
-            "name": "Gracos",
-            "family": "demon",
-            "rank": "A",
-            "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "stainless-scrapper",
-            "name": "Stainless Scrapper",
-            "family": "material",
-            "rank": "C",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.309,
-        "wins": 0.309,
-        "clear": 0.309,
-        "perMatch": [
-          0.95,
-          0.325
-        ],
-        "members": [
-          {
-            "id": "gracos",
-            "name": "Gracos",
-            "family": "demon",
-            "rank": "A",
-            "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "scallop-slime",
-            "name": "Scallop Slime",
-            "family": "slime",
-            "rank": "G",
-            "size": "L",
-            "boosters": [
-              "Wisdom Booster IV",
-              "HP Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.308,
-        "wins": 0.308,
-        "clear": 0.308,
-        "perMatch": [
-          0.912,
-          0.338
-        ],
-        "members": [
-          {
-            "id": "scallop-slime",
-            "name": "Scallop Slime",
-            "family": "slime",
-            "rank": "G",
-            "size": "L",
-            "boosters": [
-              "Wisdom Booster IV",
-              "HP Booster IV"
-            ]
-          },
-          {
-            "id": "king-jester-slime",
-            "name": "King Jester Slime",
-            "family": "slime",
-            "rank": "B",
-            "size": "S",
-            "boosters": [
-              "Wisdom Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "frostburn",
-            "name": "Frostburn",
-            "family": "material",
+            "id": "robo-sun",
+            "name": "Robo'sun",
+            "family": "undead",
             "rank": "D",
             "size": "S",
-            "boosters": [
+            "talents": [
+              "Good Knight (parent)",
               "HP Booster IV",
-              "Agility Booster IV"
+              "HP Booster III"
             ]
           }
         ]
@@ -5188,7 +5247,8 @@
     ],
     "simLevel": 80,
     "simBoosters": true,
-    "simSizes": "both"
+    "simSizes": "both",
+    "simMetalLevel": 100
   },
   {
     "id": "rank-b",
@@ -7365,171 +7425,87 @@
         ],
         "members": [
           {
-            "id": "gize-the-red",
-            "name": "Gize the Red",
-            "family": "dragon",
-            "rank": "A",
-            "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
             "id": "lieutenant-goresby-purrvis",
             "name": "Lieutenant Goresby-Purrvis",
             "family": "demon",
             "rank": "A",
             "size": "S",
-            "boosters": [
+            "talents": [
+              "Berserker (own)",
               "Attack Booster IV",
-              "Agility Booster IV"
+              "Attack Booster III"
             ]
           },
           {
-            "id": "killing-machine",
-            "name": "Killing Machine",
-            "family": "material",
-            "rank": "B",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.988,
-        "wins": 0.988,
-        "clear": 0.988,
-        "perMatch": [
-          1,
-          1,
-          0.988
-        ],
-        "members": [
-          {
-            "id": "gize-the-red",
-            "name": "Gize the Red",
-            "family": "dragon",
-            "rank": "A",
-            "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "lieutenant-goresby-purrvis",
-            "name": "Lieutenant Goresby-Purrvis",
-            "family": "demon",
-            "rank": "A",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "alizarin",
-            "name": "Alizarin",
-            "family": "dragon",
-            "rank": "A",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.988,
-        "wins": 0.988,
-        "clear": 0.988,
-        "perMatch": [
-          1,
-          1,
-          0.988
-        ],
-        "members": [
-          {
-            "id": "gize-the-red",
-            "name": "Gize the Red",
-            "family": "dragon",
-            "rank": "A",
-            "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "overkilling-machine",
-            "name": "Overkilling Machine",
-            "family": "material",
-            "rank": "A",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "dark-sabrecat",
-            "name": "Dark Sabrecat",
+            "id": "purrgatroyd",
+            "name": "Purrgatroyd",
             "family": "beast",
-            "rank": "B",
-            "size": "S",
-            "boosters": [
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Vagabond (parent)",
               "Attack Booster IV",
-              "HP Booster IV"
+              "Attack Booster III"
             ]
-          }
-        ]
-      },
-      {
-        "score": 0.988,
-        "wins": 0.988,
-        "clear": 0.988,
-        "perMatch": [
-          1,
-          1,
-          0.988
-        ],
-        "members": [
+          },
           {
             "id": "gize-the-red",
             "name": "Gize the Red",
             "family": "dragon",
             "rank": "A",
-            "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "killing-machine",
-            "name": "Killing Machine",
-            "family": "material",
-            "rank": "B",
             "size": "S",
-            "boosters": [
+            "talents": [
+              "Gize the Red (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "lieutenant-goresby-purrvis",
+            "name": "Lieutenant Goresby-Purrvis",
+            "family": "demon",
+            "rank": "A",
+            "size": "S",
+            "talents": [
+              "Berserker (own)",
               "Attack Booster IV",
-              "Agility Booster IV"
+              "Attack Booster III"
             ]
           },
           {
-            "id": "crabble-rouser",
-            "name": "Crabble-Rouser",
+            "id": "purrgatroyd",
+            "name": "Purrgatroyd",
+            "family": "beast",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Vagabond (parent)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "serket",
+            "name": "Serket",
             "family": "nature",
-            "rank": "C",
+            "rank": "B",
             "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
+            "talents": [
+              "Doomsayer (own)",
+              "Slayer (parent)",
+              "Attack Booster IV"
             ]
           }
         ]
@@ -7545,160 +7521,99 @@
         ],
         "members": [
           {
-            "id": "dark-sabrecat",
-            "name": "Dark Sabrecat",
-            "family": "beast",
-            "rank": "B",
+            "id": "lieutenant-goresby-purrvis",
+            "name": "Lieutenant Goresby-Purrvis",
+            "family": "demon",
+            "rank": "A",
             "size": "S",
-            "boosters": [
+            "talents": [
+              "Berserker (own)",
               "Attack Booster IV",
-              "HP Booster IV"
+              "Attack Booster III"
             ]
           },
           {
-            "id": "gize-the-red",
-            "name": "Gize the Red",
-            "family": "dragon",
+            "id": "purrgatroyd",
+            "name": "Purrgatroyd",
+            "family": "beast",
             "rank": "A",
             "size": "L",
-            "boosters": [
+            "talents": [
+              "Vagabond (parent)",
               "Attack Booster IV",
-              "Agility Booster IV"
+              "Attack Booster III"
             ]
           },
           {
-            "id": "hunter-mech",
-            "name": "Hunter Mech",
+            "id": "gyldygga",
+            "name": "Gyldygga",
             "family": "material",
-            "rank": "F",
+            "rank": "A",
             "size": "S",
-            "boosters": [
+            "talents": [
+              "Just Ruler (parent)",
               "Attack Booster IV",
-              "HP Booster IV"
+              "Attack Booster III"
             ]
           }
         ]
       },
       {
-        "score": 0.975,
-        "wins": 0.975,
-        "clear": 0.975,
+        "score": 0.988,
+        "wins": 0.988,
+        "clear": 0.988,
         "perMatch": [
+          0.988,
           1,
-          1,
-          0.975
+          1
         ],
         "members": [
           {
-            "id": "gize-the-red",
-            "name": "Gize the Red",
-            "family": "dragon",
-            "rank": "A",
-            "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "dark-sabrecat",
-            "name": "Dark Sabrecat",
-            "family": "beast",
-            "rank": "B",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
-            ]
-          },
-          {
-            "id": "tyriant",
-            "name": "Tyriant",
-            "family": "undead",
-            "rank": "A",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.975,
-        "wins": 0.975,
-        "clear": 0.975,
-        "perMatch": [
-          1,
-          1,
-          0.975
-        ],
-        "members": [
-          {
-            "id": "gize-the-red",
-            "name": "Gize the Red",
-            "family": "dragon",
-            "rank": "A",
-            "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "alizarin",
-            "name": "Alizarin",
-            "family": "dragon",
-            "rank": "A",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "killing-machine",
-            "name": "Killing Machine",
+            "id": "quartzer-pounder",
+            "name": "Quartzer Pounder",
             "family": "material",
-            "rank": "B",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
+            "rank": "S",
+            "size": "L",
+            "talents": [
+              "Blighter (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "gem-slime",
+            "name": "Gem Slime",
+            "family": "slime",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Just Ruler (parent)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           }
         ]
       },
       {
-        "score": 0.975,
-        "wins": 0.975,
-        "clear": 0.975,
+        "score": 0.988,
+        "wins": 0.988,
+        "clear": 0.988,
         "perMatch": [
+          0.988,
           1,
-          1,
-          0.975
+          1
         ],
         "members": [
           {
-            "id": "dark-sabrecat",
-            "name": "Dark Sabrecat",
-            "family": "beast",
-            "rank": "B",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
-            ]
-          },
-          {
-            "id": "gize-the-red",
-            "name": "Gize the Red",
-            "family": "dragon",
+            "id": "gem-slime",
+            "name": "Gem Slime",
+            "family": "slime",
             "rank": "A",
             "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
+            "talents": [
+              "Just Ruler (parent)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           },
           {
@@ -7707,99 +7622,262 @@
             "family": "material",
             "rank": "S",
             "size": "S",
-            "boosters": [
+            "talents": [
+              "Überkilling Machine (own)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "killing-machine",
+            "name": "Killing Machine",
+            "family": "material",
+            "rank": "B",
+            "size": "S",
+            "talents": [
+              "Duelist (own)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 0.988,
+        "wins": 0.988,
+        "clear": 0.988,
+        "perMatch": [
+          1,
+          1,
+          0.988
+        ],
+        "members": [
+          {
+            "id": "uberkilling-machine",
+            "name": "Überkilling Machine",
+            "family": "material",
+            "rank": "S",
+            "size": "S",
+            "talents": [
+              "Überkilling Machine (own)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "purrgatroyd",
+            "name": "Purrgatroyd",
+            "family": "beast",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Vagabond (parent)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "tyriant",
+            "name": "Tyriant",
+            "family": "undead",
+            "rank": "A",
+            "size": "S",
+            "talents": [
+              "Tyriant (own)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 0.988,
+        "wins": 0.988,
+        "clear": 0.988,
+        "perMatch": [
+          1,
+          1,
+          0.988
+        ],
+        "members": [
+          {
+            "id": "lieutenant-goresby-purrvis",
+            "name": "Lieutenant Goresby-Purrvis",
+            "family": "demon",
+            "rank": "A",
+            "size": "S",
+            "talents": [
+              "Berserker (own)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "purrgatroyd",
+            "name": "Purrgatroyd",
+            "family": "beast",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Vagabond (parent)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "crystal-harmonyx",
+            "name": "Crystal Harmonyx",
+            "family": "material",
+            "rank": "B",
+            "size": "S",
+            "talents": [
+              "Blighter (own)",
               "HP Booster IV",
-              "Agility Booster IV"
+              "HP Booster III"
             ]
           }
         ]
       },
       {
-        "score": 0.975,
-        "wins": 0.975,
-        "clear": 0.975,
+        "score": 0.988,
+        "wins": 0.988,
+        "clear": 0.988,
         "perMatch": [
+          0.988,
           1,
-          1,
-          0.975
+          1
         ],
         "members": [
           {
-            "id": "dark-sabrecat",
-            "name": "Dark Sabrecat",
-            "family": "beast",
-            "rank": "B",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
-            ]
-          },
-          {
-            "id": "gize-the-red",
-            "name": "Gize the Red",
+            "id": "tyrannoceratops",
+            "name": "Tyrannoceratops",
             "family": "dragon",
-            "rank": "A",
-            "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "alizarin",
-            "name": "Alizarin",
-            "family": "dragon",
-            "rank": "A",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.975,
-        "wins": 0.975,
-        "clear": 0.975,
-        "perMatch": [
-          1,
-          1,
-          0.975
-        ],
-        "members": [
-          {
-            "id": "dark-sabrecat",
-            "name": "Dark Sabrecat",
-            "family": "beast",
-            "rank": "B",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
-            ]
-          },
-          {
-            "id": "gize-the-red",
-            "name": "Gize the Red",
-            "family": "dragon",
-            "rank": "A",
-            "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "crabble-rouser",
-            "name": "Crabble-Rouser",
-            "family": "nature",
             "rank": "C",
+            "size": "L",
+            "talents": [
+              "Fire Chief (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "tyriant",
+            "name": "Tyriant",
+            "family": "undead",
+            "rank": "A",
             "size": "S",
-            "boosters": [
+            "talents": [
+              "Tyriant (own)",
               "Attack Booster IV",
-              "Agility Booster IV"
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "gize-the-red",
+            "name": "Gize the Red",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S",
+            "talents": [
+              "Gize the Red (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 0.975,
+        "wins": 0.975,
+        "clear": 0.975,
+        "perMatch": [
+          1,
+          1,
+          0.975
+        ],
+        "members": [
+          {
+            "id": "uberkilling-machine",
+            "name": "Überkilling Machine",
+            "family": "material",
+            "rank": "S",
+            "size": "S",
+            "talents": [
+              "Überkilling Machine (own)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "killing-machine",
+            "name": "Killing Machine",
+            "family": "material",
+            "rank": "B",
+            "size": "S",
+            "talents": [
+              "Duelist (own)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "purrgatroyd",
+            "name": "Purrgatroyd",
+            "family": "beast",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Vagabond (parent)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 0.975,
+        "wins": 0.975,
+        "clear": 0.975,
+        "perMatch": [
+          1,
+          1,
+          0.975
+        ],
+        "members": [
+          {
+            "id": "lieutenant-goresby-purrvis",
+            "name": "Lieutenant Goresby-Purrvis",
+            "family": "demon",
+            "rank": "A",
+            "size": "S",
+            "talents": [
+              "Berserker (own)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "uberkilling-machine",
+            "name": "Überkilling Machine",
+            "family": "material",
+            "rank": "S",
+            "size": "S",
+            "talents": [
+              "Überkilling Machine (own)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "black-dragon",
+            "name": "Black Dragon",
+            "family": "dragon",
+            "rank": "B",
+            "size": "L",
+            "talents": [
+              "Dark Horse (parent)",
+              "Agility Booster IV",
+              "Agility Booster III"
             ]
           }
         ]
@@ -7818,36 +7896,39 @@
         ],
         "members": [
           {
-            "id": "the-mono-pod",
-            "name": "The Mono-Pod",
-            "family": "nature",
+            "id": "gem-slime",
+            "name": "Gem Slime",
+            "family": "slime",
             "rank": "A",
             "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
+            "talents": [
+              "Just Ruler (parent)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           },
           {
-            "id": "uberkilling-machine",
-            "name": "Überkilling Machine",
-            "family": "material",
+            "id": "the-true-dragonlord",
+            "name": "The True Dragonlord",
+            "family": "dragon",
             "rank": "S",
             "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
+            "talents": [
+              "Hellish Breather (parent)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           },
           {
-            "id": "lieutenant-goresby-purrvis",
-            "name": "Lieutenant Goresby-Purrvis",
-            "family": "demon",
-            "rank": "A",
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
             "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
+            "talents": [
+              "Storm Chaser (own)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           }
         ]
@@ -7863,25 +7944,123 @@
         ],
         "members": [
           {
-            "id": "sintaur",
-            "name": "Sintaur",
-            "family": "demon",
-            "rank": "C",
-            "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
+            "id": "metal-slime",
+            "name": "Metal Slime",
+            "family": "slime",
+            "rank": "E",
+            "size": "S",
+            "talents": [
+              "Frizz Afficionado (own)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           },
           {
-            "id": "goobonce",
-            "name": "Goobonce",
-            "family": "demon",
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
             "rank": "C",
             "size": "S",
-            "boosters": [
+            "talents": [
+              "Storm Chaser (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "quartzer-pounder",
+            "name": "Quartzer Pounder",
+            "family": "material",
+            "rank": "S",
+            "size": "L",
+            "talents": [
+              "Blighter (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "gem-slime",
+            "name": "Gem Slime",
+            "family": "slime",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Just Ruler (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "metal-slime",
+            "name": "Metal Slime",
+            "family": "slime",
+            "rank": "E",
+            "size": "S",
+            "talents": [
+              "Frizz Afficionado (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "the-true-dragonlord",
+            "name": "The True Dragonlord",
+            "family": "dragon",
+            "rank": "S",
+            "size": "S",
+            "talents": [
+              "Hellish Breather (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "gem-slime",
+            "name": "Gem Slime",
+            "family": "slime",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Just Ruler (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "killing-machine",
+            "name": "Killing Machine",
+            "family": "material",
+            "rank": "B",
+            "size": "S",
+            "talents": [
+              "Duelist (own)",
               "Attack Booster IV",
-              "HP Booster IV"
+              "Attack Booster III"
             ]
           },
           {
@@ -7890,9 +8069,250 @@
             "family": "material",
             "rank": "S",
             "size": "S",
-            "boosters": [
+            "talents": [
+              "Überkilling Machine (own)",
               "Attack Booster IV",
-              "HP Booster IV"
+              "Attack Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "the-trauminator",
+            "name": "The Trauminator",
+            "family": "material",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Duelist (parent)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "metal-slime",
+            "name": "Metal Slime",
+            "family": "slime",
+            "rank": "E",
+            "size": "S",
+            "talents": [
+              "Frizz Afficionado (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S",
+            "talents": [
+              "Storm Chaser (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "lieutenant-goresby-purrvis",
+            "name": "Lieutenant Goresby-Purrvis",
+            "family": "demon",
+            "rank": "A",
+            "size": "S",
+            "talents": [
+              "Vagabond (parent)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "purrgatroyd",
+            "name": "Purrgatroyd",
+            "family": "beast",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Vagabond (parent)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "uberkilling-machine",
+            "name": "Überkilling Machine",
+            "family": "material",
+            "rank": "S",
+            "size": "S",
+            "talents": [
+              "Überkilling Machine (own)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "gize-the-red",
+            "name": "Gize the Red",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S",
+            "talents": [
+              "Gize the Red (own)",
+              "Bobby-Dazzler (parent)",
+              "Attack Booster IV"
+            ]
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S",
+            "talents": [
+              "Storm Chaser (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "tyrannoceratops",
+            "name": "Tyrannoceratops",
+            "family": "dragon",
+            "rank": "C",
+            "size": "L",
+            "talents": [
+              "Smart Blazer (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "lieutenant-goresby-purrvis",
+            "name": "Lieutenant Goresby-Purrvis",
+            "family": "demon",
+            "rank": "A",
+            "size": "S",
+            "talents": [
+              "Berserker (own)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "purrgatroyd",
+            "name": "Purrgatroyd",
+            "family": "beast",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Vagabond (parent)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "gize-the-red",
+            "name": "Gize the Red",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S",
+            "talents": [
+              "Gize the Red (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "lieutenant-goresby-purrvis",
+            "name": "Lieutenant Goresby-Purrvis",
+            "family": "demon",
+            "rank": "A",
+            "size": "S",
+            "talents": [
+              "Berserker (own)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "purrgatroyd",
+            "name": "Purrgatroyd",
+            "family": "beast",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Vagabond (parent)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "serket",
+            "name": "Serket",
+            "family": "nature",
+            "rank": "B",
+            "size": "S",
+            "talents": [
+              "Doomsayer (own)",
+              "Slayer (parent)",
+              "Attack Booster IV"
             ]
           }
         ]
@@ -7902,357 +8322,45 @@
         "wins": 0.988,
         "clear": 0.988,
         "perMatch": [
+          0.988,
           1,
-          1,
-          0.988
+          1
         ],
         "members": [
           {
-            "id": "lieutenant-goresby-purrvis",
-            "name": "Lieutenant Goresby-Purrvis",
-            "family": "demon",
-            "rank": "A",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
-            ]
-          },
-          {
-            "id": "tyriant",
-            "name": "Tyriant",
-            "family": "undead",
-            "rank": "A",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "uberkilling-machine",
-            "name": "Überkilling Machine",
-            "family": "material",
-            "rank": "S",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
-            ]
-          },
-          {
-            "id": "overkilling-machine",
-            "name": "Overkilling Machine",
-            "family": "material",
-            "rank": "A",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.975,
-        "wins": 0.975,
-        "clear": 0.975,
-        "perMatch": [
-          1,
-          1,
-          0.975
-        ],
-        "members": [
-          {
-            "id": "tyriant",
-            "name": "Tyriant",
-            "family": "undead",
-            "rank": "A",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "lieutenant-goresby-purrvis",
-            "name": "Lieutenant Goresby-Purrvis",
-            "family": "demon",
-            "rank": "A",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
-            ]
-          },
-          {
-            "id": "alarmour",
-            "name": "Alarmour",
-            "family": "material",
-            "rank": "B",
-            "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.975,
-        "wins": 0.975,
-        "clear": 0.975,
-        "perMatch": [
-          1,
-          1,
-          0.975
-        ],
-        "members": [
-          {
-            "id": "the-mono-pod",
-            "name": "The Mono-Pod",
-            "family": "nature",
+            "id": "gem-slime",
+            "name": "Gem Slime",
+            "family": "slime",
             "rank": "A",
             "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "uberkilling-machine",
-            "name": "Überkilling Machine",
-            "family": "material",
-            "rank": "S",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
-            ]
-          },
-          {
-            "id": "fright-knight",
-            "name": "Fright Knight",
-            "family": "undead",
-            "rank": "C",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.975,
-        "wins": 0.975,
-        "clear": 0.975,
-        "perMatch": [
-          1,
-          1,
-          0.975
-        ],
-        "members": [
-          {
-            "id": "the-true-dragonlord",
-            "name": "The True Dragonlord",
-            "family": "dragon",
-            "rank": "S",
-            "size": "L",
-            "boosters": [
+            "talents": [
+              "Just Ruler (parent)",
               "HP Booster IV",
-              "Agility Booster IV"
+              "HP Booster III"
             ]
           },
           {
-            "id": "tyrannoceratops",
-            "name": "Tyrannoceratops",
-            "family": "dragon",
+            "id": "metal-slime",
+            "name": "Metal Slime",
+            "family": "slime",
+            "rank": "E",
+            "size": "S",
+            "talents": [
+              "Frizz Afficionado (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
             "rank": "C",
-            "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.963,
-        "wins": 0.963,
-        "clear": 0.963,
-        "perMatch": [
-          1,
-          1,
-          0.963
-        ],
-        "members": [
-          {
-            "id": "sintaur",
-            "name": "Sintaur",
-            "family": "demon",
-            "rank": "C",
-            "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "tyriant",
-            "name": "Tyriant",
-            "family": "undead",
-            "rank": "A",
             "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "lieutenant-goresby-purrvis",
-            "name": "Lieutenant Goresby-Purrvis",
-            "family": "demon",
-            "rank": "A",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.963,
-        "wins": 0.963,
-        "clear": 0.963,
-        "perMatch": [
-          0.988,
-          0.988,
-          0.988
-        ],
-        "members": [
-          {
-            "id": "dark-sabrecat",
-            "name": "Dark Sabrecat",
-            "family": "beast",
-            "rank": "B",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "lieutenant-goresby-purrvis",
-            "name": "Lieutenant Goresby-Purrvis",
-            "family": "demon",
-            "rank": "A",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
-            ]
-          },
-          {
-            "id": "tyriant",
-            "name": "Tyriant",
-            "family": "undead",
-            "rank": "A",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "uberkilling-machine",
-            "name": "Überkilling Machine",
-            "family": "material",
-            "rank": "S",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.963,
-        "wins": 0.963,
-        "clear": 0.963,
-        "perMatch": [
-          1,
-          1,
-          0.963
-        ],
-        "members": [
-          {
-            "id": "sintaur",
-            "name": "Sintaur",
-            "family": "demon",
-            "rank": "C",
-            "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "dark-sabrecat",
-            "name": "Dark Sabrecat",
-            "family": "beast",
-            "rank": "B",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "lieutenant-goresby-purrvis",
-            "name": "Lieutenant Goresby-Purrvis",
-            "family": "demon",
-            "rank": "A",
-            "size": "S",
-            "boosters": [
-              "Attack Booster IV",
-              "HP Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.963,
-        "wins": 0.963,
-        "clear": 0.963,
-        "perMatch": [
-          1,
-          1,
-          0.963
-        ],
-        "members": [
-          {
-            "id": "sintaur",
-            "name": "Sintaur",
-            "family": "demon",
-            "rank": "C",
-            "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
-            ]
-          },
-          {
-            "id": "killing-machine",
-            "name": "Killing Machine",
-            "family": "material",
-            "rank": "B",
-            "size": "L",
-            "boosters": [
-              "Attack Booster IV",
-              "Agility Booster IV"
+            "talents": [
+              "Storm Chaser (own)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           }
         ]

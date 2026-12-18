@@ -26,8 +26,8 @@ export type GateMember = {
   family: Family;
   rank: Rank;
   size: "S" | "L";
-  /** Booster talents the sim gave this member, when the gate's search allowed them. */
-  boosters?: string[];
+  /** The member's three talents in the sim, when the gate's search allowed more than the own skill. */
+  talents?: string[];
 };
 
 export type GateTeam = {
@@ -69,7 +69,9 @@ export type Gate = {
   playerLevel: number;
   /** Party level the team search used, when it differs from playerLevel (Lucifus: 80). */
   simLevel?: number;
-  /** The team search gave each monster two booster talents. */
+  /** Party level of the Metal Slime team search, when it differs (Metal Slimes make levelling easy). */
+  simMetalLevel?: number;
+  /** The team search gave each monster a Booster IV and III, or a parent's skill. */
   simBoosters?: boolean;
   /** The team search let each monster be small or large. */
   simSizes?: "both";

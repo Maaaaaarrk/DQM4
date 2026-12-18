@@ -26,11 +26,17 @@ export type GateMember = {
   family: Family;
   rank: Rank;
   size: "S" | "L";
+  /** Booster talents the sim gave this member, when the gate's search allowed them. */
+  boosters?: string[];
 };
 
 export type GateTeam = {
   score: number;
   wins: number;
+  /** Chance to win every match (or form) of this gate in the battle sim, each fought at full health. */
+  clear?: number;
+  /** Win chance per match (or form), in order. */
+  perMatch?: number[];
   members: GateMember[];
 };
 
@@ -61,6 +67,12 @@ export type Gate = {
   category?: string;
   requirement: string;
   playerLevel: number;
+  /** Party level the team search used, when it differs from playerLevel (Lucifus: 80). */
+  simLevel?: number;
+  /** The team search gave each monster two booster talents. */
+  simBoosters?: boolean;
+  /** The team search let each monster be small or large. */
+  simSizes?: "both";
   wildLevel: number;
   wildMonster: string;
   wildAreas: string[];

@@ -45,7 +45,14 @@ function levelLine(gate: Gate): string {
       ? `That is the highest enemy level in this class, leaving out the unused fourth slot, plus the larger of five levels and ten percent of that level. A monster cannot go past level ${gate.playerLevel}, so the teams stop there.`
       : `That is the highest enemy level in this class, leaving out the unused fourth slot, plus the larger of five levels and ten percent of that level, kept as a whole number.`
     : `That is the wild level plus the larger of five levels and ten percent of the wild level, kept as a whole number.`;
-  return `The ten teams are level ${gate.playerLevel}. ${basis} Each monster is its default size and Professional, which changes no stat. ${talentLine(gate)} Stats are the species cap multiplied by that stat's growth-table step at this level, then divided by the last step of the same table.`;
+  const level = gate.simLevel
+    ? `The suggested level is ${gate.playerLevel}. ${basis} The ten teams are level ${gate.simLevel}, a little past that, since this fight is hard at the suggested level.`
+    : `The ten teams are level ${gate.playerLevel}. ${basis}`;
+  const size = gate.simSizes === "both" ? "Each monster can be small or large, and is Professional, which changes no stat." : "Each monster is its default size and Professional, which changes no stat.";
+  const talents = gate.simBoosters
+    ? `Its own skill is fully unlocked (${gate.talentPoints} points), and it carries two booster talents: two of HP, Attack, Wisdom and Agility Booster IV.`
+    : talentLine(gate);
+  return `${level} ${size} ${talents} Stats are the species cap multiplied by that stat's growth-table step at this level, then divided by the last step of the same table.`;
 }
 
 function poolLine(gate: Gate, pool: number, metal: boolean): string {
@@ -150,6 +157,7 @@ function Member({ member }: { member: GateMember }) {
         <span className="block text-xs leading-tight">
           {`${member.rank} rank${member.size === "L" ? " · large, two slots" : ""}`}
         </span>
+        {member.boosters ? <span className="block text-xs leading-tight">{member.boosters.join(" · ")}</span> : null}
       </span>
     </Link>
   );
@@ -206,6 +214,11 @@ function GatePage() {
               <h2 className="font-display text-xl font-extrabold text-gold">Ten teams</h2>
               {metalReady ? <MetalToggle value={includeMetal} onChange={setMetal} /> : null}
             </div>
+            {teams.some((team) => team.clear != null) ? (
+              <p className="text-sm leading-relaxed text-chrome">
+                {`Each team fought this gate's own ${gate.story ? "forms" : "matches"} in the battle simulator, at full health every time, with the opponents' real move tables. The rate is the chance to win them all. ${gate.simBoosters ? `Members are level ${gate.simLevel ?? gate.playerLevel} with their own talent (${gate.talentPoints} points) and the two boosters listed, small or large, and no accessory.` : `Members are level ${gate.playerLevel} with their own talent only (${gate.talentPoints} points), no other talents and no accessory.`}`}
+              </p>
+            ) : null}
             {teams.length === 0 ? (
               <p className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm text-chrome">
                 The team list for this gate is not in yet.
@@ -214,8 +227,17 @@ function GatePage() {
               teams.map((team, index) => (
                 <article key={`${index}-${team.members.map((member) => member.id).join("-")}`} className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4">
                   <h3 className="font-display text-lg font-extrabold text-chrome">
-                    {`${index + 1}. Wins ${Math.round(team.wins * 100)}% of the searched team fights`}
+                    {team.clear != null
+                      ? `${index + 1}. Clears ${Math.round(team.clear * 100)}% of the time`
+                      : `${index + 1}. Wins ${Math.round(team.wins * 100)}% of the searched team fights`}
                   </h3>
+                  {team.perMatch ? (
+                    <p className="mt-1 text-sm text-chrome">
+                      {team.perMatch
+                        .map((rate, i) => `${gate.story ? "Form" : "Match"} ${i + 1}: ${Math.round(rate * 100)}%`)
+                        .join(" · ")}
+                    </p>
+                  ) : null}
                   <ul className="mt-3 grid gap-2 sm:grid-cols-2">
                     {team.members.map((member, memberIndex) => (
                       <li key={`${memberIndex}-${member.id}`}>

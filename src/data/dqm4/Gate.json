@@ -530,31 +530,31 @@
         ],
         "members": [
           {
-            "id": "cumaulus",
-            "name": "Cumaulus",
+            "id": "cannonbrawler",
+            "name": "Cannonbrawler",
+            "family": "demon",
+            "rank": "F",
+            "size": "S"
+          },
+          {
+            "id": "walking-corpse",
+            "name": "Walking Corpse",
+            "family": "undead",
+            "rank": "F",
+            "size": "S"
+          },
+          {
+            "id": "mecha-mynah",
+            "name": "Mecha-Mynah",
             "family": "material",
             "rank": "G",
             "size": "S"
           },
           {
-            "id": "mottle-slime",
-            "name": "Mottle Slime",
-            "family": "slime",
-            "rank": "F",
-            "size": "S"
-          },
-          {
-            "id": "gasbagon",
-            "name": "Gasbagon",
-            "family": "dragon",
-            "rank": "F",
-            "size": "S"
-          },
-          {
-            "id": "powie-yowie",
-            "name": "Powie Yowie",
-            "family": "beast",
-            "rank": "F",
+            "id": "sacksquatch",
+            "name": "Sacksquatch",
+            "family": "material",
+            "rank": "G",
             "size": "S"
           }
         ]
@@ -570,6 +570,20 @@
         ],
         "members": [
           {
+            "id": "bullfinch",
+            "name": "Bullfinch",
+            "family": "nature",
+            "rank": "F",
+            "size": "S"
+          },
+          {
+            "id": "chumaju",
+            "name": "Tongue Fu Fighter",
+            "family": "beast",
+            "rank": "F",
+            "size": "S"
+          },
+          {
             "id": "lump-wizard",
             "name": "Lump Wizard",
             "family": "demon",
@@ -577,23 +591,9 @@
             "size": "S"
           },
           {
-            "id": "killerpillar",
-            "name": "Killerpillar",
-            "family": "nature",
-            "rank": "G",
-            "size": "S"
-          },
-          {
-            "id": "firespirit",
-            "name": "Firespirit",
-            "family": "undead",
-            "rank": "G",
-            "size": "S"
-          },
-          {
-            "id": "muddy-hand",
-            "name": "Muddy Hand",
-            "family": "undead",
+            "id": "cannonbrawler",
+            "name": "Cannonbrawler",
+            "family": "demon",
             "rank": "F",
             "size": "S"
           }
@@ -816,415 +816,16 @@
         ],
         "members": [
           {
-            "id": "goobonce",
-            "name": "Goobonce",
-            "family": "demon",
-            "rank": "C",
-            "size": "S"
-          },
-          {
-            "id": "raptile",
-            "name": "Raptile",
-            "family": "dragon",
-            "rank": "F",
-            "size": "S"
-          },
-          {
-            "id": "flapdragon",
-            "name": "Flapdragon",
-            "family": "dragon",
-            "rank": "C",
-            "size": "L"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "goobonce",
-            "name": "Goobonce",
-            "family": "demon",
-            "rank": "C",
-            "size": "S"
-          },
-          {
-            "id": "flapdragon",
-            "name": "Flapdragon",
-            "family": "dragon",
-            "rank": "C",
-            "size": "L"
-          },
-          {
-            "id": "dragon-rider",
-            "name": "Dragon Rider",
-            "family": "dragon",
-            "rank": "D",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "goobonce",
-            "name": "Goobonce",
-            "family": "demon",
-            "rank": "C",
-            "size": "S"
-          },
-          {
-            "id": "flapdragon",
-            "name": "Flapdragon",
-            "family": "dragon",
-            "rank": "C",
-            "size": "L"
-          },
-          {
-            "id": "slime-stack",
-            "name": "Slime Stack",
-            "family": "slime",
-            "rank": "G",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "see-slug",
-            "name": "See Slug",
-            "family": "nature",
-            "rank": "C",
-            "size": "L"
-          },
-          {
             "id": "garuda",
             "name": "Garuda",
             "family": "nature",
             "rank": "E",
-            "size": "S"
-          },
-          {
-            "id": "goobonce",
-            "name": "Goobonce",
-            "family": "demon",
-            "rank": "C",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "flapdragon",
-            "name": "Flapdragon",
-            "family": "dragon",
-            "rank": "C",
-            "size": "L"
-          },
-          {
-            "id": "drake-slime",
-            "name": "Drake Slime",
-            "family": "slime",
-            "rank": "F",
             "size": "S"
           },
           {
             "id": "wisp-o-smoke",
             "name": "Wisp-o'-Smoke",
             "family": "undead",
-            "rank": "E",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "luminous-lampling",
-            "name": "Luminous Lampling",
-            "family": "material",
-            "rank": "E",
-            "size": "S"
-          },
-          {
-            "id": "flapdragon",
-            "name": "Flapdragon",
-            "family": "dragon",
-            "rank": "C",
-            "size": "L"
-          },
-          {
-            "id": "drake-slime",
-            "name": "Drake Slime",
-            "family": "slime",
-            "rank": "F",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "goobonce",
-            "name": "Goobonce",
-            "family": "demon",
-            "rank": "C",
-            "size": "S"
-          },
-          {
-            "id": "flapdragon",
-            "name": "Flapdragon",
-            "family": "dragon",
-            "rank": "C",
-            "size": "L"
-          },
-          {
-            "id": "old-man-of-the-sea",
-            "name": "Old Man of the Sea",
-            "family": "demon",
-            "rank": "C",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "flapdragon",
-            "name": "Flapdragon",
-            "family": "dragon",
-            "rank": "C",
-            "size": "L"
-          },
-          {
-            "id": "goobonce",
-            "name": "Goobonce",
-            "family": "demon",
-            "rank": "C",
-            "size": "S"
-          },
-          {
-            "id": "firespirit",
-            "name": "Firespirit",
-            "family": "undead",
-            "rank": "G",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "smashin-crab",
-            "name": "Smashin' Crab",
-            "family": "nature",
-            "rank": "E",
-            "size": "S"
-          },
-          {
-            "id": "flapdragon",
-            "name": "Flapdragon",
-            "family": "dragon",
-            "rank": "C",
-            "size": "L"
-          },
-          {
-            "id": "garuda",
-            "name": "Garuda",
-            "family": "nature",
-            "rank": "E",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "garuda",
-            "name": "Garuda",
-            "family": "nature",
-            "rank": "E",
-            "size": "S"
-          },
-          {
-            "id": "goobonce",
-            "name": "Goobonce",
-            "family": "demon",
-            "rank": "C",
-            "size": "S"
-          },
-          {
-            "id": "flapdragon",
-            "name": "Flapdragon",
-            "family": "dragon",
-            "rank": "C",
-            "size": "L"
-          }
-        ]
-      }
-    ],
-    "metalPool": 371,
-    "metalTeams": [
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "fright-knight",
-            "name": "Fright Knight",
-            "family": "undead",
-            "rank": "C",
-            "size": "S"
-          },
-          {
-            "id": "cyclown",
-            "name": "Cyclown",
-            "family": "nature",
-            "rank": "F",
-            "size": "S"
-          },
-          {
-            "id": "flapdragon",
-            "name": "Flapdragon",
-            "family": "dragon",
-            "rank": "C",
-            "size": "L"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "flapdragon",
-            "name": "Flapdragon",
-            "family": "dragon",
-            "rank": "C",
-            "size": "L"
-          },
-          {
-            "id": "cyclown",
-            "name": "Cyclown",
-            "family": "nature",
-            "rank": "F",
-            "size": "S"
-          },
-          {
-            "id": "firespirit",
-            "name": "Firespirit",
-            "family": "undead",
-            "rank": "G",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "goobonce",
-            "name": "Goobonce",
-            "family": "demon",
-            "rank": "C",
-            "size": "S"
-          },
-          {
-            "id": "ticking-timeburrm",
-            "name": "Ticking Timeburrm",
-            "family": "material",
             "rank": "E",
             "size": "S"
           },
@@ -1234,6 +835,39 @@
             "family": "dragon",
             "rank": "F",
             "size": "L"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "flapdragon",
+            "name": "Flapdragon",
+            "family": "dragon",
+            "rank": "C",
+            "size": "L"
+          },
+          {
+            "id": "spinchilla",
+            "name": "Spinchilla",
+            "family": "nature",
+            "rank": "D",
+            "size": "S"
+          },
+          {
+            "id": "vegandragora",
+            "name": "Vegandragora",
+            "family": "dragon",
+            "rank": "G",
+            "size": "S"
           }
         ]
       },
@@ -1255,23 +889,457 @@
             "size": "S"
           },
           {
-            "id": "spinchilla",
-            "name": "Spinchilla",
+            "id": "fright-knight",
+            "name": "Fright Knight",
+            "family": "undead",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "skyfry",
+            "name": "Sky Fry",
+            "family": "material",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "scallop-slime",
+            "name": "Scallop Slime",
+            "family": "slime",
+            "rank": "G",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "goobonce",
+            "name": "Goobonce",
+            "family": "demon",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "flapdragon",
+            "name": "Flapdragon",
+            "family": "dragon",
+            "rank": "C",
+            "size": "L"
+          },
+          {
+            "id": "cumaulus",
+            "name": "Cumaulus",
+            "family": "material",
+            "rank": "G",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "badegg",
+            "name": "Bad Egg",
+            "family": "slime",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "sham-hatwitch",
+            "name": "Sham Hatwitch",
+            "family": "beast",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "flapdragon",
+            "name": "Flapdragon",
+            "family": "dragon",
+            "rank": "C",
+            "size": "L"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "garuda",
+            "name": "Garuda",
+            "family": "nature",
+            "rank": "E",
+            "size": "S"
+          },
+          {
+            "id": "flapdragon",
+            "name": "Flapdragon",
+            "family": "dragon",
+            "rank": "C",
+            "size": "L"
+          },
+          {
+            "id": "bloodbonnets",
+            "name": "Bloodbonnets",
+            "family": "demon",
+            "rank": "C",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "flapdragon",
+            "name": "Flapdragon",
+            "family": "dragon",
+            "rank": "C",
+            "size": "L"
+          },
+          {
+            "id": "drake-slime",
+            "name": "Drake Slime",
+            "family": "slime",
+            "rank": "F",
+            "size": "S"
+          },
+          {
+            "id": "rotten-apple",
+            "name": "Rotten Apple",
+            "family": "nature",
+            "rank": "D",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "ticking-timeburrm",
+            "name": "Ticking Timeburrm",
+            "family": "material",
+            "rank": "E",
+            "size": "S"
+          },
+          {
+            "id": "bloodbonnets",
+            "name": "Bloodbonnets",
+            "family": "demon",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "goobonce",
+            "name": "Goobonce",
+            "family": "demon",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "fright-knight",
+            "name": "Fright Knight",
+            "family": "undead",
+            "rank": "C",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "goobonce",
+            "name": "Goobonce",
+            "family": "demon",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "wisp-o-smoke",
+            "name": "Wisp-o'-Smoke",
+            "family": "undead",
+            "rank": "E",
+            "size": "S"
+          },
+          {
+            "id": "dragon-slime",
+            "name": "Dragon Slime",
+            "family": "slime",
+            "rank": "D",
+            "size": "S"
+          },
+          {
+            "id": "mecha-mynah",
+            "name": "Mecha-Mynah",
+            "family": "material",
+            "rank": "G",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "jailcat",
+            "name": "Jailcat",
+            "family": "beast",
+            "rank": "E",
+            "size": "S"
+          },
+          {
+            "id": "dragon-slime",
+            "name": "Dragon Slime",
+            "family": "slime",
+            "rank": "D",
+            "size": "S"
+          },
+          {
+            "id": "cyclown",
+            "name": "Cyclown",
+            "family": "nature",
+            "rank": "F",
+            "size": "S"
+          },
+          {
+            "id": "garuda",
+            "name": "Garuda",
+            "family": "nature",
+            "rank": "E",
+            "size": "S"
+          }
+        ]
+      }
+    ],
+    "metalPool": 371,
+    "metalTeams": [
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "cannonbrawler",
+            "name": "Cannonbrawler",
+            "family": "demon",
+            "rank": "F",
+            "size": "S"
+          },
+          {
+            "id": "goobonce",
+            "name": "Goobonce",
+            "family": "demon",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "flapdragon",
+            "name": "Flapdragon",
+            "family": "dragon",
+            "rank": "C",
+            "size": "L"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "stainless-scrapper",
+            "name": "Stainless Scrapper",
+            "family": "material",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "rotten-apple",
+            "name": "Rotten Apple",
             "family": "nature",
             "rank": "D",
             "size": "S"
           },
           {
-            "id": "behemoth-slime",
-            "name": "Behemoth Slime",
-            "family": "slime",
-            "rank": "E",
+            "id": "bobonga",
+            "name": "Bobonga",
+            "family": "dragon",
+            "rank": "C",
             "size": "S"
           },
           {
-            "id": "firespirit",
-            "name": "Firespirit",
-            "family": "undead",
+            "id": "goobonce",
+            "name": "Goobonce",
+            "family": "demon",
+            "rank": "C",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "badegg",
+            "name": "Bad Egg",
+            "family": "slime",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "abyss-diver",
+            "name": "Abyss Diver",
+            "family": "dragon",
+            "rank": "D",
+            "size": "L"
+          },
+          {
+            "id": "ticking-timeburrm",
+            "name": "Ticking Timeburrm",
+            "family": "material",
+            "rank": "E",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "goobonce",
+            "name": "Goobonce",
+            "family": "demon",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "ethereal-serpent",
+            "name": "Ethereal Serpent",
+            "family": "dragon",
+            "rank": "F",
+            "size": "L"
+          },
+          {
+            "id": "skyfry",
+            "name": "Sky Fry",
+            "family": "material",
+            "rank": "G",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "dragon-slime",
+            "name": "Dragon Slime",
+            "family": "slime",
+            "rank": "D",
+            "size": "S"
+          },
+          {
+            "id": "cannonbrawler",
+            "name": "Cannonbrawler",
+            "family": "demon",
+            "rank": "F",
+            "size": "S"
+          },
+          {
+            "id": "bloodbonnets",
+            "name": "Bloodbonnets",
+            "family": "demon",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "sham-hatwitch",
+            "name": "Sham Hatwitch",
+            "family": "beast",
             "rank": "G",
             "size": "S"
           }
@@ -1295,18 +1363,18 @@
             "size": "S"
           },
           {
-            "id": "old-man-of-the-sea",
-            "name": "Old Man of the Sea",
-            "family": "demon",
-            "rank": "C",
-            "size": "S"
-          },
-          {
             "id": "flapdragon",
             "name": "Flapdragon",
             "family": "dragon",
             "rank": "C",
             "size": "L"
+          },
+          {
+            "id": "behemoth-slime",
+            "name": "Behemoth Slime",
+            "family": "slime",
+            "rank": "E",
+            "size": "S"
           }
         ]
       },
@@ -1321,51 +1389,44 @@
         ],
         "members": [
           {
-            "id": "bobonga",
-            "name": "Bobonga",
+            "id": "flapdragon",
+            "name": "Flapdragon",
             "family": "dragon",
             "rank": "C",
-            "size": "S"
+            "size": "L"
           },
           {
-            "id": "fright-knight",
-            "name": "Fright Knight",
-            "family": "undead",
-            "rank": "C",
-            "size": "S"
-          },
-          {
-            "id": "rotten-apple",
-            "name": "Rotten Apple",
+            "id": "spinchilla",
+            "name": "Spinchilla",
             "family": "nature",
             "rank": "D",
             "size": "S"
           },
+          {
+            "id": "dessert-demon",
+            "name": "Dessert Demon",
+            "family": "demon",
+            "rank": "F",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
           {
             "id": "goobonce",
             "name": "Goobonce",
             "family": "demon",
             "rank": "C",
             "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "flapdragon",
-            "name": "Flapdragon",
-            "family": "dragon",
-            "rank": "C",
-            "size": "L"
           },
           {
             "id": "mecha-mynah",
@@ -1375,10 +1436,17 @@
             "size": "S"
           },
           {
-            "id": "spinchilla",
-            "name": "Spinchilla",
-            "family": "nature",
-            "rank": "D",
+            "id": "raptile",
+            "name": "Raptile",
+            "family": "dragon",
+            "rank": "F",
+            "size": "S"
+          },
+          {
+            "id": "jailcat",
+            "name": "Jailcat",
+            "family": "beast",
+            "rank": "E",
             "size": "S"
           }
         ]
@@ -1394,6 +1462,13 @@
         ],
         "members": [
           {
+            "id": "fright-knight",
+            "name": "Fright Knight",
+            "family": "undead",
+            "rank": "C",
+            "size": "S"
+          },
+          {
             "id": "flapdragon",
             "name": "Flapdragon",
             "family": "dragon",
@@ -1401,11 +1476,11 @@
             "size": "L"
           },
           {
-            "id": "ethereal-serpent",
-            "name": "Ethereal Serpent",
-            "family": "dragon",
-            "rank": "F",
-            "size": "L"
+            "id": "behemoth-slime",
+            "name": "Behemoth Slime",
+            "family": "slime",
+            "rank": "E",
+            "size": "S"
           }
         ]
       },
@@ -1427,50 +1502,17 @@
             "size": "S"
           },
           {
-            "id": "freezing-fog",
-            "name": "Freezing Fog",
-            "family": "material",
-            "rank": "E",
-            "size": "S"
-          },
-          {
-            "id": "goobonce",
-            "name": "Goobonce",
-            "family": "demon",
-            "rank": "C",
-            "size": "S"
-          },
-          {
             "id": "cannonbrawler",
             "name": "Cannonbrawler",
             "family": "demon",
             "rank": "F",
             "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "flapdragon",
-            "name": "Flapdragon",
-            "family": "dragon",
-            "rank": "C",
-            "size": "L"
           },
           {
-            "id": "cyclown",
-            "name": "Cyclown",
-            "family": "nature",
-            "rank": "F",
+            "id": "bloodbonnets",
+            "name": "Bloodbonnets",
+            "family": "demon",
+            "rank": "C",
             "size": "S"
           },
           {
@@ -1699,37 +1741,11 @@
             "size": "L"
           },
           {
-            "id": "liege-lizard",
-            "name": "Liege Lizard",
+            "id": "the-dragonlord",
+            "name": "The Dragonlord",
             "family": "dragon",
-            "rank": "C",
-            "size": "L"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "metal-slime-knight",
-            "name": "Metal Slime Knight",
-            "family": "slime",
-            "rank": "D",
+            "rank": "A",
             "size": "S"
-          },
-          {
-            "id": "chillanodon",
-            "name": "Chillanodon",
-            "family": "dragon",
-            "rank": "E",
-            "size": "L"
           },
           {
             "id": "equinox",
@@ -1758,42 +1774,16 @@
             "size": "L"
           },
           {
-            "id": "ethereal-serpent",
-            "name": "Ethereal Serpent",
-            "family": "dragon",
-            "rank": "F",
-            "size": "L"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "ronin-raccoon",
-            "name": "Ronin Raccoon",
+            "id": "jowler",
+            "name": "Jowler",
             "family": "beast",
-            "rank": "A",
+            "rank": "C",
             "size": "S"
           },
           {
-            "id": "chillanodon",
-            "name": "Chillanodon",
-            "family": "dragon",
-            "rank": "E",
-            "size": "L"
-          },
-          {
-            "id": "the-dragonlord",
-            "name": "The Dragonlord",
-            "family": "dragon",
+            "id": "fouler-jowler",
+            "name": "Fouler Jowler",
+            "family": "beast",
             "rank": "A",
             "size": "S"
           }
@@ -1824,10 +1814,10 @@
             "size": "S"
           },
           {
-            "id": "snowbird",
-            "name": "Snowbird",
+            "id": "scourgette",
+            "name": "Scourgette",
             "family": "nature",
-            "rank": "B",
+            "rank": "C",
             "size": "S"
           }
         ]
@@ -1842,424 +1832,25 @@
           1
         ],
         "members": [
-          {
-            "id": "metal-slime-knight",
-            "name": "Metal Slime Knight",
-            "family": "slime",
-            "rank": "D",
-            "size": "S"
-          },
-          {
-            "id": "lieutenant-goresby-purrvis",
-            "name": "Lieutenant Goresby-Purrvis",
-            "family": "demon",
-            "rank": "A",
-            "size": "S"
-          },
           {
             "id": "chillanodon",
             "name": "Chillanodon",
             "family": "dragon",
             "rank": "E",
             "size": "L"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "overtoad",
-            "name": "Overtoad",
-            "family": "nature",
-            "rank": "C",
-            "size": "S"
           },
           {
-            "id": "drake-slime",
-            "name": "Drake Slime",
-            "family": "slime",
-            "rank": "F",
-            "size": "S"
-          },
-          {
-            "id": "chillanodon",
-            "name": "Chillanodon",
-            "family": "dragon",
-            "rank": "E",
-            "size": "L"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "metal-slime-knight",
-            "name": "Metal Slime Knight",
-            "family": "slime",
-            "rank": "D",
-            "size": "S"
-          },
-          {
-            "id": "lieutenant-goresby-purrvis",
-            "name": "Lieutenant Goresby-Purrvis",
-            "family": "demon",
-            "rank": "A",
-            "size": "S"
-          },
-          {
-            "id": "liege-lizard",
-            "name": "Liege Lizard",
-            "family": "dragon",
-            "rank": "C",
-            "size": "L"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "dragon-rider",
-            "name": "Dragon Rider",
-            "family": "dragon",
-            "rank": "D",
-            "size": "S"
-          },
-          {
-            "id": "snowbird",
-            "name": "Snowbird",
-            "family": "nature",
-            "rank": "B",
-            "size": "S"
-          },
-          {
-            "id": "dragon-slime",
-            "name": "Dragon Slime",
-            "family": "slime",
-            "rank": "D",
-            "size": "S"
-          },
-          {
-            "id": "the-time-being",
-            "name": "The Time Being",
-            "family": "demon",
-            "rank": "C",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "flapdragon",
-            "name": "Flapdragon",
-            "family": "dragon",
-            "rank": "C",
-            "size": "L"
-          },
-          {
-            "id": "sintaur",
-            "name": "Sintaur",
-            "family": "demon",
-            "rank": "C",
-            "size": "S"
-          },
-          {
-            "id": "bilhaw",
-            "name": "Bilhaw",
-            "family": "demon",
-            "rank": "B",
-            "size": "S"
-          }
-        ]
-      }
-    ],
-    "metalPool": 492,
-    "metalTeams": [
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "ethereal-serpent",
-            "name": "Ethereal Serpent",
-            "family": "dragon",
-            "rank": "F",
-            "size": "L"
-          },
-          {
-            "id": "chillanodon",
-            "name": "Chillanodon",
-            "family": "dragon",
-            "rank": "E",
-            "size": "L"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "draguar",
-            "name": "Draguar",
+            "id": "equinox",
+            "name": "Equinox",
             "family": "beast",
-            "rank": "B",
-            "size": "L"
-          },
-          {
-            "id": "chillanodon",
-            "name": "Chillanodon",
-            "family": "dragon",
-            "rank": "E",
-            "size": "L"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "chillanodon",
-            "name": "Chillanodon",
-            "family": "dragon",
-            "rank": "E",
-            "size": "L"
-          },
-          {
-            "id": "sintaur",
-            "name": "Sintaur",
-            "family": "demon",
-            "rank": "C",
-            "size": "S"
-          },
-          {
-            "id": "snowbird",
-            "name": "Snowbird",
-            "family": "nature",
-            "rank": "B",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "drake-slime",
-            "name": "Drake Slime",
-            "family": "slime",
-            "rank": "F",
-            "size": "S"
-          },
-          {
-            "id": "chillanodon",
-            "name": "Chillanodon",
-            "family": "dragon",
-            "rank": "E",
-            "size": "L"
-          },
-          {
-            "id": "firebird",
-            "name": "Firebird",
-            "family": "nature",
-            "rank": "B",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "orc-king",
-            "name": "Orc King",
-            "family": "beast",
-            "rank": "C",
-            "size": "S"
-          },
-          {
-            "id": "bilhaw",
-            "name": "Bilhaw",
-            "family": "demon",
-            "rank": "B",
-            "size": "S"
-          },
-          {
-            "id": "chillanodon",
-            "name": "Chillanodon",
-            "family": "dragon",
-            "rank": "E",
-            "size": "L"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "wrecktor",
-            "name": "Wrecktor",
-            "family": "demon",
-            "rank": "B",
-            "size": "S"
-          },
-          {
-            "id": "ethereal-serpent",
-            "name": "Ethereal Serpent",
-            "family": "dragon",
-            "rank": "F",
-            "size": "L"
-          },
-          {
-            "id": "killing-machine",
-            "name": "Killing Machine",
-            "family": "material",
-            "rank": "B",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "the-time-being",
-            "name": "The Time Being",
-            "family": "demon",
-            "rank": "C",
-            "size": "S"
-          },
-          {
-            "id": "snowbird",
-            "name": "Snowbird",
-            "family": "nature",
-            "rank": "B",
-            "size": "S"
-          },
-          {
-            "id": "liquid-metal-slime",
-            "name": "Liquid Metal Slime",
-            "family": "slime",
-            "rank": "C",
-            "size": "S"
-          },
-          {
-            "id": "lieutenant-goresby-purrvis",
-            "name": "Lieutenant Goresby-Purrvis",
-            "family": "demon",
             "rank": "A",
             "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "chillanodon",
-            "name": "Chillanodon",
-            "family": "dragon",
-            "rank": "E",
-            "size": "L"
           },
           {
-            "id": "freezing-fog",
-            "name": "Freezing Fog",
-            "family": "material",
-            "rank": "E",
-            "size": "S"
-          },
-          {
-            "id": "moosifer",
-            "name": "Moosifer",
-            "family": "demon",
-            "rank": "C",
+            "id": "evil-sir-leopold",
+            "name": "Evil Sir Leopold",
+            "family": "beast",
+            "rank": "A",
             "size": "S"
           }
         ]
@@ -2282,11 +1873,110 @@
             "size": "S"
           },
           {
-            "id": "draguar",
-            "name": "Draguar",
-            "family": "beast",
-            "rank": "B",
+            "id": "metal-slime-knight",
+            "name": "Metal Slime Knight",
+            "family": "slime",
+            "rank": "D",
+            "size": "S"
+          },
+          {
+            "id": "chillanodon",
+            "name": "Chillanodon",
+            "family": "dragon",
+            "rank": "E",
             "size": "L"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "chillanodon",
+            "name": "Chillanodon",
+            "family": "dragon",
+            "rank": "E",
+            "size": "L"
+          },
+          {
+            "id": "sham-hatwitch",
+            "name": "Sham Hatwitch",
+            "family": "beast",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "bilhaw",
+            "name": "Bilhaw",
+            "family": "demon",
+            "rank": "B",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "chillanodon",
+            "name": "Chillanodon",
+            "family": "dragon",
+            "rank": "E",
+            "size": "L"
+          },
+          {
+            "id": "slime-stack",
+            "name": "Slime Stack",
+            "family": "slime",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "jowler",
+            "name": "Jowler",
+            "family": "beast",
+            "rank": "C",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "chillanodon",
+            "name": "Chillanodon",
+            "family": "dragon",
+            "rank": "E",
+            "size": "L"
+          },
+          {
+            "id": "sham-hatwitch",
+            "name": "Sham Hatwitch",
+            "family": "beast",
+            "rank": "G",
+            "size": "S"
           },
           {
             "id": "drake-slime",
@@ -2315,17 +2005,383 @@
             "size": "L"
           },
           {
-            "id": "hellspawn",
-            "name": "Hellspawn",
-            "family": "undead",
+            "id": "draguar",
+            "name": "Draguar",
+            "family": "beast",
             "rank": "B",
+            "size": "L"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "chillanodon",
+            "name": "Chillanodon",
+            "family": "dragon",
+            "rank": "E",
+            "size": "L"
+          },
+          {
+            "id": "goobonce",
+            "name": "Goobonce",
+            "family": "demon",
+            "rank": "C",
             "size": "S"
+          },
+          {
+            "id": "mecha-mynah",
+            "name": "Mecha-Mynah",
+            "family": "material",
+            "rank": "G",
+            "size": "S"
+          }
+        ]
+      }
+    ],
+    "metalPool": 492,
+    "metalTeams": [
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "drake-slime",
+            "name": "Drake Slime",
+            "family": "slime",
+            "rank": "F",
+            "size": "S"
+          },
+          {
+            "id": "chillanodon",
+            "name": "Chillanodon",
+            "family": "dragon",
+            "rank": "E",
+            "size": "L"
+          },
+          {
+            "id": "slick-slime",
+            "name": "Slick Slime",
+            "family": "slime",
+            "rank": "E",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "chillanodon",
+            "name": "Chillanodon",
+            "family": "dragon",
+            "rank": "E",
+            "size": "L"
           },
           {
             "id": "scourgette",
             "name": "Scourgette",
             "family": "nature",
             "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "wyrtoise",
+            "name": "Wyrtoise",
+            "family": "dragon",
+            "rank": "C",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "chillanodon",
+            "name": "Chillanodon",
+            "family": "dragon",
+            "rank": "E",
+            "size": "L"
+          },
+          {
+            "id": "scourgette",
+            "name": "Scourgette",
+            "family": "nature",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "orc-king",
+            "name": "Orc King",
+            "family": "beast",
+            "rank": "C",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "chillanodon",
+            "name": "Chillanodon",
+            "family": "dragon",
+            "rank": "E",
+            "size": "L"
+          },
+          {
+            "id": "sintaur",
+            "name": "Sintaur",
+            "family": "demon",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "dragon-rider",
+            "name": "Dragon Rider",
+            "family": "dragon",
+            "rank": "D",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "chillanodon",
+            "name": "Chillanodon",
+            "family": "dragon",
+            "rank": "E",
+            "size": "L"
+          },
+          {
+            "id": "sintaur",
+            "name": "Sintaur",
+            "family": "demon",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "rashaverak",
+            "name": "Rashaverak",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "chillanodon",
+            "name": "Chillanodon",
+            "family": "dragon",
+            "rank": "E",
+            "size": "L"
+          },
+          {
+            "id": "moosifer",
+            "name": "Moosifer",
+            "family": "demon",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "fowl-beast",
+            "name": "Fowl Beast",
+            "family": "nature",
+            "rank": "C",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "chillanodon",
+            "name": "Chillanodon",
+            "family": "dragon",
+            "rank": "E",
+            "size": "L"
+          },
+          {
+            "id": "metal-slime-knight",
+            "name": "Metal Slime Knight",
+            "family": "slime",
+            "rank": "D",
+            "size": "S"
+          },
+          {
+            "id": "wrecktor",
+            "name": "Wrecktor",
+            "family": "demon",
+            "rank": "B",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "chillanodon",
+            "name": "Chillanodon",
+            "family": "dragon",
+            "rank": "E",
+            "size": "L"
+          },
+          {
+            "id": "haunted-housekeeper",
+            "name": "Haunted Housekeeper",
+            "family": "undead",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "dragon-rider",
+            "name": "Dragon Rider",
+            "family": "dragon",
+            "rank": "D",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "sham-hatwitch",
+            "name": "Sham Hatwitch",
+            "family": "beast",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "equinox",
+            "name": "Equinox",
+            "family": "beast",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "fouler-jowler",
+            "name": "Fouler Jowler",
+            "family": "beast",
+            "rank": "A",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "bilhaw",
+            "name": "Bilhaw",
+            "family": "demon",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "chillanodon",
+            "name": "Chillanodon",
+            "family": "dragon",
+            "rank": "E",
+            "size": "L"
+          },
+          {
+            "id": "slick-slime",
+            "name": "Slick Slime",
+            "family": "slime",
+            "rank": "E",
             "size": "S"
           }
         ]
@@ -2523,10 +2579,10 @@
             "size": "S"
           },
           {
-            "id": "frostburn",
-            "name": "Frostburn",
-            "family": "material",
-            "rank": "D",
+            "id": "mariella",
+            "name": "Mariella",
+            "family": "undead",
+            "rank": "A",
             "size": "S"
           },
           {
@@ -2537,10 +2593,10 @@
             "size": "S"
           },
           {
-            "id": "jailcat",
-            "name": "Jailcat",
-            "family": "beast",
-            "rank": "E",
+            "id": "dragon-slime",
+            "name": "Dragon Slime",
+            "family": "slime",
+            "rank": "D",
             "size": "S"
           }
         ]
@@ -2555,6 +2611,13 @@
           1
         ],
         "members": [
+          {
+            "id": "snowbird",
+            "name": "Snowbird",
+            "family": "nature",
+            "rank": "B",
+            "size": "S"
+          },
           {
             "id": "sizzard",
             "name": "Sizzard",
@@ -2563,144 +2626,17 @@
             "size": "S"
           },
           {
-            "id": "frostburn",
-            "name": "Frostburn",
+            "id": "blizzybody",
+            "name": "Blizzybody",
             "family": "material",
-            "rank": "D",
-            "size": "S"
-          },
-          {
-            "id": "powie-yowie",
-            "name": "Powie Yowie",
-            "family": "beast",
-            "rank": "F",
-            "size": "S"
-          },
-          {
-            "id": "snowbird",
-            "name": "Snowbird",
-            "family": "nature",
-            "rank": "B",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "powie-yowie",
-            "name": "Powie Yowie",
-            "family": "beast",
-            "rank": "F",
-            "size": "S"
-          },
-          {
-            "id": "overtoad",
-            "name": "Overtoad",
-            "family": "nature",
             "rank": "C",
             "size": "S"
           },
           {
-            "id": "snowbird",
-            "name": "Snowbird",
-            "family": "nature",
-            "rank": "B",
-            "size": "S"
-          },
-          {
-            "id": "jailcat",
-            "name": "Jailcat",
-            "family": "beast",
-            "rank": "E",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "sizzard",
-            "name": "Sizzard",
-            "family": "dragon",
-            "rank": "E",
-            "size": "S"
-          },
-          {
-            "id": "frostburn",
-            "name": "Frostburn",
+            "id": "freezing-fog",
+            "name": "Freezing Fog",
             "family": "material",
-            "rank": "D",
-            "size": "S"
-          },
-          {
-            "id": "snowbird",
-            "name": "Snowbird",
-            "family": "nature",
-            "rank": "B",
-            "size": "S"
-          },
-          {
-            "id": "fouler-jowler",
-            "name": "Fouler Jowler",
-            "family": "beast",
-            "rank": "A",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "powie-yowie",
-            "name": "Powie Yowie",
-            "family": "beast",
-            "rank": "F",
-            "size": "S"
-          },
-          {
-            "id": "snowbird",
-            "name": "Snowbird",
-            "family": "nature",
-            "rank": "B",
-            "size": "S"
-          },
-          {
-            "id": "jailcat",
-            "name": "Jailcat",
-            "family": "beast",
             "rank": "E",
-            "size": "S"
-          },
-          {
-            "id": "badegg",
-            "name": "Bad Egg",
-            "family": "slime",
-            "rank": "G",
             "size": "S"
           }
         ]
@@ -2737,10 +2673,10 @@
             "size": "S"
           },
           {
-            "id": "mangleclaw",
-            "name": "Mangleclaw",
-            "family": "nature",
-            "rank": "D",
+            "id": "drake-slime",
+            "name": "Drake Slime",
+            "family": "slime",
+            "rank": "F",
             "size": "S"
           }
         ]
@@ -2763,10 +2699,10 @@
             "size": "S"
           },
           {
-            "id": "mariella",
-            "name": "Mariella",
-            "family": "undead",
-            "rank": "A",
+            "id": "frostburn",
+            "name": "Frostburn",
+            "family": "material",
+            "rank": "D",
             "size": "S"
           },
           {
@@ -2777,10 +2713,10 @@
             "size": "S"
           },
           {
-            "id": "goobonce",
-            "name": "Goobonce",
-            "family": "demon",
-            "rank": "C",
+            "id": "jailcat",
+            "name": "Jailcat",
+            "family": "beast",
+            "rank": "E",
             "size": "S"
           }
         ]
@@ -2817,9 +2753,129 @@
             "size": "S"
           },
           {
+            "id": "hellbound-hair-raiser",
+            "name": "Hellbound Hair-Raiser",
+            "family": "undead",
+            "rank": "C",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "snowbird",
+            "name": "Snowbird",
+            "family": "nature",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "sizzard",
+            "name": "Sizzard",
+            "family": "dragon",
+            "rank": "E",
+            "size": "S"
+          },
+          {
             "id": "fouler-jowler",
             "name": "Fouler Jowler",
             "family": "beast",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "mariella",
+            "name": "Mariella",
+            "family": "undead",
+            "rank": "A",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "snowbird",
+            "name": "Snowbird",
+            "family": "nature",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "sizzard",
+            "name": "Sizzard",
+            "family": "dragon",
+            "rank": "E",
+            "size": "S"
+          },
+          {
+            "id": "equinox",
+            "name": "Equinox",
+            "family": "beast",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "frostburn",
+            "name": "Frostburn",
+            "family": "material",
+            "rank": "D",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "dark-sabrecat",
+            "name": "Dark Sabrecat",
+            "family": "beast",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "snowbird",
+            "name": "Snowbird",
+            "family": "nature",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "mangleclaw",
+            "name": "Mangleclaw",
+            "family": "nature",
+            "rank": "D",
+            "size": "S"
+          },
+          {
+            "id": "rashaverak",
+            "name": "Rashaverak",
+            "family": "dragon",
             "rank": "A",
             "size": "S"
           }
@@ -2843,24 +2899,24 @@
             "size": "S"
           },
           {
-            "id": "snowbird",
-            "name": "Snowbird",
-            "family": "nature",
-            "rank": "B",
-            "size": "S"
-          },
-          {
-            "id": "dragon-rider",
-            "name": "Dragon Rider",
-            "family": "dragon",
+            "id": "frostburn",
+            "name": "Frostburn",
+            "family": "material",
             "rank": "D",
             "size": "S"
           },
           {
-            "id": "fowl-beast",
-            "name": "Fowl Beast",
+            "id": "powie-yowie",
+            "name": "Powie Yowie",
+            "family": "beast",
+            "rank": "F",
+            "size": "S"
+          },
+          {
+            "id": "snowbird",
+            "name": "Snowbird",
             "family": "nature",
-            "rank": "C",
+            "rank": "B",
             "size": "S"
           }
         ]
@@ -2890,17 +2946,17 @@
             "size": "S"
           },
           {
-            "id": "snowbird",
-            "name": "Snowbird",
-            "family": "nature",
-            "rank": "B",
+            "id": "jailcat",
+            "name": "Jailcat",
+            "family": "beast",
+            "rank": "E",
             "size": "S"
           },
           {
-            "id": "dragon-rider",
-            "name": "Dragon Rider",
-            "family": "dragon",
-            "rank": "D",
+            "id": "bilhaw",
+            "name": "Bilhaw",
+            "family": "demon",
+            "rank": "B",
             "size": "S"
           }
         ]
@@ -2933,17 +2989,17 @@
             "size": "S"
           },
           {
-            "id": "sizzard",
-            "name": "Sizzard",
-            "family": "dragon",
-            "rank": "E",
+            "id": "blizzybody",
+            "name": "Blizzybody",
+            "family": "material",
+            "rank": "C",
             "size": "S"
           },
           {
-            "id": "dragon-slime",
-            "name": "Dragon Slime",
-            "family": "slime",
-            "rank": "D",
+            "id": "hellbound-hair-raiser",
+            "name": "Hellbound Hair-Raiser",
+            "family": "undead",
+            "rank": "C",
             "size": "S"
           }
         ]
@@ -2966,50 +3022,10 @@
             "size": "S"
           },
           {
-            "id": "jailcat",
-            "name": "Jailcat",
-            "family": "beast",
+            "id": "sizzard",
+            "name": "Sizzard",
+            "family": "dragon",
             "rank": "E",
-            "size": "S"
-          },
-          {
-            "id": "mandrake-marshal",
-            "name": "Mandrake Marshal",
-            "family": "dragon",
-            "rank": "B",
-            "size": "S"
-          },
-          {
-            "id": "frostburn",
-            "name": "Frostburn",
-            "family": "material",
-            "rank": "D",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "mangleclaw",
-            "name": "Mangleclaw",
-            "family": "nature",
-            "rank": "D",
-            "size": "S"
-          },
-          {
-            "id": "mandrake-marshal",
-            "name": "Mandrake Marshal",
-            "family": "dragon",
-            "rank": "B",
             "size": "S"
           },
           {
@@ -3020,9 +3036,9 @@
             "size": "S"
           },
           {
-            "id": "snowbird",
-            "name": "Snowbird",
-            "family": "nature",
+            "id": "bilhaw",
+            "name": "Bilhaw",
+            "family": "demon",
             "rank": "B",
             "size": "S"
           }
@@ -3050,6 +3066,53 @@
             "name": "Jailcat",
             "family": "beast",
             "rank": "E",
+            "size": "S"
+          },
+          {
+            "id": "sizzard",
+            "name": "Sizzard",
+            "family": "dragon",
+            "rank": "E",
+            "size": "S"
+          },
+          {
+            "id": "ticking-timeburrm",
+            "name": "Ticking Timeburrm",
+            "family": "material",
+            "rank": "E",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "snowbird",
+            "name": "Snowbird",
+            "family": "nature",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "jailcat",
+            "name": "Jailcat",
+            "family": "beast",
+            "rank": "E",
+            "size": "S"
+          },
+          {
+            "id": "hyperanemon",
+            "name": "Hyperanemon",
+            "family": "demon",
+            "rank": "B",
             "size": "S"
           },
           {
@@ -3058,13 +3121,6 @@
             "family": "material",
             "rank": "D",
             "size": "S"
-          },
-          {
-            "id": "blizzybody",
-            "name": "Blizzybody",
-            "family": "material",
-            "rank": "C",
-            "size": "S"
           }
         ]
       },
@@ -3100,10 +3156,10 @@
             "size": "S"
           },
           {
-            "id": "ticking-timeburrm",
-            "name": "Ticking Timeburrm",
-            "family": "material",
-            "rank": "E",
+            "id": "wrecktor",
+            "name": "Wrecktor",
+            "family": "demon",
+            "rank": "B",
             "size": "S"
           }
         ]
@@ -3140,10 +3196,10 @@
             "size": "S"
           },
           {
-            "id": "sizzard",
-            "name": "Sizzard",
-            "family": "dragon",
-            "rank": "E",
+            "id": "overtoad",
+            "name": "Overtoad",
+            "family": "nature",
+            "rank": "C",
             "size": "S"
           }
         ]
@@ -3158,13 +3214,6 @@
           1
         ],
         "members": [
-          {
-            "id": "snowbird",
-            "name": "Snowbird",
-            "family": "nature",
-            "rank": "B",
-            "size": "S"
-          },
           {
             "id": "jailcat",
             "name": "Jailcat",
@@ -3180,10 +3229,17 @@
             "size": "S"
           },
           {
-            "id": "garuda",
-            "name": "Garuda",
+            "id": "mariella",
+            "name": "Mariella",
+            "family": "undead",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "overtoad",
+            "name": "Overtoad",
             "family": "nature",
-            "rank": "E",
+            "rank": "C",
             "size": "S"
           }
         ]
@@ -3206,6 +3262,13 @@
             "size": "S"
           },
           {
+            "id": "wrecktor",
+            "name": "Wrecktor",
+            "family": "demon",
+            "rank": "B",
+            "size": "S"
+          },
+          {
             "id": "jailcat",
             "name": "Jailcat",
             "family": "beast",
@@ -3213,17 +3276,10 @@
             "size": "S"
           },
           {
-            "id": "mandrake-marshal",
-            "name": "Mandrake Marshal",
+            "id": "rashaverak",
+            "name": "Rashaverak",
             "family": "dragon",
-            "rank": "B",
-            "size": "S"
-          },
-          {
-            "id": "dark-sabrecat",
-            "name": "Dark Sabrecat",
-            "family": "beast",
-            "rank": "B",
+            "rank": "A",
             "size": "S"
           }
         ]
@@ -3243,53 +3299,6 @@
             "name": "Snowbird",
             "family": "nature",
             "rank": "B",
-            "size": "S"
-          },
-          {
-            "id": "jailcat",
-            "name": "Jailcat",
-            "family": "beast",
-            "rank": "E",
-            "size": "S"
-          },
-          {
-            "id": "sizzard",
-            "name": "Sizzard",
-            "family": "dragon",
-            "rank": "E",
-            "size": "S"
-          },
-          {
-            "id": "mangleclaw",
-            "name": "Mangleclaw",
-            "family": "nature",
-            "rank": "D",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "snowbird",
-            "name": "Snowbird",
-            "family": "nature",
-            "rank": "B",
-            "size": "S"
-          },
-          {
-            "id": "jailcat",
-            "name": "Jailcat",
-            "family": "beast",
-            "rank": "E",
             "size": "S"
           },
           {
@@ -3300,10 +3309,57 @@
             "size": "S"
           },
           {
-            "id": "ticking-timeburrm",
-            "name": "Ticking Timeburrm",
-            "family": "material",
+            "id": "fowl-beast",
+            "name": "Fowl Beast",
+            "family": "nature",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "powie-yowie",
+            "name": "Powie Yowie",
+            "family": "beast",
+            "rank": "F",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "snowbird",
+            "name": "Snowbird",
+            "family": "nature",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "sizzard",
+            "name": "Sizzard",
+            "family": "dragon",
             "rank": "E",
+            "size": "S"
+          },
+          {
+            "id": "powie-yowie",
+            "name": "Powie Yowie",
+            "family": "beast",
+            "rank": "F",
+            "size": "S"
+          },
+          {
+            "id": "fowl-beast",
+            "name": "Fowl Beast",
+            "family": "nature",
+            "rank": "C",
             "size": "S"
           }
         ]
@@ -3457,6 +3513,147 @@
     ],
     "teams": [
       {
+        "score": 0.958,
+        "wins": 0.958,
+        "clear": 0.958,
+        "perMatch": [
+          1,
+          0.958
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "name": "Gracos",
+            "family": "demon",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "shivery-shrubbery",
+            "name": "Shivery Shrubbery",
+            "family": "material",
+            "rank": "D",
+            "size": "S",
+            "talents": [
+              "Demoniac (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "abyss-diver",
+            "name": "Abyss Diver",
+            "family": "dragon",
+            "rank": "D",
+            "size": "S",
+            "talents": [
+              "Splash Virtuoso (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 0.958,
+        "wins": 0.958,
+        "clear": 0.958,
+        "perMatch": [
+          1,
+          0.958
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "name": "Gracos",
+            "family": "demon",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "snowgre",
+            "name": "Snowgre",
+            "family": "material",
+            "rank": "B",
+            "size": "S",
+            "talents": [
+              "Refrigerator (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "abyss-diver",
+            "name": "Abyss Diver",
+            "family": "dragon",
+            "rank": "D",
+            "size": "S",
+            "talents": [
+              "Splash Virtuoso (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 0.958,
+        "wins": 0.958,
+        "clear": 0.958,
+        "perMatch": [
+          1,
+          0.958
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "name": "Gracos",
+            "family": "demon",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "cross-eye",
+            "name": "Cross Eye",
+            "family": "beast",
+            "rank": "E",
+            "size": "S",
+            "talents": [
+              "Splash Virtuoso (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "luminous-lampling",
+            "name": "Luminous Lampling",
+            "family": "material",
+            "rank": "E",
+            "size": "S",
+            "talents": [
+              "Sizz Afficionado (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
         "score": 0.95,
         "wins": 0.95,
         "clear": 0.95,
@@ -3739,59 +3936,12 @@
         ]
       },
       {
-        "score": 0.912,
-        "wins": 0.912,
-        "clear": 0.912,
+        "score": 0.917,
+        "wins": 0.917,
+        "clear": 0.917,
         "perMatch": [
           1,
-          0.912
-        ],
-        "members": [
-          {
-            "id": "gracos",
-            "name": "Gracos",
-            "family": "demon",
-            "rank": "A",
-            "size": "L",
-            "talents": [
-              "Monarch Marine (own)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          },
-          {
-            "id": "penny-pincher",
-            "name": "Penny Pincher",
-            "family": "material",
-            "rank": "C",
-            "size": "S",
-            "talents": [
-              "Headturner (own)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          },
-          {
-            "id": "crystal-harmonyx",
-            "name": "Crystal Harmonyx",
-            "family": "material",
-            "rank": "B",
-            "size": "S",
-            "talents": [
-              "Headturner (parent)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.9,
-        "wins": 0.9,
-        "clear": 0.9,
-        "perMatch": [
-          1,
-          0.9
+          0.917
         ],
         "members": [
           {
@@ -3819,41 +3969,6 @@
             ]
           },
           {
-            "id": "alarmour",
-            "name": "Alarmour",
-            "family": "material",
-            "rank": "B",
-            "size": "S",
-            "talents": [
-              "Duelist (own)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.9,
-        "wins": 0.9,
-        "clear": 0.9,
-        "perMatch": [
-          1,
-          0.9
-        ],
-        "members": [
-          {
-            "id": "gracos",
-            "name": "Gracos",
-            "family": "demon",
-            "rank": "A",
-            "size": "L",
-            "talents": [
-              "Monarch Marine (own)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          },
-          {
             "id": "crystal-harmonyx",
             "name": "Crystal Harmonyx",
             "family": "material",
@@ -3861,65 +3976,6 @@
             "size": "S",
             "talents": [
               "Headturner (parent)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          },
-          {
-            "id": "shivery-shrubbery",
-            "name": "Shivery Shrubbery",
-            "family": "material",
-            "rank": "D",
-            "size": "S",
-            "talents": [
-              "Demoniac (own)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.887,
-        "wins": 0.887,
-        "clear": 0.887,
-        "perMatch": [
-          1,
-          0.887
-        ],
-        "members": [
-          {
-            "id": "gracos",
-            "name": "Gracos",
-            "family": "demon",
-            "rank": "A",
-            "size": "L",
-            "talents": [
-              "Monarch Marine (own)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          },
-          {
-            "id": "snowgre",
-            "name": "Snowgre",
-            "family": "material",
-            "rank": "B",
-            "size": "S",
-            "talents": [
-              "Refrigerator (own)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          },
-          {
-            "id": "luminous-lampling",
-            "name": "Luminous Lampling",
-            "family": "material",
-            "rank": "E",
-            "size": "S",
-            "talents": [
-              "Sizz Afficionado (own)",
               "HP Booster IV",
               "HP Booster III"
             ]
@@ -3930,6 +3986,194 @@
     "metalPool": 506,
     "metalTeams": [
       {
+        "score": 0.958,
+        "wins": 0.958,
+        "clear": 0.958,
+        "perMatch": [
+          1,
+          0.958
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "name": "Gracos",
+            "family": "demon",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)",
+              "Aquapothecary (parent)",
+              "Agility Booster IV"
+            ]
+          },
+          {
+            "id": "crystal-harmonyx",
+            "name": "Crystal Harmonyx",
+            "family": "material",
+            "rank": "B",
+            "size": "S",
+            "talents": [
+              "Headturner (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "frostburn",
+            "name": "Frostburn",
+            "family": "material",
+            "rank": "D",
+            "size": "S",
+            "talents": [
+              "Crack Virtuoso (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 0.958,
+        "wins": 0.958,
+        "clear": 0.958,
+        "perMatch": [
+          1,
+          0.958
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "name": "Gracos",
+            "family": "demon",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "shivery-shrubbery",
+            "name": "Shivery Shrubbery",
+            "family": "material",
+            "rank": "D",
+            "size": "S",
+            "talents": [
+              "Demoniac (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "abyss-diver",
+            "name": "Abyss Diver",
+            "family": "dragon",
+            "rank": "D",
+            "size": "S",
+            "talents": [
+              "Splash Virtuoso (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 0.958,
+        "wins": 0.958,
+        "clear": 0.958,
+        "perMatch": [
+          1,
+          0.958
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "name": "Gracos",
+            "family": "demon",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "snowgre",
+            "name": "Snowgre",
+            "family": "material",
+            "rank": "B",
+            "size": "S",
+            "talents": [
+              "Refrigerator (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "abyss-diver",
+            "name": "Abyss Diver",
+            "family": "dragon",
+            "rank": "D",
+            "size": "S",
+            "talents": [
+              "Splash Virtuoso (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 0.958,
+        "wins": 0.958,
+        "clear": 0.958,
+        "perMatch": [
+          1,
+          0.958
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "name": "Gracos",
+            "family": "demon",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "cross-eye",
+            "name": "Cross Eye",
+            "family": "beast",
+            "rank": "E",
+            "size": "S",
+            "talents": [
+              "Splash Virtuoso (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "luminous-lampling",
+            "name": "Luminous Lampling",
+            "family": "material",
+            "rank": "E",
+            "size": "S",
+            "talents": [
+              "Sizz Afficionado (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
         "score": 0.95,
         "wins": 0.95,
         "clear": 0.95,
@@ -4207,194 +4451,6 @@
               "Cupid (parent)",
               "Attack Booster IV",
               "Attack Booster III"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.912,
-        "wins": 0.912,
-        "clear": 0.912,
-        "perMatch": [
-          1,
-          0.912
-        ],
-        "members": [
-          {
-            "id": "gracos",
-            "name": "Gracos",
-            "family": "demon",
-            "rank": "A",
-            "size": "L",
-            "talents": [
-              "Monarch Marine (own)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          },
-          {
-            "id": "penny-pincher",
-            "name": "Penny Pincher",
-            "family": "material",
-            "rank": "C",
-            "size": "S",
-            "talents": [
-              "Headturner (own)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          },
-          {
-            "id": "crystal-harmonyx",
-            "name": "Crystal Harmonyx",
-            "family": "material",
-            "rank": "B",
-            "size": "S",
-            "talents": [
-              "Headturner (parent)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.9,
-        "wins": 0.9,
-        "clear": 0.9,
-        "perMatch": [
-          1,
-          0.9
-        ],
-        "members": [
-          {
-            "id": "gracos",
-            "name": "Gracos",
-            "family": "demon",
-            "rank": "A",
-            "size": "L",
-            "talents": [
-              "Monarch Marine (own)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          },
-          {
-            "id": "snowgre",
-            "name": "Snowgre",
-            "family": "material",
-            "rank": "B",
-            "size": "S",
-            "talents": [
-              "Refrigerator (own)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          },
-          {
-            "id": "alarmour",
-            "name": "Alarmour",
-            "family": "material",
-            "rank": "B",
-            "size": "S",
-            "talents": [
-              "Duelist (own)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.9,
-        "wins": 0.9,
-        "clear": 0.9,
-        "perMatch": [
-          1,
-          0.9
-        ],
-        "members": [
-          {
-            "id": "gracos",
-            "name": "Gracos",
-            "family": "demon",
-            "rank": "A",
-            "size": "L",
-            "talents": [
-              "Monarch Marine (own)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          },
-          {
-            "id": "crystal-harmonyx",
-            "name": "Crystal Harmonyx",
-            "family": "material",
-            "rank": "B",
-            "size": "S",
-            "talents": [
-              "Headturner (parent)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          },
-          {
-            "id": "shivery-shrubbery",
-            "name": "Shivery Shrubbery",
-            "family": "material",
-            "rank": "D",
-            "size": "S",
-            "talents": [
-              "Demoniac (own)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.887,
-        "wins": 0.887,
-        "clear": 0.887,
-        "perMatch": [
-          1,
-          0.887
-        ],
-        "members": [
-          {
-            "id": "gracos",
-            "name": "Gracos",
-            "family": "demon",
-            "rank": "A",
-            "size": "L",
-            "talents": [
-              "Monarch Marine (own)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          },
-          {
-            "id": "snowgre",
-            "name": "Snowgre",
-            "family": "material",
-            "rank": "B",
-            "size": "S",
-            "talents": [
-              "Refrigerator (own)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          },
-          {
-            "id": "luminous-lampling",
-            "name": "Luminous Lampling",
-            "family": "material",
-            "rank": "E",
-            "size": "S",
-            "talents": [
-              "Sizz Afficionado (own)",
-              "HP Booster IV",
-              "HP Booster III"
             ]
           }
         ]
@@ -4716,6 +4772,41 @@
         ]
       },
       {
+        "score": 0.764,
+        "wins": 0.764,
+        "clear": 0.764,
+        "perMatch": [
+          0.833,
+          0.917
+        ],
+        "members": [
+          {
+            "id": "night-uipusu",
+            "name": "Will-o'-the-Whips",
+            "family": "undead",
+            "rank": "G",
+            "size": "L",
+            "talents": [
+              "Frizz Virtuoso (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "skeleton-swordsman",
+            "name": "Skeleton Swordsman",
+            "family": "undead",
+            "rank": "D",
+            "size": "L",
+            "talents": [
+              "Soggy Slasher (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
         "score": 0.753,
         "wins": 0.753,
         "clear": 0.753,
@@ -4751,14 +4842,26 @@
         ]
       },
       {
-        "score": 0.738,
-        "wins": 0.738,
-        "clear": 0.738,
+        "score": 0.75,
+        "wins": 0.75,
+        "clear": 0.75,
         "perMatch": [
           1,
-          0.738
+          0.75
         ],
         "members": [
+          {
+            "id": "gracos",
+            "name": "Gracos",
+            "family": "demon",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
           {
             "id": "skeleton-swordsman",
             "name": "Skeleton Swordsman",
@@ -4770,7 +4873,18 @@
               "HP Booster IV",
               "HP Booster III"
             ]
-          },
+          }
+        ]
+      },
+      {
+        "score": 0.75,
+        "wins": 0.75,
+        "clear": 0.75,
+        "perMatch": [
+          1,
+          0.75
+        ],
+        "members": [
           {
             "id": "scallop-slime",
             "name": "Scallop Slime",
@@ -4782,75 +4896,17 @@
               "HP Booster IV",
               "HP Booster III"
             ]
-          }
-        ]
-      },
-      {
-        "score": 0.725,
-        "wins": 0.725,
-        "clear": 0.725,
-        "perMatch": [
-          1,
-          0.725
-        ],
-        "members": [
-          {
-            "id": "gracos",
-            "name": "Gracos",
-            "family": "demon",
-            "rank": "A",
-            "size": "L",
-            "talents": [
-              "Monarch Marine (own)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
           },
           {
-            "id": "thaumatosaurus",
-            "name": "Thaumatosaurus",
-            "family": "dragon",
-            "rank": "D",
+            "id": "wight-king",
+            "name": "Wight King",
+            "family": "undead",
+            "rank": "B",
             "size": "L",
             "talents": [
-              "Mariner (own)",
+              "Dark Knight (parent)",
               "HP Booster IV",
               "HP Booster III"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.716,
-        "wins": 0.716,
-        "clear": 0.716,
-        "perMatch": [
-          0.988,
-          0.725
-        ],
-        "members": [
-          {
-            "id": "gracos",
-            "name": "Gracos",
-            "family": "demon",
-            "rank": "A",
-            "size": "L",
-            "talents": [
-              "Monarch Marine (own)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          },
-          {
-            "id": "panda-pilgrim",
-            "name": "Panda Pilgrim",
-            "family": "beast",
-            "rank": "D",
-            "size": "L",
-            "talents": [
-              "Environmentalist (parent)",
-              "Attack Booster IV",
-              "Attack Booster III"
             ]
           }
         ]
@@ -4950,6 +5006,111 @@
         ],
         "members": [
           {
+            "id": "panda-pilgrim",
+            "name": "Panda Pilgrim",
+            "family": "beast",
+            "rank": "D",
+            "size": "L",
+            "talents": [
+              "Environmentalist (parent)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "skeleton-swordsman",
+            "name": "Skeleton Swordsman",
+            "family": "undead",
+            "rank": "D",
+            "size": "L",
+            "talents": [
+              "Good Knight (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "metal-slime",
+            "name": "Metal Slime",
+            "family": "slime",
+            "rank": "E",
+            "size": "L",
+            "talents": [
+              "Frizz Afficionado (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "see-slug",
+            "name": "See Slug",
+            "family": "nature",
+            "rank": "C",
+            "size": "L",
+            "talents": [
+              "Mariner (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "scallop-slime",
+            "name": "Scallop Slime",
+            "family": "slime",
+            "rank": "G",
+            "size": "L",
+            "talents": [
+              "Splash Afficionado (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "metal-slime",
+            "name": "Metal Slime",
+            "family": "slime",
+            "rank": "E",
+            "size": "L",
+            "talents": [
+              "Frizz Afficionado (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1
+        ],
+        "members": [
+          {
             "id": "metal-slime",
             "name": "Metal Slime",
             "family": "slime",
@@ -5032,25 +5193,60 @@
         ],
         "members": [
           {
-            "id": "metal-slime",
-            "name": "Metal Slime",
-            "family": "slime",
-            "rank": "E",
+            "id": "dreadsquirrel",
+            "name": "Dread Squirrel",
+            "family": "beast",
+            "rank": "F",
             "size": "L",
             "talents": [
-              "Frizz Afficionado (own)",
+              "Naturalist (own)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "panda-pilgrim",
+            "name": "Panda Pilgrim",
+            "family": "beast",
+            "rank": "D",
+            "size": "L",
+            "talents": [
+              "Environmentalist (parent)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "skeleton-swordsman",
+            "name": "Skeleton Swordsman",
+            "family": "undead",
+            "rank": "D",
+            "size": "L",
+            "talents": [
+              "Good Knight (parent)",
               "HP Booster IV",
               "HP Booster III"
             ]
           },
           {
-            "id": "float-o-copier",
-            "name": "Float-o-Copier",
-            "family": "undead",
-            "rank": "E",
+            "id": "tuffpoise",
+            "name": "Tuffpoise",
+            "family": "nature",
+            "rank": "B",
             "size": "L",
             "talents": [
-              "Frizz Virtuoso (parent)",
+              "Splash Virtuoso (parent)",
               "HP Booster IV",
               "HP Booster III"
             ]
@@ -5067,83 +5263,13 @@
         ],
         "members": [
           {
-            "id": "gracos",
-            "name": "Gracos",
-            "family": "demon",
-            "rank": "A",
+            "id": "thaumatosaurus",
+            "name": "Thaumatosaurus",
+            "family": "dragon",
+            "rank": "D",
             "size": "L",
             "talents": [
-              "Monarch Marine (own)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          },
-          {
-            "id": "wight-king",
-            "name": "Wight King",
-            "family": "undead",
-            "rank": "B",
-            "size": "L",
-            "talents": [
-              "Dark Knight (parent)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.988,
-        "wins": 0.988,
-        "clear": 0.988,
-        "perMatch": [
-          1,
-          0.988
-        ],
-        "members": [
-          {
-            "id": "metal-slime",
-            "name": "Metal Slime",
-            "family": "slime",
-            "rank": "E",
-            "size": "L",
-            "talents": [
-              "Frizz Afficionado (own)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          },
-          {
-            "id": "liquid-metal-slime",
-            "name": "Liquid Metal Slime",
-            "family": "slime",
-            "rank": "C",
-            "size": "L",
-            "talents": [
-              "Frizz Virtuoso (parent)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.988,
-        "wins": 0.988,
-        "clear": 0.988,
-        "perMatch": [
-          1,
-          0.988
-        ],
-        "members": [
-          {
-            "id": "metal-slime",
-            "name": "Metal Slime",
-            "family": "slime",
-            "rank": "E",
-            "size": "L",
-            "talents": [
-              "Frizz Afficionado (own)",
+              "Mariner (own)",
               "HP Booster IV",
               "HP Booster III"
             ]
@@ -5154,88 +5280,6 @@
             "family": "undead",
             "rank": "D",
             "size": "L",
-            "talents": [
-              "Good Knight (parent)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.988,
-        "wins": 0.988,
-        "clear": 0.988,
-        "perMatch": [
-          1,
-          0.988
-        ],
-        "members": [
-          {
-            "id": "skeleton-swordsman",
-            "name": "Skeleton Swordsman",
-            "family": "undead",
-            "rank": "D",
-            "size": "L",
-            "talents": [
-              "Good Knight (parent)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          },
-          {
-            "id": "wight-king",
-            "name": "Wight King",
-            "family": "undead",
-            "rank": "B",
-            "size": "L",
-            "talents": [
-              "Dark Knight (parent)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.988,
-        "wins": 0.988,
-        "clear": 0.988,
-        "perMatch": [
-          1,
-          0.988
-        ],
-        "members": [
-          {
-            "id": "metal-king-slime",
-            "name": "Metal King Slime",
-            "family": "slime",
-            "rank": "B",
-            "size": "S",
-            "talents": [
-              "Just Ruler (own)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          },
-          {
-            "id": "liquid-metal-slime",
-            "name": "Liquid Metal Slime",
-            "family": "slime",
-            "rank": "C",
-            "size": "L",
-            "talents": [
-              "Frizz Virtuoso (parent)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          },
-          {
-            "id": "robo-sun",
-            "name": "Robo'sun",
-            "family": "undead",
-            "rank": "D",
-            "size": "S",
             "talents": [
               "Good Knight (parent)",
               "HP Booster IV",
@@ -5457,23 +5501,9 @@
         ],
         "members": [
           {
-            "id": "lieutenant-goresby-purrvis",
-            "name": "Lieutenant Goresby-Purrvis",
-            "family": "demon",
-            "rank": "A",
-            "size": "S"
-          },
-          {
             "id": "killing-machine",
             "name": "Killing Machine",
             "family": "material",
-            "rank": "B",
-            "size": "S"
-          },
-          {
-            "id": "headless-horseman",
-            "name": "Headless Horseman",
-            "family": "undead",
             "rank": "B",
             "size": "S"
           },
@@ -5482,112 +5512,6 @@
             "name": "Überkilling Machine",
             "family": "material",
             "rank": "S",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "lieutenant-goresby-purrvis",
-            "name": "Lieutenant Goresby-Purrvis",
-            "family": "demon",
-            "rank": "A",
-            "size": "S"
-          },
-          {
-            "id": "killing-machine",
-            "name": "Killing Machine",
-            "family": "material",
-            "rank": "B",
-            "size": "S"
-          },
-          {
-            "id": "frostburn",
-            "name": "Frostburn",
-            "family": "material",
-            "rank": "D",
-            "size": "S"
-          },
-          {
-            "id": "hellbound-hair-raiser",
-            "name": "Hellbound Hair-Raiser",
-            "family": "undead",
-            "rank": "C",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "mariella",
-            "name": "Mariella",
-            "family": "undead",
-            "rank": "A",
-            "size": "S"
-          },
-          {
-            "id": "lieutenant-goresby-purrvis",
-            "name": "Lieutenant Goresby-Purrvis",
-            "family": "demon",
-            "rank": "A",
-            "size": "S"
-          },
-          {
-            "id": "killing-machine",
-            "name": "Killing Machine",
-            "family": "material",
-            "rank": "B",
-            "size": "S"
-          },
-          {
-            "id": "hellbound-hair-raiser",
-            "name": "Hellbound Hair-Raiser",
-            "family": "undead",
-            "rank": "C",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "lieutenant-goresby-purrvis",
-            "name": "Lieutenant Goresby-Purrvis",
-            "family": "demon",
-            "rank": "A",
-            "size": "S"
-          },
-          {
-            "id": "snowbird",
-            "name": "Snowbird",
-            "family": "nature",
-            "rank": "B",
             "size": "S"
           },
           {
@@ -5598,6 +5522,86 @@
             "size": "S"
           },
           {
+            "id": "metal-slime-knight",
+            "name": "Metal Slime Knight",
+            "family": "slime",
+            "rank": "D",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "lieutenant-goresby-purrvis",
+            "name": "Lieutenant Goresby-Purrvis",
+            "family": "demon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "killing-machine",
+            "name": "Killing Machine",
+            "family": "material",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "snowbird",
+            "name": "Snowbird",
+            "family": "nature",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "hellbound-hair-raiser",
+            "name": "Hellbound Hair-Raiser",
+            "family": "undead",
+            "rank": "C",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "snowbird",
+            "name": "Snowbird",
+            "family": "nature",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "mariella",
+            "name": "Mariella",
+            "family": "undead",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "uberkilling-machine",
+            "name": "Überkilling Machine",
+            "family": "material",
+            "rank": "S",
+            "size": "S"
+          },
+          {
             "id": "killing-machine",
             "name": "Killing Machine",
             "family": "material",
@@ -5624,10 +5628,10 @@
             "size": "S"
           },
           {
-            "id": "jailcat",
-            "name": "Jailcat",
-            "family": "beast",
-            "rank": "E",
+            "id": "headless-horseman",
+            "name": "Headless Horseman",
+            "family": "undead",
+            "rank": "B",
             "size": "S"
           },
           {
@@ -5638,9 +5642,49 @@
             "size": "S"
           },
           {
+            "id": "frostburn",
+            "name": "Frostburn",
+            "family": "material",
+            "rank": "D",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "frostburn",
+            "name": "Frostburn",
+            "family": "material",
+            "rank": "D",
+            "size": "S"
+          },
+          {
+            "id": "bilhaw",
+            "name": "Bilhaw",
+            "family": "demon",
+            "rank": "B",
+            "size": "S"
+          },
+          {
             "id": "killing-machine",
             "name": "Killing Machine",
             "family": "material",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "archdemon",
+            "name": "Archdemon",
+            "family": "demon",
             "rank": "B",
             "size": "S"
           }
@@ -5664,10 +5708,50 @@
             "size": "S"
           },
           {
-            "id": "the-time-being",
-            "name": "The Time Being",
+            "id": "killing-machine",
+            "name": "Killing Machine",
+            "family": "material",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "tyriant",
+            "name": "Tyriant",
+            "family": "undead",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "snowbird",
+            "name": "Snowbird",
+            "family": "nature",
+            "rank": "B",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "mariella",
+            "name": "Mariella",
+            "family": "undead",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "lieutenant-goresby-purrvis",
+            "name": "Lieutenant Goresby-Purrvis",
             "family": "demon",
-            "rank": "C",
+            "rank": "A",
             "size": "S"
           },
           {
@@ -5697,6 +5781,53 @@
         ],
         "members": [
           {
+            "id": "snowbird",
+            "name": "Snowbird",
+            "family": "nature",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "wrecktor",
+            "name": "Wrecktor",
+            "family": "demon",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "frostburn",
+            "name": "Frostburn",
+            "family": "material",
+            "rank": "D",
+            "size": "S"
+          },
+          {
+            "id": "lieutenant-goresby-purrvis",
+            "name": "Lieutenant Goresby-Purrvis",
+            "family": "demon",
+            "rank": "A",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "mariella",
+            "name": "Mariella",
+            "family": "undead",
+            "rank": "A",
+            "size": "S"
+          },
+          {
             "id": "lieutenant-goresby-purrvis",
             "name": "Lieutenant Goresby-Purrvis",
             "family": "demon",
@@ -5708,6 +5839,32 @@
             "name": "Killing Machine",
             "family": "material",
             "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "snowbird",
+            "name": "Snowbird",
+            "family": "nature",
+            "rank": "B",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "lieutenant-goresby-purrvis",
+            "name": "Lieutenant Goresby-Purrvis",
+            "family": "demon",
+            "rank": "A",
             "size": "S"
           },
           {
@@ -5723,125 +5880,12 @@
             "family": "undead",
             "rank": "A",
             "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "lieutenant-goresby-purrvis",
-            "name": "Lieutenant Goresby-Purrvis",
-            "family": "demon",
-            "rank": "A",
-            "size": "S"
           },
           {
-            "id": "killing-machine",
-            "name": "Killing Machine",
-            "family": "material",
-            "rank": "B",
-            "size": "S"
-          },
-          {
-            "id": "headless-horseman",
-            "name": "Headless Horseman",
+            "id": "hellbound-hair-raiser",
+            "name": "Hellbound Hair-Raiser",
             "family": "undead",
-            "rank": "B",
-            "size": "S"
-          },
-          {
-            "id": "tantamount",
-            "name": "Tantamount",
-            "family": "beast",
-            "rank": "B",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "lieutenant-goresby-purrvis",
-            "name": "Lieutenant Goresby-Purrvis",
-            "family": "demon",
-            "rank": "A",
-            "size": "S"
-          },
-          {
-            "id": "metal-slime-knight",
-            "name": "Metal Slime Knight",
-            "family": "slime",
-            "rank": "D",
-            "size": "S"
-          },
-          {
-            "id": "killing-machine",
-            "name": "Killing Machine",
-            "family": "material",
-            "rank": "B",
-            "size": "S"
-          },
-          {
-            "id": "headless-horseman",
-            "name": "Headless Horseman",
-            "family": "undead",
-            "rank": "B",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "lieutenant-goresby-purrvis",
-            "name": "Lieutenant Goresby-Purrvis",
-            "family": "demon",
-            "rank": "A",
-            "size": "S"
-          },
-          {
-            "id": "killing-machine",
-            "name": "Killing Machine",
-            "family": "material",
-            "rank": "B",
-            "size": "S"
-          },
-          {
-            "id": "mandrake-marshal",
-            "name": "Mandrake Marshal",
-            "family": "dragon",
-            "rank": "B",
-            "size": "S"
-          },
-          {
-            "id": "mariella",
-            "name": "Mariella",
-            "family": "undead",
-            "rank": "A",
+            "rank": "C",
             "size": "S"
           }
         ]
@@ -5860,6 +5904,13 @@
         ],
         "members": [
           {
+            "id": "lieutenant-goresby-purrvis",
+            "name": "Lieutenant Goresby-Purrvis",
+            "family": "demon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
             "id": "hellbound-hair-raiser",
             "name": "Hellbound Hair-Raiser",
             "family": "undead",
@@ -5867,12 +5918,31 @@
             "size": "S"
           },
           {
-            "id": "dark-sabrecat",
-            "name": "Dark Sabrecat",
-            "family": "beast",
-            "rank": "B",
+            "id": "mariella",
+            "name": "Mariella",
+            "family": "undead",
+            "rank": "A",
             "size": "S"
           },
+          {
+            "id": "headless-horseman",
+            "name": "Headless Horseman",
+            "family": "undead",
+            "rank": "B",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
           {
             "id": "lieutenant-goresby-purrvis",
             "name": "Lieutenant Goresby-Purrvis",
@@ -5881,10 +5951,64 @@
             "size": "S"
           },
           {
+            "id": "goomulonimbus",
+            "name": "Goomulonimbus",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
             "id": "uberkilling-machine",
             "name": "Überkilling Machine",
             "family": "material",
             "rank": "S",
+            "size": "S"
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "lieutenant-goresby-purrvis",
+            "name": "Lieutenant Goresby-Purrvis",
+            "family": "demon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "hellbound-hair-raiser",
+            "name": "Hellbound Hair-Raiser",
+            "family": "undead",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "goomulonimbus",
+            "name": "Goomulonimbus",
+            "family": "slime",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "dragon-rider",
+            "name": "Dragon Rider",
+            "family": "dragon",
+            "rank": "D",
             "size": "S"
           }
         ]
@@ -5921,10 +6045,10 @@
             "size": "S"
           },
           {
-            "id": "scourgette",
-            "name": "Scourgette",
-            "family": "nature",
-            "rank": "C",
+            "id": "archdemon",
+            "name": "Archdemon",
+            "family": "demon",
+            "rank": "B",
             "size": "S"
           }
         ]
@@ -5940,10 +6064,10 @@
         ],
         "members": [
           {
-            "id": "scourgette",
-            "name": "Scourgette",
-            "family": "nature",
-            "rank": "C",
+            "id": "uberkilling-machine",
+            "name": "Überkilling Machine",
+            "family": "material",
+            "rank": "S",
             "size": "S"
           },
           {
@@ -5954,169 +6078,9 @@
             "size": "S"
           },
           {
-            "id": "mariella",
-            "name": "Mariella",
-            "family": "undead",
-            "rank": "A",
-            "size": "S"
-          },
-          {
-            "id": "frostburn",
-            "name": "Frostburn",
-            "family": "material",
-            "rank": "D",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "hellbound-hair-raiser",
-            "name": "Hellbound Hair-Raiser",
-            "family": "undead",
-            "rank": "C",
-            "size": "S"
-          },
-          {
-            "id": "lieutenant-goresby-purrvis",
-            "name": "Lieutenant Goresby-Purrvis",
-            "family": "demon",
-            "rank": "A",
-            "size": "S"
-          },
-          {
-            "id": "uberkilling-machine",
-            "name": "Überkilling Machine",
-            "family": "material",
-            "rank": "S",
-            "size": "S"
-          },
-          {
-            "id": "wrecktor",
-            "name": "Wrecktor",
-            "family": "demon",
-            "rank": "B",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "lieutenant-goresby-purrvis",
-            "name": "Lieutenant Goresby-Purrvis",
-            "family": "demon",
-            "rank": "A",
-            "size": "S"
-          },
-          {
-            "id": "dragon-rider",
-            "name": "Dragon Rider",
+            "id": "hacksaurus",
+            "name": "Hacksaurus",
             "family": "dragon",
-            "rank": "D",
-            "size": "S"
-          },
-          {
-            "id": "uberkilling-machine",
-            "name": "Überkilling Machine",
-            "family": "material",
-            "rank": "S",
-            "size": "S"
-          },
-          {
-            "id": "belial",
-            "name": "Belial",
-            "family": "demon",
-            "rank": "A",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "hellbound-hair-raiser",
-            "name": "Hellbound Hair-Raiser",
-            "family": "undead",
-            "rank": "C",
-            "size": "S"
-          },
-          {
-            "id": "lieutenant-goresby-purrvis",
-            "name": "Lieutenant Goresby-Purrvis",
-            "family": "demon",
-            "rank": "A",
-            "size": "S"
-          },
-          {
-            "id": "uberkilling-machine",
-            "name": "Überkilling Machine",
-            "family": "material",
-            "rank": "S",
-            "size": "S"
-          },
-          {
-            "id": "scourgette",
-            "name": "Scourgette",
-            "family": "nature",
-            "rank": "C",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "lieutenant-goresby-purrvis",
-            "name": "Lieutenant Goresby-Purrvis",
-            "family": "demon",
-            "rank": "A",
-            "size": "S"
-          },
-          {
-            "id": "uberkilling-machine",
-            "name": "Überkilling Machine",
-            "family": "material",
-            "rank": "S",
-            "size": "S"
-          },
-          {
-            "id": "wrecktor",
-            "name": "Wrecktor",
-            "family": "demon",
             "rank": "B",
             "size": "S"
           },
@@ -6140,10 +6104,10 @@
         ],
         "members": [
           {
-            "id": "dark-sabrecat",
-            "name": "Dark Sabrecat",
-            "family": "beast",
-            "rank": "B",
+            "id": "hellbound-hair-raiser",
+            "name": "Hellbound Hair-Raiser",
+            "family": "undead",
+            "rank": "C",
             "size": "S"
           },
           {
@@ -6154,17 +6118,17 @@
             "size": "S"
           },
           {
-            "id": "hellbound-hair-raiser",
-            "name": "Hellbound Hair-Raiser",
-            "family": "undead",
-            "rank": "C",
+            "id": "uberkilling-machine",
+            "name": "Überkilling Machine",
+            "family": "material",
+            "rank": "S",
             "size": "S"
           },
           {
-            "id": "goomulonimbus",
-            "name": "Goomulonimbus",
-            "family": "slime",
-            "rank": "B",
+            "id": "evil-sir-leopold",
+            "name": "Evil Sir Leopold",
+            "family": "beast",
+            "rank": "A",
             "size": "S"
           }
         ]
@@ -6186,6 +6150,79 @@
             "rank": "A",
             "size": "S"
           },
+          {
+            "id": "mariella",
+            "name": "Mariella",
+            "family": "undead",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "uberkilling-machine",
+            "name": "Überkilling Machine",
+            "family": "material",
+            "rank": "S",
+            "size": "S"
+          },
+          {
+            "id": "scourgette",
+            "name": "Scourgette",
+            "family": "nature",
+            "rank": "C",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "uberkilling-machine",
+            "name": "Überkilling Machine",
+            "family": "material",
+            "rank": "S",
+            "size": "S"
+          },
+          {
+            "id": "scourgette",
+            "name": "Scourgette",
+            "family": "nature",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "slime-stack",
+            "name": "Slime Stack",
+            "family": "slime",
+            "rank": "G",
+            "size": "S"
+          },
+          {
+            "id": "frostburn",
+            "name": "Frostburn",
+            "family": "material",
+            "rank": "D",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
           {
             "id": "uberkilling-machine",
             "name": "Überkilling Machine",
@@ -6206,6 +6243,13 @@
             "family": "slime",
             "rank": "B",
             "size": "S"
+          },
+          {
+            "id": "the-garboyle",
+            "name": "The Garboyle",
+            "family": "demon",
+            "rank": "A",
+            "size": "S"
           }
         ]
       },
@@ -6234,17 +6278,17 @@
             "size": "S"
           },
           {
-            "id": "goomulonimbus",
-            "name": "Goomulonimbus",
-            "family": "slime",
-            "rank": "B",
+            "id": "scourgette",
+            "name": "Scourgette",
+            "family": "nature",
+            "rank": "C",
             "size": "S"
           },
           {
-            "id": "snowbird",
-            "name": "Snowbird",
-            "family": "nature",
-            "rank": "B",
+            "id": "gracos",
+            "name": "Gracos",
+            "family": "demon",
+            "rank": "A",
             "size": "S"
           }
         ]
@@ -6435,6 +6479,13 @@
         ],
         "members": [
           {
+            "id": "equinox",
+            "name": "Equinox",
+            "family": "beast",
+            "rank": "A",
+            "size": "S"
+          },
+          {
             "id": "uberkilling-machine",
             "name": "Überkilling Machine",
             "family": "material",
@@ -6442,12 +6493,71 @@
             "size": "S"
           },
           {
-            "id": "king-korol",
-            "name": "King Korol",
-            "family": "dragon",
-            "rank": "S",
+            "id": "mariella",
+            "name": "Mariella",
+            "family": "undead",
+            "rank": "A",
             "size": "S"
           },
+          {
+            "id": "tyriant",
+            "name": "Tyriant",
+            "family": "undead",
+            "rank": "A",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "lieutenant-goresby-purrvis",
+            "name": "Lieutenant Goresby-Purrvis",
+            "family": "demon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "tyriant",
+            "name": "Tyriant",
+            "family": "undead",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "dark-sabrecat",
+            "name": "Dark Sabrecat",
+            "family": "beast",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "equinox",
+            "name": "Equinox",
+            "family": "beast",
+            "rank": "A",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
           {
             "id": "frostburn",
             "name": "Frostburn",
@@ -6456,10 +6566,104 @@
             "size": "S"
           },
           {
+            "id": "equinox",
+            "name": "Equinox",
+            "family": "beast",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "lieutenant-goresby-purrvis",
+            "name": "Lieutenant Goresby-Purrvis",
+            "family": "demon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "gracos",
+            "name": "Gracos",
+            "family": "demon",
+            "rank": "A",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "tyriant",
+            "name": "Tyriant",
+            "family": "undead",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "dragon-rider",
+            "name": "Dragon Rider",
+            "family": "dragon",
+            "rank": "D",
+            "size": "S"
+          },
+          {
+            "id": "uberkilling-machine",
+            "name": "Überkilling Machine",
+            "family": "material",
+            "rank": "S",
+            "size": "S"
+          },
+          {
             "id": "snowbird",
             "name": "Snowbird",
             "family": "nature",
             "rank": "B",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "the-winter-queen",
+            "name": "The Winter Queen",
+            "family": "material",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "dark-sabrecat",
+            "name": "Dark Sabrecat",
+            "family": "beast",
+            "rank": "B",
+            "size": "S"
+          },
+          {
+            "id": "gracos",
+            "name": "Gracos",
+            "family": "demon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "gize-the-red",
+            "name": "Gize the Red",
+            "family": "dragon",
+            "rank": "A",
             "size": "S"
           }
         ]
@@ -6489,10 +6693,36 @@
             "size": "S"
           },
           {
-            "id": "bilhaw",
-            "name": "Bilhaw",
+            "id": "frostburn",
+            "name": "Frostburn",
+            "family": "material",
+            "rank": "D",
+            "size": "S"
+          },
+          {
+            "id": "firn-fiend",
+            "name": "Firn Fiend",
+            "family": "material",
+            "rank": "D",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "the-time-being",
+            "name": "The Time Being",
             "family": "demon",
-            "rank": "B",
+            "rank": "C",
             "size": "S"
           },
           {
@@ -6501,45 +6731,19 @@
             "family": "material",
             "rank": "D",
             "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "uberkilling-machine",
-            "name": "Überkilling Machine",
-            "family": "material",
-            "rank": "S",
-            "size": "S"
           },
           {
-            "id": "headless-horseman",
-            "name": "Headless Horseman",
+            "id": "tyriant",
+            "name": "Tyriant",
             "family": "undead",
-            "rank": "B",
+            "rank": "A",
             "size": "S"
           },
           {
-            "id": "frostburn",
-            "name": "Frostburn",
-            "family": "material",
+            "id": "mangleclaw",
+            "name": "Mangleclaw",
+            "family": "nature",
             "rank": "D",
-            "size": "S"
-          },
-          {
-            "id": "powie-yowie",
-            "name": "Powie Yowie",
-            "family": "beast",
-            "rank": "F",
             "size": "S"
           }
         ]
@@ -6555,10 +6759,50 @@
         ],
         "members": [
           {
-            "id": "uberkilling-machine",
-            "name": "Überkilling Machine",
-            "family": "material",
-            "rank": "S",
+            "id": "lieutenant-goresby-purrvis",
+            "name": "Lieutenant Goresby-Purrvis",
+            "family": "demon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "tyriant",
+            "name": "Tyriant",
+            "family": "undead",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "gize-the-red",
+            "name": "Gize the Red",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "gracos",
+            "name": "Gracos",
+            "family": "demon",
+            "rank": "A",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "equinox",
+            "name": "Equinox",
+            "family": "beast",
+            "rank": "A",
             "size": "S"
           },
           {
@@ -6576,126 +6820,6 @@
             "size": "S"
           },
           {
-            "id": "hellbound-hair-raiser",
-            "name": "Hellbound Hair-Raiser",
-            "family": "undead",
-            "rank": "C",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "uberkilling-machine",
-            "name": "Überkilling Machine",
-            "family": "material",
-            "rank": "S",
-            "size": "S"
-          },
-          {
-            "id": "headless-horseman",
-            "name": "Headless Horseman",
-            "family": "undead",
-            "rank": "B",
-            "size": "S"
-          },
-          {
-            "id": "frostburn",
-            "name": "Frostburn",
-            "family": "material",
-            "rank": "D",
-            "size": "S"
-          },
-          {
-            "id": "gize-the-red",
-            "name": "Gize the Red",
-            "family": "dragon",
-            "rank": "A",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "lieutenant-goresby-purrvis",
-            "name": "Lieutenant Goresby-Purrvis",
-            "family": "demon",
-            "rank": "A",
-            "size": "S"
-          },
-          {
-            "id": "dark-sabrecat",
-            "name": "Dark Sabrecat",
-            "family": "beast",
-            "rank": "B",
-            "size": "S"
-          },
-          {
-            "id": "uberkilling-machine",
-            "name": "Überkilling Machine",
-            "family": "material",
-            "rank": "S",
-            "size": "S"
-          },
-          {
-            "id": "tyriant",
-            "name": "Tyriant",
-            "family": "undead",
-            "rank": "A",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "the-winter-queen",
-            "name": "The Winter Queen",
-            "family": "material",
-            "rank": "A",
-            "size": "S"
-          },
-          {
-            "id": "prism-peacock",
-            "name": "Prism Peacock",
-            "family": "nature",
-            "rank": "S",
-            "size": "S"
-          },
-          {
-            "id": "the-time-being",
-            "name": "The Time Being",
-            "family": "demon",
-            "rank": "C",
-            "size": "S"
-          },
-          {
             "id": "frostburn",
             "name": "Frostburn",
             "family": "material",
@@ -6715,57 +6839,17 @@
         ],
         "members": [
           {
-            "id": "lieutenant-goresby-purrvis",
-            "name": "Lieutenant Goresby-Purrvis",
-            "family": "demon",
-            "rank": "A",
-            "size": "S"
-          },
-          {
-            "id": "tyriant",
-            "name": "Tyriant",
-            "family": "undead",
-            "rank": "A",
-            "size": "S"
-          },
-          {
-            "id": "dark-sabrecat",
-            "name": "Dark Sabrecat",
+            "id": "powie-yowie",
+            "name": "Powie Yowie",
             "family": "beast",
-            "rank": "B",
+            "rank": "F",
             "size": "S"
           },
           {
-            "id": "prism-peacock",
-            "name": "Prism Peacock",
-            "family": "nature",
-            "rank": "S",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "lieutenant-goresby-purrvis",
-            "name": "Lieutenant Goresby-Purrvis",
-            "family": "demon",
-            "rank": "A",
-            "size": "S"
-          },
-          {
-            "id": "gize-the-red",
-            "name": "Gize the Red",
+            "id": "dragon-rider",
+            "name": "Dragon Rider",
             "family": "dragon",
-            "rank": "A",
+            "rank": "D",
             "size": "S"
           },
           {
@@ -6773,32 +6857,6 @@
             "name": "Dark Sabrecat",
             "family": "beast",
             "rank": "B",
-            "size": "S"
-          },
-          {
-            "id": "the-winter-queen",
-            "name": "The Winter Queen",
-            "family": "material",
-            "rank": "A",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "lieutenant-goresby-purrvis",
-            "name": "Lieutenant Goresby-Purrvis",
-            "family": "demon",
-            "rank": "A",
             "size": "S"
           },
           {
@@ -6806,20 +6864,6 @@
             "name": "Überkilling Machine",
             "family": "material",
             "rank": "S",
-            "size": "S"
-          },
-          {
-            "id": "tyriant",
-            "name": "Tyriant",
-            "family": "undead",
-            "rank": "A",
-            "size": "S"
-          },
-          {
-            "id": "archdemon",
-            "name": "Archdemon",
-            "family": "demon",
-            "rank": "B",
             "size": "S"
           }
         ]
@@ -6838,17 +6882,17 @@
         ],
         "members": [
           {
-            "id": "uberkilling-machine",
-            "name": "Überkilling Machine",
+            "id": "killing-machine",
+            "name": "Killing Machine",
             "family": "material",
-            "rank": "S",
+            "rank": "B",
             "size": "S"
           },
           {
-            "id": "gize-the-red",
-            "name": "Gize the Red",
+            "id": "dragon-rider",
+            "name": "Dragon Rider",
             "family": "dragon",
-            "rank": "A",
+            "rank": "D",
             "size": "S"
           },
           {
@@ -6859,49 +6903,9 @@
             "size": "S"
           },
           {
-            "id": "prism-peacock",
-            "name": "Prism Peacock",
-            "family": "nature",
-            "rank": "S",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "gracos",
-            "name": "Gracos",
-            "family": "demon",
-            "rank": "A",
-            "size": "S"
-          },
-          {
-            "id": "prism-peacock",
-            "name": "Prism Peacock",
-            "family": "nature",
-            "rank": "S",
-            "size": "S"
-          },
-          {
-            "id": "frostburn",
-            "name": "Frostburn",
+            "id": "blizzybody",
+            "name": "Blizzybody",
             "family": "material",
-            "rank": "D",
-            "size": "S"
-          },
-          {
-            "id": "hellbound-hair-raiser",
-            "name": "Hellbound Hair-Raiser",
-            "family": "undead",
             "rank": "C",
             "size": "S"
           }
@@ -6918,90 +6922,17 @@
         ],
         "members": [
           {
-            "id": "gize-the-red",
-            "name": "Gize the Red",
-            "family": "dragon",
-            "rank": "A",
-            "size": "S"
-          },
-          {
-            "id": "headless-horseman",
-            "name": "Headless Horseman",
-            "family": "undead",
-            "rank": "B",
-            "size": "S"
-          },
-          {
-            "id": "killing-machine",
-            "name": "Killing Machine",
-            "family": "material",
-            "rank": "B",
-            "size": "S"
-          },
-          {
-            "id": "frostburn",
-            "name": "Frostburn",
-            "family": "material",
-            "rank": "D",
-            "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "uberkilling-machine",
-            "name": "Überkilling Machine",
-            "family": "material",
-            "rank": "S",
-            "size": "S"
-          },
-          {
-            "id": "killing-machine",
-            "name": "Killing Machine",
-            "family": "material",
-            "rank": "B",
-            "size": "S"
-          },
-          {
-            "id": "gize-the-red",
-            "name": "Gize the Red",
-            "family": "dragon",
-            "rank": "A",
-            "size": "S"
-          },
-          {
             "id": "tyriant",
             "name": "Tyriant",
             "family": "undead",
             "rank": "A",
             "size": "S"
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
+          },
           {
-            "id": "uberkilling-machine",
-            "name": "Überkilling Machine",
-            "family": "material",
-            "rank": "S",
+            "id": "lieutenant-goresby-purrvis",
+            "name": "Lieutenant Goresby-Purrvis",
+            "family": "demon",
+            "rank": "A",
             "size": "S"
           },
           {
@@ -7012,10 +6943,83 @@
             "size": "S"
           },
           {
+            "id": "snowbird",
+            "name": "Snowbird",
+            "family": "nature",
+            "rank": "B",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "uberkilling-machine",
+            "name": "Überkilling Machine",
+            "family": "material",
+            "rank": "S",
+            "size": "S"
+          },
+          {
+            "id": "gize-the-red",
+            "name": "Gize the Red",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "frostburn",
+            "name": "Frostburn",
+            "family": "material",
+            "rank": "D",
+            "size": "S"
+          },
+          {
+            "id": "blizzybody",
+            "name": "Blizzybody",
+            "family": "material",
+            "rank": "C",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
             "id": "gracos",
             "name": "Gracos",
             "family": "demon",
             "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "prism-peacock",
+            "name": "Prism Peacock",
+            "family": "nature",
+            "rank": "S",
+            "size": "S"
+          },
+          {
+            "id": "killing-machine",
+            "name": "Killing Machine",
+            "family": "material",
+            "rank": "B",
             "size": "S"
           },
           {
@@ -7045,10 +7049,17 @@
             "size": "S"
           },
           {
-            "id": "killing-machine",
-            "name": "Killing Machine",
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S"
+          },
+          {
+            "id": "dracomech",
+            "name": "Dracomech",
             "family": "material",
-            "rank": "B",
+            "rank": "A",
             "size": "S"
           },
           {
@@ -7056,13 +7067,6 @@
             "name": "Gize the Red",
             "family": "dragon",
             "rank": "A",
-            "size": "S"
-          },
-          {
-            "id": "dark-sabrecat",
-            "name": "Dark Sabrecat",
-            "family": "beast",
-            "rank": "B",
             "size": "S"
           }
         ]
@@ -7078,12 +7082,45 @@
         ],
         "members": [
           {
-            "id": "blizzybody",
-            "name": "Blizzybody",
+            "id": "uberkilling-machine",
+            "name": "Überkilling Machine",
             "family": "material",
-            "rank": "C",
+            "rank": "S",
             "size": "S"
           },
+          {
+            "id": "gize-the-red",
+            "name": "Gize the Red",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S"
+          },
+          {
+            "id": "frostburn",
+            "name": "Frostburn",
+            "family": "material",
+            "rank": "D",
+            "size": "S"
+          },
+          {
+            "id": "snowbird",
+            "name": "Snowbird",
+            "family": "nature",
+            "rank": "B",
+            "size": "S"
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
           {
             "id": "hellbound-hair-raiser",
             "name": "Hellbound Hair-Raiser",
@@ -7104,6 +7141,13 @@
             "family": "nature",
             "rank": "S",
             "size": "S"
+          },
+          {
+            "id": "snowbird",
+            "name": "Snowbird",
+            "family": "nature",
+            "rank": "B",
+            "size": "S"
           }
         ]
       },
@@ -7139,10 +7183,10 @@
             "size": "S"
           },
           {
-            "id": "dracomech",
-            "name": "Dracomech",
-            "family": "material",
-            "rank": "A",
+            "id": "mandrake-marshal",
+            "name": "Mandrake Marshal",
+            "family": "dragon",
+            "rank": "B",
             "size": "S"
           }
         ]
@@ -7172,17 +7216,17 @@
             "size": "S"
           },
           {
-            "id": "slimecicle",
-            "name": "Slimecicle",
-            "family": "slime",
-            "rank": "D",
+            "id": "dark-sabrecat",
+            "name": "Dark Sabrecat",
+            "family": "beast",
+            "rank": "B",
             "size": "S"
           },
           {
-            "id": "liquid-metal-slime",
-            "name": "Liquid Metal Slime",
-            "family": "slime",
-            "rank": "C",
+            "id": "snowbird",
+            "name": "Snowbird",
+            "family": "nature",
+            "rank": "B",
             "size": "S"
           }
         ]
@@ -7205,10 +7249,10 @@
             "size": "S"
           },
           {
-            "id": "frostburn",
-            "name": "Frostburn",
-            "family": "material",
-            "rank": "D",
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
             "size": "S"
           },
           {
@@ -7219,10 +7263,10 @@
             "size": "S"
           },
           {
-            "id": "gize-the-red",
-            "name": "Gize the Red",
-            "family": "dragon",
-            "rank": "A",
+            "id": "prism-peacock",
+            "name": "Prism Peacock",
+            "family": "nature",
+            "rank": "S",
             "size": "S"
           }
         ]
@@ -7425,6 +7469,210 @@
         ],
         "members": [
           {
+            "id": "overkilling-machine",
+            "name": "Overkilling Machine",
+            "family": "material",
+            "rank": "A",
+            "size": "S",
+            "talents": [
+              "Duelist (parent)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "uberkilling-machine",
+            "name": "Überkilling Machine",
+            "family": "material",
+            "rank": "S",
+            "size": "S",
+            "talents": [
+              "Überkilling Machine (own)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "killing-machine",
+            "name": "Killing Machine",
+            "family": "material",
+            "rank": "B",
+            "size": "S",
+            "talents": [
+              "Duelist (own)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "lieutenant-goresby-purrvis",
+            "name": "Lieutenant Goresby-Purrvis",
+            "family": "demon",
+            "rank": "A",
+            "size": "S",
+            "talents": [
+              "Berserker (own)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "killing-machine",
+            "name": "Killing Machine",
+            "family": "material",
+            "rank": "B",
+            "size": "S",
+            "talents": [
+              "Duelist (own)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "lieutenant-goresby-purrvis",
+            "name": "Lieutenant Goresby-Purrvis",
+            "family": "demon",
+            "rank": "A",
+            "size": "S",
+            "talents": [
+              "Berserker (own)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "quartzer-pounder",
+            "name": "Quartzer Pounder",
+            "family": "material",
+            "rank": "S",
+            "size": "L",
+            "talents": [
+              "Blighter (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "purrgatroyd",
+            "name": "Purrgatroyd",
+            "family": "beast",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Vagabond (parent)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "gize-the-red",
+            "name": "Gize the Red",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S",
+            "talents": [
+              "Gize the Red (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "uberkilling-machine",
+            "name": "Überkilling Machine",
+            "family": "material",
+            "rank": "S",
+            "size": "S",
+            "talents": [
+              "Überkilling Machine (own)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "killing-machine",
+            "name": "Killing Machine",
+            "family": "material",
+            "rank": "B",
+            "size": "S",
+            "talents": [
+              "Duelist (own)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "purrgatroyd",
+            "name": "Purrgatroyd",
+            "family": "beast",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Vagabond (parent)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "tyriant",
+            "name": "Tyriant",
+            "family": "undead",
+            "rank": "A",
+            "size": "S",
+            "talents": [
+              "Tyriant (own)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
             "id": "lieutenant-goresby-purrvis",
             "name": "Lieutenant Goresby-Purrvis",
             "family": "demon",
@@ -7473,138 +7721,6 @@
         ],
         "members": [
           {
-            "id": "lieutenant-goresby-purrvis",
-            "name": "Lieutenant Goresby-Purrvis",
-            "family": "demon",
-            "rank": "A",
-            "size": "S",
-            "talents": [
-              "Berserker (own)",
-              "Attack Booster IV",
-              "Attack Booster III"
-            ]
-          },
-          {
-            "id": "purrgatroyd",
-            "name": "Purrgatroyd",
-            "family": "beast",
-            "rank": "A",
-            "size": "L",
-            "talents": [
-              "Vagabond (parent)",
-              "Attack Booster IV",
-              "Attack Booster III"
-            ]
-          },
-          {
-            "id": "serket",
-            "name": "Serket",
-            "family": "nature",
-            "rank": "B",
-            "size": "S",
-            "talents": [
-              "Doomsayer (own)",
-              "Slayer (parent)",
-              "Attack Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.988,
-        "wins": 0.988,
-        "clear": 0.988,
-        "perMatch": [
-          1,
-          1,
-          0.988
-        ],
-        "members": [
-          {
-            "id": "lieutenant-goresby-purrvis",
-            "name": "Lieutenant Goresby-Purrvis",
-            "family": "demon",
-            "rank": "A",
-            "size": "S",
-            "talents": [
-              "Berserker (own)",
-              "Attack Booster IV",
-              "Attack Booster III"
-            ]
-          },
-          {
-            "id": "purrgatroyd",
-            "name": "Purrgatroyd",
-            "family": "beast",
-            "rank": "A",
-            "size": "L",
-            "talents": [
-              "Vagabond (parent)",
-              "Attack Booster IV",
-              "Attack Booster III"
-            ]
-          },
-          {
-            "id": "gyldygga",
-            "name": "Gyldygga",
-            "family": "material",
-            "rank": "A",
-            "size": "S",
-            "talents": [
-              "Just Ruler (parent)",
-              "Attack Booster IV",
-              "Attack Booster III"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.988,
-        "wins": 0.988,
-        "clear": 0.988,
-        "perMatch": [
-          0.988,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "quartzer-pounder",
-            "name": "Quartzer Pounder",
-            "family": "material",
-            "rank": "S",
-            "size": "L",
-            "talents": [
-              "Blighter (parent)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          },
-          {
-            "id": "gem-slime",
-            "name": "Gem Slime",
-            "family": "slime",
-            "rank": "A",
-            "size": "L",
-            "talents": [
-              "Just Ruler (parent)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.988,
-        "wins": 0.988,
-        "clear": 0.988,
-        "perMatch": [
-          0.988,
-          1,
-          1
-        ],
-        "members": [
-          {
             "id": "gem-slime",
             "name": "Gem Slime",
             "family": "slime",
@@ -7617,15 +7733,15 @@
             ]
           },
           {
-            "id": "uberkilling-machine",
-            "name": "Überkilling Machine",
-            "family": "material",
-            "rank": "S",
+            "id": "gize-the-red",
+            "name": "Gize the Red",
+            "family": "dragon",
+            "rank": "A",
             "size": "S",
             "talents": [
-              "Überkilling Machine (own)",
-              "Attack Booster IV",
-              "Attack Booster III"
+              "Gize the Red (own)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           },
           {
@@ -7643,61 +7759,13 @@
         ]
       },
       {
-        "score": 0.988,
-        "wins": 0.988,
-        "clear": 0.988,
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
         "perMatch": [
           1,
           1,
-          0.988
-        ],
-        "members": [
-          {
-            "id": "uberkilling-machine",
-            "name": "Überkilling Machine",
-            "family": "material",
-            "rank": "S",
-            "size": "S",
-            "talents": [
-              "Überkilling Machine (own)",
-              "Attack Booster IV",
-              "Attack Booster III"
-            ]
-          },
-          {
-            "id": "purrgatroyd",
-            "name": "Purrgatroyd",
-            "family": "beast",
-            "rank": "A",
-            "size": "L",
-            "talents": [
-              "Vagabond (parent)",
-              "Attack Booster IV",
-              "Attack Booster III"
-            ]
-          },
-          {
-            "id": "tyriant",
-            "name": "Tyriant",
-            "family": "undead",
-            "rank": "A",
-            "size": "S",
-            "talents": [
-              "Tyriant (own)",
-              "Attack Booster IV",
-              "Attack Booster III"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.988,
-        "wins": 0.988,
-        "clear": 0.988,
-        "perMatch": [
-          1,
-          1,
-          0.988
+          1
         ],
         "members": [
           {
@@ -7708,66 +7776,6 @@
             "size": "S",
             "talents": [
               "Berserker (own)",
-              "Attack Booster IV",
-              "Attack Booster III"
-            ]
-          },
-          {
-            "id": "purrgatroyd",
-            "name": "Purrgatroyd",
-            "family": "beast",
-            "rank": "A",
-            "size": "L",
-            "talents": [
-              "Vagabond (parent)",
-              "Attack Booster IV",
-              "Attack Booster III"
-            ]
-          },
-          {
-            "id": "crystal-harmonyx",
-            "name": "Crystal Harmonyx",
-            "family": "material",
-            "rank": "B",
-            "size": "S",
-            "talents": [
-              "Blighter (own)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.988,
-        "wins": 0.988,
-        "clear": 0.988,
-        "perMatch": [
-          0.988,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "tyrannoceratops",
-            "name": "Tyrannoceratops",
-            "family": "dragon",
-            "rank": "C",
-            "size": "L",
-            "talents": [
-              "Fire Chief (own)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          },
-          {
-            "id": "tyriant",
-            "name": "Tyriant",
-            "family": "undead",
-            "rank": "A",
-            "size": "S",
-            "talents": [
-              "Tyriant (own)",
               "Attack Booster IV",
               "Attack Booster III"
             ]
@@ -7783,19 +7791,43 @@
               "HP Booster IV",
               "HP Booster III"
             ]
+          },
+          {
+            "id": "tyrannoceratops",
+            "name": "Tyrannoceratops",
+            "family": "dragon",
+            "rank": "C",
+            "size": "L",
+            "talents": [
+              "Fire Chief (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
           }
         ]
       },
       {
-        "score": 0.975,
-        "wins": 0.975,
-        "clear": 0.975,
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
         "perMatch": [
           1,
           1,
-          0.975
+          1
         ],
         "members": [
+          {
+            "id": "riptide",
+            "name": "Riptide",
+            "family": "dragon",
+            "rank": "B",
+            "size": "S",
+            "talents": [
+              "Bottom Feeder (parent)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
           {
             "id": "uberkilling-machine",
             "name": "Überkilling Machine",
@@ -7804,18 +7836,6 @@
             "size": "S",
             "talents": [
               "Überkilling Machine (own)",
-              "Attack Booster IV",
-              "Attack Booster III"
-            ]
-          },
-          {
-            "id": "killing-machine",
-            "name": "Killing Machine",
-            "family": "material",
-            "rank": "B",
-            "size": "S",
-            "talents": [
-              "Duelist (own)",
               "Attack Booster IV",
               "Attack Booster III"
             ]
@@ -7835,13 +7855,61 @@
         ]
       },
       {
-        "score": 0.975,
-        "wins": 0.975,
-        "clear": 0.975,
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
         "perMatch": [
           1,
           1,
-          0.975
+          1
+        ],
+        "members": [
+          {
+            "id": "purrgatroyd",
+            "name": "Purrgatroyd",
+            "family": "beast",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Vagabond (parent)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "lieutenant-goresby-purrvis",
+            "name": "Lieutenant Goresby-Purrvis",
+            "family": "demon",
+            "rank": "A",
+            "size": "S",
+            "talents": [
+              "Berserker (own)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "overkilling-machine",
+            "name": "Overkilling Machine",
+            "family": "material",
+            "rank": "A",
+            "size": "S",
+            "talents": [
+              "Duelist (parent)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
         ],
         "members": [
           {
@@ -7857,27 +7925,27 @@
             ]
           },
           {
-            "id": "uberkilling-machine",
-            "name": "Überkilling Machine",
-            "family": "material",
-            "rank": "S",
-            "size": "S",
+            "id": "purrgatroyd",
+            "name": "Purrgatroyd",
+            "family": "beast",
+            "rank": "A",
+            "size": "L",
             "talents": [
-              "Überkilling Machine (own)",
+              "Vagabond (parent)",
               "Attack Booster IV",
               "Attack Booster III"
             ]
           },
           {
-            "id": "black-dragon",
-            "name": "Black Dragon",
+            "id": "riptide",
+            "name": "Riptide",
             "family": "dragon",
             "rank": "B",
-            "size": "L",
+            "size": "S",
             "talents": [
-              "Dark Horse (parent)",
-              "Agility Booster IV",
-              "Agility Booster III"
+              "Bottom Feeder (parent)",
+              "Attack Booster IV",
+              "Attack Booster III"
             ]
           }
         ]
@@ -7944,6 +8012,42 @@
         ],
         "members": [
           {
+            "id": "gem-slime",
+            "name": "Gem Slime",
+            "family": "slime",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Just Ruler (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "tyrannoceratops",
+            "name": "Tyrannoceratops",
+            "family": "dragon",
+            "rank": "C",
+            "size": "L",
+            "talents": [
+              "Smart Blazer (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
             "id": "metal-slime",
             "name": "Metal Slime",
             "family": "slime",
@@ -7977,6 +8081,66 @@
               "Blighter (parent)",
               "HP Booster IV",
               "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "killing-machine",
+            "name": "Killing Machine",
+            "family": "material",
+            "rank": "B",
+            "size": "S",
+            "talents": [
+              "Duelist (own)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S",
+            "talents": [
+              "Storm Chaser (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "uberkilling-machine",
+            "name": "Überkilling Machine",
+            "family": "material",
+            "rank": "S",
+            "size": "S",
+            "talents": [
+              "Überkilling Machine (own)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "overkilling-machine",
+            "name": "Overkilling Machine",
+            "family": "material",
+            "rank": "A",
+            "size": "S",
+            "talents": [
+              "Maniac (own)",
+              "Duelist (parent)",
+              "Attack Booster IV"
             ]
           }
         ]
@@ -8040,6 +8204,54 @@
         ],
         "members": [
           {
+            "id": "lieutenant-goresby-purrvis",
+            "name": "Lieutenant Goresby-Purrvis",
+            "family": "demon",
+            "rank": "A",
+            "size": "S",
+            "talents": [
+              "Vagabond (parent)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "purrgatroyd",
+            "name": "Purrgatroyd",
+            "family": "beast",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Vagabond (parent)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          },
+          {
+            "id": "killing-machine",
+            "name": "Killing Machine",
+            "family": "material",
+            "rank": "B",
+            "size": "S",
+            "talents": [
+              "Duelist (own)",
+              "Attack Booster IV",
+              "Attack Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
             "id": "gem-slime",
             "name": "Gem Slime",
             "family": "slime",
@@ -8049,6 +8261,54 @@
               "Just Ruler (parent)",
               "HP Booster IV",
               "HP Booster III"
+            ]
+          },
+          {
+            "id": "liquid-metal-slime",
+            "name": "Liquid Metal Slime",
+            "family": "slime",
+            "rank": "C",
+            "size": "S",
+            "talents": [
+              "Storm Chaser (own)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
+            "id": "alabast-dragon",
+            "name": "Alabast Dragon",
+            "family": "dragon",
+            "rank": "A",
+            "size": "S",
+            "talents": [
+              "Sovereign (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          }
+        ]
+      },
+      {
+        "score": 1,
+        "wins": 1,
+        "clear": 1,
+        "perMatch": [
+          1,
+          1,
+          1
+        ],
+        "members": [
+          {
+            "id": "gracos",
+            "name": "Gracos",
+            "family": "demon",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Monarch Marine (own)",
+              "Heretic (parent)",
+              "Attack Booster IV"
             ]
           },
           {
@@ -8088,6 +8348,18 @@
         ],
         "members": [
           {
+            "id": "gem-slime",
+            "name": "Gem Slime",
+            "family": "slime",
+            "rank": "A",
+            "size": "L",
+            "talents": [
+              "Just Ruler (parent)",
+              "HP Booster IV",
+              "HP Booster III"
+            ]
+          },
+          {
             "id": "the-trauminator",
             "name": "The Trauminator",
             "family": "material",
@@ -8097,30 +8369,6 @@
               "Duelist (parent)",
               "Attack Booster IV",
               "Attack Booster III"
-            ]
-          },
-          {
-            "id": "metal-slime",
-            "name": "Metal Slime",
-            "family": "slime",
-            "rank": "E",
-            "size": "S",
-            "talents": [
-              "Frizz Afficionado (own)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          },
-          {
-            "id": "liquid-metal-slime",
-            "name": "Liquid Metal Slime",
-            "family": "slime",
-            "rank": "C",
-            "size": "S",
-            "talents": [
-              "Storm Chaser (own)",
-              "HP Booster IV",
-              "HP Booster III"
             ]
           }
         ]
@@ -8136,27 +8384,27 @@
         ],
         "members": [
           {
-            "id": "lieutenant-goresby-purrvis",
-            "name": "Lieutenant Goresby-Purrvis",
-            "family": "demon",
-            "rank": "A",
+            "id": "killing-machine",
+            "name": "Killing Machine",
+            "family": "material",
+            "rank": "B",
             "size": "S",
             "talents": [
-              "Vagabond (parent)",
+              "Duelist (own)",
               "Attack Booster IV",
               "Attack Booster III"
             ]
           },
           {
-            "id": "purrgatroyd",
-            "name": "Purrgatroyd",
-            "family": "beast",
-            "rank": "A",
-            "size": "L",
+            "id": "the-true-dragonlord",
+            "name": "The True Dragonlord",
+            "family": "dragon",
+            "rank": "S",
+            "size": "S",
             "talents": [
-              "Vagabond (parent)",
-              "Attack Booster IV",
-              "Attack Booster III"
+              "Hellish Breather (parent)",
+              "HP Booster IV",
+              "HP Booster III"
             ]
           },
           {
@@ -8170,67 +8418,7 @@
               "Attack Booster IV",
               "Attack Booster III"
             ]
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "gize-the-red",
-            "name": "Gize the Red",
-            "family": "dragon",
-            "rank": "A",
-            "size": "S",
-            "talents": [
-              "Gize the Red (own)",
-              "Bobby-Dazzler (parent)",
-              "Attack Booster IV"
-            ]
           },
-          {
-            "id": "liquid-metal-slime",
-            "name": "Liquid Metal Slime",
-            "family": "slime",
-            "rank": "C",
-            "size": "S",
-            "talents": [
-              "Storm Chaser (own)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          },
-          {
-            "id": "tyrannoceratops",
-            "name": "Tyrannoceratops",
-            "family": "dragon",
-            "rank": "C",
-            "size": "L",
-            "talents": [
-              "Smart Blazer (parent)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
           {
             "id": "lieutenant-goresby-purrvis",
             "name": "Lieutenant Goresby-Purrvis",
@@ -8238,129 +8426,9 @@
             "rank": "A",
             "size": "S",
             "talents": [
-              "Berserker (own)",
-              "Attack Booster IV",
-              "Attack Booster III"
-            ]
-          },
-          {
-            "id": "purrgatroyd",
-            "name": "Purrgatroyd",
-            "family": "beast",
-            "rank": "A",
-            "size": "L",
-            "talents": [
               "Vagabond (parent)",
               "Attack Booster IV",
               "Attack Booster III"
-            ]
-          },
-          {
-            "id": "gize-the-red",
-            "name": "Gize the Red",
-            "family": "dragon",
-            "rank": "A",
-            "size": "S",
-            "talents": [
-              "Gize the Red (own)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 1,
-        "wins": 1,
-        "clear": 1,
-        "perMatch": [
-          1,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "lieutenant-goresby-purrvis",
-            "name": "Lieutenant Goresby-Purrvis",
-            "family": "demon",
-            "rank": "A",
-            "size": "S",
-            "talents": [
-              "Berserker (own)",
-              "Attack Booster IV",
-              "Attack Booster III"
-            ]
-          },
-          {
-            "id": "purrgatroyd",
-            "name": "Purrgatroyd",
-            "family": "beast",
-            "rank": "A",
-            "size": "L",
-            "talents": [
-              "Vagabond (parent)",
-              "Attack Booster IV",
-              "Attack Booster III"
-            ]
-          },
-          {
-            "id": "serket",
-            "name": "Serket",
-            "family": "nature",
-            "rank": "B",
-            "size": "S",
-            "talents": [
-              "Doomsayer (own)",
-              "Slayer (parent)",
-              "Attack Booster IV"
-            ]
-          }
-        ]
-      },
-      {
-        "score": 0.988,
-        "wins": 0.988,
-        "clear": 0.988,
-        "perMatch": [
-          0.988,
-          1,
-          1
-        ],
-        "members": [
-          {
-            "id": "gem-slime",
-            "name": "Gem Slime",
-            "family": "slime",
-            "rank": "A",
-            "size": "L",
-            "talents": [
-              "Just Ruler (parent)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          },
-          {
-            "id": "metal-slime",
-            "name": "Metal Slime",
-            "family": "slime",
-            "rank": "E",
-            "size": "S",
-            "talents": [
-              "Frizz Afficionado (own)",
-              "HP Booster IV",
-              "HP Booster III"
-            ]
-          },
-          {
-            "id": "liquid-metal-slime",
-            "name": "Liquid Metal Slime",
-            "family": "slime",
-            "rank": "C",
-            "size": "S",
-            "talents": [
-              "Storm Chaser (own)",
-              "HP Booster IV",
-              "HP Booster III"
             ]
           }
         ]

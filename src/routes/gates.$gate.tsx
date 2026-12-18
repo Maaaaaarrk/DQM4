@@ -1,11 +1,11 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { MonsterSprite } from "@/components/monster-sprite";
 import { SiteFooter } from "@/components/site-footer";
 import { SynthlineWordmark } from "@/components/synthline-wordmark";
 import { gateById, gateRoster, type Gate, type GateMember, type GateTeam } from "@/lib/gates";
 import { monster, RANK_ORDER, type Monster, type Rank } from "@/lib/monsters";
-import { cn } from "@/lib/utils";
+import { cn, publicAsset } from "@/lib/utils";
 import { MonsterName } from "@/components/monster-name";
 
 export const Route = createFileRoute("/gates/$gate")({
@@ -145,6 +145,23 @@ function rosterGroups(ids: string[]): { rank: Rank; monsters: Monster[] }[] {
   }));
 }
 
+/** A team row in public/gates/*.json: members carry only id, size and talents; the rest comes from the roster. */
+type FullTeam = { clear: number; perMatch?: number[]; members: { id: string; size: "S" | "L"; talents?: string[] }[] };
+
+function expandTeams(rows: FullTeam[]): GateTeam[] {
+  return rows.flatMap((row) => {
+    try {
+      const members = row.members.map((m) => {
+        const info = monster(m.id);
+        return { ...m, name: info.name, family: info.family, rank: info.rank };
+      });
+      return [{ score: row.clear, wins: row.clear, clear: row.clear, perMatch: row.perMatch, members }];
+    } catch {
+      return [];
+    }
+  });
+}
+
 function Member({ member }: { member: GateMember }) {
   return (
     <Link
@@ -170,11 +187,40 @@ function GatePage() {
   const includeMetal = metalFor === gate.id;
   const metalReady = gate.order > 1 && gate.metalTeams != null && gate.metalPool != null;
   const showMetal = metalReady && includeMetal;
-  const teams: GateTeam[] = showMetal ? (gate.metalTeams ?? []) : gate.teams;
+  const topTeams: GateTeam[] = showMetal ? (gate.metalTeams ?? []) : gate.teams;
   const pool = showMetal ? (gate.metalPool ?? gate.pool) : gate.pool;
   const roster = gateRoster(gate.id);
   const rosterIds = showMetal ? (roster?.metalMonsters ?? []) : (roster?.monsters ?? []);
   const setMetal = (next: boolean) => setMetalFor(next ? gate.id : null);
+  // Every team that beats this gate lives in public/gates/<id>[-metal].json; the ten in Gate.json show until it loads.
+  const listKey = `${gate.id}:${showMetal ? "metal" : "plain"}`;
+  const [full, setFull] = useState<{ list: string; teams: GateTeam[] } | null>(null);
+  useEffect(() => {
+    let live = true;
+    fetch(publicAsset(`gates/${gate.id}${showMetal ? "-metal" : ""}.json`))
+      .then((response) => (response.ok ? response.json() : null))
+      .then((data: { teams: FullTeam[] } | null) => {
+        if (live && data) setFull({ list: listKey, teams: expandTeams(data.teams) });
+      })
+      .catch(() => {});
+    return () => {
+      live = false;
+    };
+  }, [gate.id, showMetal, listKey]);
+  const teams: GateTeam[] = full?.list === listKey ? full.teams : topTeams;
+  // Monster filter and page length: kept per gate and list, so they reset when either changes.
+  const [filter, setFilter] = useState<{ list: string; id: string } | null>(null);
+  const filterId = filter?.list === listKey ? filter.id : "";
+  const [more, setMore] = useState<{ key: string; count: number } | null>(null);
+  const viewKey = `${listKey}:${filterId}`;
+  const limit = more?.key === viewKey ? more.count : 10;
+  const teamMonsters = [...new Map(teams.flatMap((team) => team.members).map((member) => [member.id, member.name])).entries()].sort((a, b) =>
+    a[1].localeCompare(b[1]),
+  );
+  const ranked = teams.map((team, index) => ({ team, place: index + 1 }));
+  const matching = filterId ? ranked.filter(({ team }) => team.members.some((member) => member.id === filterId)) : ranked;
+  const shown = matching.slice(0, limit);
+  const beating = teams.filter((team) => (team.clear ?? team.wins) >= 0.5).length;
   return (
     <div className="flex min-h-screen flex-col bg-chrome text-ink">
       <header className="chrome-bar flex min-h-14 flex-wrap items-center gap-3 px-3 py-2">
@@ -212,12 +258,34 @@ function GatePage() {
 
           <section className="flex flex-col gap-3">
             <div className="flex min-h-11 flex-wrap items-center justify-between gap-2">
-              <h2 className="font-display text-xl font-extrabold text-gold">Ten teams</h2>
+              <h2 className="font-display text-xl font-extrabold text-gold">
+                {teams.some((team) => team.clear != null) ? `Example teams that beat it (${beating})` : "Ten teams"}
+              </h2>
               {metalReady ? <MetalToggle value={includeMetal} onChange={setMetal} /> : null}
             </div>
+            {teamMonsters.length > 0 ? (
+              <label className="flex min-h-11 flex-wrap items-center gap-2 text-sm text-chrome">
+                <span className="font-display font-extrabold">Monster</span>
+                <select
+                  value={filterId}
+                  onChange={(event) => setFilter(event.target.value ? { list: listKey, id: event.target.value } : null)}
+                  className="min-h-11 max-w-full rounded-lg border-2 border-gold bg-chrome px-2 py-1 font-display text-sm font-bold text-gold"
+                >
+                  <option value="">Any monster</option>
+                  {teamMonsters.map(([id, name]) => (
+                    <option key={id} value={id}>
+                      {name}
+                    </option>
+                  ))}
+                </select>
+                <span className="text-xs">
+                  {filterId ? `${matching.length} of ${teams.length} teams have it.` : `${teams.length} teams.`}
+                </span>
+              </label>
+            ) : null}
             {teams.some((team) => team.clear != null) ? (
               <p className="text-sm leading-relaxed text-chrome">
-                {`Each team fought this gate's own ${gate.story ? "forms" : "matches"} in the battle simulator, at full health every time, with the opponents' real move tables. The rate is the chance to win them all. ${gate.simBoosters ? `Members are level ${(showMetal ? gate.simMetalLevel : undefined) ?? gate.simLevel ?? gate.playerLevel} with the three talents listed, small or large, and no accessory.` : `Members are level ${gate.playerLevel} with their own talent only (${gate.talentPoints} points), no other talents and no accessory.`}`}
+                {`These are not all the teams that can win, only examples the simulator's search found; many other teams can beat this ${gate.story ? "fight" : "gate"} too. Each team fought this gate's own ${gate.story ? "forms" : "matches"} in the battle simulator, at full health every time, with the opponents' real move tables. The rate is the chance to win them all. ${gate.simBoosters ? `Members are level ${(showMetal ? gate.simMetalLevel : undefined) ?? gate.simLevel ?? gate.playerLevel} with the three talents listed, small or large, and no accessory.` : `Members are level ${gate.playerLevel} with their own talent only (${gate.talentPoints} points), no other talents and no accessory.`}`}
               </p>
             ) : null}
             {teams.length === 0 ? (
@@ -225,12 +293,12 @@ function GatePage() {
                 The team list for this gate is not in yet.
               </p>
             ) : (
-              teams.map((team, index) => (
-                <article key={`${index}-${team.members.map((member) => member.id).join("-")}`} className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4">
+              shown.map(({ team, place: index1 }) => (
+                <article key={`${index1}-${team.members.map((member) => member.id).join("-")}`} className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4">
                   <h3 className="font-display text-lg font-extrabold text-chrome">
                     {team.clear != null
-                      ? `${index + 1}. Clears ${Math.round(team.clear * 100)}% of the time`
-                      : `${index + 1}. Wins ${Math.round(team.wins * 100)}% of the searched team fights`}
+                      ? `${index1}. Clears ${Math.round(team.clear * 100)}% of the time`
+                      : `${index1}. Wins ${Math.round(team.wins * 100)}% of the searched team fights`}
                   </h3>
                   {team.perMatch ? (
                     <p className="mt-1 text-sm text-chrome">
@@ -249,6 +317,15 @@ function GatePage() {
                 </article>
               ))
             )}
+            {matching.length > shown.length ? (
+              <button
+                type="button"
+                onClick={() => setMore({ key: viewKey, count: limit + 20 })}
+                className="min-h-11 self-start rounded-lg border-2 border-gold bg-chrome px-3 py-1 font-display text-sm font-bold text-gold hover:bg-gold/10"
+              >
+                {`Show ${Math.min(20, matching.length - shown.length)} more (${matching.length - shown.length} left)`}
+              </button>
+            ) : null}
           </section>
 
           <section className="flex flex-col gap-3">

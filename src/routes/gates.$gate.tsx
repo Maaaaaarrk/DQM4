@@ -230,6 +230,9 @@ function GatePage() {
         <Link to="/gates" className="font-display text-sm font-extrabold text-gold hover:underline">
           All gates
         </Link>
+        <Link to="/campaign" className="font-display text-sm font-extrabold text-gold hover:underline">
+          Campaign path
+        </Link>
       </header>
       <main className="stage-field min-h-0 flex-1 overflow-auto px-4 py-4">
         <div className="mx-auto flex max-w-3xl flex-col gap-3">
@@ -288,6 +291,13 @@ function GatePage() {
                 {`These are not all the teams that can win, only examples the simulator's search found; many other teams can beat this ${gate.story ? "fight" : "gate"} too. Each team fought this gate's own ${gate.story ? "forms" : "matches"} in the battle simulator, at full health every time, with the opponents' real move tables. The rate is the chance to win them all. ${gate.simBoosters ? `Members are level ${(showMetal ? gate.simMetalLevel : undefined) ?? gate.simLevel ?? gate.playerLevel} with the three talents listed, small or large, and no accessory.` : `Members are level ${gate.playerLevel} with their own talent only (${gate.talentPoints} points), no other talents and no accessory.`}`}
               </p>
             ) : null}
+            <p className="text-sm leading-relaxed text-chrome">
+              {"For one team that carries you from the fourth teleportal to Category S, see the "}
+              <Link to="/campaign" className="font-bold underline hover:text-gold">
+                campaign path
+              </Link>
+              .
+            </p>
             {teams.length === 0 ? (
               <p className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm text-chrome">
                 The team list for this gate is not in yet.

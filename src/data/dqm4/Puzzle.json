@@ -2611,7 +2611,7 @@
   {
     "map": "wm005-dungeon00-00",
     "mode": "path",
-    "note": "The line follows the ring from the field entrance to the ladder up to the upper ring.",
+    "note": "From the field entrance, head north and round the western edge, then south to the southern stairs (GameWith’s walkthrough). They come up on the south side of the Upper Ring. The northwest ladder and the inner stair also reach the Upper Ring, but not the boss.",
     "marks": [
       {
         "id": "field",
@@ -2640,211 +2640,163 @@
     ],
     "path": [
       {
-        "x": 94.9,
-        "y": 48.69
+        "x": 94.34,
+        "y": 50.0
       },
       {
-        "x": 90.11,
-        "y": 48.69
+        "x": 63.28,
+        "y": 50.0
       },
       {
-        "x": 85.32,
-        "y": 48.69
+        "x": 60.94,
+        "y": 47.66
       },
       {
-        "x": 80.54,
-        "y": 48.69
+        "x": 60.16,
+        "y": 44.53
       },
       {
-        "x": 75.75,
-        "y": 48.69
+        "x": 53.91,
+        "y": 38.28
       },
       {
-        "x": 70.96,
-        "y": 48.69
+        "x": 53.91,
+        "y": 35.74
       },
       {
-        "x": 66.18,
-        "y": 48.69
+        "x": 60.16,
+        "y": 29.49
       },
       {
-        "x": 61.39,
-        "y": 48.69
+        "x": 65.23,
+        "y": 29.49
       },
       {
-        "x": 56.61,
-        "y": 48.69
+        "x": 66.21,
+        "y": 30.47
       },
       {
-        "x": 54.36,
-        "y": 46.15
+        "x": 67.58,
+        "y": 30.47
       },
       {
-        "x": 54.36,
-        "y": 41.37
+        "x": 70.31,
+        "y": 32.81
       },
       {
-        "x": 54.36,
-        "y": 36.58
+        "x": 74.22,
+        "y": 28.71
       },
       {
-        "x": 54.36,
-        "y": 31.79
+        "x": 74.22,
+        "y": 21.68
       },
       {
-        "x": 57.29,
-        "y": 29.94
+        "x": 71.68,
+        "y": 19.14
       },
       {
-        "x": 60.32,
-        "y": 29.94
+        "x": 67.77,
+        "y": 16.6
       },
       {
-        "x": 60.42,
-        "y": 29.94
+        "x": 45.9,
+        "y": 16.6
       },
       {
-        "x": 62.95,
-        "y": 31.31
+        "x": 35.35,
+        "y": 27.15
       },
       {
-        "x": 63.15,
-        "y": 31.79
+        "x": 34.77,
+        "y": 27.15
       },
       {
-        "x": 67.06,
-        "y": 32.67
+        "x": 29.1,
+        "y": 31.64
       },
       {
-        "x": 70.38,
-        "y": 32.67
+        "x": 28.12,
+        "y": 30.86
       },
       {
-        "x": 70.87,
-        "y": 32.19
+        "x": 28.12,
+        "y": 27.15
       },
       {
-        "x": 72.72,
-        "y": 29.26
+        "x": 26.95,
+        "y": 25.98
       },
       {
-        "x": 73.7,
-        "y": 29.26
+        "x": 16.41,
+        "y": 25.98
       },
       {
-        "x": 73.99,
-        "y": 28.77
+        "x": 12.7,
+        "y": 29.69
       },
       {
-        "x": 72.04,
-        "y": 25.93
+        "x": 10.55,
+        "y": 34.18
       },
       {
-        "x": 72.04,
-        "y": 21.15
+        "x": 9.18,
+        "y": 38.48
       },
       {
-        "x": 72.04,
-        "y": 19.78
+        "x": 9.18,
+        "y": 53.71
       },
       {
-        "x": 69.21,
-        "y": 17.83
+        "x": 19.53,
+        "y": 64.06
       },
       {
-        "x": 67.94,
-        "y": 17.05
+        "x": 22.85,
+        "y": 64.06
       },
       {
-        "x": 63.35,
-        "y": 16.85
+        "x": 32.03,
+        "y": 73.24
       },
       {
-        "x": 58.56,
-        "y": 16.85
+        "x": 32.03,
+        "y": 78.52
       },
       {
-        "x": 53.77,
-        "y": 16.85
+        "x": 29.69,
+        "y": 81.84
       },
       {
-        "x": 48.99,
-        "y": 16.85
+        "x": 29.69,
+        "y": 82.42
       },
       {
-        "x": 44.2,
-        "y": 16.85
+        "x": 39.65,
+        "y": 86.52
       },
       {
-        "x": 40.98,
-        "y": 18.41
+        "x": 47.07,
+        "y": 86.52
       },
       {
-        "x": 40.78,
-        "y": 19.58
+        "x": 48.63,
+        "y": 88.09
       },
       {
-        "x": 37.26,
-        "y": 20.85
+        "x": 55.86,
+        "y": 88.09
       },
       {
-        "x": 35.9,
-        "y": 24.27
-      },
-      {
-        "x": 35.9,
-        "y": 26.62
-      },
-      {
-        "x": 35.31,
-        "y": 26.91
-      },
-      {
-        "x": 33.46,
-        "y": 29.84
-      },
-      {
-        "x": 29.84,
-        "y": 31.01
-      },
-      {
-        "x": 29.16,
-        "y": 31.4
-      },
-      {
-        "x": 27.5,
-        "y": 31.01
-      },
-      {
-        "x": 27.5,
-        "y": 26.23
-      },
-      {
-        "x": 27.5,
-        "y": 21.44
-      },
-      {
-        "x": 27.5,
-        "y": 16.65
-      },
-      {
-        "x": 26.23,
-        "y": 13.14
-      },
-      {
-        "x": 27.4,
-        "y": 11.87
-      },
-      {
-        "x": 27.5,
-        "y": 12.16
+        "x": 56.64,
+        "y": 88.87
       }
     ]
   },
   {
     "map": "wm005-dungeon00-01",
     "mode": "path",
-    "note": "The boss fight is on this floor. The floor does not store where that fight starts, so no line is drawn to it. The inner stair goes back down to the lower ring. The crystal is on this floor.",
+    "note": "The southern stairs from the Lower Ring arrive on the south side. Head west to the western edge: the Roots of Creation are there, then the boss fight with Horationa (GameWith’s walkthrough). Restore your party at the Roots first.",
     "marks": [
       {
         "id": "ladder",
@@ -2869,13 +2821,109 @@
         "kind": "switch",
         "x": 16.2,
         "y": 72.2
+      },
+      {
+        "id": "boss",
+        "kind": "battle",
+        "x": 15,
+        "y": 68
+      }
+    ],
+    "path": [
+      {
+        "x": 57.62,
+        "y": 88.48
+      },
+      {
+        "x": 68.16,
+        "y": 88.48
+      },
+      {
+        "x": 79.1,
+        "y": 77.54
+      },
+      {
+        "x": 82.03,
+        "y": 74.02
+      },
+      {
+        "x": 82.23,
+        "y": 65.82
+      },
+      {
+        "x": 77.93,
+        "y": 61.52
+      },
+      {
+        "x": 77.93,
+        "y": 53.52
+      },
+      {
+        "x": 55.86,
+        "y": 31.45
+      },
+      {
+        "x": 55.47,
+        "y": 30.47
+      },
+      {
+        "x": 55.47,
+        "y": 25.78
+      },
+      {
+        "x": 52.54,
+        "y": 22.85
+      },
+      {
+        "x": 45.31,
+        "y": 22.85
+      },
+      {
+        "x": 40.43,
+        "y": 17.97
+      },
+      {
+        "x": 34.18,
+        "y": 17.97
+      },
+      {
+        "x": 22.07,
+        "y": 30.08
+      },
+      {
+        "x": 22.07,
+        "y": 44.34
+      },
+      {
+        "x": 15.43,
+        "y": 50.98
+      },
+      {
+        "x": 15.62,
+        "y": 54.3
+      },
+      {
+        "x": 14.65,
+        "y": 55.27
+      },
+      {
+        "x": 14.26,
+        "y": 56.84
+      },
+      {
+        "x": 14.26,
+        "y": 67.38
+      },
+      {
+        "x": 14.84,
+        "y": 67.97
       }
     ]
   },
   {
     "map": "wm005-dungeon01-00",
     "mode": "path",
-    "note": "The line runs from the lower stairs to the upper stairs. L-shaped walls can be turned. A turn that stores a destination moves you to that spot. The white drag marks on the floor show the only way each iron gate turns. Gates reset when you leave.",
+    "note": "Two purple watermelons here feed the vines on Level 1: one in the northwest room, one in the small south room. Water both with the Waterwing Can. The lines follow GameWith’s map from the west stairs to each watermelon, pushing iron gates on the way. A gate turns only the way the white drag marks on the floor show, and the gates reset when you leave. The basement painting is matched from the pedestal in the southwest.",
     "marks": [
       {
         "id": "down",
@@ -2894,135 +2942,161 @@
         "kind": "switch",
         "x": 29.3,
         "y": 85.8
+      },
+      {
+        "id": "melon-nw",
+        "kind": "block",
+        "colors": [
+          "red"
+        ],
+        "x": 23.12,
+        "y": 16.57
+      },
+      {
+        "id": "melon-s",
+        "kind": "block",
+        "colors": [
+          "red"
+        ],
+        "x": 65.94,
+        "y": 92.84
       }
     ],
-    "path": [
-      {
-        "x": 9.29,
-        "y": 53.86
-      },
-      {
-        "x": 25.02,
-        "y": 53.86
-      },
-      {
-        "x": 25.02,
-        "y": 63.25
-      },
-      {
-        "x": 25.42,
-        "y": 63.34
-      },
-      {
-        "x": 25.51,
-        "y": 66.28
-      },
-      {
-        "x": 33.43,
-        "y": 66.37
-      },
-      {
-        "x": 33.43,
-        "y": 68.82
-      },
-      {
-        "x": 33.63,
-        "y": 69.31
-      },
-      {
-        "x": 40.57,
-        "y": 69.4
-      },
-      {
-        "x": 40.47,
-        "y": 92.57
-      },
-      {
-        "x": 22.19,
-        "y": 92.57
-      },
-      {
-        "x": 22.19,
-        "y": 91.3
-      },
-      {
-        "x": 21.8,
-        "y": 91.3
-      },
-      {
-        "x": 21.8,
-        "y": 91.1
-      },
-      {
-        "x": 21.41,
-        "y": 91.01
-      },
-      {
-        "x": 21.41,
-        "y": 89.93
-      },
-      {
-        "x": 21.11,
-        "y": 89.83
-      },
-      {
-        "x": 21.02,
-        "y": 89.05
-      },
-      {
-        "x": 20.82,
-        "y": 89.05
-      },
-      {
-        "x": 20.72,
-        "y": 87.68
-      },
-      {
-        "x": 20.53,
-        "y": 87.68
-      },
-      {
-        "x": 20.43,
-        "y": 82.31
-      },
-      {
-        "x": 20.23,
-        "y": 82.11
-      },
-      {
-        "x": 14.86,
-        "y": 81.92
-      },
-      {
-        "x": 7.62,
-        "y": 81.92
-      },
-      {
-        "x": 7.62,
-        "y": 82.6
-      },
-      {
-        "x": 7.82,
-        "y": 82.7
-      },
-      {
-        "x": 7.92,
-        "y": 83.28
-      },
-      {
-        "x": 18.48,
-        "y": 83.38
-      },
-      {
-        "x": 18.48,
-        "y": 94.04
-      }
+    "trails": [
+      [
+        {
+          "x": 9.65,
+          "y": 54.71
+        },
+        {
+          "x": 19.71,
+          "y": 54.71
+        },
+        {
+          "x": 19.71,
+          "y": 41.68
+        },
+        {
+          "x": 79.85,
+          "y": 41.68
+        },
+        {
+          "x": 79.85,
+          "y": 19.57
+        },
+        {
+          "x": 37.2,
+          "y": 19.57
+        },
+        {
+          "x": 37.2,
+          "y": 13.14
+        },
+        {
+          "x": 62.96,
+          "y": 13.14
+        },
+        {
+          "x": 62.11,
+          "y": 38.85
+        },
+        {
+          "x": 76.61,
+          "y": 38.68
+        },
+        {
+          "x": 76.18,
+          "y": 21.11
+        },
+        {
+          "x": 50.59,
+          "y": 21.11
+        },
+        {
+          "x": 50.59,
+          "y": 15.03
+        },
+        {
+          "x": 61.25,
+          "y": 15.03
+        },
+        {
+          "x": 61.68,
+          "y": 18.28
+        },
+        {
+          "x": 29.26,
+          "y": 18.28
+        },
+        {
+          "x": 23.72,
+          "y": 17.43
+        }
+      ],
+      [
+        {
+          "x": 9.22,
+          "y": 58.13
+        },
+        {
+          "x": 19.2,
+          "y": 58.13
+        },
+        {
+          "x": 19.2,
+          "y": 72.28
+        },
+        {
+          "x": 41.21,
+          "y": 72.28
+        },
+        {
+          "x": 41.21,
+          "y": 79.99
+        },
+        {
+          "x": 60.4,
+          "y": 79.99
+        },
+        {
+          "x": 60.4,
+          "y": 73.56
+        },
+        {
+          "x": 45.47,
+          "y": 73.56
+        },
+        {
+          "x": 45.47,
+          "y": 77.59
+        },
+        {
+          "x": 77.89,
+          "y": 77.59
+        },
+        {
+          "x": 77.89,
+          "y": 84.44
+        },
+        {
+          "x": 68.33,
+          "y": 84.44
+        },
+        {
+          "x": 68.33,
+          "y": 90.27
+        },
+        {
+          "x": 66.37,
+          "y": 91.99
+        }
+      ]
     ]
   },
   {
     "map": "wm005-dungeon01-01",
     "mode": "path",
-    "note": "The line runs from the field entrance to the stairs down. An ivy growth blocks a hall on this floor.",
+    "note": "Purple vines block this floor until both watermelons in the basement are broken, so take the west stairs down first. With the vines gone, the south stairs lead up to Level 2 (GameWith’s walkthrough). An ivy growth blocks the south hall until then.",
     "marks": [
       {
         "id": "field",
@@ -3041,6 +3115,12 @@
         "kind": "door",
         "x": 50,
         "y": 74.1
+      },
+      {
+        "id": "up",
+        "kind": "stairs",
+        "x": 50,
+        "y": 88
       }
     ],
     "path": [
@@ -3092,6 +3172,30 @@
         "x": 10.26,
         "y": 57.67
       }
+    ],
+    "trails": [
+      [
+        {
+          "x": 50.0,
+          "y": 8.2
+        },
+        {
+          "x": 50.0,
+          "y": 75.0
+        },
+        {
+          "x": 50.39,
+          "y": 75.39
+        },
+        {
+          "x": 50.39,
+          "y": 84.57
+        },
+        {
+          "x": 50.0,
+          "y": 84.96
+        }
+      ]
     ]
   },
   {
@@ -3211,7 +3315,7 @@
   {
     "map": "wm006-dungeon00-01",
     "mode": "path",
-    "note": "The line runs from this floor's lower stairs to the next floor.",
+    "note": "The line follows GameWith’s floor map from the stairs up from Level 1 to the stairs up to Level 3.",
     "marks": [
       {
         "id": "in",
@@ -3228,183 +3332,107 @@
     ],
     "path": [
       {
-        "x": 44.87,
-        "y": 4.11
+        "x": 44.73,
+        "y": 3.91
       },
       {
-        "x": 52.2,
-        "y": 4.11
+        "x": 47.85,
+        "y": 3.91
       },
       {
-        "x": 52.3,
-        "y": 7.92
+        "x": 49.8,
+        "y": 5.86
       },
       {
-        "x": 52.69,
-        "y": 7.92
+        "x": 50.0,
+        "y": 43.95
       },
       {
-        "x": 52.69,
-        "y": 32.26
+        "x": 85.16,
+        "y": 43.36
       },
       {
-        "x": 52.88,
-        "y": 32.65
+        "x": 85.74,
+        "y": 43.95
       },
       {
-        "x": 53.27,
-        "y": 32.94
+        "x": 85.74,
+        "y": 58.98
       },
       {
-        "x": 63.44,
-        "y": 32.94
+        "x": 84.38,
+        "y": 60.35
       },
       {
-        "x": 63.44,
-        "y": 39.49
+        "x": 84.18,
+        "y": 71.88
       },
       {
-        "x": 63.64,
-        "y": 39.88
+        "x": 61.52,
+        "y": 71.48
       },
       {
-        "x": 64.03,
-        "y": 40.08
+        "x": 61.13,
+        "y": 57.81
       },
       {
-        "x": 83.09,
-        "y": 40.08
+        "x": 44.73,
+        "y": 57.81
       },
       {
-        "x": 83.09,
-        "y": 53.57
+        "x": 37.5,
+        "y": 58.59
       },
       {
-        "x": 82.89,
-        "y": 54.15
+        "x": 37.5,
+        "y": 74.41
       },
       {
-        "x": 82.6,
-        "y": 54.35
+        "x": 34.38,
+        "y": 71.88
       },
       {
-        "x": 68.72,
-        "y": 54.45
+        "x": 33.2,
+        "y": 71.68
       },
       {
-        "x": 68.72,
-        "y": 68.04
+        "x": 18.16,
+        "y": 71.68
       },
       {
-        "x": 68.62,
-        "y": 68.33
+        "x": 17.58,
+        "y": 51.56
       },
       {
-        "x": 68.13,
-        "y": 68.72
+        "x": 17.19,
+        "y": 50.98
       },
       {
-        "x": 57.97,
-        "y": 68.72
+        "x": 14.26,
+        "y": 50.98
       },
       {
-        "x": 57.97,
-        "y": 64.13
+        "x": 13.48,
+        "y": 50.2
       },
       {
-        "x": 57.87,
-        "y": 63.83
+        "x": 5.86,
+        "y": 49.8
       },
       {
-        "x": 57.38,
-        "y": 63.44
+        "x": 3.91,
+        "y": 47.85
       },
       {
-        "x": 32.94,
-        "y": 63.44
-      },
-      {
-        "x": 32.94,
-        "y": 68.04
-      },
-      {
-        "x": 32.84,
-        "y": 68.33
-      },
-      {
-        "x": 32.26,
-        "y": 68.72
-      },
-      {
-        "x": 11.44,
-        "y": 68.72
-      },
-      {
-        "x": 10.85,
-        "y": 67.74
-      },
-      {
-        "x": 10.85,
-        "y": 67.45
-      },
-      {
-        "x": 10.07,
-        "y": 65.88
-      },
-      {
-        "x": 9.97,
-        "y": 63.93
-      },
-      {
-        "x": 9.78,
-        "y": 63.44
-      },
-      {
-        "x": 8.99,
-        "y": 62.85
-      },
-      {
-        "x": 8.7,
-        "y": 61.49
-      },
-      {
-        "x": 8.5,
-        "y": 61.19
-      },
-      {
-        "x": 8.5,
-        "y": 60.61
-      },
-      {
-        "x": 8.31,
-        "y": 60.41
-      },
-      {
-        "x": 8.21,
-        "y": 59.53
-      },
-      {
-        "x": 8.02,
-        "y": 59.14
-      },
-      {
-        "x": 7.92,
-        "y": 52.3
-      },
-      {
-        "x": 4.11,
-        "y": 52.2
-      },
-      {
-        "x": 4.11,
-        "y": 46.24
+        "x": 3.91,
+        "y": 46.09
       }
     ]
   },
   {
     "map": "wm006-dungeon00-02",
     "mode": "path",
-    "note": "The line runs from this floor's lower stairs to the next floor.",
+    "note": "The line follows GameWith’s floor map from the stairs up from Level 2 to the stairs up to Level 4.",
     "marks": [
       {
         "id": "in",
@@ -3421,100 +3449,80 @@
     ],
     "path": [
       {
-        "x": 4.01,
-        "y": 54.64
+        "x": 3.91,
+        "y": 54.49
       },
       {
-        "x": 5.18,
-        "y": 54.64
+        "x": 3.91,
+        "y": 51.95
       },
       {
-        "x": 5.38,
-        "y": 52.2
+        "x": 5.86,
+        "y": 50.0
       },
       {
-        "x": 20.53,
-        "y": 52.2
+        "x": 17.58,
+        "y": 50.0
       },
       {
-        "x": 20.53,
-        "y": 67.84
+        "x": 17.58,
+        "y": 26.95
       },
       {
-        "x": 20.72,
-        "y": 68.43
+        "x": 29.49,
+        "y": 26.95
       },
       {
-        "x": 21.11,
-        "y": 68.72
+        "x": 31.25,
+        "y": 25.2
       },
       {
-        "x": 34.8,
-        "y": 68.72
+        "x": 31.25,
+        "y": 38.09
       },
       {
-        "x": 34.8,
-        "y": 67.64
+        "x": 50.39,
+        "y": 38.09
       },
       {
-        "x": 35.39,
-        "y": 67.06
+        "x": 50.39,
+        "y": 49.61
       },
       {
-        "x": 56.4,
-        "y": 67.06
+        "x": 69.92,
+        "y": 49.61
       },
       {
-        "x": 56.4,
-        "y": 53.18
+        "x": 70.12,
+        "y": 65.62
       },
       {
-        "x": 56.89,
-        "y": 52.79
+        "x": 68.55,
+        "y": 67.19
       },
       {
-        "x": 68.62,
-        "y": 52.79
+        "x": 59.57,
+        "y": 66.99
       },
       {
-        "x": 68.52,
-        "y": 64.91
+        "x": 59.96,
+        "y": 81.45
       },
       {
-        "x": 68.04,
-        "y": 65.2
+        "x": 49.8,
+        "y": 91.6
       },
       {
-        "x": 57.97,
-        "y": 65.2
+        "x": 49.8,
+        "y": 93.95
       },
       {
-        "x": 57.87,
-        "y": 79.08
+        "x": 47.85,
+        "y": 95.9
       },
       {
-        "x": 57.38,
-        "y": 79.47
-      },
-      {
-        "x": 47.8,
-        "y": 79.47
-      },
-      {
-        "x": 47.8,
-        "y": 94.43
-      },
-      {
-        "x": 47.7,
-        "y": 94.62
-      },
-      {
-        "x": 46.04,
-        "y": 94.62
-      },
-      {
-        "x": 46.04,
-        "y": 95.99
+        "x": 46.09,
+        "y": 95.9
       }
     ]
   },
@@ -3600,20 +3608,160 @@
   {
     "map": "wm006-dungeon00-04",
     "mode": "path",
-    "note": "This floor has one stair. Revolving walls can be turned, and the level does not store a facing. A warp on this floor does not store its destination.",
+    "note": "Walls with a pink bar turn when pushed; the map shows them too. The line follows GameWith’s floor map from the stairs to the warp in the east, pushing through turning walls on the way. The warp leads on to Level 6.",
     "marks": [
       {
         "id": "stairs",
         "kind": "stairs",
         "x": 45.9,
         "y": 4.3
+      },
+      {
+        "id": "warp",
+        "kind": "stairs",
+        "x": 81.3,
+        "y": 39.3
+      }
+    ],
+    "path": [
+      {
+        "x": 45.9,
+        "y": 4.3
+      },
+      {
+        "x": 48.05,
+        "y": 4.1
+      },
+      {
+        "x": 49.61,
+        "y": 5.66
+      },
+      {
+        "x": 49.61,
+        "y": 38.28
+      },
+      {
+        "x": 70.12,
+        "y": 38.87
+      },
+      {
+        "x": 70.31,
+        "y": 49.41
+      },
+      {
+        "x": 68.36,
+        "y": 51.37
+      },
+      {
+        "x": 53.71,
+        "y": 51.37
+      },
+      {
+        "x": 52.54,
+        "y": 52.54
+      },
+      {
+        "x": 50.0,
+        "y": 52.73
+      },
+      {
+        "x": 42.77,
+        "y": 52.73
+      },
+      {
+        "x": 41.99,
+        "y": 51.95
+      },
+      {
+        "x": 34.57,
+        "y": 55.86
+      },
+      {
+        "x": 19.34,
+        "y": 61.33
+      },
+      {
+        "x": 19.34,
+        "y": 64.84
+      },
+      {
+        "x": 18.75,
+        "y": 66.21
+      },
+      {
+        "x": 21.68,
+        "y": 69.14
+      },
+      {
+        "x": 21.68,
+        "y": 71.68
+      },
+      {
+        "x": 24.61,
+        "y": 74.61
+      },
+      {
+        "x": 28.71,
+        "y": 78.12
+      },
+      {
+        "x": 36.13,
+        "y": 78.12
+      },
+      {
+        "x": 37.5,
+        "y": 79.49
+      },
+      {
+        "x": 44.14,
+        "y": 78.71
+      },
+      {
+        "x": 47.85,
+        "y": 75.0
+      },
+      {
+        "x": 52.54,
+        "y": 75.0
+      },
+      {
+        "x": 58.98,
+        "y": 81.45
+      },
+      {
+        "x": 68.16,
+        "y": 81.45
+      },
+      {
+        "x": 70.9,
+        "y": 78.71
+      },
+      {
+        "x": 70.9,
+        "y": 66.21
+      },
+      {
+        "x": 81.45,
+        "y": 66.21
+      },
+      {
+        "x": 84.77,
+        "y": 62.89
+      },
+      {
+        "x": 84.38,
+        "y": 41.8
+      },
+      {
+        "x": 81.25,
+        "y": 39.26
       }
     ]
   },
   {
     "map": "wm006-dungeon00-05",
     "mode": "path",
-    "note": "Each switch raises the bridge that shares its link. The level does not store an order. Revolving walls can be turned, and the level does not store a facing.",
+    "note": "Arrive by the warp on the east side. The first switch raises the north bridge; cross it and go down the west side. The second switch raises the south bridge in front of the stairs (GameWith’s floor map). Walls with a pink bar turn when pushed.",
     "marks": [
       {
         "id": "stairs",
@@ -3625,13 +3773,15 @@
         "id": "switch-1",
         "kind": "switch",
         "x": 50.1,
-        "y": 51.3
+        "y": 51.3,
+        "step": 1
       },
       {
         "id": "switch-2",
         "kind": "switch",
         "x": 72.8,
-        "y": 66.2
+        "y": 66.2,
+        "step": 2
       },
       {
         "id": "bridge-1",
@@ -3644,6 +3794,150 @@
         "kind": "door",
         "x": 50,
         "y": 87.9
+      },
+      {
+        "id": "warp",
+        "kind": "stairs",
+        "x": 88.8,
+        "y": 49.2
+      }
+    ],
+    "path": [
+      {
+        "x": 88.78,
+        "y": 49.17
+      },
+      {
+        "x": 79.41,
+        "y": 48.36
+      },
+      {
+        "x": 79.41,
+        "y": 27.89
+      },
+      {
+        "x": 65.73,
+        "y": 27.89
+      },
+      {
+        "x": 65.34,
+        "y": 38.61
+      },
+      {
+        "x": 52.84,
+        "y": 39.26
+      },
+      {
+        "x": 52.45,
+        "y": 46.33
+      },
+      {
+        "x": 50.11,
+        "y": 49.58
+      },
+      {
+        "x": 48.16,
+        "y": 45.92
+      },
+      {
+        "x": 48.16,
+        "y": 33.73
+      },
+      {
+        "x": 61.83,
+        "y": 33.33
+      },
+      {
+        "x": 61.83,
+        "y": 24.96
+      },
+      {
+        "x": 36.05,
+        "y": 24.96
+      },
+      {
+        "x": 35.66,
+        "y": 19.76
+      },
+      {
+        "x": 23.55,
+        "y": 19.76
+      },
+      {
+        "x": 18.08,
+        "y": 24.8
+      },
+      {
+        "x": 18.08,
+        "y": 43.89
+      },
+      {
+        "x": 22.77,
+        "y": 46.73
+      },
+      {
+        "x": 22.77,
+        "y": 78.42
+      },
+      {
+        "x": 45.03,
+        "y": 78.67
+      },
+      {
+        "x": 45.42,
+        "y": 72.9
+      },
+      {
+        "x": 37.22,
+        "y": 72.9
+      },
+      {
+        "x": 37.22,
+        "y": 56.48
+      },
+      {
+        "x": 55.97,
+        "y": 55.67
+      },
+      {
+        "x": 55.97,
+        "y": 63.47
+      },
+      {
+        "x": 70.42,
+        "y": 63.47
+      },
+      {
+        "x": 72.38,
+        "y": 66.64
+      },
+      {
+        "x": 67.3,
+        "y": 67.21
+      },
+      {
+        "x": 46.2,
+        "y": 67.21
+      },
+      {
+        "x": 41.12,
+        "y": 67.86
+      },
+      {
+        "x": 41.12,
+        "y": 71.11
+      },
+      {
+        "x": 50.89,
+        "y": 70.87
+      },
+      {
+        "x": 50.5,
+        "y": 73.55
+      },
+      {
+        "x": 50.5,
+        "y": 92.23
       }
     ]
   },
@@ -3713,7 +4007,7 @@
   {
     "map": "wm006-dungeon00-07",
     "mode": "path",
-    "note": "The line runs from one stair to the other. The blue door opens with the Blue Door Key. The yellow door opens with the Yellow Door Key. L-shaped walls can be turned, and the level does not store a facing. The Yellow Door Key is in the northern chest and the Blue Door Key in the eastern chest; the stairs to Level 9 are in the south. The fences reset when you leave.",
+    "note": "Three legs, from GameWith’s floor map: push the iron fences to reach the Yellow Door Key in the northern chest; go through the yellow door to the Blue Door Key in the eastern chest; then through the blue door to the stairs to Level 9 in the south. A fence turns only the way the white drag marks show, and the fences reset when you leave.",
     "marks": [
       {
         "id": "in",
@@ -3738,57 +4032,215 @@
         "kind": "key",
         "x": 57.9,
         "y": 57
+      },
+      {
+        "id": "yellow-key",
+        "kind": "chest",
+        "x": 55.2,
+        "y": 24.4
+      },
+      {
+        "id": "blue-key",
+        "kind": "chest",
+        "x": 70.8,
+        "y": 51.6
       }
     ],
-    "path": [
-      {
-        "x": 45.94,
-        "y": 96.09
-      },
-      {
-        "x": 48.39,
-        "y": 96.09
-      },
-      {
-        "x": 48.39,
-        "y": 81.72
-      },
-      {
-        "x": 48.19,
-        "y": 81.72
-      },
-      {
-        "x": 48,
-        "y": 81.43
-      },
-      {
-        "x": 45.65,
-        "y": 81.43
-      },
-      {
-        "x": 45.65,
-        "y": 38.71
-      },
-      {
-        "x": 46.14,
-        "y": 38.32
-      },
-      {
-        "x": 47.7,
-        "y": 38.32
-      },
-      {
-        "x": 47.7,
-        "y": 5.28
-      },
-      {
-        "x": 45.94,
-        "y": 5.28
-      },
-      {
-        "x": 45.94,
-        "y": 3.91
-      }
+    "trails": [
+      [
+        {
+          "x": 46.59,
+          "y": 7.74
+        },
+        {
+          "x": 49.72,
+          "y": 16.27
+        },
+        {
+          "x": 48.16,
+          "y": 18.54
+        },
+        {
+          "x": 23.94,
+          "y": 18.54
+        },
+        {
+          "x": 22.61,
+          "y": 20.73
+        },
+        {
+          "x": 22.61,
+          "y": 42.27
+        },
+        {
+          "x": 24.72,
+          "y": 41.86
+        },
+        {
+          "x": 33.7,
+          "y": 42.27
+        },
+        {
+          "x": 33.7,
+          "y": 60.14
+        },
+        {
+          "x": 30.19,
+          "y": 59.73
+        },
+        {
+          "x": 25.34,
+          "y": 60.14
+        },
+        {
+          "x": 25.34,
+          "y": 68.51
+        },
+        {
+          "x": 27.84,
+          "y": 68.51
+        },
+        {
+          "x": 44.02,
+          "y": 68.51
+        },
+        {
+          "x": 44.02,
+          "y": 44.3
+        },
+        {
+          "x": 44.02,
+          "y": 36.17
+        },
+        {
+          "x": 31.75,
+          "y": 36.01
+        },
+        {
+          "x": 31.2,
+          "y": 33.73
+        },
+        {
+          "x": 31.2,
+          "y": 26.02
+        },
+        {
+          "x": 32.92,
+          "y": 25.61
+        },
+        {
+          "x": 45.66,
+          "y": 25.61
+        },
+        {
+          "x": 45.66,
+          "y": 33.33
+        },
+        {
+          "x": 39.41,
+          "y": 33.33
+        },
+        {
+          "x": 39.41,
+          "y": 27.07
+        },
+        {
+          "x": 52.84,
+          "y": 27.07
+        },
+        {
+          "x": 55.19,
+          "y": 24.39
+        }
+      ],
+      [
+        {
+          "x": 55.19,
+          "y": 24.39
+        },
+        {
+          "x": 46.44,
+          "y": 29.27
+        },
+        {
+          "x": 46.44,
+          "y": 56.08
+        },
+        {
+          "x": 60.81,
+          "y": 56.08
+        },
+        {
+          "x": 60.81,
+          "y": 30.48
+        },
+        {
+          "x": 60.81,
+          "y": 28.05
+        },
+        {
+          "x": 79.41,
+          "y": 28.05
+        },
+        {
+          "x": 79.41,
+          "y": 18.54
+        },
+        {
+          "x": 69.88,
+          "y": 18.54
+        },
+        {
+          "x": 69.88,
+          "y": 46.33
+        },
+        {
+          "x": 70.81,
+          "y": 51.61
+        }
+      ],
+      [
+        {
+          "x": 70.81,
+          "y": 51.61
+        },
+        {
+          "x": 71.44,
+          "y": 55.67
+        },
+        {
+          "x": 71.44,
+          "y": 68.67
+        },
+        {
+          "x": 81.36,
+          "y": 68.67
+        },
+        {
+          "x": 80.97,
+          "y": 73.95
+        },
+        {
+          "x": 69.25,
+          "y": 81.27
+        },
+        {
+          "x": 64.56,
+          "y": 78.02
+        },
+        {
+          "x": 50.34,
+          "y": 77.61
+        },
+        {
+          "x": 50.34,
+          "y": 91.42
+        },
+        {
+          "x": 46.59,
+          "y": 94.67
+        }
+      ]
     ]
   },
   {
@@ -3873,7 +4325,7 @@
   {
     "map": "wm006-dungeon00-09",
     "mode": "path",
-    "note": "This floor has two stairs and a warp. The warp does not store its destination. A line between the stairs was sitting on the dark rim, so it is not drawn.",
+    "note": "The line follows GameWith’s floor map from the north stairs to the warp.",
     "marks": [
       {
         "id": "in",
@@ -3886,13 +4338,85 @@
         "kind": "stairs",
         "x": 95.9,
         "y": 53.9
+      },
+      {
+        "id": "warp",
+        "kind": "stairs",
+        "x": 61,
+        "y": 64.8
+      }
+    ],
+    "path": [
+      {
+        "x": 45.81,
+        "y": 3.67
+      },
+      {
+        "x": 50.5,
+        "y": 9.36
+      },
+      {
+        "x": 50.5,
+        "y": 15.7
+      },
+      {
+        "x": 73.94,
+        "y": 15.7
+      },
+      {
+        "x": 73.94,
+        "y": 41.05
+      },
+      {
+        "x": 87.84,
+        "y": 41.05
+      },
+      {
+        "x": 87.84,
+        "y": 50.8
+      },
+      {
+        "x": 60.27,
+        "y": 50.8
+      },
+      {
+        "x": 59.72,
+        "y": 22.77
+      },
+      {
+        "x": 47.38,
+        "y": 22.77
+      },
+      {
+        "x": 47.38,
+        "y": 41.7
+      },
+      {
+        "x": 31.59,
+        "y": 41.7
+      },
+      {
+        "x": 31.59,
+        "y": 55.84
+      },
+      {
+        "x": 41.12,
+        "y": 55.84
+      },
+      {
+        "x": 41.12,
+        "y": 63.96
+      },
+      {
+        "x": 59.88,
+        "y": 64.2
       }
     ]
   },
   {
     "map": "wm006-dungeon00-10",
     "mode": "path",
-    "note": "The green door opens with the Green Door Key. Revolving walls and an L-shaped wall can be turned, and the level does not store a facing. With the walls in the placed facing, the two stairs are not connected.",
+    "note": "Break the purple flower in the south with the Waterwing Can (follow its roots on the floor), take the Green Door Key from the chest to the east, then go north through the green door and round the top to the warp in the middle (GameWith’s floor map). Walls with a pink bar turn when pushed.",
     "marks": [
       {
         "id": "in",
@@ -3911,13 +4435,194 @@
         "kind": "key",
         "x": 80.5,
         "y": 42.9
+      },
+      {
+        "id": "flower",
+        "kind": "block",
+        "colors": [
+          "red"
+        ],
+        "x": 44.7,
+        "y": 86.4
+      },
+      {
+        "id": "green-key",
+        "kind": "chest",
+        "x": 74.9,
+        "y": 80.1
+      },
+      {
+        "id": "warp-east",
+        "kind": "stairs",
+        "x": 88.4,
+        "y": 49.8
+      },
+      {
+        "id": "warp-middle",
+        "kind": "stairs",
+        "x": 56.9,
+        "y": 50.2
+      }
+    ],
+    "path": [
+      {
+        "x": 93.87,
+        "y": 49.76
+      },
+      {
+        "x": 88.37,
+        "y": 50.16
+      },
+      {
+        "x": 85.22,
+        "y": 52.13
+      },
+      {
+        "x": 75.4,
+        "y": 61.58
+      },
+      {
+        "x": 75.01,
+        "y": 64.11
+      },
+      {
+        "x": 46.32,
+        "y": 64.11
+      },
+      {
+        "x": 43.72,
+        "y": 65.52
+      },
+      {
+        "x": 43.72,
+        "y": 81.28
+      },
+      {
+        "x": 44.74,
+        "y": 84.83
+      },
+      {
+        "x": 47.5,
+        "y": 82.07
+      },
+      {
+        "x": 47.5,
+        "y": 71.43
+      },
+      {
+        "x": 48.67,
+        "y": 69.31
+      },
+      {
+        "x": 73.04,
+        "y": 69.31
+      },
+      {
+        "x": 72.65,
+        "y": 77.34
+      },
+      {
+        "x": 74.85,
+        "y": 79.31
+      },
+      {
+        "x": 78.54,
+        "y": 76.56
+      },
+      {
+        "x": 78.54,
+        "y": 33.61
+      },
+      {
+        "x": 76.97,
+        "y": 31.25
+      },
+      {
+        "x": 66.75,
+        "y": 24.15
+      },
+      {
+        "x": 59.91,
+        "y": 18.64
+      },
+      {
+        "x": 59.91,
+        "y": 11.15
+      },
+      {
+        "x": 55.75,
+        "y": 11.15
+      },
+      {
+        "x": 46.32,
+        "y": 11.15
+      },
+      {
+        "x": 46.32,
+        "y": 22.97
+      },
+      {
+        "x": 45.53,
+        "y": 25.34
+      },
+      {
+        "x": 31.38,
+        "y": 25.34
+      },
+      {
+        "x": 27.06,
+        "y": 24.55
+      },
+      {
+        "x": 27.06,
+        "y": 32.82
+      },
+      {
+        "x": 30.2,
+        "y": 33.06
+      },
+      {
+        "x": 37.67,
+        "y": 33.06
+      },
+      {
+        "x": 37.28,
+        "y": 40.7
+      },
+      {
+        "x": 34.53,
+        "y": 40.15
+      },
+      {
+        "x": 19.99,
+        "y": 40.15
+      },
+      {
+        "x": 18.26,
+        "y": 43.85
+      },
+      {
+        "x": 18.26,
+        "y": 55.28
+      },
+      {
+        "x": 21.17,
+        "y": 54.1
+      },
+      {
+        "x": 53.78,
+        "y": 49.76
+      },
+      {
+        "x": 56.53,
+        "y": 50.16
       }
     ]
   },
   {
     "map": "wm006-dungeon00-11",
     "mode": "path",
-    "note": "The line runs from one stair to the other. A warp on this floor does not store its destination.",
+    "note": "The line follows GameWith’s floor map from the stairs up from Level 11 to the stairs up to Level 13.",
     "marks": [
       {
         "id": "in",
@@ -3934,76 +4639,84 @@
     ],
     "path": [
       {
-        "x": 45.06,
+        "x": 44.73,
+        "y": 7.81
+      },
+      {
+        "x": 45.7,
+        "y": 11.72
+      },
+      {
+        "x": 49.41,
+        "y": 15.43
+      },
+      {
+        "x": 49.41,
+        "y": 24.61
+      },
+      {
+        "x": 71.29,
+        "y": 25.0
+      },
+      {
+        "x": 71.68,
+        "y": 28.71
+      },
+      {
+        "x": 70.9,
+        "y": 29.88
+      },
+      {
+        "x": 70.9,
+        "y": 36.91
+      },
+      {
+        "x": 75.39,
+        "y": 36.72
+      },
+      {
+        "x": 76.95,
+        "y": 38.28
+      },
+      {
+        "x": 76.95,
+        "y": 40.23
+      },
+      {
+        "x": 74.61,
+        "y": 42.58
+      },
+      {
+        "x": 63.87,
+        "y": 42.58
+      },
+      {
+        "x": 63.87,
+        "y": 54.49
+      },
+      {
+        "x": 61.52,
+        "y": 53.71
+      },
+      {
+        "x": 52.34,
+        "y": 53.52
+      },
+      {
+        "x": 49.8,
+        "y": 55.86
+      },
+      {
+        "x": 49.8,
+        "y": 93.95
+      },
+      {
+        "x": 48.05,
         "y": 95.7
       },
       {
-        "x": 52.2,
-        "y": 95.7
-      },
-      {
-        "x": 52.2,
-        "y": 92.38
-      },
-      {
-        "x": 52.3,
-        "y": 92.08
-      },
-      {
-        "x": 52.79,
-        "y": 92.08
-      },
-      {
-        "x": 52.88,
-        "y": 56.7
-      },
-      {
-        "x": 53.27,
-        "y": 56.4
-      },
-      {
-        "x": 67.06,
-        "y": 56.4
-      },
-      {
-        "x": 67.16,
-        "y": 45.94
-      },
-      {
-        "x": 67.45,
-        "y": 45.65
-      },
-      {
-        "x": 75.86,
-        "y": 45.65
-      },
-      {
-        "x": 75.76,
-        "y": 38.81
-      },
-      {
-        "x": 75.27,
-        "y": 38.51
-      },
-      {
-        "x": 68.72,
-        "y": 38.51
-      },
-      {
-        "x": 68.72,
-        "y": 28.35
-      },
-      {
-        "x": 68.33,
-        "y": 27.76
-      },
-      {
-        "x": 45.85,
-        "y": 27.66
-      },
-      {
-        "x": 45.85,
-        "y": 7.92
+        "x": 44.92,
+        "y": 95.51
       }
     ]
   },
@@ -4105,7 +4818,7 @@
   {
     "map": "wm006-dungeon00-13",
     "mode": "flip",
-    "note": "Press all 10 switches; GameWith’s walkthrough gives no order. Watch for rotating walls. Doors start shut. A switch toggles every door of its color, and every door that pairs that color with another. A door that is already open closes. All toggles every door.",
+    "note": "Press the switches in GameWith’s order: 1 blue (north), 2 red, 3 green, 4 red, 5 yellow, 6 blue (east), 7 blue (south). GameWith counts 10 switches and gives no order for the last three. The second line follows its map to the first seven. Watch for rotating walls. Doors start shut. A switch toggles every door of its color, and every door that pairs that color with another. A door that is already open closes. All toggles every door.",
     "marks": [
       {
         "id": "door-1",
@@ -4261,7 +4974,8 @@
           "blue"
         ],
         "x": 62.9,
-        "y": 68.9
+        "y": 68.9,
+        "step": 7
       },
       {
         "id": "switch-3",
@@ -4270,7 +4984,8 @@
           "blue"
         ],
         "x": 85.6,
-        "y": 45
+        "y": 45,
+        "step": 6
       },
       {
         "id": "switch-4",
@@ -4279,7 +4994,8 @@
           "blue"
         ],
         "x": 44.3,
-        "y": 12.4
+        "y": 12.4,
+        "step": 1
       },
       {
         "id": "switch-5",
@@ -4288,7 +5004,8 @@
           "green"
         ],
         "x": 62.1,
-        "y": 58.9
+        "y": 58.9,
+        "step": 3
       },
       {
         "id": "switch-6",
@@ -4297,7 +5014,8 @@
           "red"
         ],
         "x": 43.4,
-        "y": 29.3
+        "y": 29.3,
+        "step": 2
       },
       {
         "id": "switch-7",
@@ -4306,7 +5024,8 @@
           "red"
         ],
         "x": 80.6,
-        "y": 33.6
+        "y": 33.6,
+        "step": 4
       },
       {
         "id": "switch-8",
@@ -4333,7 +5052,8 @@
           "yellow"
         ],
         "x": 83.9,
-        "y": 29.3
+        "y": 29.3,
+        "step": 5
       }
     ],
     "path": [
@@ -4473,12 +5193,184 @@
         "x": 4.05,
         "y": 45.86
       }
+    ],
+    "trails": [
+      [
+        {
+          "x": 49.33,
+          "y": 7.9
+        },
+        {
+          "x": 49.33,
+          "y": 10.27
+        },
+        {
+          "x": 48.93,
+          "y": 19.34
+        },
+        {
+          "x": 46.92,
+          "y": 20.13
+        },
+        {
+          "x": 32.49,
+          "y": 17.21
+        },
+        {
+          "x": 32.49,
+          "y": 15.16
+        },
+        {
+          "x": 42.91,
+          "y": 12.4
+        },
+        {
+          "x": 32.49,
+          "y": 15.16
+        },
+        {
+          "x": 29.68,
+          "y": 18.55
+        },
+        {
+          "x": 40.91,
+          "y": 28.81
+        },
+        {
+          "x": 42.67,
+          "y": 30.15
+        },
+        {
+          "x": 36.5,
+          "y": 31.57
+        },
+        {
+          "x": 36.5,
+          "y": 44.98
+        },
+        {
+          "x": 35.69,
+          "y": 48.53
+        },
+        {
+          "x": 52.54,
+          "y": 48.93
+        },
+        {
+          "x": 52.54,
+          "y": 60.76
+        },
+        {
+          "x": 61.76,
+          "y": 59.18
+        },
+        {
+          "x": 56.14,
+          "y": 58.4
+        },
+        {
+          "x": 56.14,
+          "y": 38.28
+        },
+        {
+          "x": 56.95,
+          "y": 37.09
+        },
+        {
+          "x": 80.61,
+          "y": 37.25
+        },
+        {
+          "x": 80.37,
+          "y": 32.75
+        },
+        {
+          "x": 82.21,
+          "y": 37.09
+        },
+        {
+          "x": 74.19,
+          "y": 36.94
+        },
+        {
+          "x": 74.59,
+          "y": 34.33
+        },
+        {
+          "x": 74.59,
+          "y": 28.41
+        },
+        {
+          "x": 76.19,
+          "y": 29.36
+        },
+        {
+          "x": 83.65,
+          "y": 30.15
+        },
+        {
+          "x": 81.41,
+          "y": 24.71
+        },
+        {
+          "x": 69.38,
+          "y": 24.71
+        },
+        {
+          "x": 70.18,
+          "y": 28.81
+        },
+        {
+          "x": 70.18,
+          "y": 56.82
+        },
+        {
+          "x": 73.39,
+          "y": 56.98
+        },
+        {
+          "x": 83.81,
+          "y": 56.98
+        },
+        {
+          "x": 83.65,
+          "y": 54.45
+        },
+        {
+          "x": 83.65,
+          "y": 44.59
+        },
+        {
+          "x": 85.58,
+          "y": 44.19
+        },
+        {
+          "x": 86.38,
+          "y": 45.77
+        },
+        {
+          "x": 86.38,
+          "y": 68.65
+        },
+        {
+          "x": 83.41,
+          "y": 68.26
+        },
+        {
+          "x": 63.76,
+          "y": 68.65
+        },
+        {
+          "x": 61.52,
+          "y": 68.89
+        }
+      ]
     ]
   },
   {
     "map": "wm006-dungeon00-14",
     "mode": "path",
-    "note": "The line runs from one stair to the other. Ivy growths and watermelons block halls on this floor. The level does not store the sequence that clears them.",
+    "note": "Two purple flowers, in the east and the west, must be broken with the Waterwing Can. Follow the roots on the floor, starting from the east. Then go south to the Roots of Creation; the final boss waits at the top of the stairs (GameWith’s walkthrough).",
     "marks": [
       {
         "id": "in",

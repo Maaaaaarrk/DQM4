@@ -13,17 +13,20 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AccessoriesRouteImport } from './routes/accessories'
 import { Route as BuildRouteImport } from './routes/build'
 import { Route as CampaignRouteImport } from './routes/campaign'
+import { Route as CampaignGuideRouteImport } from './routes/campaign-guide'
 import { Route as FourWayRouteImport } from './routes/four-way'
 import { Route as GatesRouteImport } from './routes/gates'
 import { Route as GetRouteImport } from './routes/get'
 import { Route as JointRouteImport } from './routes/joint'
 import { Route as MapsRouteImport } from './routes/maps'
 import { Route as MonsterRouteImport } from './routes/monster'
+import { Route as MonsterDataRouteImport } from './routes/monster-data'
 import { Route as MonstersRouteImport } from './routes/monsters'
 import { Route as PersonalitiesRouteImport } from './routes/personalities'
 import { Route as PvpRouteImport } from './routes/pvp'
 import { Route as PvpRankRouteImport } from './routes/pvp-rank'
 import { Route as PvpSeenRouteImport } from './routes/pvp-seen'
+import { Route as PvpSimRouteImport } from './routes/pvp-sim'
 import { Route as SkillsRouteImport } from './routes/skills'
 import { Route as TeamRouteImport } from './routes/team'
 import { Route as GatesIndexRouteImport } from './routes/gates.index'
@@ -47,6 +50,11 @@ const BuildRoute = BuildRouteImport.update({
 const CampaignRoute = CampaignRouteImport.update({
   id: '/campaign',
   path: '/campaign',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CampaignGuideRoute = CampaignGuideRouteImport.update({
+  id: '/campaign-guide',
+  path: '/campaign-guide',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FourWayRoute = FourWayRouteImport.update({
@@ -79,6 +87,11 @@ const MonsterRoute = MonsterRouteImport.update({
   path: '/monster',
   getParentRoute: () => rootRouteImport,
 } as any)
+const MonsterDataRoute = MonsterDataRouteImport.update({
+  id: '/monster-data',
+  path: '/monster-data',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const MonstersRoute = MonstersRouteImport.update({
   id: '/monsters',
   path: '/monsters',
@@ -102,6 +115,11 @@ const PvpRankRoute = PvpRankRouteImport.update({
 const PvpSeenRoute = PvpSeenRouteImport.update({
   id: '/pvp-seen',
   path: '/pvp-seen',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PvpSimRoute = PvpSimRouteImport.update({
+  id: '/pvp-sim',
+  path: '/pvp-sim',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SkillsRoute = SkillsRouteImport.update({
@@ -130,17 +148,20 @@ export interface FileRoutesByFullPath {
   '/accessories': typeof AccessoriesRoute
   '/build': typeof BuildRoute
   '/campaign': typeof CampaignRoute
+  '/campaign-guide': typeof CampaignGuideRoute
   '/four-way': typeof FourWayRoute
   '/gates': typeof GatesRouteWithChildren
   '/get': typeof GetRoute
   '/joint': typeof JointRoute
   '/maps': typeof MapsRoute
   '/monster': typeof MonsterRoute
+  '/monster-data': typeof MonsterDataRoute
   '/monsters': typeof MonstersRoute
   '/personalities': typeof PersonalitiesRoute
   '/pvp': typeof PvpRoute
   '/pvp-rank': typeof PvpRankRoute
   '/pvp-seen': typeof PvpSeenRoute
+  '/pvp-sim': typeof PvpSimRoute
   '/skills': typeof SkillsRoute
   '/team': typeof TeamRoute
   '/gates/$gate': typeof GatesGateRoute
@@ -151,16 +172,19 @@ export interface FileRoutesByTo {
   '/accessories': typeof AccessoriesRoute
   '/build': typeof BuildRoute
   '/campaign': typeof CampaignRoute
+  '/campaign-guide': typeof CampaignGuideRoute
   '/four-way': typeof FourWayRoute
   '/get': typeof GetRoute
   '/joint': typeof JointRoute
   '/maps': typeof MapsRoute
   '/monster': typeof MonsterRoute
+  '/monster-data': typeof MonsterDataRoute
   '/monsters': typeof MonstersRoute
   '/personalities': typeof PersonalitiesRoute
   '/pvp': typeof PvpRoute
   '/pvp-rank': typeof PvpRankRoute
   '/pvp-seen': typeof PvpSeenRoute
+  '/pvp-sim': typeof PvpSimRoute
   '/skills': typeof SkillsRoute
   '/team': typeof TeamRoute
   '/gates/$gate': typeof GatesGateRoute
@@ -172,17 +196,20 @@ export interface FileRoutesById {
   '/accessories': typeof AccessoriesRoute
   '/build': typeof BuildRoute
   '/campaign': typeof CampaignRoute
+  '/campaign-guide': typeof CampaignGuideRoute
   '/four-way': typeof FourWayRoute
   '/gates': typeof GatesRouteWithChildren
   '/get': typeof GetRoute
   '/joint': typeof JointRoute
   '/maps': typeof MapsRoute
   '/monster': typeof MonsterRoute
+  '/monster-data': typeof MonsterDataRoute
   '/monsters': typeof MonstersRoute
   '/personalities': typeof PersonalitiesRoute
   '/pvp': typeof PvpRoute
   '/pvp-rank': typeof PvpRankRoute
   '/pvp-seen': typeof PvpSeenRoute
+  '/pvp-sim': typeof PvpSimRoute
   '/skills': typeof SkillsRoute
   '/team': typeof TeamRoute
   '/gates/$gate': typeof GatesGateRoute
@@ -195,17 +222,20 @@ export interface FileRouteTypes {
     | '/accessories'
     | '/build'
     | '/campaign'
+    | '/campaign-guide'
     | '/four-way'
     | '/gates'
     | '/get'
     | '/joint'
     | '/maps'
     | '/monster'
+    | '/monster-data'
     | '/monsters'
     | '/personalities'
     | '/pvp'
     | '/pvp-rank'
     | '/pvp-seen'
+    | '/pvp-sim'
     | '/skills'
     | '/team'
     | '/gates/$gate'
@@ -216,16 +246,19 @@ export interface FileRouteTypes {
     | '/accessories'
     | '/build'
     | '/campaign'
+    | '/campaign-guide'
     | '/four-way'
     | '/get'
     | '/joint'
     | '/maps'
     | '/monster'
+    | '/monster-data'
     | '/monsters'
     | '/personalities'
     | '/pvp'
     | '/pvp-rank'
     | '/pvp-seen'
+    | '/pvp-sim'
     | '/skills'
     | '/team'
     | '/gates/$gate'
@@ -236,17 +269,20 @@ export interface FileRouteTypes {
     | '/accessories'
     | '/build'
     | '/campaign'
+    | '/campaign-guide'
     | '/four-way'
     | '/gates'
     | '/get'
     | '/joint'
     | '/maps'
     | '/monster'
+    | '/monster-data'
     | '/monsters'
     | '/personalities'
     | '/pvp'
     | '/pvp-rank'
     | '/pvp-seen'
+    | '/pvp-sim'
     | '/skills'
     | '/team'
     | '/gates/$gate'
@@ -258,17 +294,20 @@ export interface RootRouteChildren {
   AccessoriesRoute: typeof AccessoriesRoute
   BuildRoute: typeof BuildRoute
   CampaignRoute: typeof CampaignRoute
+  CampaignGuideRoute: typeof CampaignGuideRoute
   FourWayRoute: typeof FourWayRoute
   GatesRoute: typeof GatesRouteWithChildren
   GetRoute: typeof GetRoute
   JointRoute: typeof JointRoute
   MapsRoute: typeof MapsRoute
   MonsterRoute: typeof MonsterRoute
+  MonsterDataRoute: typeof MonsterDataRoute
   MonstersRoute: typeof MonstersRoute
   PersonalitiesRoute: typeof PersonalitiesRoute
   PvpRoute: typeof PvpRoute
   PvpRankRoute: typeof PvpRankRoute
   PvpSeenRoute: typeof PvpSeenRoute
+  PvpSimRoute: typeof PvpSimRoute
   SkillsRoute: typeof SkillsRoute
   TeamRoute: typeof TeamRoute
 }
@@ -301,6 +340,13 @@ declare module '@tanstack/react-router' {
       path: '/campaign'
       fullPath: '/campaign'
       preLoaderRoute: typeof CampaignRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/campaign-guide': {
+      id: '/campaign-guide'
+      path: '/campaign-guide'
+      fullPath: '/campaign-guide'
+      preLoaderRoute: typeof CampaignGuideRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/four-way': {
@@ -345,6 +391,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MonsterRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/monster-data': {
+      id: '/monster-data'
+      path: '/monster-data'
+      fullPath: '/monster-data'
+      preLoaderRoute: typeof MonsterDataRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/monsters': {
       id: '/monsters'
       path: '/monsters'
@@ -378,6 +431,13 @@ declare module '@tanstack/react-router' {
       path: '/pvp-seen'
       fullPath: '/pvp-seen'
       preLoaderRoute: typeof PvpSeenRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/pvp-sim': {
+      id: '/pvp-sim'
+      path: '/pvp-sim'
+      fullPath: '/pvp-sim'
+      preLoaderRoute: typeof PvpSimRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/skills': {
@@ -428,17 +488,20 @@ const rootRouteChildren: RootRouteChildren = {
   AccessoriesRoute: AccessoriesRoute,
   BuildRoute: BuildRoute,
   CampaignRoute: CampaignRoute,
+  CampaignGuideRoute: CampaignGuideRoute,
   FourWayRoute: FourWayRoute,
   GatesRoute: GatesRouteWithChildren,
   GetRoute: GetRoute,
   JointRoute: JointRoute,
   MapsRoute: MapsRoute,
   MonsterRoute: MonsterRoute,
+  MonsterDataRoute: MonsterDataRoute,
   MonstersRoute: MonstersRoute,
   PersonalitiesRoute: PersonalitiesRoute,
   PvpRoute: PvpRoute,
   PvpRankRoute: PvpRankRoute,
   PvpSeenRoute: PvpSeenRoute,
+  PvpSimRoute: PvpSimRoute,
   SkillsRoute: SkillsRoute,
   TeamRoute: TeamRoute,
 }

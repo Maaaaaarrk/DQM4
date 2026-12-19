@@ -646,7 +646,7 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
           </p>
           {option.snappyRoom ? (
             <p className="mt-1 text-xs font-bold text-chrome">
-              {`A support party for rooms with Snappy Comeback teams. It brings no Attacker: it heals, revives other parties with Kazing, and stays up (${option.wipes.toFixed(2)} wipes a battle). Kabuff, Insulatle, Buffer Zone and the boss debuffs stay off, because a Snappy party has to fall to hit back. Prezing stays off too: a party that falls under Prezing comes back without its Snappy Comeback hits. With them on, the same room deals ${millions(option.snappyRoom.cutsOn.damage)}${option.snappyRoom.cutsOn.winRound ? ` and wins in round ${option.snappyRoom.cutsOn.winRound}` : ""}.${option.snappyRoom.trooper ? " Four small monsters with Tactical Trooper (sometimes two actions; Tactical Commander is large only): more heals, revives, buffs and debuffs a round. Omniheal heals every party, so its heals also keep the Snappy parties up a little longer." : ""}`}
+              {`A support party for rooms with Snappy Comeback teams. It brings no Attacker: it heals, revives other parties with Kazing, and stays up (${option.wipes.toFixed(2)} wipes a battle). Set Kazing and Omniheal to high priority: it revives a fallen party at once, heals any party below about 30% HP, and spends its other turns on buffs and debuffs. Prezing and Kerplunk Dance stay off: a party that falls under Prezing comes back without its Snappy Comeback hits, and Kerplunk Dance knocks the caster out. Kabuff, Insulatle, Buffer Zone and the boss debuffs that cut his damage stay off too, so nothing softens the hits that knock the Snappy parties out. In the simulator they mostly fall to their own Frenzy critical hits, which ignore defence, so turning those on changes little: ${millions(option.snappyRoom.cutsOn.damage)}${option.snappyRoom.cutsOn.winRound ? `, winning in round ${option.snappyRoom.cutsOn.winRound}` : ""}.${option.snappyRoom.trooper ? " Four small monsters with Tactical Trooper (sometimes two actions; Tactical Commander is large only): more heals, revives, buffs and debuffs a round. Omniheal heals every party, so its heals also keep the Snappy parties up a little longer." : ""}`}
             </p>
           ) : null}
           {option.snappyMix ? (
@@ -1396,7 +1396,7 @@ function JointBattle() {
                   },
                   {
                     title: "Let them fall",
-                    body: "The party must fall to hit back. In a room with Snappy parties, turn off Kabuff, Insulatle, Buffer Zone, the boss debuffs and Prezing: a party under Prezing comes back without hitting back.",
+                    body: "The party must fall to hit back. In a room with Snappy parties, turn off Prezing (a party under Prezing comes back without hitting back) and Kerplunk Dance, and leave out Kabuff, Insulatle, Buffer Zone and the boss debuffs that cut his damage.",
                   },
                   {
                     title: "Kazing brings them back",

@@ -26,6 +26,8 @@ type Member = {
   accessoryTraits: string[];
   /** A buildable lineage (tools/battle/joint-lineage.mjs): simulated for challenge teams, the most MP for farming. */
   lineage?: Lineage;
+  /** Moves (Japanese keys) to turn off in the game's action list: a Snappy support's damage cuts. */
+  off?: string[];
 };
 
 type SupportOption = {
@@ -36,6 +38,11 @@ type SupportOption = {
   source?: { label: string; url: string; seen?: boolean; swapped?: string };
   /** The last card's label when it isn't the family's bane Attacker (a player's build with another plan). */
   attackerRole?: string;
+  /** A Snappy Comeback team, scored next to two copies of the family's top regular team (regular: its species). */
+  snappyMix?: { regular: string[]; own: number };
+  /** A Snappy support party, scored with two Snappy Comeback teams (their source keys) and one top regular team;
+   *  cutsOn: the same party with its damage cuts left on. */
+  snappyRoom?: { parties: string[]; regular: string[]; cutsOn: { damage: number; winRound: number | null; wipes: number } };
   damage: number;
   error: number;
   bonus: number;
@@ -325,6 +332,9 @@ function skillKeys(member: Member) {
   return member.innate && own ? [lastUpgrade(own), ...member.skills] : member.skills;
 }
 
+/** English move names by Japanese key, from the skill trees. */
+const MOVE_NAMES = new Map(Object.values(SKILLS).flatMap((tree) => tree.learns.filter((item) => item.kind === "action").map((item) => [item.key, item.name] as const)));
+
 function moves(key: string) {
   return (SKILLS[key]?.learns ?? []).filter((item) => item.kind === "action").map((item) => item.name);
 }
@@ -419,6 +429,12 @@ function MemberCard({ member, role, attacker, lineageLabel }: { member: Member; 
           })}
         </ol>
 
+        {member.off?.length ? (
+          <p className="rounded-xl border-2 border-red-800/60 bg-red-900/10 px-3 py-2 text-xs font-bold">
+            {`Turn off in its action list: ${member.off.map((key) => MOVE_NAMES.get(key) ?? key).join(", ")}.`}
+          </p>
+        ) : null}
+
         <div className="mt-auto flex flex-col gap-1.5">
           {member.lineage ? <LineageTree lineage={member.lineage} member={row} label={lineageLabel} /> : null}
           <p>
@@ -459,7 +475,7 @@ function MemberCard({ member, role, attacker, lineageLabel }: { member: Member; 
 
 function SupportName({ option }: { option: SupportOption }) {
   // A player's build is a complete team: name every member, its own Attacker included.
-  const members = option.source ? [...option.support, option.attacker] : option.support;
+  const members = option.source || option.snappyRoom ? [...option.support, option.attacker] : option.support;
   return members.map((m, index) => (
     <span key={`${m.id}-${index}`}>
       {index > 0 ? " + " : null}
@@ -614,7 +630,7 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
     <section className="flex flex-col gap-3 rounded-3xl border-2 border-gold/50 bg-parchment-deep/30 p-3 sm:p-4">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div>
-          <p className="font-display text-xs font-extrabold tracking-widest text-chrome/70">{option.source ? `Full team ${place}` : `Support option ${place}`}</p>
+          <p className="font-display text-xs font-extrabold tracking-widest text-chrome/70">{option.source ? `Full team ${place}` : option.snappyRoom ? `Support party ${place}` : `Support option ${place}`}</p>
           <h3 className="font-display text-xl font-extrabold text-chrome">
             <SupportName option={option} />
             {option.popular ? <PopularTag /> : null}
@@ -622,8 +638,22 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
             {option.banePair ? <BanePairTag /> : null}
           </h3>
           <p className="text-sm font-bold text-chrome">
-            {`${millions(option.damage)}* room damage, all four parties (about ${millions(option.damage / 4)} from one party)${winText(option)} · Team Bonus ×${option.bonus.toFixed(1)}`}
+            {option.snappyRoom
+              ? `${millions(option.damage)}* room damage with two Snappy Comeback teams and one ${option.snappyRoom.regular.map((id) => monster(id).name).join(" + ")} party${winText(option)} · Team Bonus ×${option.bonus.toFixed(1)}`
+              : option.snappyMix
+                ? `${millions(option.damage)}* room damage, two copies of this team and two of the ${option.snappyMix.regular.map((id) => monster(id).name).join(" + ")} team (about ${millions(option.snappyMix.own)} from this party)${winText(option)} · Team Bonus ×${option.bonus.toFixed(1)}`
+                : `${millions(option.damage)}* room damage, all four parties (about ${millions(option.damage / 4)} from one party)${winText(option)} · Team Bonus ×${option.bonus.toFixed(1)}`}
           </p>
+          {option.snappyRoom ? (
+            <p className="mt-1 text-xs font-bold text-chrome">
+              {`A support party for rooms with Snappy Comeback teams. It brings no Attacker: it heals, revives other parties with Kazing, and stays up (${option.wipes.toFixed(2)} wipes a battle). Kabuff, Insulatle, Buffer Zone and the boss debuffs stay off, because a Snappy party has to fall to hit back. With them on, the same room deals ${millions(option.snappyRoom.cutsOn.damage)}${option.snappyRoom.cutsOn.winRound ? ` and wins in round ${option.snappyRoom.cutsOn.winRound}` : ""}.`}
+            </p>
+          ) : null}
+          {option.snappyMix ? (
+            <p className="mt-1 text-xs font-bold text-chrome">
+              A room of four Snappy parties has no one to build the Team Bonus, so this team is scored next to two regular parties, as in real rooms.
+            </p>
+          ) : null}
           {SHOW_SWITCH && option.flip ? (
             <p className="mt-1 text-sm font-extrabold text-chrome">{`Support tactic: ${flipText(option.flip.from)}.`}</p>
           ) : null}
@@ -668,10 +698,19 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
         </Link>
       </div>
       <div className={cn("grid gap-4", option.support.length > 2 ? "md:grid-cols-2 xl:grid-cols-4" : two ? "lg:grid-cols-3" : "md:grid-cols-2")}>
-        {option.support.map((member, index) => (
-          <MemberCard key={`${member.id}-${index}`} member={member} role={two ? `Support ${index + 1}` : "Support"} />
-        ))}
-        <MemberCard member={option.attacker} role={option.attackerRole ?? `Attacker · ${TRAITS[family.bane]?.name ?? ""}`} attacker />
+        {option.snappyRoom
+          ? [...option.support, option.attacker].map((member, index) => (
+              <MemberCard key={`${member.id}-${index}`} member={member} role={`Support ${index + 1}`} />
+            ))
+          : null}
+        {option.snappyRoom
+          ? null
+          : option.support.map((member, index) => (
+              <MemberCard key={`${member.id}-${index}`} member={member} role={two ? `Support ${index + 1}` : "Support"} />
+            ))}
+        {option.snappyRoom ? null : (
+          <MemberCard member={option.attacker} role={option.attackerRole ?? `Attacker · ${TRAITS[family.bane]?.name ?? ""}`} attacker />
+        )}
       </div>
       {option.lineageDamage ? <LineageNote damage={option.lineageDamage} /> : null}
       {SHOW_SWITCH ? <FlipTable option={option} /> : null}
@@ -1289,6 +1328,9 @@ function JointBattle() {
                   {current.options.some((o) => o.group === "Kazing + Prezing")
                     ? " Kazing + Prezing: the support knows both, so a party can bring a fallen monster back and keep an auto-revive up against a boss that wipes parties."
                     : ""}
+                  {current.options.some((o) => o.snappyRoom)
+                    ? " Snappy support: a whole party with no Attacker, for rooms with Snappy Comeback teams. It keeps itself up and revives the Snappy parties, and casts nothing that softens the boss's hits."
+                    : ""}
                 </p>
               </>
             ) : null}
@@ -1346,7 +1388,22 @@ function JointBattle() {
           )}
 
           <section className="grid gap-3 sm:grid-cols-3">
-            {[
+            {(attacker === roleKey("Snappy Comeback") || attacker === roleKey("Snappy support")
+              ? [
+                  {
+                    title: "Frenzy on purpose",
+                    body: "A Snappy Comeback party uses Frenzy to knock itself out. Each time its HP runs out, every Snappy Comeback member hits the boss once, with the Team Bonus on top.",
+                  },
+                  {
+                    title: "Let them fall",
+                    body: "The party must fall to hit back. In a room with Snappy parties, leave Kabuff, Insulatle, Buffer Zone and the boss debuffs turned off in the action list.",
+                  },
+                  {
+                    title: "Kazing brings them back",
+                    body: "A fallen party sits out two rounds. A support with Kazing brings it back at once, so it can fall and hit again sooner.",
+                  },
+                ]
+              : [
               {
                 title: "Spam Critical Gambit",
                 body: "Never Frenzy. It can hit your own support, and in a two-monster party it often does.",
@@ -1359,7 +1416,8 @@ function JointBattle() {
                 title: "Heal and revive",
                 body: "Give the support Omniheal and Zing or Kazing, so the party can recover whatever the live boss does. The re-simmed families require both.",
               },
-            ].map((tip) => (
+            ]
+            ).map((tip) => (
               <div key={tip.title} className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-sm leading-relaxed text-chrome">
                 <h3 className="flex items-center gap-2 font-display text-base font-extrabold">
                   <Swords className="size-4 text-red-800" strokeWidth={3} aria-hidden />

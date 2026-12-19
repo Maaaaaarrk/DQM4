@@ -42,7 +42,7 @@ type SupportOption = {
   snappyMix?: { regular: string[]; own: number };
   /** A Snappy support party, scored with two Snappy Comeback teams (their source keys) and one top regular team;
    *  cutsOn: the same party with its damage cuts left on. */
-  snappyRoom?: { parties: string[]; regular: string[]; cutsOn: { damage: number; winRound: number | null; wipes: number } };
+  snappyRoom?: { trooper?: boolean; parties: string[]; regular: string[]; cutsOn: { damage: number; winRound: number | null; wipes: number } };
   damage: number;
   error: number;
   bonus: number;
@@ -646,7 +646,7 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
           </p>
           {option.snappyRoom ? (
             <p className="mt-1 text-xs font-bold text-chrome">
-              {`A support party for rooms with Snappy Comeback teams. It brings no Attacker: it heals, revives other parties with Kazing, and stays up (${option.wipes.toFixed(2)} wipes a battle). Kabuff, Insulatle, Buffer Zone and the boss debuffs stay off, because a Snappy party has to fall to hit back. With them on, the same room deals ${millions(option.snappyRoom.cutsOn.damage)}${option.snappyRoom.cutsOn.winRound ? ` and wins in round ${option.snappyRoom.cutsOn.winRound}` : ""}.`}
+              {`A support party for rooms with Snappy Comeback teams. It brings no Attacker: it heals, revives other parties with Kazing, and stays up (${option.wipes.toFixed(2)} wipes a battle). Kabuff, Insulatle, Buffer Zone and the boss debuffs stay off, because a Snappy party has to fall to hit back. With them on, the same room deals ${millions(option.snappyRoom.cutsOn.damage)}${option.snappyRoom.cutsOn.winRound ? ` and wins in round ${option.snappyRoom.cutsOn.winRound}` : ""}.${option.snappyRoom.trooper ? " Four small monsters with Tactical Trooper (sometimes two actions; Tactical Commander is large only): more heals, revives, buffs and debuffs a round. Omniheal heals every party, so the extra heals also keep the Snappy parties up, which is why this scores below the large-and-small parties." : ""}`}
             </p>
           ) : null}
           {option.snappyMix ? (

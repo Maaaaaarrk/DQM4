@@ -16981,22 +16981,23 @@
         },
         {
           "popular": false,
-          "damage": 13424483,
-          "error": 182117,
-          "bonus": 21.93,
-          "winRound": 4,
+          "damage": 10843545,
+          "error": 202070,
+          "bonus": 22.59,
+          "winRound": 5,
           "winShare": 1,
-          "wipes": 0.02,
-          "hpLost": 4221,
-          "partyHp": 5148,
+          "wipes": 0.15,
+          "hpLost": 8606,
+          "partyHp": 6598,
           "support": [
             {
-              "id": "ewwnicorn",
-              "size": "L",
-              "innate": true,
+              "id": "the-winter-queen",
+              "size": "S",
+              "innate": false,
               "skills": [
                 "超回復SP",
-                "HP回復"
+                "HPアップ４",
+                "すばやさアップ４"
               ],
               "personality": "Professional",
               "accessory": "crown-of-life",
@@ -17005,17 +17006,33 @@
                 "くじけぬ心"
               ],
               "off": [
-                "スカラ",
-                "セイハーバ",
-                "バーハ"
+                "セイハーバ"
               ]
             },
             {
-              "id": "equinox",
+              "id": "gracos",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "超回復SP",
+                "HPアップ４"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-life",
+              "accessoryTraits": [
+                "自動HP回復",
+                "くじけぬ心"
+              ],
+              "off": [
+                "セイハーバ"
+              ]
+            },
+            {
+              "id": "slaughtomaton",
               "size": "S",
               "innate": false,
               "skills": [
-                "てつじん",
+                "超回復SP",
                 "神秘",
                 "HPアップ４"
               ],
@@ -17026,17 +17043,17 @@
                 "くじけぬ心"
               ],
               "off": [
-                "スクルト",
                 "セイハーバ"
               ]
             }
           ],
           "attacker": {
-            "id": "the-mono-pod",
+            "id": "metal-slime-knight",
             "size": "S",
-            "innate": true,
+            "innate": false,
             "skills": [
               "超回復SP",
+              "神秘",
               "HPアップ４"
             ],
             "personality": "Professional",
@@ -17052,6 +17069,7 @@
           "attackerRole": "Support",
           "group": "Snappy support",
           "snappyRoom": {
+            "trooper": true,
             "parties": [
               "https://x.com/mayudanukin/status/2129823327288230319",
               "seen-snappy-3"
@@ -17062,9 +17080,115 @@
               "tyrannoceratops"
             ],
             "cutsOn": {
-              "damage": 12646160,
+              "damage": 10659099,
               "winRound": 4,
-              "wipes": 0
+              "wipes": 0.04
+            }
+          }
+        },
+        {
+          "popular": false,
+          "damage": 10809087,
+          "error": 188347,
+          "bonus": 23.35,
+          "winRound": 4,
+          "winShare": 1,
+          "wipes": 0.23,
+          "hpLost": 9155,
+          "partyHp": 6485,
+          "support": [
+            {
+              "id": "the-winter-queen",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "かしこさアップ４",
+                "HPアップ４"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-life",
+              "accessoryTraits": [
+                "自動HP回復",
+                "くじけぬ心"
+              ],
+              "off": []
+            },
+            {
+              "id": "gracos",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "全体回復",
+                "HPアップ４"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-life",
+              "accessoryTraits": [
+                "自動HP回復",
+                "くじけぬ心"
+              ],
+              "off": [
+                "スクルト",
+                "フバーハ"
+              ]
+            },
+            {
+              "id": "demon-at-arms",
+              "size": "S",
+              "innate": false,
+              "skills": [
+                "超回復SP",
+                "神秘",
+                "HPアップ４"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-life",
+              "accessoryTraits": [
+                "自動HP回復",
+                "くじけぬ心"
+              ],
+              "off": [
+                "セイハーバ"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "metal-slime-knight",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "超回復SP",
+              "てつじん",
+              "HPアップ４"
+            ],
+            "personality": "Professional",
+            "accessory": "crown-of-life",
+            "accessoryTraits": [
+              "自動HP回復",
+              "くじけぬ心"
+            ],
+            "off": [
+              "スクルト",
+              "セイハーバ"
+            ]
+          },
+          "attackerRole": "Support",
+          "group": "Snappy support",
+          "snappyRoom": {
+            "trooper": true,
+            "parties": [
+              "https://x.com/mayudanukin/status/2129823327288230319",
+              "seen-snappy-3"
+            ],
+            "regular": [
+              "uberkilling-machine",
+              "corvus",
+              "tyrannoceratops"
+            ],
+            "cutsOn": {
+              "damage": 10647363,
+              "winRound": 5,
+              "wipes": 0.06
             }
           }
         }

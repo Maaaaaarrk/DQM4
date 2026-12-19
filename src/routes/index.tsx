@@ -64,7 +64,7 @@ const GUIDES = [
   },
   {
     to: "/joint",
-    search: { family: "unknown" },
+    search: {},
     kicker: "Online",
     title: "Joint battle online",
     body: "Online joint battle teams. Challenge Battles: a large Attacker matched to the boss's family, with its supports. Farming Battles: three supports and one Magic Burst on the first round.",

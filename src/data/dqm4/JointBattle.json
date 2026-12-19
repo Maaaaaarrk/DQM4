@@ -16802,14 +16802,14 @@
         },
         {
           "popular": false,
-          "damage": 14873064,
-          "error": 213056,
-          "bonus": 21.48,
+          "damage": 15038799,
+          "error": 263530,
+          "bonus": 21.4,
           "winRound": 4,
           "winShare": 1,
-          "wipes": 0.07,
-          "hpLost": 6127,
-          "partyHp": 4993,
+          "wipes": 0.01,
+          "hpLost": 6237,
+          "partyHp": 5143,
           "support": [
             {
               "id": "damniuni",
@@ -16821,7 +16821,10 @@
               ],
               "personality": "Professional",
               "accessory": "crown-of-life",
-              "accessoryTraits": [],
+              "accessoryTraits": [
+                "自動HP回復",
+                "くじけぬ心"
+              ],
               "off": [
                 "スカラ",
                 "セイハーバ",
@@ -16839,7 +16842,10 @@
               ],
               "personality": "Professional",
               "accessory": "crown-of-life",
-              "accessoryTraits": [],
+              "accessoryTraits": [
+                "自動HP回復",
+                "くじけぬ心"
+              ],
               "off": [
                 "スクルト",
                 "セイハーバ",
@@ -16857,7 +16863,10 @@
             ],
             "personality": "Professional",
             "accessory": "crown-of-life",
-            "accessoryTraits": [],
+            "accessoryTraits": [
+              "自動HP回復",
+              "くじけぬ心"
+            ],
             "off": [
               "スクルト"
             ]
@@ -16875,22 +16884,22 @@
               "tyrannoceratops"
             ],
             "cutsOn": {
-              "damage": 13314119,
-              "winRound": 5,
-              "wipes": 0.01
+              "damage": 13382170,
+              "winRound": 4,
+              "wipes": 0
             }
           }
         },
         {
           "popular": false,
-          "damage": 14325961,
-          "error": 191491,
-          "bonus": 21.38,
+          "damage": 14194640,
+          "error": 192508,
+          "bonus": 21.65,
           "winRound": 4,
           "winShare": 1,
-          "wipes": 0.07,
-          "hpLost": 5808,
-          "partyHp": 5126,
+          "wipes": 0.05,
+          "hpLost": 5935,
+          "partyHp": 5226,
           "support": [
             {
               "id": "ewwnicorn",
@@ -16902,7 +16911,10 @@
               ],
               "personality": "Professional",
               "accessory": "crown-of-life",
-              "accessoryTraits": [],
+              "accessoryTraits": [
+                "自動HP回復",
+                "くじけぬ心"
+              ],
               "off": [
                 "スクルト",
                 "フバーハ"
@@ -16918,7 +16930,10 @@
               ],
               "personality": "Professional",
               "accessory": "crown-of-life",
-              "accessoryTraits": [],
+              "accessoryTraits": [
+                "自動HP回復",
+                "くじけぬ心"
+              ],
               "off": [
                 "スクルト",
                 "セイハーバ",
@@ -16937,7 +16952,10 @@
             ],
             "personality": "Professional",
             "accessory": "crown-of-resilience",
-            "accessoryTraits": [],
+            "accessoryTraits": [
+              "自動HP回復",
+              "くじけぬ心"
+            ],
             "off": [
               "セイハーバ"
             ]
@@ -16955,22 +16973,22 @@
               "tyrannoceratops"
             ],
             "cutsOn": {
-              "damage": 12134872,
-              "winRound": 4,
+              "damage": 12112357,
+              "winRound": 5,
               "wipes": 0
             }
           }
         },
         {
           "popular": false,
-          "damage": 13415591,
-          "error": 168839,
-          "bonus": 21.83,
+          "damage": 13424483,
+          "error": 182117,
+          "bonus": 21.93,
           "winRound": 4,
           "winShare": 1,
-          "wipes": 0.06,
-          "hpLost": 4147,
-          "partyHp": 4998,
+          "wipes": 0.02,
+          "hpLost": 4221,
+          "partyHp": 5148,
           "support": [
             {
               "id": "ewwnicorn",
@@ -16982,7 +17000,10 @@
               ],
               "personality": "Professional",
               "accessory": "crown-of-life",
-              "accessoryTraits": [],
+              "accessoryTraits": [
+                "自動HP回復",
+                "くじけぬ心"
+              ],
               "off": [
                 "スカラ",
                 "セイハーバ",
@@ -17000,7 +17021,10 @@
               ],
               "personality": "Professional",
               "accessory": "crown-of-life",
-              "accessoryTraits": [],
+              "accessoryTraits": [
+                "自動HP回復",
+                "くじけぬ心"
+              ],
               "off": [
                 "スクルト",
                 "セイハーバ"
@@ -17017,7 +17041,10 @@
             ],
             "personality": "Professional",
             "accessory": "crown-of-life",
-            "accessoryTraits": [],
+            "accessoryTraits": [
+              "自動HP回復",
+              "くじけぬ心"
+            ],
             "off": [
               "セイハーバ"
             ]
@@ -17035,7 +17062,7 @@
               "tyrannoceratops"
             ],
             "cutsOn": {
-              "damage": 13259287,
+              "damage": 12646160,
               "winRound": 4,
               "wipes": 0
             }

@@ -54,6 +54,10 @@ type PvpTeam = {
   simple: number;
   /** Win rate with each opponent counted by how many matches it was met in. */
   weighted: number;
+  /** Weighted, counting only the most recent matches (recentMatches): a team not met in them counts 0. */
+  recent: number;
+  /** Matches it was met in among the most recent ones. */
+  recentSeen: number;
   members: PvpMember[];
 };
 type Pvp = {
@@ -61,6 +65,9 @@ type Pvp = {
   generated: string;
   matches: number;
   teams: number;
+  /** How many of the latest matches the recent weighted score counts, and the time of the first. */
+  recentMatches: number;
+  recentFrom: string | null;
   fullTeams: number;
   gearSearched: number;
   gearOptions: string[];
@@ -82,6 +89,12 @@ const pct = (value: number) => `${Math.round(value * 100)}%`;
 const LINK = "underline decoration-gold decoration-2 underline-offset-2 hover:decoration-chrome";
 
 type Scoring = "simple" | "weighted";
+type Window = "all" | "recent";
+/** A team's win rate under the scoring and match window (the window only changes the weighted score). */
+const scoreOf = (team: PvpTeam, scoring: Scoring, window: Window) =>
+  scoring === "simple" ? team.simple : window === "recent" ? team.recent : team.weighted;
+const scoreLabel = (scoring: Scoring, window: Window) =>
+  scoring === "simple" ? "simple" : window === "recent" ? `weighted, last ${num(PVP.recentMatches)}` : "weighted";
 type Filter = "all" | "selfless" | "plain";
 
 /** The family colors from styles.css, inline: a theme variable no class uses is not in the built CSS. */
@@ -279,10 +292,10 @@ function MemberDetail({ member, gearSeen }: { member: PvpMember; gearSeen: boole
   );
 }
 
-function TeamRow({ team, place, scoring }: { team: PvpTeam; place: number; scoring: Scoring }) {
+function TeamRow({ team, place, scoring, window }: { team: PvpTeam; place: number; scoring: Scoring; window: Window }) {
   const [open, setOpen] = useState(false);
-  const main = scoring === "simple" ? team.simple : team.weighted;
-  const other = scoring === "simple" ? team.weighted : team.simple;
+  const main = scoreOf(team, scoring, window);
+  const other = scoring === "simple" ? scoreOf(team, "weighted", window) : team.simple;
   return (
     <li
       className={cn(
@@ -304,10 +317,11 @@ function TeamRow({ team, place, scoring }: { team: PvpTeam; place: number; scori
         </span>
         <span className="col-span-2 flex flex-col gap-1 lg:col-span-1">
           {team.ours ? <span className="font-display text-base font-extrabold">Our team</span> : null}
-          <RateBar rate={main} label={scoring === "simple" ? "simple" : "weighted"} />
+          <RateBar rate={main} label={scoreLabel(scoring, window)} />
           <span className="text-[11px] font-bold text-muted">
             {scoring === "simple" ? "Weighted" : "Simple"} {pct(other)}
             {team.ours ? "" : ` · seen ${num(team.seen)} ${team.seen === 1 ? "time" : "times"}`}
+            {team.ours || window !== "recent" ? "" : `, ${num(team.recentSeen)} in the last ${num(PVP.recentMatches)}`}
             {team.full ? "" : " · gear not seen"} · {open ? "hide" : "show"} builds
           </span>
         </span>
@@ -396,12 +410,17 @@ const TOP = 25;
 function PvpGuide() {
   const [scoring, setScoring] = useState<Scoring>("weighted");
   const [filter, setFilter] = useState<Filter>("all");
+  const [matchWindow, setWindow] = useState<Window>("all");
   const ranked = useMemo(
     () =>
       [...PVP.list]
-        .sort((a, b) => (scoring === "simple" ? b.simple - a.simple || b.weighted - a.weighted : b.weighted - a.weighted || b.simple - a.simple))
+        .sort(
+          (a, b) =>
+            scoreOf(b, scoring, matchWindow) - scoreOf(a, scoring, matchWindow) ||
+            (scoring === "simple" ? scoreOf(b, "weighted", matchWindow) - scoreOf(a, "weighted", matchWindow) : b.simple - a.simple),
+        )
         .map((team, i) => ({ team, place: i + 1 })),
-    [scoring],
+    [scoring, matchWindow],
   );
   const shown = ranked.filter(({ team }) => (filter === "all" ? true : filter === "selfless" ? hasSelfless(team) : !hasSelfless(team)));
   const best = ranked[0].team;
@@ -462,7 +481,7 @@ function PvpGuide() {
             <Tile value={num(PVP.matches)} label="live ranked matches observed" />
             <Tile value={num(PVP.teams)} label="teams, ours included" />
             <Tile value={num(PVP.battles)} label="battles simulated" />
-            <Tile value={ours ? `#${ours.place}` : "—"} label={`our team, ${scoring} scoring`} />
+            <Tile value={ours ? `#${ours.place}` : "—"} label={`our team, ${scoreLabel(scoring, matchWindow)} scoring`} />
             <Tile
               wide
               value={
@@ -475,7 +494,7 @@ function PvpGuide() {
                   ))}
                 </span>
               }
-              label={`#1: ${pct(scoring === "simple" ? best.simple : best.weighted)} ${scoring} win rate`}
+              label={`#1: ${pct(scoreOf(best, scoring, matchWindow))} ${scoreLabel(scoring, matchWindow)} win rate`}
             />
           </div>
         </div>
@@ -488,8 +507,9 @@ function PvpGuide() {
             <p className="mt-1">
               <b className="font-extrabold">Simple</b> is the win rate against every other team, each counted once.{" "}
               <b className="font-extrabold">Weighted</b> counts each opponent by how often it was met in live matches, so a team
-              seen 5 times counts 5 and a team seen once counts 1, and our own team counts 10: it rewards beating what people actually run. Tap a team for
-              each monster's stats, skills, personality, accessory and traits.
+              seen 5 times counts 5 and a team seen once counts 1, and our own team counts 10: it rewards beating what people actually run.{" "}
+              {`Matches "Last ${num(PVP.recentMatches)}" weights each opponent by the latest ${num(PVP.recentMatches)} matches only${PVP.recentFrom ? ` (from ${PVP.recentFrom.slice(0, 10)})` : ""}, to follow what people run now: a team not met in them counts 0, so wins and losses against it don't move that score. Every team is still listed.`}{" "}
+              Tap a team for each monster's stats, skills, personality, accessory and traits.
             </p>
           </section>
 
@@ -503,6 +523,17 @@ function PvpGuide() {
                 { key: "simple", label: "Simple" },
               ]}
             />
+            {scoring === "weighted" ? (
+              <Choice
+                label="Matches"
+                value={matchWindow}
+                onChange={setWindow}
+                options={[
+                  { key: "all", label: "All", count: PVP.matches },
+                  { key: "recent", label: `Last ${num(PVP.recentMatches)}` },
+                ]}
+              />
+            ) : null}
             <Choice
               label="Teams"
               value={filter}
@@ -519,16 +550,16 @@ function PvpGuide() {
             {shown
               .filter(({ place }) => place <= TOP)
               .map(({ team, place }) => (
-                <TeamRow key={team.key ?? "ours"} team={team} place={place} scoring={scoring} />
+                <TeamRow key={team.key ?? "ours"} team={team} place={place} scoring={scoring} window={matchWindow} />
               ))}
             {ours && ours.place > TOP && shown.includes(ours) ? (
-              <TeamRow key="ours-pinned" team={ours.team} place={ours.place} scoring={scoring} />
+              <TeamRow key="ours-pinned" team={ours.team} place={ours.place} scoring={scoring} window={matchWindow} />
             ) : null}
           </ol>
 
           <section className="rounded-2xl border-2 border-gold/50 bg-parchment-deep/30 p-4">
             <h2 className="font-display text-2xl font-extrabold">Who keeps showing up</h2>
-            <p className="mb-3 text-sm text-muted">{`Appearances across the top ${TOP} teams, ${scoring} scoring.`}</p>
+            <p className="mb-3 text-sm text-muted">{`Appearances across the top ${TOP} teams, ${scoreLabel(scoring, matchWindow)} scoring.`}</p>
             <Bars rows={popular} />
           </section>
 
@@ -539,7 +570,7 @@ function PvpGuide() {
                 {shown
                   .filter(({ place }) => place > TOP)
                   .map(({ team, place }) => (
-                    <TeamRow key={team.key ?? "ours"} team={team} place={place} scoring={scoring} />
+                    <TeamRow key={team.key ?? "ours"} team={team} place={place} scoring={scoring} window={matchWindow} />
                   ))}
               </ol>
             </>

@@ -145,6 +145,31 @@ function WinBar({ share, tone }: { share: number; tone: "ours" | "theirs" }) {
   );
 }
 
+/** With "All" picked, our teams fold into one bar; it opens to each team's row. */
+function OursBar({ teams }: { teams: OurTeam[] }) {
+  const [open, setOpen] = useState(false);
+  const wins = teams.reduce((n, t) => n + t.wins, 0);
+  const losses = teams.reduce((n, t) => n + t.losses, 0);
+  return (
+    <>
+      <li>
+        <button
+          type="button"
+          aria-expanded={open}
+          onClick={() => setOpen((v) => !v)}
+          className="flex w-full flex-wrap items-center justify-between gap-2 rounded-2xl border-2 border-gold bg-parchment-deep/50 px-3 py-2.5 text-left"
+        >
+          <span className="font-display text-lg font-extrabold">Our teams ({num(teams.length)})</span>
+          <span className="text-xs font-bold text-muted">
+            {num(wins)}W {num(losses)}L · {open ? "hide" : "expand to see"}
+          </span>
+        </button>
+      </li>
+      {open ? teams.map((t) => <OurRow key={t.key} ours={t} />) : null}
+    </>
+  );
+}
+
 /** One of our own teams: its record and each member's build. */
 function OurRow({ ours }: { ours: OurTeam }) {
   const [open, setOpen] = useState(false);
@@ -389,7 +414,11 @@ function PvpSeen() {
             {num(shown.length)} of {num(total)} teams
           </p>
           <ol className="grid gap-2">
-            {!query.trim() ? ourRows.map((t) => <OurRow key={t.key} ours={t} />) : null}
+            {query.trim() ? null : ourTeam === "all" && ourRows.length > 1 ? (
+              <OursBar teams={ourRows} />
+            ) : (
+              ourRows.map((t) => <OurRow key={t.key} ours={t} />)
+            )}
             {shown.map(({ team, place }) => (
               <TeamRow key={team.species.join(",")} team={team} place={place} target={team.species.join(",") === targetTeam} />
             ))}

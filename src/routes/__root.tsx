@@ -1,5 +1,6 @@
 import { createRootRoute, HeadContent, Outlet, Scripts } from "@tanstack/react-router";
 import { AuthProvider } from "@/lib/auth/provider";
+import { PageViews, GOATCOUNTER_ENDPOINT, PAGE_VIEWS_ON } from "@/components/page-views";
 import { PreviewHostBridge } from "@/components/preview-host-bridge";
 import { publicAsset } from "@/lib/utils";
 import appCss from "../styles.css?url";
@@ -35,10 +36,12 @@ export const Route = createRootRoute({
       </head>
       <body>
         <PreviewHostBridge />
+        <PageViews />
         <AuthProvider>
           <Outlet />
         </AuthProvider>
         <Scripts />
+        {PAGE_VIEWS_ON ? <script data-goatcounter={GOATCOUNTER_ENDPOINT} async src="https://gc.zgo.at/count.js" /> : null}
       </body>
     </html>
   ),

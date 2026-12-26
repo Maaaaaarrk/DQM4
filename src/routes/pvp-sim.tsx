@@ -609,12 +609,14 @@ function PvpGuide() {
               <li>
                 <b className="font-extrabold">The game&apos;s own move choice.</b> Every monster picks its moves the way
                 the game&apos;s AI does, with its usage settings: ours as we set them, and each opponent favoring the moves
-                it was observed using. A monster seen only shielding casts only Selflessness.
+                it was observed using. An opponent whose settings weren&apos;t recorded plays its species&apos; usual
+                strategy where enough were recorded, such as Evil Sir Leopold set to disrupt, so it mostly stuns. A
+                monster seen only shielding casts only Selflessness.
               </li>
               <li>
-                <b className="font-extrabold">Selflessness takes every enemy hit.</b> Single-target and team-wide moves alike
-                go to the shield, which takes each hit at ×1.25. Crag moves such as Kacraggle go off at the start of the next
-                round and still reach everyone.
+                <b className="font-extrabold">Selflessness takes single-target hits.</b> Single-target moves and dances go
+                to the shield, which takes each hit at ×1.25. Other team-wide moves hit everyone, as seen in game. Crag moves
+                such as Kacraggle go off at the start of the next round and still reach everyone.
               </li>
               <li>
                 <b className="font-extrabold">Pinpoint Punch.</b> Selflessness covers it and it can be dodged. It only skips

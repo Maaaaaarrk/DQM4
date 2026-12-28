@@ -41,8 +41,15 @@ type SupportOption = {
   /** A Snappy Comeback team, scored next to two copies of the family's top regular team (regular: its species). */
   snappyMix?: { regular: string[]; own: number };
   /** A Snappy support party, scored with two Snappy Comeback teams (their source keys) and one top regular team;
-   *  cutsOn: the same party with its damage cuts left on. */
-  snappyRoom?: { trooper?: boolean; parties: string[]; regular: string[]; cutsOn: { damage: number; winRound: number | null; wipes: number } };
+   *  cutsOn: the same party with its damage cuts left on. pure: a party built on buffs, debuffs and heals only (damage
+   *  skills off), with its figures if our attacks add no Team Bonus; top: the best other support party under that rule. */
+  snappyRoom?: {
+    trooper?: boolean;
+    parties: string[];
+    regular: string[];
+    cutsOn: { damage: number; winRound: number | null; wipes: number };
+    pure?: { damage: number; winRound: number | null; bonus: number; top: number };
+  };
   damage: number;
   error: number;
   bonus: number;
@@ -647,6 +654,11 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
           {option.snappyRoom ? (
             <p className="mt-1 text-xs font-bold text-chrome">
               {`A support party for rooms with Snappy Comeback teams. It brings no Attacker: it heals, revives other parties with Kazing, and stays up (${option.wipes.toFixed(2)} wipes a battle). Set Kazing and Omniheal to high priority: it revives a fallen party at once, heals any party below about 30% HP, and spends its other turns on buffs and debuffs. Prezing and Kerplunk Dance stay off: a party that falls under Prezing comes back without its Snappy Comeback hits, and Kerplunk Dance knocks the caster out. Kabuff, Insulatle, Buffer Zone and the boss debuffs that cut his damage stay off too, so nothing softens the hits that knock the Snappy parties out. In the simulator they mostly fall to their own Frenzy critical hits, which ignore defence, so turning those on changes little: ${millions(option.snappyRoom.cutsOn.damage)}${option.snappyRoom.cutsOn.winRound ? `, winning in round ${option.snappyRoom.cutsOn.winRound}` : ""}.${option.snappyRoom.trooper ? " Four small monsters with Tactical Trooper (sometimes two actions; Tactical Commander is large only): more heals, revives, buffs and debuffs a round. Omniheal heals every party, so its heals also keep the Snappy parties up a little longer." : ""}`}
+            </p>
+          ) : null}
+          {option.snappyRoom?.pure ? (
+            <p className="mt-1 text-xs font-bold text-chrome">
+              {`Buffs, debuffs and heals only: its damage skills are turned off too, so it never attacks the boss. The simulator gives each attack that hits the boss Team Bonus points, fitted to real Robbin' 'Ood rooms though the game's tables give attacks none, and that is where the other support parties get their lead. If attacks don't add to the Team Bonus, this party comes out ahead: ${millions(option.snappyRoom.pure.damage)} (Team Bonus ×${option.snappyRoom.pure.bonus.toFixed(1)}${option.snappyRoom.pure.winRound ? `, winning in round ${option.snappyRoom.pure.winRound}` : ""}) against ${millions(option.snappyRoom.pure.top)} for the top support party.`}
             </p>
           ) : null}
           {option.snappyMix ? (

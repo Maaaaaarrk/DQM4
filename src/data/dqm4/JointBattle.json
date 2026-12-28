@@ -17201,6 +17201,138 @@
               "wipes": 0.02
             }
           }
+        },
+        {
+          "popular": false,
+          "damage": 12103605,
+          "error": 216682,
+          "bonus": 24.08,
+          "winRound": 5,
+          "winShare": 1,
+          "wipes": 0.17,
+          "hpLost": 12550,
+          "partyHp": 6439,
+          "support": [
+            {
+              "id": "gracos",
+              "size": "S",
+              "innate": false,
+              "skills": [
+                "超回復SP",
+                "わたぼう",
+                "ソーサラー"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-life",
+              "accessoryTraits": [
+                "自動HP回復",
+                "くじけぬ心"
+              ],
+              "off": [
+                "インテラ",
+                "ザバラ",
+                "ジゴデイン",
+                "スクルト",
+                "セイハーバ",
+                "メガザルダンス",
+                "メラミ"
+              ]
+            },
+            {
+              "id": "slaughtomaton",
+              "size": "S",
+              "innate": true,
+              "skills": [
+                "わたぼう",
+                "HPアップ４"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-life",
+              "accessoryTraits": [
+                "自動HP回復",
+                "くじけぬ心"
+              ],
+              "off": [
+                "かぶとわり",
+                "つなみ",
+                "はかいのひとみ",
+                "インテラ",
+                "ギガブレイク",
+                "スクルト",
+                "セイハーバ",
+                "ゾンビ斬り"
+              ]
+            },
+            {
+              "id": "demon-at-arms",
+              "size": "S",
+              "innate": false,
+              "skills": [
+                "超回復SP",
+                "わたぼう",
+                "HPアップ４"
+              ],
+              "personality": "Professional",
+              "accessory": "crown-of-life",
+              "accessoryTraits": [
+                "自動HP回復",
+                "くじけぬ心"
+              ],
+              "off": [
+                "インテラ",
+                "スクルト",
+                "セイハーバ",
+                "メガザルダンス"
+              ]
+            }
+          ],
+          "attacker": {
+            "id": "the-winter-queen",
+            "size": "S",
+            "innate": false,
+            "skills": [
+              "超回復SP",
+              "わたぼう",
+              "HPアップ４"
+            ],
+            "personality": "Professional",
+            "accessory": "crown-of-life",
+            "accessoryTraits": [
+              "自動HP回復",
+              "くじけぬ心"
+            ],
+            "off": [
+              "インテラ",
+              "スクルト",
+              "セイハーバ",
+              "メガザルダンス"
+            ]
+          },
+          "attackerRole": "Support",
+          "group": "Snappy support",
+          "snappyRoom": {
+            "trooper": true,
+            "parties": [
+              "https://x.com/mayudanukin/status/2129823327288230319",
+              "seen-snappy-3"
+            ],
+            "regular": [
+              "uberkilling-machine",
+              "corvus",
+              "tyrannoceratops"
+            ],
+            "cutsOn": {
+              "damage": 11970119,
+              "winRound": 5,
+              "wipes": 0.05
+            },
+            "pure": {
+              "damage": 10628146,
+              "winRound": 5,
+              "bonus": 21.78,
+              "top": 9887986
+            }
+          }
         }
       ],
       "code": true,

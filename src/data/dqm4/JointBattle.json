@@ -17204,14 +17204,14 @@
         },
         {
           "popular": false,
-          "damage": 12237618,
-          "error": 216273,
-          "bonus": 24.32,
+          "damage": 12445057,
+          "error": 216226,
+          "bonus": 24.34,
           "winRound": 5,
           "winShare": 1,
-          "wipes": 0.17,
-          "hpLost": 12283,
-          "partyHp": 6338,
+          "wipes": 0.12,
+          "hpLost": 12386,
+          "partyHp": 6463,
           "support": [
             {
               "id": "gracos",
@@ -17238,16 +17238,16 @@
                 "メラミ"
               ],
               "lineage": {
-                "target": "even",
+                "target": "hp+mp",
                 "values": {
-                  "hp": 6,
-                  "mp": 6,
-                  "attack": 6,
-                  "defence": 6,
-                  "agility": 6,
-                  "wisdom": 6
+                  "hp": 7,
+                  "mp": 9,
+                  "attack": 9,
+                  "defence": 5,
+                  "agility": 3,
+                  "wisdom": 3
                 },
-                "family": "Demon",
+                "family": "Gracos",
                 "tree": {
                   "parents": [
                     {
@@ -17255,7 +17255,7 @@
                       "id": "gracos"
                     },
                     {
-                      "family": "Slime"
+                      "family": "Dragon"
                     }
                   ],
                   "grandparents": [
@@ -17267,20 +17267,20 @@
                       "family": "???"
                     },
                     {
-                      "family": "Slime"
+                      "family": "Dragon"
                     },
                     {
-                      "family": "Beast"
+                      "family": "Undead"
                     }
                   ]
                 },
                 "stats": {
-                  "hp": 1397,
-                  "mp": 469,
-                  "attack": 614,
-                  "defence": 497,
-                  "agility": 458,
-                  "wisdom": 552
+                  "hp": 1414,
+                  "mp": 485,
+                  "attack": 638,
+                  "defence": 491,
+                  "agility": 440,
+                  "wisdom": 531
                 }
               }
             },
@@ -17309,16 +17309,16 @@
                 "ゾンビ斬り"
               ],
               "lineage": {
-                "target": "agility",
+                "target": "hp+mp",
                 "values": {
-                  "hp": 5,
+                  "hp": 7,
                   "mp": 6,
-                  "attack": 5,
-                  "defence": 7,
-                  "agility": 7,
+                  "attack": 7,
+                  "defence": 5,
+                  "agility": 5,
                   "wisdom": 6
                 },
-                "family": "Material",
+                "family": "Slaughtomaton",
                 "tree": {
                   "parents": [
                     {
@@ -17335,22 +17335,22 @@
                       "id": "slaughtomaton"
                     },
                     {
-                      "family": "Beast"
+                      "family": "???"
                     },
                     {
                       "family": "Undead"
                     },
                     {
-                      "family": "Nature"
+                      "family": "Dragon"
                     }
                   ]
                 },
                 "stats": {
-                  "hp": 1667,
+                  "hp": 1703,
                   "mp": 360,
-                  "attack": 625,
-                  "defence": 612,
-                  "agility": 385,
+                  "attack": 640,
+                  "defence": 597,
+                  "agility": 375,
                   "wisdom": 341
                 }
               }
@@ -17377,16 +17377,16 @@
                 "メガザルダンス"
               ],
               "lineage": {
-                "target": "agility",
+                "target": "hp+mp",
                 "values": {
-                  "hp": 6,
-                  "mp": 8,
-                  "attack": 2,
-                  "defence": 6,
-                  "agility": 10,
-                  "wisdom": 4
+                  "hp": 9,
+                  "mp": 9,
+                  "attack": 6,
+                  "defence": 3,
+                  "agility": 6,
+                  "wisdom": 3
                 },
-                "family": "Undead",
+                "family": "Demon-at-Arms",
                 "tree": {
                   "parents": [
                     {
@@ -17394,7 +17394,7 @@
                       "id": "demon-at-arms"
                     },
                     {
-                      "family": "Beast"
+                      "family": "Dragon"
                     }
                   ],
                   "grandparents": [
@@ -17403,23 +17403,23 @@
                       "id": "demon-at-arms"
                     },
                     {
-                      "family": "Nature"
+                      "family": "???"
+                    },
+                    {
+                      "family": "Dragon"
                     },
                     {
                       "family": "Beast"
-                    },
-                    {
-                      "family": "Slime"
                     }
                   ]
                 },
                 "stats": {
-                  "hp": 1578,
-                  "mp": 359,
-                  "attack": 550,
-                  "defence": 477,
-                  "agility": 405,
-                  "wisdom": 702
+                  "hp": 1614,
+                  "mp": 362,
+                  "attack": 572,
+                  "defence": 463,
+                  "agility": 391,
+                  "wisdom": 695
                 }
               }
             }
@@ -17446,16 +17446,16 @@
               "メガザルダンス"
             ],
             "lineage": {
-              "target": "agility",
+              "target": "hp+mp",
               "values": {
-                "hp": 5,
+                "hp": 7,
                 "mp": 6,
-                "attack": 5,
-                "defence": 7,
-                "agility": 7,
+                "attack": 7,
+                "defence": 5,
+                "agility": 5,
                 "wisdom": 6
               },
-              "family": "Material",
+              "family": "The Winter Queen",
               "tree": {
                 "parents": [
                   {
@@ -17472,22 +17472,22 @@
                     "id": "the-winter-queen"
                   },
                   {
-                    "family": "Beast"
+                    "family": "???"
                   },
                   {
                     "family": "Undead"
                   },
                   {
-                    "family": "Nature"
+                    "family": "Dragon"
                   }
                 ]
               },
               "stats": {
-                "hp": 1696,
+                "hp": 1732,
                 "mp": 351,
-                "attack": 520,
-                "defence": 405,
-                "agility": 365,
+                "attack": 533,
+                "defence": 394,
+                "agility": 356,
                 "wisdom": 595
               }
             }
@@ -17506,21 +17506,16 @@
               "tyrannoceratops"
             ],
             "cutsOn": {
-              "damage": 11694814,
+              "damage": 11620559,
               "winRound": 5,
-              "wipes": 0.05
+              "wipes": 0.03
             },
             "pure": {
-              "damage": 11026409,
+              "damage": 11133523,
               "winRound": 5,
-              "bonus": 22.01,
+              "bonus": 21.93,
               "top": 9887986
             }
-          },
-          "lineageDamage": {
-            "tuned": 12237618,
-            "even": 12096637,
-            "seeds": 150
           }
         }
       ],

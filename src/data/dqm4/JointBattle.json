@@ -16802,13 +16802,13 @@
         },
         {
           "popular": false,
-          "damage": 12704632,
-          "error": 256292,
-          "bonus": 23.19,
+          "damage": 12358360,
+          "error": 255943,
+          "bonus": 22.9,
           "winRound": 5,
           "winShare": 1,
-          "wipes": 0.21,
-          "hpLost": 6336,
+          "wipes": 0.23,
+          "hpLost": 6384,
           "partyHp": 3872,
           "support": [
             {
@@ -16830,7 +16830,53 @@
                 "スクルト",
                 "セイハーバ",
                 "メガザルダンス"
-              ]
+              ],
+              "lineage": {
+                "target": "hp+mp",
+                "values": {
+                  "hp": 7,
+                  "mp": 9,
+                  "attack": 6,
+                  "defence": 5,
+                  "agility": 6,
+                  "wisdom": 3
+                },
+                "family": "Gloomy Grublin",
+                "tree": {
+                  "parents": [
+                    {
+                      "family": "Beast",
+                      "id": "gloomygrublin"
+                    },
+                    {
+                      "family": "Dragon"
+                    }
+                  ],
+                  "grandparents": [
+                    {
+                      "family": "Beast",
+                      "id": "gloomygrublin"
+                    },
+                    {
+                      "family": "???"
+                    },
+                    {
+                      "family": "Dragon"
+                    },
+                    {
+                      "family": "Undead"
+                    }
+                  ]
+                },
+                "stats": {
+                  "hp": 1741,
+                  "mp": 411,
+                  "attack": 401,
+                  "defence": 379,
+                  "agility": 432,
+                  "wisdom": 439
+                }
+              }
             },
             {
               "id": "soda-fiend",
@@ -16846,7 +16892,53 @@
                 "自動HP回復",
                 "くじけぬ心"
               ],
-              "off": []
+              "off": [],
+              "lineage": {
+                "target": "hp+mp",
+                "values": {
+                  "hp": 7,
+                  "mp": 9,
+                  "attack": 9,
+                  "defence": 5,
+                  "agility": 3,
+                  "wisdom": 3
+                },
+                "family": "Soda Fiend",
+                "tree": {
+                  "parents": [
+                    {
+                      "family": "Demon",
+                      "id": "soda-fiend"
+                    },
+                    {
+                      "family": "Dragon"
+                    }
+                  ],
+                  "grandparents": [
+                    {
+                      "family": "Demon",
+                      "id": "soda-fiend"
+                    },
+                    {
+                      "family": "???"
+                    },
+                    {
+                      "family": "Dragon"
+                    },
+                    {
+                      "family": "Undead"
+                    }
+                  ]
+                },
+                "stats": {
+                  "hp": 301,
+                  "mp": 1,
+                  "attack": 1,
+                  "defence": 1,
+                  "agility": 1,
+                  "wisdom": 417
+                }
+              }
             }
           ],
           "attacker": {
@@ -16869,7 +16961,55 @@
               "セイハーバ",
               "フバーハ",
               "メガザルダンス"
-            ]
+            ],
+            "lineage": {
+              "target": "hp+mp",
+              "values": {
+                "hp": 7,
+                "mp": 9,
+                "attack": 9,
+                "defence": 5,
+                "agility": 3,
+                "wisdom": 3
+              },
+              "family": "Baleen Mage",
+              "tree": {
+                "parents": [
+                  {
+                    "family": "Dragon",
+                    "id": "cactolotl"
+                  },
+                  {
+                    "family": "Demon",
+                    "id": "old-man-of-the-sea"
+                  }
+                ],
+                "grandparents": [
+                  {
+                    "family": "Dragon",
+                    "id": "cactolotl"
+                  },
+                  {
+                    "family": "???"
+                  },
+                  {
+                    "family": "Demon",
+                    "id": "old-man-of-the-sea"
+                  },
+                  {
+                    "family": "Undead"
+                  }
+                ]
+              },
+              "stats": {
+                "hp": 1830,
+                "mp": 490,
+                "attack": 523,
+                "defence": 588,
+                "agility": 360,
+                "wisdom": 644
+              }
+            }
           },
           "attackerRole": "Support",
           "group": "Snappy support",
@@ -16884,21 +17024,21 @@
               "tyrannoceratops"
             ],
             "cutsOn": {
-              "damage": 13207746,
+              "damage": 13517187,
               "winRound": 5,
-              "wipes": 0.05
+              "wipes": 0.03
             }
           }
         },
         {
           "popular": false,
-          "damage": 11871303,
-          "error": 245120,
-          "bonus": 22.13,
+          "damage": 11817865,
+          "error": 237362,
+          "bonus": 21.88,
           "winRound": 5,
           "winShare": 1,
-          "wipes": 0.2,
-          "hpLost": 6447,
+          "wipes": 0.25,
+          "hpLost": 6511,
           "partyHp": 3764,
           "support": [
             {
@@ -16919,7 +17059,53 @@
               "off": [
                 "セイハーバ",
                 "メガザルダンス"
-              ]
+              ],
+              "lineage": {
+                "target": "hp+mp",
+                "values": {
+                  "hp": 7,
+                  "mp": 9,
+                  "attack": 6,
+                  "defence": 5,
+                  "agility": 6,
+                  "wisdom": 3
+                },
+                "family": "Gloomy Grublin",
+                "tree": {
+                  "parents": [
+                    {
+                      "family": "Beast",
+                      "id": "gloomygrublin"
+                    },
+                    {
+                      "family": "Dragon"
+                    }
+                  ],
+                  "grandparents": [
+                    {
+                      "family": "Beast",
+                      "id": "gloomygrublin"
+                    },
+                    {
+                      "family": "???"
+                    },
+                    {
+                      "family": "Dragon"
+                    },
+                    {
+                      "family": "Undead"
+                    }
+                  ]
+                },
+                "stats": {
+                  "hp": 1733,
+                  "mp": 411,
+                  "attack": 401,
+                  "defence": 339,
+                  "agility": 432,
+                  "wisdom": 439
+                }
+              }
             },
             {
               "id": "eggsoskeleton-man",
@@ -16941,7 +17127,53 @@
                 "セイハーバ",
                 "フバーハ",
                 "メガザルダンス"
-              ]
+              ],
+              "lineage": {
+                "target": "hp+mp",
+                "values": {
+                  "hp": 7,
+                  "mp": 6,
+                  "attack": 7,
+                  "defence": 5,
+                  "agility": 5,
+                  "wisdom": 6
+                },
+                "family": "Eggsoskeleton-Man",
+                "tree": {
+                  "parents": [
+                    {
+                      "family": "Material",
+                      "id": "eggsoskeleton-man"
+                    },
+                    {
+                      "family": "Undead"
+                    }
+                  ],
+                  "grandparents": [
+                    {
+                      "family": "Material",
+                      "id": "eggsoskeleton-man"
+                    },
+                    {
+                      "family": "???"
+                    },
+                    {
+                      "family": "Undead"
+                    },
+                    {
+                      "family": "Dragon"
+                    }
+                  ]
+                },
+                "stats": {
+                  "hp": 301,
+                  "mp": 33,
+                  "attack": 1,
+                  "defence": 1,
+                  "agility": 1,
+                  "wisdom": 1
+                }
+              }
             }
           ],
           "attacker": {
@@ -16964,7 +17196,55 @@
               "セイハーバ",
               "フバーハ",
               "メガザルダンス"
-            ]
+            ],
+            "lineage": {
+              "target": "hp+mp",
+              "values": {
+                "hp": 7,
+                "mp": 9,
+                "attack": 9,
+                "defence": 5,
+                "agility": 3,
+                "wisdom": 3
+              },
+              "family": "Baleen Mage",
+              "tree": {
+                "parents": [
+                  {
+                    "family": "Dragon",
+                    "id": "cactolotl"
+                  },
+                  {
+                    "family": "Demon",
+                    "id": "old-man-of-the-sea"
+                  }
+                ],
+                "grandparents": [
+                  {
+                    "family": "Dragon",
+                    "id": "cactolotl"
+                  },
+                  {
+                    "family": "???"
+                  },
+                  {
+                    "family": "Demon",
+                    "id": "old-man-of-the-sea"
+                  },
+                  {
+                    "family": "Undead"
+                  }
+                ]
+              },
+              "stats": {
+                "hp": 1730,
+                "mp": 590,
+                "attack": 423,
+                "defence": 588,
+                "agility": 460,
+                "wisdom": 644
+              }
+            }
           },
           "attackerRole": "Support",
           "group": "Snappy support",
@@ -16979,22 +17259,22 @@
               "tyrannoceratops"
             ],
             "cutsOn": {
-              "damage": 13379802,
+              "damage": 13554211,
               "winRound": 5,
-              "wipes": 0
+              "wipes": 0.01
             }
           }
         },
         {
           "popular": false,
-          "damage": 13161251,
-          "error": 262473,
-          "bonus": 25.73,
+          "damage": 13086118,
+          "error": 275944,
+          "bonus": 25.52,
           "winRound": 4,
           "winShare": 1,
-          "wipes": 0.2,
-          "hpLost": 11539,
-          "partyHp": 6466,
+          "wipes": 0.23,
+          "hpLost": 11478,
+          "partyHp": 6532,
           "support": [
             {
               "id": "demon-at-arms",
@@ -17010,7 +17290,53 @@
                 "自動HP回復",
                 "くじけぬ心"
               ],
-              "off": []
+              "off": [],
+              "lineage": {
+                "target": "hp+mp",
+                "values": {
+                  "hp": 9,
+                  "mp": 9,
+                  "attack": 6,
+                  "defence": 3,
+                  "agility": 6,
+                  "wisdom": 3
+                },
+                "family": "Demon-at-Arms",
+                "tree": {
+                  "parents": [
+                    {
+                      "family": "Undead",
+                      "id": "demon-at-arms"
+                    },
+                    {
+                      "family": "Dragon"
+                    }
+                  ],
+                  "grandparents": [
+                    {
+                      "family": "Undead",
+                      "id": "demon-at-arms"
+                    },
+                    {
+                      "family": "???"
+                    },
+                    {
+                      "family": "Dragon"
+                    },
+                    {
+                      "family": "Beast"
+                    }
+                  ]
+                },
+                "stats": {
+                  "hp": 1614,
+                  "mp": 362,
+                  "attack": 620,
+                  "defence": 463,
+                  "agility": 591,
+                  "wisdom": 695
+                }
+              }
             },
             {
               "id": "metal-slime-knight",
@@ -17030,7 +17356,53 @@
               "off": [
                 "セイハーバ",
                 "メガザルダンス"
-              ]
+              ],
+              "lineage": {
+                "target": "hp+mp",
+                "values": {
+                  "hp": 9,
+                  "mp": 7,
+                  "attack": 5,
+                  "defence": 3,
+                  "agility": 7,
+                  "wisdom": 5
+                },
+                "family": "Metal Slime Knight",
+                "tree": {
+                  "parents": [
+                    {
+                      "family": "Slime",
+                      "id": "metal-slime-knight"
+                    },
+                    {
+                      "family": "Dragon"
+                    }
+                  ],
+                  "grandparents": [
+                    {
+                      "family": "Slime",
+                      "id": "metal-slime-knight"
+                    },
+                    {
+                      "family": "Beast"
+                    },
+                    {
+                      "family": "Dragon"
+                    },
+                    {
+                      "family": "Undead"
+                    }
+                  ]
+                },
+                "stats": {
+                  "hp": 1558,
+                  "mp": 277,
+                  "attack": 541,
+                  "defence": 601,
+                  "agility": 490,
+                  "wisdom": 367
+                }
+              }
             },
             {
               "id": "slaughtomaton",
@@ -17052,7 +17424,53 @@
                 "セイハーバ",
                 "フバーハ",
                 "メガザルダンス"
-              ]
+              ],
+              "lineage": {
+                "target": "hp+mp",
+                "values": {
+                  "hp": 7,
+                  "mp": 6,
+                  "attack": 7,
+                  "defence": 5,
+                  "agility": 5,
+                  "wisdom": 6
+                },
+                "family": "Slaughtomaton",
+                "tree": {
+                  "parents": [
+                    {
+                      "family": "Material",
+                      "id": "slaughtomaton"
+                    },
+                    {
+                      "family": "Undead"
+                    }
+                  ],
+                  "grandparents": [
+                    {
+                      "family": "Material",
+                      "id": "slaughtomaton"
+                    },
+                    {
+                      "family": "???"
+                    },
+                    {
+                      "family": "Undead"
+                    },
+                    {
+                      "family": "Dragon"
+                    }
+                  ]
+                },
+                "stats": {
+                  "hp": 1703,
+                  "mp": 392,
+                  "attack": 592,
+                  "defence": 597,
+                  "agility": 375,
+                  "wisdom": 341
+                }
+              }
             }
           ],
           "attacker": {
@@ -17073,7 +17491,53 @@
             "off": [
               "セイハーバ",
               "メガザルダンス"
-            ]
+            ],
+            "lineage": {
+              "target": "hp+mp",
+              "values": {
+                "hp": 9,
+                "mp": 9,
+                "attack": 6,
+                "defence": 3,
+                "agility": 6,
+                "wisdom": 3
+              },
+              "family": "Night Knight",
+              "tree": {
+                "parents": [
+                  {
+                    "family": "Undead",
+                    "id": "night-knight"
+                  },
+                  {
+                    "family": "Dragon"
+                  }
+                ],
+                "grandparents": [
+                  {
+                    "family": "Undead",
+                    "id": "night-knight"
+                  },
+                  {
+                    "family": "???"
+                  },
+                  {
+                    "family": "Dragon"
+                  },
+                  {
+                    "family": "Beast"
+                  }
+                ]
+              },
+              "stats": {
+                "hp": 1657,
+                "mp": 764,
+                "attack": 595,
+                "defence": 525,
+                "agility": 429,
+                "wisdom": 581
+              }
+            }
           },
           "attackerRole": "Support",
           "group": "Snappy support",
@@ -17089,7 +17553,7 @@
               "tyrannoceratops"
             ],
             "cutsOn": {
-              "damage": 13871685,
+              "damage": 13670904,
               "winRound": 5,
               "wipes": 0
             }
@@ -17097,14 +17561,14 @@
         },
         {
           "popular": false,
-          "damage": 11251285,
-          "error": 217573,
-          "bonus": 24.59,
+          "damage": 11582254,
+          "error": 214833,
+          "bonus": 24.99,
           "winRound": 5,
           "winShare": 1,
-          "wipes": 0.26,
-          "hpLost": 10757,
-          "partyHp": 6342,
+          "wipes": 0.19,
+          "hpLost": 10845,
+          "partyHp": 6399,
           "support": [
             {
               "id": "demon-at-arms",
@@ -17120,7 +17584,53 @@
                 "自動HP回復",
                 "くじけぬ心"
               ],
-              "off": []
+              "off": [],
+              "lineage": {
+                "target": "hp+mp",
+                "values": {
+                  "hp": 9,
+                  "mp": 9,
+                  "attack": 6,
+                  "defence": 3,
+                  "agility": 6,
+                  "wisdom": 3
+                },
+                "family": "Demon-at-Arms",
+                "tree": {
+                  "parents": [
+                    {
+                      "family": "Undead",
+                      "id": "demon-at-arms"
+                    },
+                    {
+                      "family": "Dragon"
+                    }
+                  ],
+                  "grandparents": [
+                    {
+                      "family": "Undead",
+                      "id": "demon-at-arms"
+                    },
+                    {
+                      "family": "???"
+                    },
+                    {
+                      "family": "Dragon"
+                    },
+                    {
+                      "family": "Beast"
+                    }
+                  ]
+                },
+                "stats": {
+                  "hp": 1614,
+                  "mp": 362,
+                  "attack": 620,
+                  "defence": 463,
+                  "agility": 591,
+                  "wisdom": 695
+                }
+              }
             },
             {
               "id": "metal-slime-knight",
@@ -17140,7 +17650,53 @@
               "off": [
                 "セイハーバ",
                 "メガザルダンス"
-              ]
+              ],
+              "lineage": {
+                "target": "hp+mp",
+                "values": {
+                  "hp": 9,
+                  "mp": 7,
+                  "attack": 5,
+                  "defence": 3,
+                  "agility": 7,
+                  "wisdom": 5
+                },
+                "family": "Metal Slime Knight",
+                "tree": {
+                  "parents": [
+                    {
+                      "family": "Slime",
+                      "id": "metal-slime-knight"
+                    },
+                    {
+                      "family": "Dragon"
+                    }
+                  ],
+                  "grandparents": [
+                    {
+                      "family": "Slime",
+                      "id": "metal-slime-knight"
+                    },
+                    {
+                      "family": "Beast"
+                    },
+                    {
+                      "family": "Dragon"
+                    },
+                    {
+                      "family": "Undead"
+                    }
+                  ]
+                },
+                "stats": {
+                  "hp": 1558,
+                  "mp": 277,
+                  "attack": 541,
+                  "defence": 601,
+                  "agility": 490,
+                  "wisdom": 367
+                }
+              }
             },
             {
               "id": "slaughtomaton",
@@ -17160,7 +17716,53 @@
               "off": [
                 "セイハーバ",
                 "メガザルダンス"
-              ]
+              ],
+              "lineage": {
+                "target": "hp+mp",
+                "values": {
+                  "hp": 7,
+                  "mp": 6,
+                  "attack": 7,
+                  "defence": 5,
+                  "agility": 5,
+                  "wisdom": 6
+                },
+                "family": "Slaughtomaton",
+                "tree": {
+                  "parents": [
+                    {
+                      "family": "Material",
+                      "id": "slaughtomaton"
+                    },
+                    {
+                      "family": "Undead"
+                    }
+                  ],
+                  "grandparents": [
+                    {
+                      "family": "Material",
+                      "id": "slaughtomaton"
+                    },
+                    {
+                      "family": "???"
+                    },
+                    {
+                      "family": "Undead"
+                    },
+                    {
+                      "family": "Dragon"
+                    }
+                  ]
+                },
+                "stats": {
+                  "hp": 1703,
+                  "mp": 360,
+                  "attack": 592,
+                  "defence": 597,
+                  "agility": 375,
+                  "wisdom": 341
+                }
+              }
             }
           ],
           "attacker": {
@@ -17180,7 +17782,53 @@
             "off": [
               "セイハーバ",
               "メガザルダンス"
-            ]
+            ],
+            "lineage": {
+              "target": "hp+mp",
+              "values": {
+                "hp": 9,
+                "mp": 9,
+                "attack": 6,
+                "defence": 3,
+                "agility": 6,
+                "wisdom": 3
+              },
+              "family": "Bone Baron",
+              "tree": {
+                "parents": [
+                  {
+                    "family": "Undead",
+                    "id": "bone-baron"
+                  },
+                  {
+                    "family": "Dragon"
+                  }
+                ],
+                "grandparents": [
+                  {
+                    "family": "Undead",
+                    "id": "bone-baron"
+                  },
+                  {
+                    "family": "???"
+                  },
+                  {
+                    "family": "Dragon"
+                  },
+                  {
+                    "family": "Beast"
+                  }
+                ]
+              },
+              "stats": {
+                "hp": 1524,
+                "mp": 382,
+                "attack": 534,
+                "defence": 491,
+                "agility": 498,
+                "wisdom": 600
+              }
+            }
           },
           "attackerRole": "Support",
           "group": "Snappy support",
@@ -17196,9 +17844,9 @@
               "tyrannoceratops"
             ],
             "cutsOn": {
-              "damage": 12012065,
+              "damage": 11780848,
               "winRound": 4,
-              "wipes": 0.02
+              "wipes": 0.01
             }
           }
         },
@@ -17514,7 +18162,7 @@
               "damage": 11133523,
               "winRound": 5,
               "bonus": 21.93,
-              "top": 9887986
+              "top": 9845725
             }
           }
         }

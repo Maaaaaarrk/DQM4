@@ -17204,14 +17204,14 @@
         },
         {
           "popular": false,
-          "damage": 12103605,
-          "error": 216682,
-          "bonus": 24.08,
+          "damage": 12237618,
+          "error": 216273,
+          "bonus": 24.32,
           "winRound": 5,
           "winShare": 1,
           "wipes": 0.17,
-          "hpLost": 12550,
-          "partyHp": 6439,
+          "hpLost": 12283,
+          "partyHp": 6338,
           "support": [
             {
               "id": "gracos",
@@ -17236,7 +17236,53 @@
                 "セイハーバ",
                 "メガザルダンス",
                 "メラミ"
-              ]
+              ],
+              "lineage": {
+                "target": "even",
+                "values": {
+                  "hp": 6,
+                  "mp": 6,
+                  "attack": 6,
+                  "defence": 6,
+                  "agility": 6,
+                  "wisdom": 6
+                },
+                "family": "Demon",
+                "tree": {
+                  "parents": [
+                    {
+                      "family": "Demon",
+                      "id": "gracos"
+                    },
+                    {
+                      "family": "Slime"
+                    }
+                  ],
+                  "grandparents": [
+                    {
+                      "family": "Demon",
+                      "id": "gracos"
+                    },
+                    {
+                      "family": "???"
+                    },
+                    {
+                      "family": "Slime"
+                    },
+                    {
+                      "family": "Beast"
+                    }
+                  ]
+                },
+                "stats": {
+                  "hp": 1397,
+                  "mp": 469,
+                  "attack": 614,
+                  "defence": 497,
+                  "agility": 458,
+                  "wisdom": 552
+                }
+              }
             },
             {
               "id": "slaughtomaton",
@@ -17261,7 +17307,53 @@
                 "スクルト",
                 "セイハーバ",
                 "ゾンビ斬り"
-              ]
+              ],
+              "lineage": {
+                "target": "agility",
+                "values": {
+                  "hp": 5,
+                  "mp": 6,
+                  "attack": 5,
+                  "defence": 7,
+                  "agility": 7,
+                  "wisdom": 6
+                },
+                "family": "Material",
+                "tree": {
+                  "parents": [
+                    {
+                      "family": "Material",
+                      "id": "slaughtomaton"
+                    },
+                    {
+                      "family": "Undead"
+                    }
+                  ],
+                  "grandparents": [
+                    {
+                      "family": "Material",
+                      "id": "slaughtomaton"
+                    },
+                    {
+                      "family": "Beast"
+                    },
+                    {
+                      "family": "Undead"
+                    },
+                    {
+                      "family": "Nature"
+                    }
+                  ]
+                },
+                "stats": {
+                  "hp": 1667,
+                  "mp": 360,
+                  "attack": 625,
+                  "defence": 612,
+                  "agility": 385,
+                  "wisdom": 341
+                }
+              }
             },
             {
               "id": "demon-at-arms",
@@ -17283,7 +17375,53 @@
                 "スクルト",
                 "セイハーバ",
                 "メガザルダンス"
-              ]
+              ],
+              "lineage": {
+                "target": "agility",
+                "values": {
+                  "hp": 6,
+                  "mp": 8,
+                  "attack": 2,
+                  "defence": 6,
+                  "agility": 10,
+                  "wisdom": 4
+                },
+                "family": "Undead",
+                "tree": {
+                  "parents": [
+                    {
+                      "family": "Undead",
+                      "id": "demon-at-arms"
+                    },
+                    {
+                      "family": "Beast"
+                    }
+                  ],
+                  "grandparents": [
+                    {
+                      "family": "Undead",
+                      "id": "demon-at-arms"
+                    },
+                    {
+                      "family": "Nature"
+                    },
+                    {
+                      "family": "Beast"
+                    },
+                    {
+                      "family": "Slime"
+                    }
+                  ]
+                },
+                "stats": {
+                  "hp": 1578,
+                  "mp": 359,
+                  "attack": 550,
+                  "defence": 477,
+                  "agility": 405,
+                  "wisdom": 702
+                }
+              }
             }
           ],
           "attacker": {
@@ -17306,7 +17444,53 @@
               "スクルト",
               "セイハーバ",
               "メガザルダンス"
-            ]
+            ],
+            "lineage": {
+              "target": "agility",
+              "values": {
+                "hp": 5,
+                "mp": 6,
+                "attack": 5,
+                "defence": 7,
+                "agility": 7,
+                "wisdom": 6
+              },
+              "family": "Material",
+              "tree": {
+                "parents": [
+                  {
+                    "family": "Material",
+                    "id": "the-winter-queen"
+                  },
+                  {
+                    "family": "Undead"
+                  }
+                ],
+                "grandparents": [
+                  {
+                    "family": "Material",
+                    "id": "the-winter-queen"
+                  },
+                  {
+                    "family": "Beast"
+                  },
+                  {
+                    "family": "Undead"
+                  },
+                  {
+                    "family": "Nature"
+                  }
+                ]
+              },
+              "stats": {
+                "hp": 1696,
+                "mp": 351,
+                "attack": 520,
+                "defence": 405,
+                "agility": 365,
+                "wisdom": 595
+              }
+            }
           },
           "attackerRole": "Support",
           "group": "Snappy support",
@@ -17322,16 +17506,21 @@
               "tyrannoceratops"
             ],
             "cutsOn": {
-              "damage": 11970119,
+              "damage": 11694814,
               "winRound": 5,
               "wipes": 0.05
             },
             "pure": {
-              "damage": 10628146,
+              "damage": 11026409,
               "winRound": 5,
-              "bonus": 21.78,
+              "bonus": 22.01,
               "top": 9887986
             }
+          },
+          "lineageDamage": {
+            "tuned": 12237618,
+            "even": 12096637,
+            "seeds": 150
           }
         }
       ],

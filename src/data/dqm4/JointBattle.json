@@ -16802,13 +16802,13 @@
         },
         {
           "popular": false,
-          "damage": 12358360,
-          "error": 255943,
-          "bonus": 22.9,
+          "damage": 12907127,
+          "error": 254995,
+          "bonus": 23.27,
           "winRound": 5,
           "winShare": 1,
-          "wipes": 0.23,
-          "hpLost": 6384,
+          "wipes": 0.29,
+          "hpLost": 6708,
           "partyHp": 3872,
           "support": [
             {
@@ -16820,7 +16820,7 @@
                 "ガーディアン",
                 "HPアップ４"
               ],
-              "personality": "Professional",
+              "personality": "Visionary",
               "accessory": "crown-of-life",
               "accessoryTraits": [
                 "自動HP回復",
@@ -16870,9 +16870,9 @@
                 },
                 "stats": {
                   "hp": 1741,
-                  "mp": 411,
-                  "attack": 401,
-                  "defence": 379,
+                  "mp": 611,
+                  "attack": 301,
+                  "defence": 279,
                   "agility": 432,
                   "wisdom": 439
                 }
@@ -16886,7 +16886,7 @@
                 "かしこさアップ４",
                 "HPアップ４"
               ],
-              "personality": "Professional",
+              "personality": "Visionary",
               "accessory": "crown-of-life",
               "accessoryTraits": [
                 "自動HP回復",
@@ -16932,7 +16932,7 @@
                 },
                 "stats": {
                   "hp": 301,
-                  "mp": 1,
+                  "mp": 201,
                   "attack": 1,
                   "defence": 1,
                   "agility": 1,
@@ -16949,7 +16949,7 @@
               "超回復SP",
               "HPアップ４"
             ],
-            "personality": "Professional",
+            "personality": "Visionary",
             "accessory": "crown-of-life",
             "accessoryTraits": [
               "自動HP回復",
@@ -17003,9 +17003,9 @@
               },
               "stats": {
                 "hp": 1830,
-                "mp": 490,
-                "attack": 523,
-                "defence": 588,
+                "mp": 690,
+                "attack": 423,
+                "defence": 488,
                 "agility": 360,
                 "wisdom": 644
               }
@@ -17024,22 +17024,22 @@
               "tyrannoceratops"
             ],
             "cutsOn": {
-              "damage": 13517187,
+              "damage": 13623332,
               "winRound": 5,
-              "wipes": 0.03
+              "wipes": 0.04
             }
           }
         },
         {
           "popular": false,
-          "damage": 11817865,
-          "error": 237362,
-          "bonus": 21.88,
+          "damage": 12065778,
+          "error": 220207,
+          "bonus": 22.06,
           "winRound": 5,
           "winShare": 1,
-          "wipes": 0.25,
-          "hpLost": 6511,
-          "partyHp": 3764,
+          "wipes": 0.21,
+          "hpLost": 6452,
+          "partyHp": 3864,
           "support": [
             {
               "id": "gloomygrublin",
@@ -17050,7 +17050,7 @@
                 "神秘",
                 "HPアップ４"
               ],
-              "personality": "Professional",
+              "personality": "Visionary",
               "accessory": "crown-of-life",
               "accessoryTraits": [
                 "自動HP回復",
@@ -17099,9 +17099,9 @@
                 },
                 "stats": {
                   "hp": 1733,
-                  "mp": 411,
-                  "attack": 401,
-                  "defence": 339,
+                  "mp": 611,
+                  "attack": 301,
+                  "defence": 239,
                   "agility": 432,
                   "wisdom": 439
                 }
@@ -17116,7 +17116,7 @@
                 "HPアップ４",
                 "全体回復"
               ],
-              "personality": "Professional",
+              "personality": "Visionary",
               "accessory": "crown-of-life",
               "accessoryTraits": [
                 "自動HP回復",
@@ -17167,7 +17167,7 @@
                 },
                 "stats": {
                   "hp": 301,
-                  "mp": 33,
+                  "mp": 233,
                   "attack": 1,
                   "defence": 1,
                   "agility": 1,
@@ -17184,7 +17184,7 @@
               "超回復SP",
               "HPアップ４"
             ],
-            "personality": "Go-Getter",
+            "personality": "Visionary",
             "accessory": "crown-of-life",
             "accessoryTraits": [
               "自動HP回復",
@@ -17237,11 +17237,11 @@
                 ]
               },
               "stats": {
-                "hp": 1730,
-                "mp": 590,
+                "hp": 1830,
+                "mp": 690,
                 "attack": 423,
-                "defence": 588,
-                "agility": 460,
+                "defence": 488,
+                "agility": 360,
                 "wisdom": 644
               }
             }
@@ -17259,7 +17259,7 @@
               "tyrannoceratops"
             ],
             "cutsOn": {
-              "damage": 13554211,
+              "damage": 13514685,
               "winRound": 5,
               "wipes": 0.01
             }
@@ -17267,13 +17267,13 @@
         },
         {
           "popular": false,
-          "damage": 13086118,
-          "error": 275944,
-          "bonus": 25.52,
+          "damage": 13462084,
+          "error": 261421,
+          "bonus": 25.55,
           "winRound": 4,
           "winShare": 1,
-          "wipes": 0.23,
-          "hpLost": 11478,
+          "wipes": 0.17,
+          "hpLost": 11499,
           "partyHp": 6532,
           "support": [
             {
@@ -17284,7 +17284,7 @@
                 "すばやさアップ４",
                 "HPアップ４"
               ],
-              "personality": "Professional",
+              "personality": "Visionary",
               "accessory": "crown-of-life",
               "accessoryTraits": [
                 "自動HP回復",
@@ -17330,9 +17330,9 @@
                 },
                 "stats": {
                   "hp": 1614,
-                  "mp": 362,
-                  "attack": 620,
-                  "defence": 463,
+                  "mp": 562,
+                  "attack": 520,
+                  "defence": 363,
                   "agility": 591,
                   "wisdom": 695
                 }
@@ -17347,7 +17347,7 @@
                 "神秘",
                 "HPアップ４"
               ],
-              "personality": "Professional",
+              "personality": "Visionary",
               "accessory": "crown-of-life",
               "accessoryTraits": [
                 "自動HP回復",
@@ -17396,9 +17396,9 @@
                 },
                 "stats": {
                   "hp": 1558,
-                  "mp": 277,
-                  "attack": 541,
-                  "defence": 601,
+                  "mp": 477,
+                  "attack": 441,
+                  "defence": 501,
                   "agility": 490,
                   "wisdom": 367
                 }
@@ -17413,7 +17413,7 @@
                 "全体回復",
                 "HPアップ４"
               ],
-              "personality": "Professional",
+              "personality": "Visionary",
               "accessory": "crown-of-life",
               "accessoryTraits": [
                 "自動HP回復",
@@ -17464,9 +17464,9 @@
                 },
                 "stats": {
                   "hp": 1703,
-                  "mp": 392,
-                  "attack": 592,
-                  "defence": 597,
+                  "mp": 592,
+                  "attack": 492,
+                  "defence": 497,
                   "agility": 375,
                   "wisdom": 341
                 }
@@ -17482,7 +17482,7 @@
               "HPアップ４",
               "MPアップ４"
             ],
-            "personality": "Professional",
+            "personality": "Visionary",
             "accessory": "crown-of-life",
             "accessoryTraits": [
               "自動HP回復",
@@ -17531,9 +17531,9 @@
               },
               "stats": {
                 "hp": 1657,
-                "mp": 764,
-                "attack": 595,
-                "defence": 525,
+                "mp": 964,
+                "attack": 495,
+                "defence": 425,
                 "agility": 429,
                 "wisdom": 581
               }
@@ -17553,21 +17553,21 @@
               "tyrannoceratops"
             ],
             "cutsOn": {
-              "damage": 13670904,
-              "winRound": 5,
+              "damage": 13451618,
+              "winRound": 4,
               "wipes": 0
             }
           }
         },
         {
           "popular": false,
-          "damage": 11582254,
-          "error": 214833,
-          "bonus": 24.99,
+          "damage": 12129726,
+          "error": 209876,
+          "bonus": 25.43,
           "winRound": 5,
           "winShare": 1,
-          "wipes": 0.19,
-          "hpLost": 10845,
+          "wipes": 0.17,
+          "hpLost": 11498,
           "partyHp": 6399,
           "support": [
             {
@@ -17578,7 +17578,7 @@
                 "すばやさアップ４",
                 "HPアップ４"
               ],
-              "personality": "Professional",
+              "personality": "Visionary",
               "accessory": "crown-of-life",
               "accessoryTraits": [
                 "自動HP回復",
@@ -17624,9 +17624,9 @@
                 },
                 "stats": {
                   "hp": 1614,
-                  "mp": 362,
-                  "attack": 620,
-                  "defence": 463,
+                  "mp": 562,
+                  "attack": 520,
+                  "defence": 363,
                   "agility": 591,
                   "wisdom": 695
                 }
@@ -17641,7 +17641,7 @@
                 "神秘",
                 "HPアップ４"
               ],
-              "personality": "Professional",
+              "personality": "Visionary",
               "accessory": "crown-of-life",
               "accessoryTraits": [
                 "自動HP回復",
@@ -17690,9 +17690,9 @@
                 },
                 "stats": {
                   "hp": 1558,
-                  "mp": 277,
-                  "attack": 541,
-                  "defence": 601,
+                  "mp": 477,
+                  "attack": 441,
+                  "defence": 501,
                   "agility": 490,
                   "wisdom": 367
                 }
@@ -17707,7 +17707,7 @@
                 "神秘",
                 "HPアップ４"
               ],
-              "personality": "Professional",
+              "personality": "Visionary",
               "accessory": "crown-of-life",
               "accessoryTraits": [
                 "自動HP回復",
@@ -17756,9 +17756,9 @@
                 },
                 "stats": {
                   "hp": 1703,
-                  "mp": 360,
-                  "attack": 592,
-                  "defence": 597,
+                  "mp": 560,
+                  "attack": 492,
+                  "defence": 497,
                   "agility": 375,
                   "wisdom": 341
                 }
@@ -17773,7 +17773,7 @@
               "超回復SP",
               "HPアップ４"
             ],
-            "personality": "Professional",
+            "personality": "Visionary",
             "accessory": "crown-of-wisdom",
             "accessoryTraits": [
               "自動HP回復",
@@ -17822,9 +17822,9 @@
               },
               "stats": {
                 "hp": 1524,
-                "mp": 382,
-                "attack": 534,
-                "defence": 491,
+                "mp": 582,
+                "attack": 434,
+                "defence": 391,
                 "agility": 498,
                 "wisdom": 600
               }
@@ -17844,21 +17844,21 @@
               "tyrannoceratops"
             ],
             "cutsOn": {
-              "damage": 11780848,
-              "winRound": 4,
+              "damage": 12341918,
+              "winRound": 5,
               "wipes": 0.01
             }
           }
         },
         {
           "popular": false,
-          "damage": 12445057,
-          "error": 216226,
-          "bonus": 24.34,
+          "damage": 12585419,
+          "error": 223376,
+          "bonus": 24.53,
           "winRound": 5,
           "winShare": 1,
           "wipes": 0.12,
-          "hpLost": 12386,
+          "hpLost": 12848,
           "partyHp": 6463,
           "support": [
             {
@@ -17870,7 +17870,7 @@
                 "わたぼう",
                 "ソーサラー"
               ],
-              "personality": "Professional",
+              "personality": "Visionary",
               "accessory": "crown-of-life",
               "accessoryTraits": [
                 "自動HP回復",
@@ -17924,9 +17924,9 @@
                 },
                 "stats": {
                   "hp": 1414,
-                  "mp": 485,
-                  "attack": 638,
-                  "defence": 491,
+                  "mp": 685,
+                  "attack": 538,
+                  "defence": 391,
                   "agility": 440,
                   "wisdom": 531
                 }
@@ -17940,7 +17940,7 @@
                 "わたぼう",
                 "HPアップ４"
               ],
-              "personality": "Professional",
+              "personality": "Visionary",
               "accessory": "crown-of-life",
               "accessoryTraits": [
                 "自動HP回復",
@@ -17995,9 +17995,9 @@
                 },
                 "stats": {
                   "hp": 1703,
-                  "mp": 360,
-                  "attack": 640,
-                  "defence": 597,
+                  "mp": 560,
+                  "attack": 540,
+                  "defence": 497,
                   "agility": 375,
                   "wisdom": 341
                 }
@@ -18012,7 +18012,7 @@
                 "わたぼう",
                 "HPアップ４"
               ],
-              "personality": "Professional",
+              "personality": "Visionary",
               "accessory": "crown-of-life",
               "accessoryTraits": [
                 "自動HP回復",
@@ -18063,9 +18063,9 @@
                 },
                 "stats": {
                   "hp": 1614,
-                  "mp": 362,
-                  "attack": 572,
-                  "defence": 463,
+                  "mp": 562,
+                  "attack": 472,
+                  "defence": 363,
                   "agility": 391,
                   "wisdom": 695
                 }
@@ -18081,7 +18081,7 @@
               "わたぼう",
               "HPアップ４"
             ],
-            "personality": "Professional",
+            "personality": "Visionary",
             "accessory": "crown-of-life",
             "accessoryTraits": [
               "自動HP回復",
@@ -18132,9 +18132,9 @@
               },
               "stats": {
                 "hp": 1732,
-                "mp": 351,
-                "attack": 533,
-                "defence": 394,
+                "mp": 551,
+                "attack": 433,
+                "defence": 294,
                 "agility": 356,
                 "wisdom": 595
               }
@@ -18154,15 +18154,15 @@
               "tyrannoceratops"
             ],
             "cutsOn": {
-              "damage": 11620559,
+              "damage": 11922531,
               "winRound": 5,
-              "wipes": 0.03
+              "wipes": 0.02
             },
             "pure": {
-              "damage": 11133523,
+              "damage": 10911313,
               "winRound": 5,
-              "bonus": 21.93,
-              "top": 9845725
+              "bonus": 21.96,
+              "top": 10005703
             }
           }
         }

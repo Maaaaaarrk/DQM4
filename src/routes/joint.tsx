@@ -727,7 +727,7 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
       {option.lineageDamage ? <LineageNote damage={option.lineageDamage} /> : null}
       {option.snappyRoom && !option.lineageDamage && [...option.support, option.attacker].every((m) => m.lineage) ? (
         <p className="text-xs font-bold text-chrome">
-          Lineages: the most HP + MP each member can be built with, so the party stays up and keeps casting. The figures above are simulated with them.
+          Lineages and personalities: the most HP + MP each member can be built with (Visionary adds 200 MP and lowers nothing), so the party stays up and keeps casting. The figures above are simulated with them.
         </p>
       ) : null}
       {SHOW_SWITCH ? <FlipTable option={option} /> : null}

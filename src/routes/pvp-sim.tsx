@@ -63,6 +63,8 @@ type PvpTeam = {
 type Pvp = {
   mode: "tournament";
   generated: string;
+  /** Our team's real ranked record with these monsters, and the highest rank it reached. */
+  ourReal?: { wins: number; losses: number; from: string; to: string; peak: string | null; peakAt: string | null; bestPoints: number } | null;
   matches: number;
   teams: number;
   /** How many of the latest matches the recent weighted score counts, and the time of the first. */
@@ -317,6 +319,11 @@ function TeamRow({ team, place, scoring, window }: { team: PvpTeam; place: numbe
         </span>
         <span className="col-span-2 flex flex-col gap-1 lg:col-span-1">
           {team.ours ? <span className="font-display text-base font-extrabold">Our team</span> : null}
+          {team.ours && PVP.ourReal ? (
+            <span className="text-[11px] font-bold">
+              {`Real ranked record ${num(PVP.ourReal.wins)}W ${num(PVP.ourReal.losses)}L (${pct(PVP.ourReal.wins / (PVP.ourReal.wins + PVP.ourReal.losses))})${PVP.ourReal.peak ? `, reached ${PVP.ourReal.peak}` : ""}`}
+            </span>
+          ) : null}
           <RateBar rate={main} label={scoreLabel(scoring, window)} />
           <span className="text-[11px] font-bold text-muted">
             {scoring === "simple" ? "Weighted" : "Simple"} {pct(other)}

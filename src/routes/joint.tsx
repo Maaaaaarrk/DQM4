@@ -38,8 +38,9 @@ type SupportOption = {
   source?: { label: string; url: string; seen?: boolean; swapped?: string };
   /** The last card's label when it isn't the family's bane Attacker (a player's build with another plan). */
   attackerRole?: string;
-  /** A Snappy Comeback team, scored next to two copies of the family's top regular team (regular: its species). */
-  snappyMix?: { regular: string[]; own: number };
+  /** The room every team is scored in: this team plus three typical partners (partners: each party's species, two
+   *  Snappy Comeback parties and one Michelos party); own: this team's share of the damage. */
+  room?: { partners: string[][]; own: number };
   /** A Snappy support party, scored with two Snappy Comeback teams (their source keys) and one top regular team;
    *  cutsOn: the same party with its damage cuts left on. pure: a party built on buffs, debuffs and heals only (damage
    *  skills off), with its figures if our attacks add no Team Bonus; top: the best other support party under that rule. */
@@ -53,7 +54,7 @@ type SupportOption = {
   damage: number;
   error: number;
   bonus: number;
-  /** The median round the room (four copies of the party) first deals the boss's full HP: the round it wins. Null:
+  /** The median round the room (this team and its three partners) first deals the boss's full HP: the round it wins. Null:
    *  under half the runs get there within the round limit. winShare: the share of runs that win at all. */
   winRound?: number | null;
   winShare?: number;
@@ -73,7 +74,7 @@ type SupportOption = {
   /** The lineage search's final: room damage with the picked lineages and with the most even ones (same seeds). */
   lineageDamage?: { tuned: number; even: number; seeds: number };
   /** The same team with the family's plain bane only on the Attacker's accessory, and on no accessory. */
-  banes?: Record<"attacker" | "none", { damage: number; error: number; bonus: number; winRound?: number | null; winShare?: number; flip: Flip }>;
+  banes?: Record<"attacker" | "none", { damage: number; own?: number; error: number; bonus: number; winRound?: number | null; winShare?: number; flip: Flip }>;
 };
 
 type Flip = { from: number | null; rows: { from: number | null; damage: number; bonus: number }[] };
@@ -81,7 +82,7 @@ type Flip = { from: number | null; rows: { from: number | null; damage: number; 
 /** Where the family's plain bane goes: every accessory (as searched), only the Attacker's, or none. */
 type BaneChoice = "two" | "attacker" | "none";
 
-/** When a room of four copies of this party beats the boss (his real HP): " · wins in round 5", or not within the limit. */
+/** When the room (this team and its three partners) beats the boss (his real HP): " · wins in round 5", or not within the limit. */
 function winText(option: SupportOption, short = false) {
   if (option.winShare == null) return "";
   if (option.winRound == null) return short ? " · no win in 10" : " · doesn't win within 10 rounds";
@@ -98,6 +99,7 @@ function withBanes(option: SupportOption, choice: BaneChoice, family: FamilyRow)
   return {
     ...option,
     damage: figures.damage,
+    ...(option.room && figures.own != null ? { room: { ...option.room, own: figures.own } } : {}),
     error: figures.error,
     bonus: figures.bonus,
     winRound: figures.winRound,
@@ -106,6 +108,11 @@ function withBanes(option: SupportOption, choice: BaneChoice, family: FamilyRow)
     support: option.support.map(strip),
     attacker: choice === "none" ? strip(option.attacker) : option.attacker,
   };
+}
+
+/** What the options are ranked by: the team's own damage in its room (the partners are the same for every team), else room damage. */
+function scoreOf(option: SupportOption) {
+  return option.room?.own ?? option.damage;
 }
 
 /** The family's plain bane (the Accessory Workshop trait), from its Über bane key. */
@@ -647,8 +654,8 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
           <p className="text-sm font-bold text-chrome">
             {option.snappyRoom
               ? `${millions(option.damage)}* room damage with two Snappy Comeback teams and one ${option.snappyRoom.regular.map((id) => monster(id).name).join(" + ")} party${winText(option)} · Team Bonus ×${option.bonus.toFixed(1)}`
-              : option.snappyMix
-                ? `${millions(option.damage)}* room damage, two copies of this team and two of the ${option.snappyMix.regular.map((id) => monster(id).name).join(" + ")} team (about ${millions(option.snappyMix.own)} from this party)${winText(option)} · Team Bonus ×${option.bonus.toFixed(1)}`
+              : option.room
+                ? `${millions(option.room.own)}* from this party, ${millions(option.damage)} room damage with two Snappy Comeback parties and a Michelos party${winText(option)} · Team Bonus ×${option.bonus.toFixed(1)}`
                 : `${millions(option.damage)}* room damage, all four parties (about ${millions(option.damage / 4)} from one party)${winText(option)} · Team Bonus ×${option.bonus.toFixed(1)}`}
           </p>
           {option.snappyRoom ? (
@@ -661,11 +668,7 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
               {`Buffs, debuffs and heals only: its damage skills are turned off too, so it never attacks the boss. The simulator gives each attack that hits the boss Team Bonus points, fitted to real Robbin' 'Ood rooms though the game's tables give attacks none, and that is where the other support parties get their lead. If attacks don't add to the Team Bonus, this party comes out ahead: ${millions(option.snappyRoom.pure.damage)} (Team Bonus ×${option.snappyRoom.pure.bonus.toFixed(1)}${option.snappyRoom.pure.winRound ? `, winning in round ${option.snappyRoom.pure.winRound}` : ""}) against ${millions(option.snappyRoom.pure.top)} for the top support party.`}
             </p>
           ) : null}
-          {option.snappyMix ? (
-            <p className="mt-1 text-xs font-bold text-chrome">
-              A room of four Snappy parties has no one to build the Team Bonus, so this team is scored next to two regular parties, as in real rooms.
-            </p>
-          ) : null}
+
           {SHOW_SWITCH && option.flip ? (
             <p className="mt-1 text-sm font-extrabold text-chrome">{`Support tactic: ${flipText(option.flip.from)}.`}</p>
           ) : null}
@@ -1160,7 +1163,7 @@ function JointBattle() {
   const shown = (row: FamilyRow, id: string, choice = bane) =>
     optionsFor(row, id)
       .map((option) => withBanes(option, row.options.every((o) => o.banes) ? choice : "two", row))
-      .sort((a, b) => b.damage - a.damage);
+      .sort((a, b) => scoreOf(b) - scoreOf(a));
   const fresh = (row: FamilyRow, attacker = defaultAttacker(row), choice = bane) => ({
     family: row.key,
     attacker,
@@ -1329,8 +1332,8 @@ function JointBattle() {
                           </span>
                           <span className="block text-xs font-bold opacity-80">
                             {role
-                              ? `${best?.group ? "Teams" : "Full teams"} · best ${best ? millions(best.damage) : "—"}`
-                              : `Rank ${row.rank} · best ${best ? millions(best.damage) : "—"}`}
+                              ? `${best?.group ? "Teams" : "Full teams"} · best ${best ? millions(scoreOf(best)) : "—"}`
+                              : `Rank ${row.rank} · best ${best ? millions(scoreOf(best)) : "—"}`}
                           </span>
                         </span>
                       </button>
@@ -1385,7 +1388,7 @@ function JointBattle() {
                         {option.banePair ? <BanePairTag /> : null}
                         {option.source ? <SourceTag /> : null}
                       </span>
-                      <span className="block text-xs font-bold opacity-80">{`${millions(option.damage)}* room damage${winText(option, true)}${option.source ? " · full team" : ""}`}</span>
+                      <span className="block text-xs font-bold opacity-80">{`${option.room ? `${millions(option.room.own)}* from this party` : `${millions(option.damage)}* room damage`}${winText(option, true)}${option.source ? " · full team" : ""}`}</span>
                     </span>
                   </button>
                 );
@@ -1485,7 +1488,7 @@ function JointBattle() {
           </section>
 
           <p className="rounded-2xl border-2 border-gold/40 bg-parchment-deep/40 p-4 text-xs leading-relaxed text-chrome">
-            {`These come from the battle simulator: a room of four copies of the party over ${DATA.rounds} rounds, ${DATA.seeds} runs each. `}
+            {`These come from the battle simulator, ${DATA.rounds} rounds, ${DATA.seeds} runs each, in a room like the real ones: the team, two Snappy Comeback parties (the two builds seen most in real rooms) and one Archeagle Michelos party. A room of four copies of one team built a Team Bonus several times higher than real rooms reach. The partners are the same for every team, so differences in room damage come from the team itself. `}
             {current.options.some((o) => o.winShare != null)
               ? "The boss refills when he falls so every team plays all 10 rounds; \"wins in round N\" is the median round the room first deals his full HP. A real room mixes different parties, so it wins sooner or later than that. "
               : ""}

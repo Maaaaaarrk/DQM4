@@ -131,7 +131,12 @@ type Searched = {
 };
 
 type FamilyRow = {
+  /** The challenge's key (a family key, or a gone boss's own key such as "robbin-ood"). */
   key: string;
+  /** The boss's monster family when the key isn't one ("unknown" is ???). */
+  family?: string;
+  /** A gone boss's note on how old its figures are. */
+  retiredNote?: string;
   searched?: Searched;
   label: string;
   /** Über bane trait key of the Attacker. */
@@ -156,12 +161,13 @@ type FamilyRow = {
 };
 
 const DATA = jointData as { rule: string; rounds: number; seeds: number; families: FamilyRow[] };
-/** Challenge bosses shown, the current one first: Malroth (???, from 2026-12-30), then The True Dragonlord (Dragon), who has left. */
-const SHOWN_FAMILIES = ["unknown", "dragon"];
+/** Challenge bosses shown, the current one first, then every boss that has left, newest first: Malroth (???, from
+ *  2026-12-30), The True Dragonlord (Dragon, 12-16 to 12-30), Robbin' 'Ood (???, until 12-16). */
+const SHOWN_FAMILIES = ["unknown", "dragon", "robbin-ood"];
 /** The online boss behind each family's stand-in, when known. */
-const BOSS_NAMES: Record<string, string> = { dragon: "The True Dragonlord", unknown: "Malroth" };
+const BOSS_NAMES: Record<string, string> = { unknown: "Malroth", dragon: "The True Dragonlord", "robbin-ood": "Robbin' 'Ood" };
 /** Challenge bosses no longer in the game: shown greyed, their teams kept for reference. */
-const RETIRED_BOSSES = new Set(["dragon"]);
+const RETIRED_BOSSES = new Set(["dragon", "robbin-ood"]);
 /** The online bosses' stats from observed battles (the simulator fights with these). Null stats: not captured yet. */
 const BOSS_INFO: Record<string, { id: string; level: number | null; stats: [string, number][] | null }> = {
   dragon: {
@@ -186,6 +192,18 @@ const BOSS_INFO: Record<string, { id: string; level: number | null; stats: [stri
       ["Def", 518],
       ["Agi", 347],
       ["Wis", 737],
+    ],
+  },
+  "robbin-ood": {
+    id: "robbin-ood",
+    level: 99,
+    stats: [
+      ["HP", 2329470],
+      ["MP", 9999],
+      ["Atk", 987],
+      ["Def", 480],
+      ["Agi", 528],
+      ["Wis", 366],
     ],
   },
 };
@@ -323,7 +341,8 @@ function plannerSearch(option: SupportOption) {
 
 /** The boss family's icon key: the page calls ??? "unknown" in its address. */
 function familyOf(row: FamilyRow): Family {
-  return (row.key === "unknown" ? "boss" : row.key) as Family;
+  const family = row.family ?? row.key;
+  return (family === "unknown" ? "boss" : family) as Family;
 }
 
 function millions(value: number) {
@@ -1233,7 +1252,9 @@ function JointBattle() {
                   ? current.code
                     ? "The True Dragonlord isn't in the game files, so the simulator uses his stats and resistances read from a battle and the five moves he was seen using (Super Black Light, Super Hellitosis, Super Flamesplitter, Super Scathing Comet, Super Hold Fire). His attacks hit every monster in each party: a room whose supports cast no breath barrier was wiped by round 3. "
                     : "The True Dragonlord isn't in the game files. His stats above were read from a battle, but these teams still fight the Dragon stand-in (the Category S arena boss with Dragon family resistances) until the Dragon family is simulated again with them. "
-                  : ""}
+                  : current.key === "robbin-ood"
+                    ? `Robbin' 'Ood isn't in the game files, so the simulator used his stats and the moves he was seen using (Super Flame Slash, Super Helm Splitter, Falcon Slash, Hatchet Man) from observed battles. His attacks on a party hit every monster in it. ${current.retiredNote ?? ""} `
+                    : ""}
               Compare the teams by damage, not by how much HP they lose.{" "}
               <strong className="font-extrabold">
                 Keep the supports on heals and buffs until the Team Bonus is high, then switch them to attacking.
@@ -1244,31 +1265,39 @@ function JointBattle() {
                 {`This family's boss also uses Massacre: once each time it is enraged at rage level ${current.bossRules.massacre.level} or higher, it hits every party for ${current.bossRules.massacre.damage.toLocaleString("en-US")} damage. That comes from observed battles, since the move isn't in the game files. Teams that fall to it sit out until they come back, and monsters with Snappy Comeback hit the boss back as they fall.`}
               </p>
             ) : null}
-            <h2 className="mt-3 font-display text-xs font-extrabold tracking-widest text-chrome/70">Boss</h2>
-            <div role="group" aria-label="Boss" className="mt-1.5 flex flex-wrap gap-1.5">
-              {FAMILIES.map((row) => {
-                const on = row.key === current.key;
-                const retired = RETIRED_BOSSES.has(row.key);
-                return (
-                  <button
-                    key={row.key}
-                    type="button"
-                    aria-pressed={on}
-                    onClick={() => pick(row.key)}
-                    title={retired ? "No longer in the game" : undefined}
-                    className={cn(
-                      "inline-flex min-h-11 items-center gap-2 rounded-lg border-2 px-3 font-display text-sm font-extrabold transition",
-                      on ? "border-chrome bg-chrome text-gold" : "border-chrome/40 bg-parchment text-chrome hover:border-chrome",
-                      retired && "opacity-60 grayscale",
-                    )}
-                  >
-                    <FamilyIcon family={familyOf(row)} size="sm" />
-                    {BOSS_NAMES[row.key] ?? row.label}
-                    {retired ? <span className="text-[10px] font-bold opacity-80">(gone)</span> : null}
-                  </button>
-                );
-              })}
-            </div>
+            {[
+              { title: "Challenge boss", rows: FAMILIES.filter((row) => !RETIRED_BOSSES.has(row.key)) },
+              { title: "Gone (teams kept for reference)", rows: FAMILIES.filter((row) => RETIRED_BOSSES.has(row.key)) },
+            ]
+              .filter((group) => group.rows.length)
+              .map((group) => (
+                <div key={group.title}>
+                  <h2 className="mt-3 font-display text-xs font-extrabold tracking-widest text-chrome/70">{group.title}</h2>
+                  <div role="group" aria-label={group.title} className="mt-1.5 flex flex-wrap gap-1.5">
+                    {group.rows.map((row) => {
+                      const on = row.key === current.key;
+                      const retired = RETIRED_BOSSES.has(row.key);
+                      return (
+                        <button
+                          key={row.key}
+                          type="button"
+                          aria-pressed={on}
+                          onClick={() => pick(row.key)}
+                          title={retired ? "No longer in the game" : undefined}
+                          className={cn(
+                            "inline-flex min-h-11 items-center gap-2 rounded-lg border-2 px-3 font-display text-sm font-extrabold transition",
+                            on ? "border-chrome bg-chrome text-gold" : "border-chrome/40 bg-parchment text-chrome hover:border-chrome",
+                            retired && !on && "opacity-60 grayscale",
+                          )}
+                        >
+                          <FamilyIcon family={familyOf(row)} size="sm" />
+                          {BOSS_NAMES[row.key] ?? row.label}
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              ))}
             <BossTile familyKey={current.key} />
             <h2 className="mt-3 font-display text-xs font-extrabold tracking-widest text-chrome/70">
               {`${TRAITS[plainBane(current)]?.name ?? "Bane"} on the accessories`}

@@ -83,6 +83,7 @@ const PVP = pvpData as unknown as Pvp;
 
 /** Linked from the PvP landing (/pvp), like the other PvP pages. */
 export const Route = createFileRoute("/pvp-sim")({
+  head: () => ({ meta: [{ title: "Top PvP teams · Synthline" }] }),
   component: PvpGuide,
 });
 

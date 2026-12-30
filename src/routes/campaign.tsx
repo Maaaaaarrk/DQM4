@@ -10,6 +10,7 @@ import { monster } from "@/lib/monsters";
 import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/campaign")({
+  head: () => ({ meta: [{ title: "Campaign path · Synthline" }] }),
   component: CampaignPage,
 });
 

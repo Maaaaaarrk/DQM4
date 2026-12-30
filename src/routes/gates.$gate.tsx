@@ -14,6 +14,7 @@ export const Route = createFileRoute("/gates/$gate")({
     if (!gate) throw notFound();
     return gate;
   },
+  head: ({ params }) => ({ meta: [{ title: `${gateById(params.gate)?.title ?? "Campaign gate"} · Synthline` }] }),
   component: GatePage,
 });
 

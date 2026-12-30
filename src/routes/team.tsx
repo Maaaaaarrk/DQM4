@@ -46,6 +46,7 @@ import { cn } from "@/lib/utils";
 import { MonsterName } from "@/components/monster-name";
 
 export const Route = createFileRoute("/team")({
+  head: () => ({ meta: [{ title: "Team planner · Synthline" }] }),
   validateSearch: (search: Record<string, unknown>) => ({
     main: typeof search.main === "string" ? search.main : "",
     reserve: typeof search.reserve === "string" ? search.reserve : "",

@@ -19,7 +19,10 @@ import {
 } from "@/lib/monsters";
 import { MonsterName } from "@/components/monster-name";
 
-export const Route = createFileRoute("/monsters")({ component: MonsterList });
+export const Route = createFileRoute("/monsters")({
+  head: () => ({ meta: [{ title: "Monster list · Synthline" }] }),
+  component: MonsterList,
+});
 
 function MonsterList() {
   const [query, setQuery] = useState("");

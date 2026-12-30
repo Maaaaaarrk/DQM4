@@ -57,6 +57,7 @@ const SEEN = seenData as unknown as Seen;
 
 /** Not linked from the home page, like the PvP list. */
 export const Route = createFileRoute("/pvp-seen")({
+  head: () => ({ meta: [{ title: "PvP teams seen · Synthline" }] }),
   /** team: a team's species ids, sorted, joined by "," (the PvP rank page links here): that row opens and scrolls into view. */
   validateSearch: (search: Record<string, unknown>): { team?: string } =>
     typeof search.team === "string" && search.team ? { team: search.team } : {},
@@ -127,6 +128,21 @@ function MemberSkills({ member }: { member: SeenMember }) {
         ))}
       </ul>
     </div>
+  );
+}
+
+/** A link to the PvP battle data page, filtered to one team's battles (their team, or ours). */
+function BattlesLink({ search, label }: { search: { team?: string; ours?: string }; label: string }) {
+  return (
+    <p className="mt-2">
+      <Link
+        to="/pvp-data"
+        search={search}
+        className="inline-block rounded-lg border-2 border-chrome/40 bg-parchment px-2.5 py-1 font-display text-xs font-extrabold text-chrome hover:border-chrome"
+      >
+        {label}
+      </Link>
+    </p>
   );
 }
 
@@ -210,6 +226,9 @@ function OurRow({ ours }: { ours: OurTeam }) {
         </p>
       ) : null}
       {open ? (
+        <BattlesLink search={{ ours: ours.key.split("#")[0] }} label="Battles with this team" />
+      ) : null}
+      {open ? (
         <div className="mt-2 grid gap-2 sm:grid-cols-2 xl:grid-cols-4">
           {ours.members.map((m, i) => (
             <div key={`${m.id}-${i}`} className="rounded-xl border-2 border-gold/40 bg-parchment/70 p-3 text-xs leading-relaxed">
@@ -278,6 +297,9 @@ function TeamRow({ team, place, target }: { team: SeenTeam; place: number; targe
           </span>
         </span>
       </button>
+      {open ? (
+        <BattlesLink search={{ team: [...team.species].sort((a, b) => a.localeCompare(b)).join(",") }} label="Battles against this team" />
+      ) : null}
       {open ? (
         <div className="mt-2 grid gap-2 sm:grid-cols-2 xl:grid-cols-4">
           {team.members.map((m, i) => (

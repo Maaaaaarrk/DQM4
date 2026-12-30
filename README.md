@@ -1,6 +1,6 @@
 # Synthline
 
-Unofficial synthesis guides for **Dragon Quest Monsters: The Dark Prince**.
+Unofficial synthesis guides for **Dragon Quest Monsters: The Withered World**.
 
 Scout. Synth. Repeat.
 

@@ -1,7 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { HubPage } from "@/components/hub-page";
 
-export const Route = createFileRoute("/monster-data")({ component: MonsterData });
+export const Route = createFileRoute("/monster-data")({
+  head: () => ({ meta: [{ title: "Monster data · Synthline" }] }),
+  component: MonsterData,
+});
 
 const LINKS = [
   {

@@ -11,7 +11,10 @@ import { loadFourMade, saveFourMade } from "@/lib/team-store";
 import { cn } from "@/lib/utils";
 import { MonsterName } from "@/components/monster-name";
 
-export const Route = createFileRoute("/four-way")({ component: FourWay });
+export const Route = createFileRoute("/four-way")({
+  head: () => ({ meta: [{ title: "Four-way synthesis · Synthline" }] }),
+  component: FourWay,
+});
 
 const FILTERS = [
   { key: "all", label: "All", ranks: null },

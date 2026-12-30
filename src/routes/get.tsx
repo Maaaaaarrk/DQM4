@@ -21,6 +21,7 @@ import {
 import { monsterLabel } from "@/lib/monster-label";
 
 export const Route = createFileRoute("/get")({
+  head: () => ({ meta: [{ title: "How to get a monster · Synthline" }] }),
   validateSearch: (search: Record<string, unknown>) => {
     const monster = typeof search.monster === "string" ? search.monster : "";
     return monster ? { monster } : {};

@@ -16,7 +16,7 @@ export const Route = createRootRoute({
       { name: "theme-color", content: "#3E250C" },
       {
         name: "description",
-        content: "Synthline guides for Dragon Quest Monsters: The Dark Prince synthesis.",
+        content: "Synthline guides for Dragon Quest Monsters: The Withered World synthesis.",
       },
     ],
     links: [

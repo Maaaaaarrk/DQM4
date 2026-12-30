@@ -316,6 +316,7 @@ type Mode = "challenge" | "farm";
 type ChallengeSearch = { family: string; mode?: Mode; attacker?: string; bane?: BaneChoice; show?: string };
 
 export const Route = createFileRoute("/joint")({
+  head: () => ({ meta: [{ title: "Joint battles · Synthline" }] }),
   // attacker, bane, and show (the ticked teams, 1-based as listed) make a picked comparison shareable as a link.
   validateSearch: (search: Record<string, unknown>): ChallengeSearch => {
     const requested = typeof search.family === "string" ? search.family : "";

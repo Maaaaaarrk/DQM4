@@ -7,6 +7,7 @@ import { SKILL_LIST, SKILLS, SPECIES, type SkillInfo } from "@/lib/monsters";
 import { MonsterName } from "@/components/monster-name";
 
 export const Route = createFileRoute("/skills")({
+  head: () => ({ meta: [{ title: "Skills · Synthline" }] }),
   validateSearch: (search: Record<string, unknown>) => {
     const requested = typeof search.skill === "string" ? search.skill : "";
     return { skill: requested };

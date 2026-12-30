@@ -4,6 +4,7 @@ import { SynthlineWordmark } from "@/components/synthline-wordmark";
 import { GATES } from "@/lib/gates";
 
 export const Route = createFileRoute("/gates/")({
+  head: () => ({ meta: [{ title: "Campaign gates · Synthline" }] }),
   component: GateIndex,
 });
 

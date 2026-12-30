@@ -16,6 +16,7 @@ const RANK = rankData as Rank;
 
 /** Not linked from the home page, like the other PvP pages. */
 export const Route = createFileRoute("/pvp-rank")({
+  head: () => ({ meta: [{ title: "PvP teams by rank · Synthline" }] }),
   component: PvpRank,
 });
 

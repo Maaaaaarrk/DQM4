@@ -30,6 +30,7 @@ import { MonsterName } from "@/components/monster-name";
 import { monsterLabel } from "@/lib/monster-label";
 
 export const Route = createFileRoute("/monster")({
+  head: () => ({ meta: [{ title: "Monster details · Synthline" }] }),
   validateSearch: (search: Record<string, unknown>) => {
     const requested = typeof search.monster === "string" ? search.monster : "slime";
     return { monster: requested };

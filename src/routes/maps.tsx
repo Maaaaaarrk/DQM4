@@ -17,6 +17,7 @@ const AREAS = new Set(SCOUT_POINTS.map((point) => point.area));
 const MAPS_WITH_SPAWNS = new Set(SCOUT_POINTS.map((point) => point.map));
 
 export const Route = createFileRoute("/maps")({
+  head: () => ({ meta: [{ title: "Maps · Synthline" }] }),
   validateSearch: (search: Record<string, unknown>) => {
     const map = typeof search.map === "string" ? search.map : "";
     const area = typeof search.area === "string" ? search.area : "";

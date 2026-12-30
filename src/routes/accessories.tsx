@@ -13,6 +13,7 @@ import {
 import { publicAsset } from "@/lib/utils";
 
 export const Route = createFileRoute("/accessories")({
+  head: () => ({ meta: [{ title: "Accessories · Synthline" }] }),
   validateSearch: (search: Record<string, unknown>) => {
     const requested = typeof search.item === "string" ? search.item : "";
     return { item: requested };

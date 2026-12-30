@@ -1,7 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { HubPage } from "@/components/hub-page";
 
-export const Route = createFileRoute("/campaign-guide")({ component: CampaignGuide });
+export const Route = createFileRoute("/campaign-guide")({
+  head: () => ({ meta: [{ title: "Campaign guide · Synthline" }] }),
+  component: CampaignGuide,
+});
 
 const LINKS = [
   {

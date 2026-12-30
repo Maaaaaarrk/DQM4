@@ -1,6 +1,6 @@
 # Synthline
 
-Public guide site for Dragon Quest Monsters: The Dark Prince synthesis. The product name is Synthline. Pushing `main` publishes [GitHub Pages](https://maaaaaarrk.github.io/DQM4/).
+Public guide site for Dragon Quest Monsters: The Withered World synthesis. The product name is Synthline. Pushing `main` publishes [GitHub Pages](https://maaaaaarrk.github.io/DQM4/).
 
 Read [README.md](README.md) for the guides and how to run the app.
 

@@ -6,8 +6,11 @@ import { SiteFooter } from "@/components/site-footer";
 import { SynthlineWordmark } from "@/components/synthline-wordmark";
 import { monster } from "@/lib/monsters";
 
-/** teams: each team seen at that leaderboard position, as its species ids (sorted, joined by ","), most seen first. */
-type Rank = { matches: number; ranks: { position: number; teams: string[] }[] };
+/**
+ * teams: each team seen at that leaderboard position, as its species ids (sorted, joined by ","), most seen first.
+ * ours: our own current team, at the position we hold.
+ */
+type Rank = { matches: number; ranks: { position: number; teams: string[]; ours?: string }[] };
 
 const RANK = rankData as Rank;
 
@@ -19,17 +22,22 @@ export const Route = createFileRoute("/pvp-rank")({
 const num = (value: number) => value.toLocaleString("en-US");
 
 /** A team's monster icons, linking to that team on the PvP seen page. */
-function TeamLink({ teamKey }: { teamKey: string }) {
+function TeamLink({ teamKey, ours }: { teamKey: string; ours?: boolean }) {
   const ids = teamKey.split(",");
-  const name = ids.map((id) => monster(id).name).join(" + ");
+  const name = `${ours ? "Our team: " : ""}${ids.map((id) => monster(id).name).join(" + ")}`;
   return (
     <Link
       to="/pvp-seen"
-      search={{ team: teamKey }}
+      search={ours ? {} : { team: teamKey }}
       title={name}
       aria-label={name}
-      className="flex items-center gap-0.5 rounded-lg border-2 border-gold/60 bg-parchment px-1.5 py-1 hover:border-chrome hover:bg-parchment-deep"
+      className={
+        ours
+          ? "flex items-center gap-0.5 rounded-lg border-2 border-emerald-600 bg-parchment px-1.5 py-1 hover:border-chrome hover:bg-parchment-deep"
+          : "flex items-center gap-0.5 rounded-lg border-2 border-gold/60 bg-parchment px-1.5 py-1 hover:border-chrome hover:bg-parchment-deep"
+      }
     >
+      {ours ? <span className="mr-1 font-display text-[11px] font-extrabold text-emerald-700">Us</span> : null}
       {ids.map((id, i) => (
         <MonsterSprite key={`${id}-${i}`} id={id} family={monster(id).family} size={36} alt="" />
       ))}
@@ -68,6 +76,7 @@ function PvpRank() {
             >
               <span className="text-center font-display text-xl font-extrabold text-rank">#{num(r.position)}</span>
               <span className="flex flex-wrap gap-1.5">
+                {r.ours ? <TeamLink teamKey={r.ours} ours /> : null}
                 {r.teams.map((key) => (
                   <TeamLink key={key} teamKey={key} />
                 ))}

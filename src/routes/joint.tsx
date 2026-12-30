@@ -35,7 +35,8 @@ type SupportOption = {
   popular: boolean;
   /** A team from outside the search (a player's build), tuned and simulated the same way as the searched ones. */
   /** swapped: the bane Attacker this copy replaced with the other one (same skills and gear). */
-  source?: { label: string; url: string; seen?: boolean; swapped?: string };
+  /** searched: built by a simulator search under set rules (not a player's build); note says which rules. */
+  source?: { label: string; url: string; seen?: boolean; swapped?: string; searched?: boolean; note?: string };
   /** The last card's label when it isn't the family's bane Attacker (a player's build with another plan). */
   attackerRole?: string;
   /** The room every team is scored in: this team plus three typical partners (partners: each party's species, two
@@ -614,10 +615,10 @@ function FlipTable({ option }: { option: SupportOption }) {
   );
 }
 
-function SourceTag() {
+function SourceTag({ searched }: { searched?: boolean }) {
   return (
     <span className="ml-1.5 inline-block rounded-md bg-focus px-1.5 py-0.5 align-middle font-display text-[11px] font-extrabold leading-none text-focus-fg">
-      Player's build
+      {searched ? "Simulator search" : "Player's build"}
     </span>
   );
 }
@@ -667,7 +668,7 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
           <h3 className="font-display text-xl font-extrabold text-chrome">
             <SupportName option={option} />
             {option.popular ? <PopularTag /> : null}
-            {option.source ? <SourceTag /> : null}
+            {option.source ? <SourceTag searched={option.source.searched} /> : null}
             {option.banePair ? <BanePairTag /> : null}
           </h3>
           <p className="text-sm font-bold text-chrome">
@@ -706,9 +707,11 @@ function OptionPanel({ option, place, family }: { option: SupportOption; place: 
               {option.source.swapped
                 ? `This copy puts Sugarstar Slime in the ${monster(option.source.swapped).name}'s place, with the same skills and gear. `
                 : null}
-              {option.source.seen || !option.source.url
-                ? "The skills and personalities are a real player's, from observed battles. Crowns and workshop traits weren't observed, so they were tuned in the simulator."
-                : "Personality, crowns, and workshop traits were not given, so they were tuned in the simulator the same way as the other teams."}
+              {option.source.searched
+                ? option.source.note ?? "Found by a simulator search."
+                : option.source.seen || !option.source.url
+                  ? "The skills and personalities are a real player's, from observed battles. Crowns and workshop traits weren't observed, so they were tuned in the simulator."
+                  : "Personality, crowns, and workshop traits were not given, so they were tuned in the simulator the same way as the other teams."}
             </p>
           ) : null}
           {option.banePair ? (
@@ -1415,7 +1418,7 @@ function JointBattle() {
                         <SupportName option={option} />
                         {option.popular ? <PopularTag /> : null}
                         {option.banePair ? <BanePairTag /> : null}
-                        {option.source ? <SourceTag /> : null}
+                        {option.source ? <SourceTag searched={option.source.searched} /> : null}
                       </span>
                       <span className="block text-xs font-bold opacity-80">{`${option.room ? `${millions(option.room.own)}* from this party` : `${millions(option.damage)}* room damage`}${winText(option, true)}${option.source ? " · full team" : ""}`}</span>
                     </span>

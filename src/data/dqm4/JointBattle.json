@@ -39,7 +39,9 @@
           "source": {
             "key": "snappy-search-1230",
             "label": "Snappy Comeback search vs Malroth (12-30): four Frenzy users, Kazing on the fourth, Bossesbane on all, Insomniac on one",
-            "seen": false
+            "seen": false,
+            "searched": true,
+            "note": "Found by the simulator's Snappy Comeback search against Malroth: one of each Small monster with Snappy Comeback; three on Attack Booster IV, Attack Booster III and a Frenzy talent, the fourth on a Kazing talent, a Frenzy talent and Attack Booster IV; only Frenzy and Kazing turned on; Bossesbane on every accessory, Insomniac on one and the best Frenzy-damage trait on the rest. Ranked by the party's own damage in a room like the real ones."
           },
           "damage": 6028443,
           "error": 93291,
@@ -63,6 +65,33 @@
                   "defence": 6,
                   "agility": 6,
                   "wisdom": 6
+                },
+                "family": "Demon",
+                "tree": {
+                  "parents": [
+                    {
+                      "family": "Demon",
+                      "id": "littledevil"
+                    },
+                    {
+                      "family": "Slime"
+                    }
+                  ],
+                  "grandparents": [
+                    {
+                      "family": "Demon",
+                      "id": "littledevil"
+                    },
+                    {
+                      "family": "???"
+                    },
+                    {
+                      "family": "Slime"
+                    },
+                    {
+                      "family": "Beast"
+                    }
+                  ]
                 }
               },
               "skills": [
@@ -99,6 +128,33 @@
                   "defence": 6,
                   "agility": 6,
                   "wisdom": 6
+                },
+                "family": "Undead",
+                "tree": {
+                  "parents": [
+                    {
+                      "family": "Undead",
+                      "id": "wight-prowler"
+                    },
+                    {
+                      "family": "Material"
+                    }
+                  ],
+                  "grandparents": [
+                    {
+                      "family": "Undead",
+                      "id": "wight-prowler"
+                    },
+                    {
+                      "family": "???"
+                    },
+                    {
+                      "family": "Material"
+                    },
+                    {
+                      "family": "Beast"
+                    }
+                  ]
                 }
               },
               "skills": [
@@ -135,6 +191,33 @@
                   "defence": 6,
                   "agility": 6,
                   "wisdom": 6
+                },
+                "family": "Beast",
+                "tree": {
+                  "parents": [
+                    {
+                      "family": "Beast",
+                      "id": "sea-dog"
+                    },
+                    {
+                      "family": "???"
+                    }
+                  ],
+                  "grandparents": [
+                    {
+                      "family": "Beast",
+                      "id": "sea-dog"
+                    },
+                    {
+                      "family": "Demon"
+                    },
+                    {
+                      "family": "???"
+                    },
+                    {
+                      "family": "Slime"
+                    }
+                  ]
                 }
               },
               "skills": [
@@ -171,6 +254,33 @@
                 "defence": 6,
                 "agility": 6,
                 "wisdom": 6
+              },
+              "family": "Demon",
+              "tree": {
+                "parents": [
+                  {
+                    "family": "Demon",
+                    "id": "faux-dowager"
+                  },
+                  {
+                    "family": "Slime"
+                  }
+                ],
+                "grandparents": [
+                  {
+                    "family": "Demon",
+                    "id": "faux-dowager"
+                  },
+                  {
+                    "family": "???"
+                  },
+                  {
+                    "family": "Slime"
+                  },
+                  {
+                    "family": "Beast"
+                  }
+                ]
               }
             },
             "skills": [

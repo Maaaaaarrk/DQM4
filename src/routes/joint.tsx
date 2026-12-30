@@ -149,12 +149,12 @@ type FamilyRow = {
 };
 
 const DATA = jointData as { rule: string; rounds: number; seeds: number; families: FamilyRow[] };
-/** Challenge bosses shown, the current one first: The True Dragonlord (Dragon), then Robbin' 'Ood (???), who has left. */
-const SHOWN_FAMILIES = ["dragon", "unknown"];
+/** Challenge bosses shown, the current one first: Malroth (???, from 2026-12-30), then The True Dragonlord (Dragon), who has left. */
+const SHOWN_FAMILIES = ["unknown", "dragon"];
 /** The online boss behind each family's stand-in, when known. */
-const BOSS_NAMES: Record<string, string> = { dragon: "The True Dragonlord", unknown: "Robbin' 'Ood" };
+const BOSS_NAMES: Record<string, string> = { dragon: "The True Dragonlord", unknown: "Malroth" };
 /** Challenge bosses no longer in the game: shown greyed, their teams kept for reference. */
-const RETIRED_BOSSES = new Set(["unknown"]);
+const RETIRED_BOSSES = new Set(["dragon"]);
 /** The online bosses' stats from observed battles (the simulator fights with these). Null stats: not captured yet. */
 const BOSS_INFO: Record<string, { id: string; level: number | null; stats: [string, number][] | null }> = {
   dragon: {
@@ -170,15 +170,15 @@ const BOSS_INFO: Record<string, { id: string; level: number | null; stats: [stri
     ],
   },
   unknown: {
-    id: "robbin-ood",
+    id: "malroth",
     level: 99,
     stats: [
-      ["HP", 2329470],
+      ["HP", 2053900],
       ["MP", 9999],
-      ["Atk", 987],
-      ["Def", 480],
-      ["Agi", 528],
-      ["Wis", 366],
+      ["Atk", 639],
+      ["Def", 518],
+      ["Agi", 347],
+      ["Wis", 737],
     ],
   },
 };
@@ -1225,7 +1225,7 @@ function JointBattle() {
                 ? "Every support knows Omniheal and Zing or Kazing. "
                 : "This family is searched again soon so that every support knows Omniheal and Zing or Kazing; its current picks may lack them. "}
               {current.key === "unknown"
-                ? "Robbin' 'Ood isn't in the game files, so the simulator uses his stats and the moves he was seen using (Super Flame Slash, Super Helm Splitter, Falcon Slash, Hatchet Man) from observed battles. His attacks on a party hit every monster in it. "
+                ? "Malroth isn't in the game files online, so the simulator uses his stats read from a battle and the moves he was seen using, in the order he used them: Super Moreheal on himself (about 90,000 HP, even at full HP), Super Sleep Attack, Doomstare, Super Hellitosis, Super Kazammle, Lightning Storm and Super Kasizzle. His attacks on a party hit every monster in it. "
                 : current.key === "dragon"
                   ? current.code
                     ? "The True Dragonlord isn't in the game files, so the simulator uses his stats and resistances read from a battle and the five moves he was seen using (Super Black Light, Super Hellitosis, Super Flamesplitter, Super Scathing Comet, Super Hold Fire). His attacks hit every monster in each party: a room whose supports cast no breath barrier was wiped by round 3. "
@@ -1409,7 +1409,7 @@ function JointBattle() {
               ? [
                   {
                     title: "Frenzy on purpose",
-                    body: "A Snappy Comeback party uses Frenzy to knock itself out. Each time its HP runs out, every Snappy Comeback member hits the boss once, with the Team Bonus on top.",
+                    body: "A Snappy Comeback party uses Frenzy to knock itself out. A Small monster's Frenzy hits the boss 5 times in 8 and its own party 3 in 8, never another player's party. When it hits its own party it strikes all four monsters, and every point past 0 HP is stored. Each time the party's HP runs out, every Snappy Comeback member hits the boss for 50-150% of everything stored so far, with the Team Bonus on top. So attack on the Frenzy users is what makes the comebacks big.",
                   },
                   {
                     title: "Let them fall",

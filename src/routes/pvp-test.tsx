@@ -34,6 +34,7 @@ import {
 } from "@/lib/pvp-build";
 import { cn } from "@/lib/utils";
 import type { Bank, BankResult, BankTeam, TeamAi } from "@/sim/pool";
+import { calibrate } from "@/sim/calibration";
 import { SIM_NOTES, SIM_VERSION } from "@/sim/version";
 
 /** The simulator, loaded when the page opens so the engine stays out of the page's own chunk. */
@@ -722,7 +723,7 @@ function Results({ bank, done, stale }: { bank: Bank; done: Done; stale: boolean
   const rows = useMemo(
     () =>
       done.rows
-        .map((r) => ({ ...r, team: bank.teams[r.index], rate: r.battles ? r.wins / r.battles : 0 }))
+        .map((r) => ({ ...r, team: bank.teams[r.index], rate: r.battles ? calibrate(r.wins / r.battles) : 0 }))
         .filter((r) => r.team)
         .sort((a, b) => a.rate - b.rate || b.team.seen - a.team.seen),
     [bank, done],
@@ -1030,7 +1031,7 @@ function PvpTest() {
               .
             </p>
             <p className="mt-2 text-xs font-bold text-muted" title={SIM_NOTES}>
-              Sim v{SIM_VERSION}
+              Sim v{SIM_VERSION} · win chances calibrated on {num(3489)} real ranked matches
               {bank?.generated ? ` · opponents from ${bank.generated}` : ""}
             </p>
           </div>

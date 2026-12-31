@@ -1,0 +1,2539 @@
+{
+ "categories": [
+  {
+   "id": "共通判定",
+   "base": [
+    [
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "rules": [
+    {
+     "rule": "発動が間に合わない",
+     "yes": -100000000,
+     "fast": 0,
+     "no": 0,
+     "param": "",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "行動者の特性効果が発動する",
+     "yes": 10,
+     "fast": 0,
+     "no": 0,
+     "param": "おだてじょうず",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "行動者の特性効果が発動する",
+     "yes": 10,
+     "fast": 0,
+     "no": 0,
+     "param": "いやがらせ",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "行動者の特性効果が発動する",
+     "yes": 10,
+     "fast": 0,
+     "no": 0,
+     "param": "やまびこ",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "行動者が死亡する行動である",
+     "yes": -150,
+     "fast": 0,
+     "no": 0,
+     "param": "",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "行動順が遅くなる行動である",
+     "yes": -10,
+     "fast": 0,
+     "no": 0,
+     "param": "",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "消費MPがN以下",
+     "yes": 1,
+     "fast": 0,
+     "no": 0,
+     "param": "0",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ベース_HPダメージ",
+   "base": [
+    [
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000
+    ],
+    [
+     200,
+     150,
+     150,
+     150,
+     0
+    ],
+    [
+     300,
+     200,
+     150,
+     150,
+     0
+    ]
+   ],
+   "rules": [
+    {
+     "rule": "この行動での与ダメージが最大HPのNパーセント以下",
+     "yes": -100000000,
+     "fast": 0,
+     "no": 0,
+     "param": "0",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "全員行動不能であるか",
+     "yes": 20,
+     "fast": 0,
+     "no": 0,
+     "param": "",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "HPダメージ期待値が上位N以上",
+     "yes": 10,
+     "fast": 0,
+     "no": 0,
+     "param": "1",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "HPダメージ期待値が上位N以上",
+     "yes": 10,
+     "fast": 0,
+     "no": 0,
+     "param": "2",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "HPダメージ期待値が上位N以上",
+     "yes": 10,
+     "fast": 0,
+     "no": 0,
+     "param": "3",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "会心発生率Nパーセント以下",
+     "yes": 0,
+     "fast": 0,
+     "no": 10,
+     "param": "10",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "死亡加算",
+     "yes": 30,
+     "fast": 10,
+     "no": 0,
+     "param": "",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "殲滅可能",
+     "yes": 1000,
+     "fast": 200,
+     "no": 0,
+     "param": "",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ベース_HP回復",
+   "base": [
+    [
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000
+    ],
+    [
+     150,
+     150,
+     150,
+     200,
+     0
+    ],
+    [
+     150,
+     150,
+     200,
+     300,
+     0
+    ]
+   ],
+   "rules": [
+    {
+     "rule": "専任回復役_HP",
+     "yes": 20,
+     "fast": 0,
+     "no": 0,
+     "param": "",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "対象HPがNパーセント以下",
+     "yes": 10,
+     "fast": 0,
+     "no": 0,
+     "param": "10",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "対象HPがNパーセント以下",
+     "yes": 10,
+     "fast": 0,
+     "no": 0,
+     "param": "20",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "対象HPがNパーセント以下",
+     "yes": 10,
+     "fast": 0,
+     "no": 0,
+     "param": "30",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "対象HPがNパーセント以下",
+     "yes": 10,
+     "fast": 0,
+     "no": 0,
+     "param": "40",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "対象HPがNパーセント以下",
+     "yes": 5,
+     "fast": 0,
+     "no": 0,
+     "param": "50",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "対象HPがNパーセント以下",
+     "yes": 3,
+     "fast": 0,
+     "no": 0,
+     "param": "60",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "対象HPがNパーセント以下",
+     "yes": 2,
+     "fast": 0,
+     "no": 0,
+     "param": "70",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "対象HPがNパーセント以下",
+     "yes": 0,
+     "fast": 0,
+     "no": -100000000,
+     "param": "80",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "最大HPに対するHP回復量の割合加点",
+     "yes": 0,
+     "fast": 0,
+     "no": -40,
+     "param": "10",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "HP回復量期待値が上位N以上",
+     "yes": 3,
+     "fast": 0,
+     "no": 0,
+     "param": "3",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "HP回復量期待値が上位N以上",
+     "yes": 3,
+     "fast": 0,
+     "no": 0,
+     "param": "2",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "HP回復量期待値が上位N以上",
+     "yes": 3,
+     "fast": 0,
+     "no": 0,
+     "param": "1",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ベース_蘇生",
+   "base": [
+    [
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000
+    ],
+    [
+     150,
+     200,
+     200,
+     200,
+     0
+    ],
+    [
+     300,
+     300,
+     300,
+     300,
+     0
+    ]
+   ],
+   "rules": [
+    {
+     "rule": "蘇生効果が有効な対象がいる",
+     "yes": 50,
+     "fast": 0,
+     "no": -100000000,
+     "param": "",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "専任回復役_蘇生",
+     "yes": 50,
+     "fast": 0,
+     "no": 0,
+     "param": "",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ベース_バフ付与",
+   "base": [
+    [
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000
+    ],
+    [
+     150,
+     150,
+     170,
+     170,
+     0
+    ],
+    [
+     150,
+     150,
+     300,
+     200,
+     0
+    ]
+   ],
+   "rules": [
+    {
+     "rule": "バフの付与が有効である",
+     "yes": 0,
+     "fast": 0,
+     "no": -100000000,
+     "param": "",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "ステータス変化量が最も多い",
+     "yes": 1,
+     "fast": 0,
+     "no": 0,
+     "param": "",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ベース_デバフ付与",
+   "base": [
+    [
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000
+    ],
+    [
+     150,
+     170,
+     150,
+     150,
+     0
+    ],
+    [
+     150,
+     300,
+     150,
+     150,
+     0
+    ]
+   ],
+   "rules": [
+    {
+     "rule": "デバフの付与が有効である",
+     "yes": 0,
+     "fast": 0,
+     "no": -100000000,
+     "param": "",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ベース_バフ解除",
+   "base": [
+    [
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000
+    ],
+    [
+     150,
+     170,
+     150,
+     150,
+     0
+    ],
+    [
+     150,
+     300,
+     150,
+     150,
+     0
+    ]
+   ],
+   "rules": [
+    {
+     "rule": "バフの解除が有効である",
+     "yes": 0,
+     "fast": 0,
+     "no": -100000000,
+     "param": "",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ベース_デバフ解除",
+   "base": [
+    [
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000
+    ],
+    [
+     150,
+     150,
+     170,
+     170,
+     0
+    ],
+    [
+     150,
+     150,
+     300,
+     200,
+     0
+    ]
+   ],
+   "rules": [
+    {
+     "rule": "デバフの解除が有効である",
+     "yes": 0,
+     "fast": 0,
+     "no": -100000000,
+     "param": "",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "専任回復役_デバフ解除",
+     "yes": 5,
+     "fast": 0,
+     "no": 0,
+     "param": "",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ベース_即死",
+   "base": [
+    [
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000
+    ],
+    [
+     170,
+     170,
+     100,
+     100,
+     0
+    ],
+    [
+     200,
+     300,
+     100,
+     100,
+     0
+    ]
+   ],
+   "rules": [
+    {
+     "rule": "即死効果が有効な対象がいる",
+     "yes": 100,
+     "fast": 0,
+     "no": -100000000,
+     "param": "",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ベース_MPダメージ",
+   "base": [
+    [
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000
+    ],
+    [
+     150,
+     170,
+     150,
+     150,
+     0
+    ],
+    [
+     150,
+     300,
+     150,
+     150,
+     0
+    ]
+   ],
+   "rules": [
+    {
+     "rule": "MPダメージが有効な対象がいる",
+     "yes": 3,
+     "fast": 0,
+     "no": -100000000,
+     "param": "",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ベース_防御系",
+   "base": [
+    [
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "rules": [
+    {
+     "rule": "全員行動不能であるか",
+     "yes": -100000000,
+     "fast": 0,
+     "no": 0,
+     "param": "",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "魔神斬り",
+   "base": [
+    [
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000
+    ],
+    [
+     150,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     300,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "rules": [
+    {
+     "rule": "対象者が特性を持っている",
+     "yes": -100000000,
+     "fast": 0,
+     "no": 0,
+     "param": "会心かんぜんガード",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "みなごろし",
+   "base": [
+    [
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     300,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "rules": []
+  },
+  {
+   "id": "みがわり",
+   "base": [
+    [
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     300,
+     0,
+     0
+    ]
+   ],
+   "rules": [
+    {
+     "rule": "味方生存者HPがN1パーセント以下がN2以上いる",
+     "yes": 0,
+     "fast": 0,
+     "no": -100000000,
+     "param": "100,2",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "全員行動不能であるか",
+     "yes": -100000000,
+     "fast": 0,
+     "no": 0,
+     "param": "",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "マダンチョ",
+   "base": [
+    [
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     300,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "rules": [
+    {
+     "rule": "殲滅可能",
+     "yes": 1000,
+     "fast": 200,
+     "no": 0,
+     "param": "",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "マダンテ",
+   "base": [
+    [
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     300,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "rules": [
+    {
+     "rule": "殲滅可能",
+     "yes": 1000,
+     "fast": 200,
+     "no": 0,
+     "param": "",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "メタル斬り",
+   "base": [
+    [
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000
+    ],
+    [
+     140,
+     140,
+     100,
+     100,
+     0
+    ],
+    [
+     290,
+     140,
+     100,
+     100,
+     0
+    ]
+   ],
+   "rules": [
+    {
+     "rule": "この行動での与ダメージが最大HPのNパーセント以下",
+     "yes": -100000000,
+     "fast": 0,
+     "no": 0,
+     "param": "0",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "全員行動不能であるか",
+     "yes": 20,
+     "fast": 0,
+     "no": 0,
+     "param": "",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "HPダメージ期待値が上位N以上",
+     "yes": 10,
+     "fast": 0,
+     "no": 0,
+     "param": "1",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "HPダメージ期待値が上位N以上",
+     "yes": 10,
+     "fast": 0,
+     "no": 0,
+     "param": "2",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "HPダメージ期待値が上位N以上",
+     "yes": 10,
+     "fast": 0,
+     "no": 0,
+     "param": "3",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "会心発生率Nパーセント以下",
+     "yes": 0,
+     "fast": 0,
+     "no": 10,
+     "param": "10",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "死亡加算",
+     "yes": 30,
+     "fast": 10,
+     "no": 0,
+     "param": "",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "殲滅可能",
+     "yes": 1000,
+     "fast": 200,
+     "no": 0,
+     "param": "",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "魔神乱打",
+   "base": [
+    [
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000
+    ],
+    [
+     150,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     300,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "rules": [
+    {
+     "rule": "対象者が特性を持っている",
+     "yes": -100000000,
+     "fast": 0,
+     "no": 0,
+     "param": "会心かんぜんガード",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "いやしの雨",
+   "base": [
+    [
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000
+    ],
+    [
+     100,
+     100,
+     135,
+     135,
+     0
+    ],
+    [
+     150,
+     150,
+     200,
+     300,
+     0
+    ]
+   ],
+   "rules": [
+    {
+     "rule": "専任回復役_HP",
+     "yes": 20,
+     "fast": 0,
+     "no": 0,
+     "param": "",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "対象HPがNパーセント以下",
+     "yes": 10,
+     "fast": 0,
+     "no": 0,
+     "param": "10",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "対象HPがNパーセント以下",
+     "yes": 10,
+     "fast": 0,
+     "no": 0,
+     "param": "20",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "対象HPがNパーセント以下",
+     "yes": 10,
+     "fast": 0,
+     "no": 0,
+     "param": "30",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "対象HPがNパーセント以下",
+     "yes": 10,
+     "fast": 0,
+     "no": 0,
+     "param": "40",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "対象HPがNパーセント以下",
+     "yes": 5,
+     "fast": 0,
+     "no": 0,
+     "param": "50",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "対象HPがNパーセント以下",
+     "yes": 3,
+     "fast": 0,
+     "no": 0,
+     "param": "60",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "対象HPがNパーセント以下",
+     "yes": 2,
+     "fast": 0,
+     "no": 0,
+     "param": "70",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "対象HPがNパーセント以下",
+     "yes": 0,
+     "fast": 0,
+     "no": -100000000,
+     "param": "80",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "最大HPに対するHP回復量の割合加点",
+     "yes": 0,
+     "fast": 0,
+     "no": -40,
+     "param": "10",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "HP回復量期待値が上位N以上",
+     "yes": 3,
+     "fast": 0,
+     "no": 0,
+     "param": "3",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "HP回復量期待値が上位N以上",
+     "yes": 3,
+     "fast": 0,
+     "no": 0,
+     "param": "2",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "HP回復量期待値が上位N以上",
+     "yes": 3,
+     "fast": 0,
+     "no": 0,
+     "param": "1",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "攻撃",
+   "base": [
+    [
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000
+    ],
+    [
+     200,
+     150,
+     150,
+     150,
+     150
+    ],
+    [
+     200,
+     150,
+     150,
+     150,
+     150
+    ]
+   ],
+   "rules": [
+    {
+     "rule": "全員行動不能であるか",
+     "yes": 20,
+     "fast": 0,
+     "no": 0,
+     "param": "",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "HPダメージ期待値が上位N以上",
+     "yes": 10,
+     "fast": 0,
+     "no": 0,
+     "param": "1",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "HPダメージ期待値が上位N以上",
+     "yes": 10,
+     "fast": 0,
+     "no": 0,
+     "param": "2",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "HPダメージ期待値が上位N以上",
+     "yes": 10,
+     "fast": 0,
+     "no": 0,
+     "param": "3",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "会心発生率Nパーセント以下",
+     "yes": 0,
+     "fast": 0,
+     "no": 10,
+     "param": "10",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "死亡加算",
+     "yes": 30,
+     "fast": 10,
+     "no": 0,
+     "param": "",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "殲滅可能",
+     "yes": 1000,
+     "fast": 200,
+     "no": 0,
+     "param": "",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ハッスルダンス",
+   "base": [
+    [
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000,
+     -100000000
+    ],
+    [
+     140,
+     140,
+     140,
+     195,
+     0
+    ],
+    [
+     150,
+     150,
+     200,
+     300,
+     0
+    ]
+   ],
+   "rules": [
+    {
+     "rule": "専任回復役_HP",
+     "yes": 20,
+     "fast": 0,
+     "no": 0,
+     "param": "",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "対象HPがNパーセント以下",
+     "yes": 10,
+     "fast": 0,
+     "no": 0,
+     "param": "10",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "対象HPがNパーセント以下",
+     "yes": 10,
+     "fast": 0,
+     "no": 0,
+     "param": "20",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "対象HPがNパーセント以下",
+     "yes": 10,
+     "fast": 0,
+     "no": 0,
+     "param": "30",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "対象HPがNパーセント以下",
+     "yes": 10,
+     "fast": 0,
+     "no": 0,
+     "param": "40",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "対象HPがNパーセント以下",
+     "yes": 5,
+     "fast": 0,
+     "no": 0,
+     "param": "50",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "対象HPがNパーセント以下",
+     "yes": 3,
+     "fast": 0,
+     "no": 0,
+     "param": "60",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "対象HPがNパーセント以下",
+     "yes": 2,
+     "fast": 0,
+     "no": 0,
+     "param": "70",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "対象HPがNパーセント以下",
+     "yes": 0,
+     "fast": 0,
+     "no": -100000000,
+     "param": "80",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "最大HPに対するHP回復量の割合加点",
+     "yes": 0,
+     "fast": 0,
+     "no": -40,
+     "param": "10",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "HP回復量期待値が上位N以上",
+     "yes": 3,
+     "fast": 0,
+     "no": 0,
+     "param": "3",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "HP回復量期待値が上位N以上",
+     "yes": 3,
+     "fast": 0,
+     "no": 0,
+     "param": "2",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "rule": "HP回復量期待値が上位N以上",
+     "yes": 3,
+     "fast": 0,
+     "no": 0,
+     "param": "1",
+     "levels": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "basic": {
+  "攻撃力補正": {
+   "id": 0,
+   "grantPos": 6,
+   "removePos": 6,
+   "grantNeg": 8,
+   "removeNeg": 8
+  },
+  "守備力補正": {
+   "id": 1,
+   "grantPos": 6,
+   "removePos": 6,
+   "grantNeg": 8,
+   "removeNeg": 8
+  },
+  "すばやさ補正": {
+   "id": 2,
+   "grantPos": 4,
+   "removePos": 4,
+   "grantNeg": 6,
+   "removeNeg": 6
+  },
+  "かしこさ補正": {
+   "id": 3,
+   "grantPos": 6,
+   "removePos": 6,
+   "grantNeg": 8,
+   "removeNeg": 8
+  },
+  "耐性補正": {
+   "id": 4,
+   "grantPos": 6,
+   "removePos": 6,
+   "grantNeg": 8,
+   "removeNeg": 8
+  },
+  "息ダメージ軽減補正": {
+   "id": 5,
+   "grantPos": 5,
+   "removePos": 5,
+   "grantNeg": 0,
+   "removeNeg": 0
+  },
+  "息ダメージ増加補正": {
+   "id": 6,
+   "grantPos": 4,
+   "removePos": 4,
+   "grantNeg": 0,
+   "removeNeg": 0
+  },
+  "幻惑": {
+   "id": 7,
+   "grantPos": 0,
+   "removePos": 0,
+   "grantNeg": 6,
+   "removeNeg": 6
+  },
+  "回避率": {
+   "id": 8,
+   "grantPos": 3,
+   "removePos": 3,
+   "grantNeg": 0,
+   "removeNeg": 0
+  },
+  "毒": {
+   "id": 9,
+   "grantPos": 0,
+   "removePos": 0,
+   "grantNeg": 6,
+   "removeNeg": 6
+  },
+  "休み": {
+   "id": 10,
+   "grantPos": 0,
+   "removePos": 0,
+   "grantNeg": 20,
+   "removeNeg": 20
+  },
+  "混乱": {
+   "id": 11,
+   "grantPos": 0,
+   "removePos": 0,
+   "grantNeg": 25,
+   "removeNeg": 25
+  },
+  "眠り": {
+   "id": 12,
+   "grantPos": 0,
+   "removePos": 0,
+   "grantNeg": 25,
+   "removeNeg": 25
+  },
+  "マヒ": {
+   "id": 13,
+   "grantPos": 0,
+   "removePos": 0,
+   "grantNeg": 50,
+   "removeNeg": 50
+  },
+  "守備力１": {
+   "id": 14,
+   "grantPos": 0,
+   "removePos": 0,
+   "grantNeg": 30,
+   "removeNeg": 30
+  },
+  "呪文封じ": {
+   "id": 15,
+   "grantPos": 0,
+   "removePos": 0,
+   "grantNeg": 10,
+   "removeNeg": 10
+  },
+  "息封じ": {
+   "id": 16,
+   "grantPos": 0,
+   "removePos": 0,
+   "grantNeg": 10,
+   "removeNeg": 10
+  },
+  "会心封じ": {
+   "id": 17,
+   "grantPos": 0,
+   "removePos": 0,
+   "grantNeg": 4,
+   "removeNeg": 4
+  },
+  "絶望": {
+   "id": 18,
+   "grantPos": 0,
+   "removePos": 0,
+   "grantNeg": 4,
+   "removeNeg": 4
+  },
+  "リザオラル": {
+   "id": 19,
+   "grantPos": 3,
+   "removePos": 3,
+   "grantNeg": 0,
+   "removeNeg": 0
+  },
+  "呪文反射": {
+   "id": 20,
+   "grantPos": 6,
+   "removePos": 6,
+   "grantNeg": 0,
+   "removeNeg": 0
+  },
+  "息反射": {
+   "id": 21,
+   "grantPos": 5,
+   "removePos": 5,
+   "grantNeg": 0,
+   "removeNeg": 0
+  },
+  "踊り反射": {
+   "id": 22,
+   "grantPos": 5,
+   "removePos": 5,
+   "grantNeg": 0,
+   "removeNeg": 0
+  },
+  "キラキラ": {
+   "id": 23,
+   "grantPos": 5,
+   "removePos": 5,
+   "grantNeg": 0,
+   "removeNeg": 0
+  },
+  "全行動無効": {
+   "id": 24,
+   "grantPos": 3,
+   "removePos": 3,
+   "grantNeg": 0,
+   "removeNeg": 0
+  },
+  "みがわり": {
+   "id": 25,
+   "grantPos": 1,
+   "removePos": 1,
+   "grantNeg": 0,
+   "removeNeg": 0
+  },
+  "集中": {
+   "id": 26,
+   "grantPos": 2,
+   "removePos": 2,
+   "grantNeg": 0,
+   "removeNeg": 0
+  },
+  "ちからため": {
+   "id": 27,
+   "grantPos": 2,
+   "removePos": 2,
+   "grantNeg": 0,
+   "removeNeg": 0
+  },
+  "いかり": {
+   "id": 28,
+   "grantPos": 0,
+   "removePos": 0,
+   "grantNeg": 0,
+   "removeNeg": 0
+  },
+  "ターゲット": {
+   "id": 29,
+   "grantPos": 0,
+   "removePos": 0,
+   "grantNeg": 0,
+   "removeNeg": 0
+  },
+  "共闘_激怒状態": {
+   "id": 30,
+   "grantPos": 0,
+   "removePos": 0,
+   "grantNeg": 0,
+   "removeNeg": 0
+  },
+  "共闘_激萎え状態": {
+   "id": 31,
+   "grantPos": 0,
+   "removePos": 0,
+   "grantNeg": 0,
+   "removeNeg": 0
+  },
+  "共闘_ちからため": {
+   "id": 32,
+   "grantPos": 0,
+   "removePos": 0,
+   "grantNeg": 0,
+   "removeNeg": 0
+  }
+ },
+ "conditions": [
+  {
+   "id": 0,
+   "name": "攻撃力補正",
+   "min": -2,
+   "max": 2,
+   "generic": [
+    25,
+    0
+   ],
+   "countMin": 2,
+   "countMax": 5,
+   "countType": "長め",
+   "good": 1,
+   "bad": -1,
+   "type": "",
+   "attribute": "弱体化",
+   "common": [],
+   "timing": "最後の行動終了時"
+  },
+  {
+   "id": 1,
+   "name": "守備力補正",
+   "min": -2,
+   "max": 2,
+   "generic": [
+    40,
+    8
+   ],
+   "countMin": 4,
+   "countMax": 7,
+   "countType": "短め",
+   "good": 1,
+   "bad": -1,
+   "type": "",
+   "attribute": "弱体化",
+   "common": [],
+   "timing": "最後の行動終了時"
+  },
+  {
+   "id": 2,
+   "name": "すばやさ補正",
+   "min": -2,
+   "max": 2,
+   "generic": [
+    40,
+    0
+   ],
+   "countMin": 4,
+   "countMax": 7,
+   "countType": "短め",
+   "good": 1,
+   "bad": -1,
+   "type": "",
+   "attribute": "弱体化",
+   "common": [],
+   "timing": "最後の行動終了時"
+  },
+  {
+   "id": 3,
+   "name": "かしこさ補正",
+   "min": -2,
+   "max": 2,
+   "generic": [
+    40,
+    0
+   ],
+   "countMin": 4,
+   "countMax": 7,
+   "countType": "短め",
+   "good": 1,
+   "bad": -1,
+   "type": "",
+   "attribute": "弱体化",
+   "common": [],
+   "timing": "最後の行動終了時"
+  },
+  {
+   "id": 4,
+   "name": "耐性補正",
+   "min": -2,
+   "max": 2,
+   "generic": [
+    25,
+    0
+   ],
+   "countMin": 2,
+   "countMax": 5,
+   "countType": "短め",
+   "good": 1,
+   "bad": -1,
+   "type": "",
+   "attribute": "弱体化",
+   "common": [],
+   "timing": "最後の行動終了時"
+  },
+  {
+   "id": 5,
+   "name": "息ダメージ軽減補正",
+   "min": 0,
+   "max": 2,
+   "generic": [
+    50,
+    0
+   ],
+   "countMin": 4,
+   "countMax": 7,
+   "countType": "短め",
+   "good": 1,
+   "bad": 0,
+   "type": "",
+   "attribute": "",
+   "common": [],
+   "timing": "最後の行動終了時"
+  },
+  {
+   "id": 6,
+   "name": "息ダメージ増加補正",
+   "min": 0,
+   "max": 1,
+   "generic": [
+    150,
+    0
+   ],
+   "countMin": 1,
+   "countMax": 1,
+   "countType": "固定",
+   "good": 1,
+   "bad": 0,
+   "type": "",
+   "attribute": "",
+   "common": [],
+   "timing": "効果発動時"
+  },
+  {
+   "id": 7,
+   "name": "幻惑",
+   "min": -1,
+   "max": 0,
+   "generic": [
+    62,
+    0
+   ],
+   "countMin": 2,
+   "countMax": 5,
+   "countType": "長め",
+   "good": 0,
+   "bad": -1,
+   "type": "",
+   "attribute": "幻惑",
+   "common": [],
+   "timing": "最後の行動終了時"
+  },
+  {
+   "id": 8,
+   "name": "回避率",
+   "min": 0,
+   "max": 1,
+   "generic": [
+    2,
+    0
+   ],
+   "countMin": 4,
+   "countMax": 7,
+   "countType": "長め",
+   "good": 1,
+   "bad": 0,
+   "type": "",
+   "attribute": "",
+   "common": [],
+   "timing": "最後の行動終了時"
+  },
+  {
+   "id": 9,
+   "name": "毒",
+   "min": 0,
+   "max": 2,
+   "generic": [
+    0,
+    0
+   ],
+   "countMin": 1,
+   "countMax": 1,
+   "countType": "固定",
+   "good": 0,
+   "bad": 1,
+   "type": "",
+   "attribute": "毒",
+   "common": [
+    6.25,
+    12.5
+   ],
+   "timing": "なし"
+  },
+  {
+   "id": 10,
+   "name": "休み",
+   "min": 0,
+   "max": 1,
+   "generic": [
+    0,
+    0
+   ],
+   "countMin": 1,
+   "countMax": 1,
+   "countType": "固定",
+   "good": 0,
+   "bad": 1,
+   "type": "",
+   "attribute": "休み",
+   "common": [],
+   "timing": "最後の行動終了時"
+  },
+  {
+   "id": 11,
+   "name": "混乱",
+   "min": 0,
+   "max": 1,
+   "generic": [
+    0,
+    0
+   ],
+   "countMin": 2,
+   "countMax": 5,
+   "countType": "長め",
+   "good": 0,
+   "bad": 1,
+   "type": "",
+   "attribute": "混乱",
+   "common": [
+    5,
+    2,
+    1
+   ],
+   "timing": "最後の行動終了時"
+  },
+  {
+   "id": 12,
+   "name": "眠り",
+   "min": 0,
+   "max": 1,
+   "generic": [
+    0,
+    0
+   ],
+   "countMin": 2,
+   "countMax": 5,
+   "countType": "普通",
+   "good": 0,
+   "bad": 1,
+   "type": "",
+   "attribute": "眠り",
+   "common": [],
+   "timing": "最後の行動終了時"
+  },
+  {
+   "id": 13,
+   "name": "マヒ",
+   "min": 0,
+   "max": 1,
+   "generic": [
+    0,
+    0
+   ],
+   "countMin": 2,
+   "countMax": 5,
+   "countType": "短め",
+   "good": 0,
+   "bad": 1,
+   "type": "",
+   "attribute": "マヒ",
+   "common": [],
+   "timing": "最後の行動終了時"
+  },
+  {
+   "id": 14,
+   "name": "守備力１",
+   "min": 0,
+   "max": 1,
+   "generic": [
+    1,
+    0
+   ],
+   "countMin": 1,
+   "countMax": 1,
+   "countType": "固定",
+   "good": 0,
+   "bad": 1,
+   "type": "",
+   "attribute": "弱体化",
+   "common": [],
+   "timing": "最後の行動終了時"
+  },
+  {
+   "id": 15,
+   "name": "呪文封じ",
+   "min": 0,
+   "max": 1,
+   "generic": [
+    0,
+    0
+   ],
+   "countMin": 4,
+   "countMax": 7,
+   "countType": "短め",
+   "good": 0,
+   "bad": 1,
+   "type": "呪文",
+   "attribute": "封じ",
+   "common": [],
+   "timing": "最後の行動終了時"
+  },
+  {
+   "id": 16,
+   "name": "息封じ",
+   "min": 0,
+   "max": 1,
+   "generic": [
+    0,
+    0
+   ],
+   "countMin": 4,
+   "countMax": 7,
+   "countType": "短め",
+   "good": 0,
+   "bad": 1,
+   "type": "ブレス",
+   "attribute": "封じ",
+   "common": [],
+   "timing": "最後の行動終了時"
+  },
+  {
+   "id": 17,
+   "name": "会心封じ",
+   "min": 0,
+   "max": 1,
+   "generic": [
+    0,
+    0
+   ],
+   "countMin": 4,
+   "countMax": 7,
+   "countType": "長め",
+   "good": 0,
+   "bad": 1,
+   "type": "",
+   "attribute": "封じ",
+   "common": [],
+   "timing": "最後の行動終了時"
+  },
+  {
+   "id": 18,
+   "name": "絶望",
+   "min": 0,
+   "max": 1,
+   "generic": [
+    0,
+    0
+   ],
+   "countMin": 2,
+   "countMax": 5,
+   "countType": "短め",
+   "good": 0,
+   "bad": 1,
+   "type": "",
+   "attribute": "即死",
+   "common": [],
+   "timing": "最後の行動終了時"
+  },
+  {
+   "id": 19,
+   "name": "リザオラル",
+   "min": 0,
+   "max": 1,
+   "generic": [
+    0,
+    0
+   ],
+   "countMin": 1,
+   "countMax": 1,
+   "countType": "固定",
+   "good": 1,
+   "bad": 0,
+   "type": "",
+   "attribute": "",
+   "common": [],
+   "timing": "効果発動時"
+  },
+  {
+   "id": 20,
+   "name": "呪文反射",
+   "min": 0,
+   "max": 1,
+   "generic": [
+    0,
+    0
+   ],
+   "countMin": 4,
+   "countMax": 7,
+   "countType": "長め",
+   "good": 1,
+   "bad": 0,
+   "type": "呪文",
+   "attribute": "",
+   "common": [],
+   "timing": "最後の行動終了時"
+  },
+  {
+   "id": 21,
+   "name": "息反射",
+   "min": 0,
+   "max": 1,
+   "generic": [
+    0,
+    0
+   ],
+   "countMin": 1,
+   "countMax": 1,
+   "countType": "固定",
+   "good": 1,
+   "bad": 0,
+   "type": "ブレス",
+   "attribute": "",
+   "common": [],
+   "timing": "効果発動時"
+  },
+  {
+   "id": 22,
+   "name": "踊り反射",
+   "min": 0,
+   "max": 1,
+   "generic": [
+    0,
+    0
+   ],
+   "countMin": 1,
+   "countMax": 1,
+   "countType": "固定",
+   "good": 1,
+   "bad": 0,
+   "type": "踊り",
+   "attribute": "",
+   "common": [],
+   "timing": "効果発動時"
+  },
+  {
+   "id": 23,
+   "name": "キラキラ",
+   "min": 0,
+   "max": 1,
+   "generic": [
+    0,
+    0
+   ],
+   "countMin": 2,
+   "countMax": 5,
+   "countType": "短め",
+   "good": 1,
+   "bad": 0,
+   "type": "",
+   "attribute": "",
+   "common": [],
+   "timing": "最後の行動終了時"
+  },
+  {
+   "id": 24,
+   "name": "全行動無効",
+   "min": 0,
+   "max": 1,
+   "generic": [
+    0,
+    0
+   ],
+   "countMin": 1,
+   "countMax": 1,
+   "countType": "固定",
+   "good": 1,
+   "bad": 0,
+   "type": "",
+   "attribute": "",
+   "common": [],
+   "timing": "効果発動時"
+  },
+  {
+   "id": 25,
+   "name": "みがわり",
+   "min": 0,
+   "max": 1,
+   "generic": [
+    25,
+    0
+   ],
+   "countMin": 1,
+   "countMax": 1,
+   "countType": "固定",
+   "good": 1,
+   "bad": 0,
+   "type": "",
+   "attribute": "",
+   "common": [],
+   "timing": "ラウンド終了時"
+  },
+  {
+   "id": 26,
+   "name": "集中",
+   "min": 0,
+   "max": 1,
+   "generic": [
+    50,
+    0
+   ],
+   "countMin": 1,
+   "countMax": 1,
+   "countType": "固定",
+   "good": 1,
+   "bad": 0,
+   "type": "",
+   "attribute": "",
+   "common": [],
+   "timing": "効果発動時"
+  },
+  {
+   "id": 27,
+   "name": "ちからため",
+   "min": 0,
+   "max": 1,
+   "generic": [
+    25,
+    0
+   ],
+   "countMin": 1,
+   "countMax": 1,
+   "countType": "固定",
+   "good": 1,
+   "bad": 0,
+   "type": "",
+   "attribute": "",
+   "common": [],
+   "timing": "効果発動時"
+  },
+  {
+   "id": 28,
+   "name": "いかり",
+   "min": 0,
+   "max": 1,
+   "generic": [
+    25,
+    0
+   ],
+   "countMin": 1,
+   "countMax": 1,
+   "countType": "固定",
+   "good": 1,
+   "bad": 0,
+   "type": "",
+   "attribute": "",
+   "common": [],
+   "timing": "行動終了時"
+  },
+  {
+   "id": 29,
+   "name": "ターゲット",
+   "min": 0,
+   "max": 1,
+   "generic": [
+    0,
+    0
+   ],
+   "countMin": 3,
+   "countMax": 3,
+   "countType": "固定",
+   "good": 0,
+   "bad": 1,
+   "type": "",
+   "attribute": "",
+   "common": [],
+   "timing": "ラウンド終了時"
+  },
+  {
+   "id": 30,
+   "name": "共闘_激怒状態",
+   "min": 0,
+   "max": 3,
+   "generic": [
+    125,
+    125,
+    150,
+    150,
+    200,
+    200
+   ],
+   "countMin": 2,
+   "countMax": 2,
+   "countType": "固定",
+   "good": 0,
+   "bad": 0,
+   "type": "",
+   "attribute": "",
+   "common": [],
+   "timing": "最後の行動終了時"
+  },
+  {
+   "id": 31,
+   "name": "共闘_激萎え状態",
+   "min": 0,
+   "max": 1,
+   "generic": [
+    50,
+    200
+   ],
+   "countMin": 2,
+   "countMax": 2,
+   "countType": "固定",
+   "good": 0,
+   "bad": 0,
+   "type": "",
+   "attribute": "",
+   "common": [],
+   "timing": "ラウンド終了時"
+  },
+  {
+   "id": 32,
+   "name": "共闘_ちからため",
+   "min": 0,
+   "max": 1,
+   "generic": [
+    50,
+    0
+   ],
+   "countMin": 1,
+   "countMax": 1,
+   "countType": "固定",
+   "good": 0,
+   "bad": 0,
+   "type": "",
+   "attribute": "",
+   "common": [],
+   "timing": "行動終了時"
+  }
+ ],
+ "countTypes": {
+  "固定": {
+   "den": 1,
+   "num": [
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "長め": {
+   "den": 8,
+   "num": [
+    1,
+    3,
+    5,
+    8
+   ]
+  },
+  "普通": {
+   "den": 8,
+   "num": [
+    3,
+    5,
+    7,
+    8
+   ]
+  },
+  "短め": {
+   "den": 8,
+   "num": [
+    5,
+    6,
+    7,
+    8
+   ]
+  }
+ },
+ "intelligence": [
+  0,
+  21,
+  601
+ ]
+}

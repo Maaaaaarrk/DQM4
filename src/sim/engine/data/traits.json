@@ -1,0 +1,2962 @@
+[
+  {
+    "id": "行動回数１から２",
+    "category": "行動回数",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "0.1,1,2",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "行動回数２",
+    "category": "行動回数",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "0.2,2,2",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "行動回数１から３",
+    "category": "行動回数",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "0.2,1,3",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "行動回数２から３",
+    "category": "行動回数",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "0.3,2,3",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "バトルマニア",
+    "category": "バトルマニア",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "いきなりバイキルト",
+    "category": "状態変化",
+    "phase": "戦闘開始",
+    "percentAlly": 5,
+    "percentEnemy": 5,
+    "effect": "攻撃力補正(2)",
+    "grouping": "まとめる",
+    "percentNetwork": 100
+  },
+  {
+    "id": "いきなりスカラ",
+    "category": "状態変化",
+    "phase": "戦闘開始",
+    "percentAlly": 5,
+    "percentEnemy": 5,
+    "effect": "守備力補正(2)",
+    "grouping": "まとめる",
+    "percentNetwork": 100
+  },
+  {
+    "id": "いきなりピオラ",
+    "category": "状態変化",
+    "phase": "戦闘開始",
+    "percentAlly": 5,
+    "percentEnemy": 5,
+    "effect": "すばやさ補正(2)",
+    "grouping": "まとめる",
+    "percentNetwork": 100
+  },
+  {
+    "id": "いきなりインテ",
+    "category": "状態変化",
+    "phase": "戦闘開始",
+    "percentAlly": 5,
+    "percentEnemy": 5,
+    "effect": "かしこさ補正(2)",
+    "grouping": "まとめる",
+    "percentNetwork": 100
+  },
+  {
+    "id": "いきなりマホカンタ",
+    "category": "状態変化",
+    "phase": "戦闘開始",
+    "percentAlly": 5,
+    "percentEnemy": 5,
+    "effect": "呪文反射",
+    "grouping": "特性単位でまとめる",
+    "percentNetwork": 100
+  },
+  {
+    "id": "聖なる護り",
+    "category": "状態変化",
+    "phase": "戦闘開始",
+    "percentAlly": 10,
+    "percentEnemy": 5,
+    "effect": "(耐性補正(1)&全行動無効)",
+    "grouping": "まとめる",
+    "percentNetwork": 100
+  },
+  {
+    "id": "ときどきバイキルト",
+    "category": "状態変化",
+    "phase": "ラウンド開始",
+    "percentAlly": 2,
+    "percentEnemy": 2,
+    "effect": "攻撃力補正(2)",
+    "grouping": "まとめる",
+    "percentNetwork": 25
+  },
+  {
+    "id": "ときどきスカラ",
+    "category": "状態変化",
+    "phase": "ラウンド開始",
+    "percentAlly": 2,
+    "percentEnemy": 2,
+    "effect": "守備力補正(2)",
+    "grouping": "まとめる",
+    "percentNetwork": 25
+  },
+  {
+    "id": "ときどきピオラ",
+    "category": "状態変化",
+    "phase": "ラウンド開始",
+    "percentAlly": 2,
+    "percentEnemy": 2,
+    "effect": "すばやさ補正(2)",
+    "grouping": "まとめる",
+    "percentNetwork": 25
+  },
+  {
+    "id": "ときどきインテ",
+    "category": "状態変化",
+    "phase": "ラウンド開始",
+    "percentAlly": 2,
+    "percentEnemy": 2,
+    "effect": "かしこさ補正(2)",
+    "grouping": "まとめる",
+    "percentNetwork": 25
+  },
+  {
+    "id": "ときどきまもりの霧",
+    "category": "状態変化",
+    "phase": "ラウンド開始",
+    "percentAlly": 2,
+    "percentEnemy": 2,
+    "effect": "全行動無効",
+    "grouping": "まとめる",
+    "percentNetwork": 25
+  },
+  {
+    "id": "ひかりのはどう",
+    "category": "対象の状態を見て行動実行",
+    "phase": "ラウンド開始",
+    "percentAlly": 5,
+    "percentEnemy": 5,
+    "effect": "ひかりのはどう",
+    "grouping": "まとめない",
+    "percentNetwork": 25
+  },
+  {
+    "id": "やみのはどう",
+    "category": "行動実行",
+    "phase": "ラウンド開始",
+    "percentAlly": 5,
+    "percentEnemy": 5,
+    "effect": "やみのはどう",
+    "grouping": "まとめない",
+    "percentNetwork": 25
+  },
+  {
+    "id": "いてつくはどう",
+    "category": "対象の状態を見て行動実行",
+    "phase": "ラウンド開始",
+    "percentAlly": 5,
+    "percentEnemy": 5,
+    "effect": "いてつくはどう",
+    "grouping": "まとめない",
+    "percentNetwork": 25
+  },
+  {
+    "id": "おもてなし",
+    "category": "行動実行",
+    "phase": "ラウンド開始",
+    "percentAlly": 2,
+    "percentEnemy": 2,
+    "effect": "おもてなし",
+    "grouping": "まとめない",
+    "percentNetwork": 25
+  },
+  {
+    "id": "フットワーク",
+    "category": "状態変化",
+    "phase": "ラウンド開始",
+    "percentAlly": 10,
+    "percentEnemy": 5,
+    "effect": "(すばやさ補正(1)&回避率)",
+    "grouping": "まとめる",
+    "percentNetwork": 10
+  },
+  {
+    "id": "ちからため",
+    "category": "奇数ラウンド行動実行",
+    "phase": "ラウンド終了",
+    "percentAlly": 5,
+    "percentEnemy": 5,
+    "effect": "ちからため",
+    "grouping": "まとめない",
+    "percentNetwork": 100
+  },
+  {
+    "id": "癒しの力",
+    "category": "偶数ラウンド行動実行",
+    "phase": "ラウンド終了",
+    "percentAlly": 5,
+    "percentEnemy": 5,
+    "effect": "癒しの力",
+    "grouping": "まとめる",
+    "percentNetwork": 100
+  },
+  {
+    "id": "癒しの大力",
+    "category": "偶数ラウンド行動実行",
+    "phase": "ラウンド終了",
+    "percentAlly": 5,
+    "percentEnemy": 5,
+    "effect": "癒しの大力",
+    "grouping": "まとめる",
+    "percentNetwork": 100
+  },
+  {
+    "id": "魔力の風",
+    "category": "偶数ラウンド行動実行",
+    "phase": "ラウンド終了",
+    "percentAlly": 5,
+    "percentEnemy": 5,
+    "effect": "魔力の風",
+    "grouping": "まとめる",
+    "percentNetwork": 100
+  },
+  {
+    "id": "魔力の強風",
+    "category": "偶数ラウンド行動実行",
+    "phase": "ラウンド終了",
+    "percentAlly": 5,
+    "percentEnemy": 5,
+    "effect": "魔力の強風",
+    "grouping": "まとめる",
+    "percentNetwork": 100
+  },
+  {
+    "id": "ふっかつの祈り",
+    "category": "行動実行",
+    "phase": "味方死亡時蘇生",
+    "percentAlly": 100,
+    "percentEnemy": 100,
+    "effect": "ふっかつの祈り,1",
+    "grouping": "まとめない",
+    "percentNetwork": 100
+  },
+  {
+    "id": "火のコツ",
+    "category": "属性のコツ",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "火,0.5,1.15",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "水のコツ",
+    "category": "属性のコツ",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "水,0.5,1.15",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "風のコツ",
+    "category": "属性のコツ",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "風,0.5,1.15",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "地のコツ",
+    "category": "属性のコツ",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "地,0.5,1.15",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "爆発のコツ",
+    "category": "属性のコツ",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "爆発,0.5,1.15",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "氷結のコツ",
+    "category": "属性のコツ",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "氷結,0.5,1.15",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "電撃のコツ",
+    "category": "属性のコツ",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "電撃,0.5,1.15",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "光のコツ",
+    "category": "属性のコツ",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "光,0.5,1.15",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "闇のコツ",
+    "category": "属性のコツ",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "闇,0.5,1.15",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "回復のコツ",
+    "category": "回復のコツ",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "0.5,1.25",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "メタルボディ",
+    "category": "メタルボディ",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "0.3333,2",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "ギャンブルボディ",
+    "category": "ギャンブルボディ",
+    "phase": "常時",
+    "percentAlly": 4,
+    "percentEnemy": 2,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": 15
+  },
+  {
+    "id": "やいばのボディ",
+    "category": "やいばのボディ",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "0.75",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "どくどくボディ",
+    "category": "ボディ",
+    "phase": "常時",
+    "percentAlly": 6,
+    "percentEnemy": 3,
+    "effect": "毒",
+    "grouping": "まとめない",
+    "percentNetwork": 60
+  },
+  {
+    "id": "ヘロヘロボディ",
+    "category": "ボディ",
+    "phase": "常時",
+    "percentAlly": 4,
+    "percentEnemy": 2,
+    "effect": "休み",
+    "grouping": "まとめない",
+    "percentNetwork": 40
+  },
+  {
+    "id": "スヤスヤボディ",
+    "category": "ボディ",
+    "phase": "常時",
+    "percentAlly": 4,
+    "percentEnemy": 2,
+    "effect": "眠り",
+    "grouping": "まとめない",
+    "percentNetwork": 40
+  },
+  {
+    "id": "ぐるぐるボディ",
+    "category": "ボディ",
+    "phase": "常時",
+    "percentAlly": 4,
+    "percentEnemy": 2,
+    "effect": "混乱",
+    "grouping": "まとめない",
+    "percentNetwork": 40
+  },
+  {
+    "id": "ビリビリボディ",
+    "category": "ボディ",
+    "phase": "常時",
+    "percentAlly": 2,
+    "percentEnemy": 1,
+    "effect": "マヒ",
+    "grouping": "まとめない",
+    "percentNetwork": 20
+  },
+  {
+    "id": "マホキテボディ",
+    "category": "マホキテボディ",
+    "phase": "常時",
+    "percentAlly": 6,
+    "percentEnemy": 3,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": 60
+  },
+  {
+    "id": "キラキラボディ",
+    "category": "悪い効果無効",
+    "phase": "常時",
+    "percentAlly": 4,
+    "percentEnemy": 2,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": 15
+  },
+  {
+    "id": "デスボディ",
+    "category": "デスボディ",
+    "phase": "常時",
+    "percentAlly": 2,
+    "percentEnemy": 1,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": 10
+  },
+  {
+    "id": "みかわしアップ小",
+    "category": "みかわしアップ",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "2",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "みかわしアップ大",
+    "category": "みかわしアップ",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "3",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "超みかわしアップ",
+    "category": "みかわしアップ",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "4",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "アンチみかわし",
+    "category": "アンチみかわしアップ",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "会心率アップ小",
+    "category": "会心UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "2",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "会心率アップ大",
+    "category": "会心UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "3",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "超会心率アップ",
+    "category": "会心UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "4",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "ピンチで会心",
+    "category": "ひんしで会心",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "6,8",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "呪文会心率アップ小",
+    "category": "魔力の暴走UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "2",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "呪文会心率アップ大",
+    "category": "魔力の暴走UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "3",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "超呪文会心率アップ",
+    "category": "魔力の暴走UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "4",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "ピンチで呪文会心",
+    "category": "ひんしで魔力の暴走",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "6,8",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "会心かんぜんガード",
+    "category": "会心ガード",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "0,1.1",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "自動HP回復",
+    "category": "自動回復",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "0.9,1,200,10,0",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "自動MP回復",
+    "category": "自動回復",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "0.9,1,100,0,10",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "しょうひＭＰせつやく",
+    "category": "消費ＭＰ減",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "0.75",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "しょうひＭＰ半分",
+    "category": "消費ＭＰ減",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "0.5",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "れんぞく",
+    "category": "れんぞく",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "2",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "れんぞく３",
+    "category": "れんぞく",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "3",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "れんぞく４",
+    "category": "れんぞく",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "4",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "れんぞく６",
+    "category": "れんぞく",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "6",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "スライムキラー",
+    "category": "系統キラー",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "スライム,2.0,-5",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "ドラゴンキラー",
+    "category": "系統キラー",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "ドラゴン,2.0,-5",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "魔獣キラー",
+    "category": "系統キラー",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "魔獣,2.0,-5",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "自然キラー",
+    "category": "系統キラー",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "自然,2.0,-5",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "悪魔キラー",
+    "category": "系統キラー",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "悪魔,2.0,-5",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "ゾンビキラー",
+    "category": "系統キラー",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "ゾンビ,2.0,-5",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "物質キラー",
+    "category": "系統キラー",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "物質,2.0,-5",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "ハテナキラー",
+    "category": "系統キラー",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "ハテナ,2.0,-5",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "超スライムキラー",
+    "category": "系統キラー",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "スライム,3.0,-10",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "超ドラゴンキラー",
+    "category": "系統キラー",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "ドラゴン,3.0,-10",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "超魔獣キラー",
+    "category": "系統キラー",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "魔獣,3.0,-10",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "超自然キラー",
+    "category": "系統キラー",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "自然,3.0,-10",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "超悪魔キラー",
+    "category": "系統キラー",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "悪魔,3.0,-10",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "超ゾンビキラー",
+    "category": "系統キラー",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "ゾンビ,3.0,-10",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "超物質キラー",
+    "category": "系統キラー",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "物質,3.0,-10",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "超ハテナキラー",
+    "category": "系統キラー",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "ハテナ,3.0,-10",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "大剣豪",
+    "category": "指定行動タイプ時にガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "物理",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "大賢者",
+    "category": "指定行動タイプ時にガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "呪文",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "神の踊り手",
+    "category": "指定行動タイプ時にガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "踊り",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "神の息吹",
+    "category": "指定行動タイプ時にガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "ブレス",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "メタルハンター",
+    "category": "メタルハンター",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "0.25",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "メタルキラー",
+    "category": "メタルキラー",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "スモールキラー",
+    "category": "スロット数キラー",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "1,1.2",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "ラージキラー",
+    "category": "スロット数キラー",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "2,1.2",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "どく攻撃",
+    "category": "状態変化攻撃",
+    "phase": "常時",
+    "percentAlly": 4,
+    "percentEnemy": 2,
+    "effect": "毒",
+    "grouping": "まとめない",
+    "percentNetwork": 40
+  },
+  {
+    "id": "ショック攻撃",
+    "category": "状態変化攻撃",
+    "phase": "常時",
+    "percentAlly": 2,
+    "percentEnemy": 1,
+    "effect": "休み",
+    "grouping": "まとめない",
+    "percentNetwork": 20
+  },
+  {
+    "id": "ねむり攻撃",
+    "category": "状態変化攻撃",
+    "phase": "常時",
+    "percentAlly": 2,
+    "percentEnemy": 1,
+    "effect": "眠り",
+    "grouping": "まとめない",
+    "percentNetwork": 20
+  },
+  {
+    "id": "こんらん攻撃",
+    "category": "状態変化攻撃",
+    "phase": "常時",
+    "percentAlly": 2,
+    "percentEnemy": 1,
+    "effect": "混乱",
+    "grouping": "まとめない",
+    "percentNetwork": 20
+  },
+  {
+    "id": "マヒ攻撃",
+    "category": "状態変化攻撃",
+    "phase": "常時",
+    "percentAlly": 2,
+    "percentEnemy": 1,
+    "effect": "マヒ",
+    "grouping": "まとめない",
+    "percentNetwork": 15
+  },
+  {
+    "id": "ザキ攻撃",
+    "category": "ザキ攻撃",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "ザキ攻撃",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "ミラクル攻撃",
+    "category": "ミラクル攻撃",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "0.5,10,200",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "マホトラ攻撃",
+    "category": "マホトラ攻撃",
+    "phase": "常時",
+    "percentAlly": 6,
+    "percentEnemy": 3,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": 60
+  },
+  {
+    "id": "パワードレイン",
+    "category": "状態変化吸収",
+    "phase": "常時",
+    "percentAlly": 10,
+    "percentEnemy": 5,
+    "effect": "攻撃力補正,守備力補正,すばやさ補正,かしこさ補正,耐性補正",
+    "grouping": "まとめない",
+    "percentNetwork": 10
+  },
+  {
+    "id": "おいうち",
+    "category": "状態変化キラー",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "(毒&休み&眠り&混乱&マヒ),2",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "心眼",
+    "category": "心眼",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "プレッシャー",
+    "category": "偶数ラウンド行動実行",
+    "phase": "ラウンド開始",
+    "percentAlly": 10,
+    "percentEnemy": 10,
+    "effect": "プレッシャー",
+    "grouping": "まとめない",
+    "percentNetwork": 50
+  },
+  {
+    "id": "ラブリー",
+    "category": "奇数ラウンド行動実行",
+    "phase": "ラウンド開始",
+    "percentAlly": 10,
+    "percentEnemy": 10,
+    "effect": "ラブリー",
+    "grouping": "まとめない",
+    "percentNetwork": 50
+  },
+  {
+    "id": "きょうせんし",
+    "category": "きょうせんし",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "ねがえり",
+    "category": "ねがえり",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "たいでんたいしつ",
+    "category": "状態変化感染",
+    "phase": "常時",
+    "percentAlly": 80,
+    "percentEnemy": 80,
+    "effect": "マヒ",
+    "grouping": "まとめない",
+    "percentNetwork": 80
+  },
+  {
+    "id": "ツッコミ",
+    "category": "対象の状態を見て行動実行",
+    "phase": "ラウンド開始",
+    "percentAlly": 10,
+    "percentEnemy": 10,
+    "effect": "ツッコミ",
+    "grouping": "まとめない",
+    "percentNetwork": 100
+  },
+  {
+    "id": "セラピー",
+    "category": "対象の状態を見て行動実行",
+    "phase": "ラウンド開始",
+    "percentAlly": 10,
+    "percentEnemy": 10,
+    "effect": "セラピー",
+    "grouping": "まとめない",
+    "percentNetwork": 100
+  },
+  {
+    "id": "医術士",
+    "category": "対象の状態を見て行動実行",
+    "phase": "ラウンド開始",
+    "percentAlly": 10,
+    "percentEnemy": 10,
+    "effect": "医術士",
+    "grouping": "まとめない",
+    "percentNetwork": 100
+  },
+  {
+    "id": "星のおくりもの",
+    "category": "行動実行",
+    "phase": "ラウンド終了",
+    "percentAlly": 5,
+    "percentEnemy": 5,
+    "effect": "星のおくりもの",
+    "grouping": "まとめない",
+    "percentNetwork": 50
+  },
+  {
+    "id": "おだてじょうず",
+    "category": "状態変化付与強化",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "(攻撃力補正&守備力補正&すばやさ補正&かしこさ補正),(呪文反射&息反射&全行動無効&回避率),5",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "いやがらせ",
+    "category": "状態変化付与強化",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "(攻撃力補正(-1)&守備力補正(-1)&すばやさ補正(-1)&かしこさ補正(-1)),(呪文封じ&息封じ&会心封じ&幻惑(-1)),5",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "くじけぬ心",
+    "category": "くじけぬ心",
+    "phase": "死亡時",
+    "percentAlly": 5,
+    "percentEnemy": 5,
+    "effect": "",
+    "grouping": "まとめる",
+    "percentNetwork": 25
+  },
+  {
+    "id": "ラストスタンド",
+    "category": "くじけぬ心",
+    "phase": "死亡時",
+    "percentAlly": 100,
+    "percentEnemy": 100,
+    "effect": "1",
+    "grouping": "まとめる",
+    "percentNetwork": 100
+  },
+  {
+    "id": "わるあがき",
+    "category": "行動実行",
+    "phase": "死亡時",
+    "percentAlly": 100,
+    "percentEnemy": 100,
+    "effect": "わるあがき",
+    "grouping": "まとめない",
+    "percentNetwork": 100
+  },
+  {
+    "id": "最後のあがき",
+    "category": "行動実行",
+    "phase": "死亡時",
+    "percentAlly": 100,
+    "percentEnemy": 100,
+    "effect": "最後のあがき",
+    "grouping": "まとめない",
+    "percentNetwork": 100
+  },
+  {
+    "id": "最後の息吹",
+    "category": "行動実行",
+    "phase": "死亡時",
+    "percentAlly": 100,
+    "percentEnemy": 100,
+    "effect": "最後の息吹",
+    "grouping": "まとめない",
+    "percentNetwork": 100
+  },
+  {
+    "id": "再生",
+    "category": "再生",
+    "phase": "死亡時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "聖なる癒し",
+    "category": "行動実行",
+    "phase": "死亡時",
+    "percentAlly": 100,
+    "percentEnemy": 100,
+    "effect": "聖なる癒し,1",
+    "grouping": "まとめない",
+    "percentNetwork": 100
+  },
+  {
+    "id": "てんしのきまぐれ",
+    "category": "行動実行",
+    "phase": "死亡時自己蘇生",
+    "percentAlly": 5,
+    "percentEnemy": 3,
+    "effect": "てんしのきまぐれ",
+    "grouping": "まとめない",
+    "percentNetwork": 5
+  },
+  {
+    "id": "てんしの音色",
+    "category": "行動実行",
+    "phase": "死亡時",
+    "percentAlly": 100,
+    "percentEnemy": 100,
+    "effect": "てんしの音色,1",
+    "grouping": "まとめない",
+    "percentNetwork": 100
+  },
+  {
+    "id": "ロケットスタート",
+    "category": "ロケットスタート",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "3,1.2,0.9",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "秘めたるチカラ",
+    "category": "秘めたるチカラ",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "3,1.2,6,1.5",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "しっぺがえし",
+    "category": "しっぺがえし",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "眠り,混乱,毒,マヒ",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "徒手空拳",
+    "category": "徒手空拳",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "2,2",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "とうそうほんのう",
+    "category": "HPが一定割合以下で与ダメージアップ",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "50,1.25",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "ぼうえいほんのう",
+    "category": "HPが一定割合以下で被ダメージダウン",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "50,0.75",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "かいひほんのう",
+    "category": "状態変化",
+    "phase": "ラウンド開始",
+    "percentAlly": 10,
+    "percentEnemy": 10,
+    "effect": "(すばやさ補正(2)&回避率),50",
+    "grouping": "まとめる",
+    "percentNetwork": 100
+  },
+  {
+    "id": "背水の陣",
+    "category": "背水の陣",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "2",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "全体攻撃",
+    "category": "物理攻撃全体化",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "根に持つタイプ",
+    "category": "行動実行",
+    "phase": "死亡後",
+    "percentAlly": 100,
+    "percentEnemy": 100,
+    "effect": "根に持つタイプ,1",
+    "grouping": "まとめない",
+    "percentNetwork": 100
+  },
+  {
+    "id": "やまびこ",
+    "category": "やまびこ",
+    "phase": "常時",
+    "percentAlly": 10,
+    "percentEnemy": 10,
+    "effect": "1.5",
+    "grouping": "まとめない",
+    "percentNetwork": 20
+  },
+  {
+    "id": "ファイターズハイ",
+    "category": "ファイターズハイ",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "攻撃力補正(2)",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "マジシャンズハイ",
+    "category": "マジシャンズハイ",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "かしこさ補正(2)",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "死の瘴気",
+    "category": "死の瘴気",
+    "phase": "常時",
+    "percentAlly": 10,
+    "percentEnemy": 5,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": 20
+  },
+  {
+    "id": "経験値アップ小",
+    "category": "経験値UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "1.1",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "経験値アップ中",
+    "category": "経験値UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "1.3",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "経験値アップ大",
+    "category": "経験値UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "1.5",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "ゴールドアップ小",
+    "category": "ゴールドUP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "1.1",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "ゴールドアップ中",
+    "category": "ゴールドUP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "1.3",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "ゴールドアップ大",
+    "category": "ゴールドUP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "1.5",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "ドロップ率アップ小",
+    "category": "ドロップ率UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "1.2",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "ドロップ率アップ中",
+    "category": "ドロップ率UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "1.5",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "ドロップ率アップ大",
+    "category": "ドロップ率UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "2",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "スカウトアップ",
+    "category": "スカウト率UP",
+    "phase": "常時",
+    "percentAlly": 10,
+    "percentEnemy": 10,
+    "effect": "1,1,10",
+    "grouping": "まとめない",
+    "percentNetwork": 10
+  },
+  {
+    "id": "火ブレイク小",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "火ブレイク大",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "水ブレイク小",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "水ブレイク大",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "風ブレイク小",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "風ブレイク大",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "地ブレイク小",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "地ブレイク大",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "爆発ブレイク小",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "爆発ブレイク大",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "氷結ブレイク小",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "氷結ブレイク大",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "電撃ブレイク小",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "電撃ブレイク大",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "光ブレイク小",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "光ブレイク大",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "闇ブレイク小",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "闇ブレイク大",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "弱体化ブレイク小",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "弱体化ブレイク大",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "幻惑ブレイク小",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "幻惑ブレイク大",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "封じブレイク小",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "封じブレイク大",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "MP吸収ブレイク小",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "MP吸収ブレイク大",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "混乱ブレイク小",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "混乱ブレイク大",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "眠りブレイク小",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "眠りブレイク大",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "マヒブレイク小",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "マヒブレイク大",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "休みブレイク小",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "休みブレイク大",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "毒ブレイク小",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "毒ブレイク大",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "即死ブレイク小",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "即死ブレイク大",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "全ガードブレイク",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "最大HPプラス２",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "最大HP,2",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "最大HPプラス４",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "最大HP,4",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "最大HPプラス８",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "最大HP,8",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "最大HPプラス１２",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "最大HP,12",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "最大HPプラス１６",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "最大HP,16",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "最大HPプラス２０",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "最大HP,20",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "最大HPプラス２４",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "最大HP,24",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "最大HPプラス３０",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "最大HP,30",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "最大HPプラス３６",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "最大HP,36",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "最大HPプラス４８",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "最大HP,48",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "最大MPプラス４",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "最大MP,4",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "最大MPプラス８",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "最大MP,8",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "最大MPプラス１２",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "最大MP,12",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "最大MPプラス１６",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "最大MP,16",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "最大MPプラス２４",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "最大MP,24",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "最大MPプラス３２",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "最大MP,32",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "最大MPプラス４０",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "最大MP,40",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "最大MPプラス４８",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "最大MP,48",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "最大MPプラス６０",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "最大MP,60",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "最大MPプラス７２",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "最大MP,72",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "最大MPプラス９６",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "最大MP,96",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "攻撃力プラス２",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "攻撃力,2",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "攻撃力プラス４",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "攻撃力,4",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "攻撃力プラス８",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "攻撃力,8",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "攻撃力プラス１２",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "攻撃力,12",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "攻撃力プラス１６",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "攻撃力,16",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "攻撃力プラス２０",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "攻撃力,20",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "攻撃力プラス２４",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "攻撃力,24",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "攻撃力プラス３０",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "攻撃力,30",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "攻撃力プラス３６",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "攻撃力,36",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "攻撃力プラス４８",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "攻撃力,48",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "守備力プラス４",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "守備力,4",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "守備力プラス８",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "守備力,8",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "守備力プラス１６",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "守備力,16",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "守備力プラス２４",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "守備力,24",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "守備力プラス３２",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "守備力,32",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "守備力プラス４０",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "守備力,40",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "守備力プラス４８",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "守備力,48",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "守備力プラス６０",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "守備力,60",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "守備力プラス７２",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "守備力,72",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "守備力プラス９６",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "守備力,96",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "すばやさプラス２",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "すばやさ,2",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "すばやさプラス４",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "すばやさ,4",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "すばやさプラス８",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "すばやさ,8",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "すばやさプラス１２",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "すばやさ,12",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "すばやさプラス１６",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "すばやさ,16",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "すばやさプラス２０",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "すばやさ,20",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "すばやさプラス２４",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "すばやさ,24",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "すばやさプラス３０",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "すばやさ,30",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "すばやさプラス３６",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "すばやさ,36",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "すばやさプラス４８",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "すばやさ,48",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "かしこさプラス４",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "かしこさ,4",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "かしこさプラス８",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "かしこさ,8",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "かしこさプラス１６",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "かしこさ,16",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "かしこさプラス２４",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "かしこさ,24",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "かしこさプラス３２",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "かしこさ,32",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "かしこさプラス４０",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "かしこさ,40",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "かしこさプラス４８",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "かしこさ,48",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "かしこさプラス６０",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "かしこさ,60",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "かしこさプラス７２",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "かしこさ,72",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "かしこさプラス９６",
+    "category": "能力UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "かしこさ,96",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "火ガード小",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "火ガード大",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "水ガード小",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "水ガード大",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "風ガード小",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "風ガード大",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "地ガード小",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "地ガード大",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "爆発ガード小",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "爆発ガード大",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "氷結ガード小",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "氷結ガード大",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "電撃ガード小",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "電撃ガード大",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "光ガード小",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "光ガード大",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "闇ガード小",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "闇ガード大",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "弱体化ガード小",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "弱体化ガード大",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "幻惑ガード小",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "幻惑ガード大",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "封じガード小",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "封じガード大",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "MP吸収ガード小",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "MP吸収ガード大",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "混乱ガード小",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "混乱ガード大",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "眠りガード小",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "眠りガード大",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "マヒガード小",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "マヒガード大",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "休みガード小",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "休みガード大",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "毒ガード小",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "毒ガード大",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "即死ガード小",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "即死ガード大",
+    "category": "耐性UP",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "共闘_行動回数３",
+    "category": "行動回数",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "0.3,3,3",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "共闘_いきなりマホカンタ",
+    "category": "状態変化",
+    "phase": "戦闘開始",
+    "percentAlly": 100,
+    "percentEnemy": 100,
+    "effect": "呪文反射",
+    "grouping": "特性単位でまとめる",
+    "percentNetwork": 100
+  },
+  {
+    "id": "共闘_やみのはどう",
+    "category": "行動実行",
+    "phase": "ラウンド開始",
+    "percentAlly": 100,
+    "percentEnemy": 100,
+    "effect": "やみのはどう",
+    "grouping": "まとめない",
+    "percentNetwork": 100
+  },
+  {
+    "id": "共闘_いてつくはどう",
+    "category": "対象の状態を見て行動実行",
+    "phase": "ラウンド開始",
+    "percentAlly": 80,
+    "percentEnemy": 80,
+    "effect": "いてつくはどう",
+    "grouping": "まとめない",
+    "percentNetwork": 80
+  },
+  {
+    "id": "共闘_自動HP回復",
+    "category": "自動回復",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "0.9,1,99999,25,0",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "共闘_プレッシャー",
+    "category": "偶数ラウンド行動実行",
+    "phase": "ラウンド開始",
+    "percentAlly": 50,
+    "percentEnemy": 50,
+    "effect": "プレッシャー",
+    "grouping": "まとめない",
+    "percentNetwork": 50
+  },
+  {
+    "id": "共闘_星のおくりもの",
+    "category": "行動実行",
+    "phase": "ラウンド終了",
+    "percentAlly": 80,
+    "percentEnemy": 80,
+    "effect": "星のおくりもの",
+    "grouping": "まとめない",
+    "percentNetwork": 80
+  },
+  {
+    "id": "共闘_火ブレイク大",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "共闘_全ガードブレイク",
+    "category": "ガードブレイク",
+    "phase": "常時",
+    "percentAlly": null,
+    "percentEnemy": null,
+    "effect": "",
+    "grouping": "まとめない",
+    "percentNetwork": null
+  },
+  {
+    "id": "怒りの泉",
+    "category": "激怒ゲージ上昇",
+    "phase": "ラウンド開始",
+    "percentAlly": 20,
+    "percentEnemy": 20,
+    "effect": "怒りの泉",
+    "grouping": "まとめない",
+    "percentNetwork": 20
+  }
+]

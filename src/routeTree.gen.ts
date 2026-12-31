@@ -28,6 +28,7 @@ import { Route as PvpDataRouteImport } from './routes/pvp-data'
 import { Route as PvpRankRouteImport } from './routes/pvp-rank'
 import { Route as PvpSeenRouteImport } from './routes/pvp-seen'
 import { Route as PvpSimRouteImport } from './routes/pvp-sim'
+import { Route as PvpTestRouteImport } from './routes/pvp-test'
 import { Route as SkillsRouteImport } from './routes/skills'
 import { Route as TeamRouteImport } from './routes/team'
 import { Route as GatesIndexRouteImport } from './routes/gates.index'
@@ -128,6 +129,11 @@ const PvpSimRoute = PvpSimRouteImport.update({
   path: '/pvp-sim',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PvpTestRoute = PvpTestRouteImport.update({
+  id: '/pvp-test',
+  path: '/pvp-test',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SkillsRoute = SkillsRouteImport.update({
   id: '/skills',
   path: '/skills',
@@ -169,6 +175,7 @@ export interface FileRoutesByFullPath {
   '/pvp-rank': typeof PvpRankRoute
   '/pvp-seen': typeof PvpSeenRoute
   '/pvp-sim': typeof PvpSimRoute
+  '/pvp-test': typeof PvpTestRoute
   '/skills': typeof SkillsRoute
   '/team': typeof TeamRoute
   '/gates/$gate': typeof GatesGateRoute
@@ -193,6 +200,7 @@ export interface FileRoutesByTo {
   '/pvp-rank': typeof PvpRankRoute
   '/pvp-seen': typeof PvpSeenRoute
   '/pvp-sim': typeof PvpSimRoute
+  '/pvp-test': typeof PvpTestRoute
   '/skills': typeof SkillsRoute
   '/team': typeof TeamRoute
   '/gates/$gate': typeof GatesGateRoute
@@ -219,6 +227,7 @@ export interface FileRoutesById {
   '/pvp-rank': typeof PvpRankRoute
   '/pvp-seen': typeof PvpSeenRoute
   '/pvp-sim': typeof PvpSimRoute
+  '/pvp-test': typeof PvpTestRoute
   '/skills': typeof SkillsRoute
   '/team': typeof TeamRoute
   '/gates/$gate': typeof GatesGateRoute
@@ -246,6 +255,7 @@ export interface FileRouteTypes {
     | '/pvp-rank'
     | '/pvp-seen'
     | '/pvp-sim'
+    | '/pvp-test'
     | '/skills'
     | '/team'
     | '/gates/$gate'
@@ -270,6 +280,7 @@ export interface FileRouteTypes {
     | '/pvp-rank'
     | '/pvp-seen'
     | '/pvp-sim'
+    | '/pvp-test'
     | '/skills'
     | '/team'
     | '/gates/$gate'
@@ -295,6 +306,7 @@ export interface FileRouteTypes {
     | '/pvp-rank'
     | '/pvp-seen'
     | '/pvp-sim'
+    | '/pvp-test'
     | '/skills'
     | '/team'
     | '/gates/$gate'
@@ -321,6 +333,7 @@ export interface RootRouteChildren {
   PvpRankRoute: typeof PvpRankRoute
   PvpSeenRoute: typeof PvpSeenRoute
   PvpSimRoute: typeof PvpSimRoute
+  PvpTestRoute: typeof PvpTestRoute
   SkillsRoute: typeof SkillsRoute
   TeamRoute: typeof TeamRoute
 }
@@ -460,6 +473,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PvpSimRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/pvp-test': {
+      id: '/pvp-test'
+      path: '/pvp-test'
+      fullPath: '/pvp-test'
+      preLoaderRoute: typeof PvpTestRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/skills': {
       id: '/skills'
       path: '/skills'
@@ -523,6 +543,7 @@ const rootRouteChildren: RootRouteChildren = {
   PvpRankRoute: PvpRankRoute,
   PvpSeenRoute: PvpSeenRoute,
   PvpSimRoute: PvpSimRoute,
+  PvpTestRoute: PvpTestRoute,
   SkillsRoute: SkillsRoute,
   TeamRoute: TeamRoute,
 }

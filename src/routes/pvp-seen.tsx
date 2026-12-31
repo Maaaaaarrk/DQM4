@@ -12,7 +12,7 @@ import { SynthlineWordmark } from "@/components/synthline-wordmark";
 import { monster, SKILLS } from "@/lib/monsters";
 import { cn } from "@/lib/utils";
 
-type SeenMember = { id: string; skills: { name: string; share: number }[] };
+type SeenMember = { id: string; size?: string; skills: { name: string; share: number }[] };
 /** vs: per team of ours (its species, sorted, joined by ","): [times met, times it beat us]. */
 type SeenTeam = {
   species: string[];
@@ -84,7 +84,7 @@ function SkillLink({ name }: { name: string }) {
   );
 }
 
-function MemberChip({ id }: { id: string }) {
+function MemberChip({ id, size }: { id: string; size?: string }) {
   const m = monster(id);
   return (
     <div className="flex min-w-0 items-center gap-2 rounded-lg bg-parchment-deep/70 py-1.5 pl-1.5 pr-2">
@@ -94,6 +94,11 @@ function MemberChip({ id }: { id: string }) {
           <MonsterName id={m.id} />
         </p>
         <p className="mt-1 flex items-center gap-1.5">
+          {size ? (
+            <span className="rounded bg-size-badge px-1 font-display text-[10px] font-extrabold text-white" title={size === "L" ? "Large" : "Small"}>
+              {size}
+            </span>
+          ) : null}
           <FamilyIcon family={m.family} size="sm" />
           <RankBadge rank={m.rank} />
         </p>
@@ -201,7 +206,7 @@ function OurRow({ ours }: { ours: OurTeam }) {
         <span className="text-center font-display text-2xl font-extrabold text-rank">-</span>
         <span className="grid gap-1.5 sm:grid-cols-2 xl:grid-cols-4">
           {ours.members.map((m, i) => (
-            <MemberChip key={`${m.id}-${i}`} id={m.id} />
+            <MemberChip key={`${m.id}-${i}`} id={m.id} size={m.size} />
           ))}
         </span>
         <span className="col-span-2 flex flex-col gap-0.5 lg:col-span-1">
@@ -284,7 +289,7 @@ function TeamRow({ team, place, target }: { team: SeenTeam; place: number; targe
         <span className="text-center font-display text-2xl font-extrabold text-rank">{place}</span>
         <span className="grid gap-1.5 sm:grid-cols-2 xl:grid-cols-4">
           {team.species.map((id, i) => (
-            <MemberChip key={`${id}-${i}`} id={id} />
+            <MemberChip key={`${id}-${i}`} id={id} size={team.members[i]?.id === id ? team.members[i].size : undefined} />
           ))}
         </span>
         <span className="col-span-2 flex flex-col gap-0.5 lg:col-span-1">

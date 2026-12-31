@@ -32,6 +32,12 @@ const LINKS = [
     title: "PvP battle data",
     body: "Every ranked battle we've recorded, newest first: both teams, who won, the opponent's rank and points, and the moves and traits seen in the order they happened. Filter by opponent rank, result, our team or theirs, and download the whole set as JSON.",
   },
+  {
+    to: "/pvp-test",
+    kicker: "Your team",
+    title: "Test a PvP team",
+    body: "Build your own ranked team, with each monster's size, talents, personality, plus, accessory, workshop traits, strategy and a family tree for its lineage, or start from any team seen. Then play it against every team seen in ranked matches, a few times each, right in your browser: see its win rate, where it would place among the top teams, and the matchups that beat it. The team lives in the link, so you can share it.",
+  },
 ] as const;
 
 function PvpLanding() {

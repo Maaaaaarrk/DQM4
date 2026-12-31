@@ -83,7 +83,7 @@ export const RULES = {
         aiWeightOld: false,
         aiExecDecide: true,
         metalKillerKinds: null,
-        turnJitter: 0.8,
+        turnJitter: 0.72,
         priorityFirst: true,
         deathTraitLimit: true,
         surviveHold: true,
@@ -2116,7 +2116,11 @@ export function runBattle(teamA, teamB, options = {}) {
                 target.mp = Math.min(target.maxMp, target.mp + take);
             }
         }
-        if (RULES.code.spikyCounter !== false && target.tr.spiky && res.dealt > 0 && actor.alive) {
+        const spikyKey = `${actionSerial}|${target.side}|${target.index}`;
+        if (RULES.code.spikyOnce && target.tr.spiky && res.dealt > 0 && actor.alive && (actor.spikySeen ??= new Set()).has(spikyKey)) { }
+        else if (RULES.code.spikyCounter !== false && target.tr.spiky && res.dealt > 0 && actor.alive) {
+            if (RULES.code.spikyOnce)
+                actor.spikySeen.add(spikyKey);
             const counter = Math.ceil(res.amount / target.tr.spiky - res.amount) * takenFactor(actor);
             if (counter > 0)
                 hurt(actor, Math.trunc(counter), target);
@@ -2190,7 +2194,7 @@ export function runBattle(teamA, teamB, options = {}) {
         if (dmg && dmg.side !== "ally" && dmg.side !== "self") {
             const random1 = dmg.target?.includes("ランダム");
             let pool = aiTargetsOf(actor, action, chosen, dmg);
-            if (RULES.code.aiCover && !actor.tr.trueSight && !action.effects.some((e) => e.kind === "raw" && e.head === "心眼回避無効")) {
+            if (RULES.code.aiCover && !actor.tr.trueSight && !coverSkips(action.type) && !action.effects.some((e) => e.kind === "raw" && e.head === "心眼回避無効")) {
                 const able = (f) => f.alive && f.status.cover && !(f.status.sleep > 0) && !(f.status.paralysis > 0) && !f.status.stun;
                 pool = pool.map((t) => (t.side !== actor.side ? sides[t.side].find(able) ?? t : t));
             }
@@ -2206,6 +2210,11 @@ export function runBattle(teamA, teamB, options = {}) {
                     perTarget.set(t, perTarget.get(t) + hitsEach * n);
             let critSum = 0;
             let critN = 0;
+            const boomOf = new Map();
+            if (RULES.code.boomerang !== false && action.effects.some((e) => e.kind === "raw" && e.head === "ブーメラン")) {
+                const f = (k) => (k >= 1 && k <= 4 ? 1 - 0.2 * k : 0.2);
+                pool.forEach((t, i) => { const a = boomOf.get(t) ?? []; a.push(f(i + 1)); boomOf.set(t, a); });
+            }
             for (const [t, hits] of perTarget) {
                 if (!hits)
                     continue;
@@ -2213,7 +2222,8 @@ export function runBattle(teamA, teamB, options = {}) {
                 if (dmg.kind === "portion")
                     D = Math.trunc((dmg.basis === "現在" ? t.hp : t.maxHp) * (dmg.fractions[0] ?? 0));
                 else {
-                    const w = codeWindow(actor, t, action, dmg, { spent: cost, n });
+                    const bl = boomOf.get(t);
+                    const w = codeWindow(actor, t, action, dmg, { spent: cost, n, boom: bl ? bl.reduce((a, b) => a + b, 0) / bl.length : 1 });
                     if (w) {
                         D = Math.max(-w.cap, Math.min(w.cap, Math.trunc(Math.trunc(w.lo) + codeFlat(actor, action, dmg, w.mult))));
                         if (D < 1 && w.mult > 0)
@@ -2825,6 +2835,8 @@ export function runBattle(teamA, teamB, options = {}) {
             return target;
         if (coverAll() && (actor.tr.trueSight || performing?.effects.some((e) => e.kind === "raw" && e.head === "心眼回避無効")))
             return target;
+        if (coverAll() && performing && coverSkips(performing.type))
+            return target;
         if (!coverAll() && !RULES.pinpointCovered && performing && performing.effects.some((e) => e.kind === "raw" && e.head === "特性無効"))
             return target;
         const able = (f) => f.alive && f.status.cover && !(f.status.sleep > 0) && !(f.status.paralysis > 0) && !f.status.stun;
@@ -2836,9 +2848,13 @@ export function runBattle(teamA, teamB, options = {}) {
         note(`${coverer.name} covers ${target.name}`);
         return coverer;
     }
+    function coverSkips(type) {
+        const v = RULES.code.coverSkipTypes;
+        return Boolean(v && (Array.isArray(v) ? v : String(v).split("|")).includes(type));
+    }
     function groupCovered() {
         if (coverAll())
-            return true;
+            return !(performing && coverSkips(performing.type));
         if (RULES.pinpointCovered && performing?.effects.some((e) => e.kind === "raw" && e.head === "特性無効"))
             return true;
         return RULES.coverGroup || Boolean(performing && RULES.coverGroupTypes?.includes(performing.type));

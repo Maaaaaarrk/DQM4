@@ -1031,7 +1031,7 @@ function PvpTest() {
               .
             </p>
             <p className="mt-2 text-xs font-bold text-muted" title={SIM_NOTES}>
-              Sim v{SIM_VERSION} · win chances calibrated on {num(3489)} real ranked matches
+              Sim v{SIM_VERSION} · win chances calibrated on {num(3497)} real ranked matches
               {bank?.generated ? ` · opponents from ${bank.generated}` : ""}
             </p>
           </div>

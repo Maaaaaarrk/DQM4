@@ -6,15 +6,21 @@ import { RULES } from "./battle.js";
 const templates = new Map();
 const TEMPLATE_CACHE = 6000;
 let rules = undefined ?? {};
-if (rules.battle)
-    Object.assign(RULES, rules.battle);
+const applyBattle = (b) => { for (const [k, v] of Object.entries(b ?? {})) {
+    if (k.includes(".")) {
+        const [a, c] = k.split(".");
+        RULES[a] = { ...RULES[a], [c]: v };
+    }
+    else
+        RULES[k] = v;
+} };
+applyBattle(rules.battle);
 export function currentRules() {
     return rules;
 }
 export function setRules(next) {
     rules = next ?? {};
-    if (rules.battle)
-        Object.assign(RULES, rules.battle);
+    applyBattle(rules.battle);
     templates.clear();
 }
 const LINEAGE_STATS = ["hp", "mp", "attack", "defence", "agility", "wisdom"];
@@ -32,7 +38,10 @@ export function templateFor(key) {
     const treePoints = pointsField ? new Map(pointsField.split(",").map((x) => { const [k, v] = x.split("="); return [k, Number(v)]; })) : null;
     const lineage = lin ? parseLineage(lin) : null;
     const plus = plusField !== undefined && plusField !== "" ? Number(plusField) : null;
-    const realBase = realField ? parseLineage(realField) : null;
+    const [realStats, realMaxText] = (realField ?? "").split("!");
+    const realNoClamp = realMaxText !== undefined;
+    const realMaxHp = realMaxText ? Number(realMaxText) : null;
+    const realBase = realStats ? parseLineage(realStats) : null;
     const [card, accessory] = loadout ? loadout.split("~") : [];
     const roster = loadRoster();
     const species = roster.monster(id);
@@ -50,7 +59,7 @@ export function templateFor(key) {
         variant: variant || undefined,
         card: card || undefined,
         accessory: accessory || undefined,
-        rules: lineage || plus !== null || realBase ? { ...rules, ...(lineage ? { lineage } : {}), ...(plus !== null ? { plus } : {}), ...(realBase ? { realBase } : {}) } : rules,
+        rules: lineage || plus !== null || realBase ? { ...rules, ...(lineage ? { lineage } : {}), ...(plus !== null ? { plus } : {}), ...(realBase ? { realBase } : {}), ...(realNoClamp ? { realNoClamp, realMaxHp } : {}) } : rules,
         level: rules.level,
         treePoints,
         scaleGrowth: rules.scaleGrowth === true,

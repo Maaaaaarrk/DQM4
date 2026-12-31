@@ -34,9 +34,9 @@ export const RULES = {
     coverFirst: true,
     traitBypass: true,
     pinpointCovered: true,
-    pinpointCoveredOnce: true,
+    pinpointCoveredOnce: false,
     levelTrait: false,
-    traitChance: { ときどきまもりの霧: 4 },
+    traitChance: { ときどきまもりの霧: 4, セラピー: 25 },
     baseCrit: 1 / 64,
     baseSpellCrit: 1 / 64,
     baseDodge: 1 / 64,
@@ -62,6 +62,7 @@ export const RULES = {
     killerMax: false,
     codeExact: undefined !== "1",
     coverAllEnemyMoves: null,
+    autoHealTurnEnd: true,
     code: {
         chargeStat: 25,
         focus: 1.5,
@@ -83,6 +84,7 @@ export const RULES = {
         aiExecDecide: true,
         metalKillerKinds: null,
         turnJitter: 0.8,
+        priorityFirst: true,
         deathTraitLimit: true,
         surviveHold: true,
         aiIncapOrder: true,
@@ -1075,7 +1077,10 @@ export function runBattle(teamA, teamB, options = {}) {
                         continue;
                     (target.usedCount ??= new Map()).set(k, n + 1);
                 }
-                runTraitAction(target, entry, { killer, overkill, dying: true });
+                if (deathQueue)
+                    deathQueue.push([target, entry, { killer, overkill, dying: true }]);
+                else
+                    runTraitAction(target, entry, { killer, overkill, dying: true });
             }
             if (!traitless && killer && killer.alive && killer.side !== target.side && target.tr.grudge && !target.used.has("grudge")) {
                 target.used.add("grudge");
@@ -1438,7 +1443,8 @@ export function runBattle(teamA, teamB, options = {}) {
             m *= target.tr.impulseDefence.factor;
         if (action.type === "ブレス")
             m *= breathMultiplier(target.breath);
-        if (target.status.cover && target.side !== actor.side)
+        const bypass = RULES.code.coverBypassTaken !== false && (actor.tr.trueSight || action.effects.some((e) => e.kind === "raw" && e.head === "心眼回避無効"));
+        if (target.status.cover && target.side !== actor.side && !bypass)
             m *= RULES.code.selflessTaken;
         if (coop) {
             if (actor.status.coopCharge)
@@ -1534,7 +1540,7 @@ export function runBattle(teamA, teamB, options = {}) {
                 return null;
         }
         base = Math.max(0, base);
-        const mult = am * codeChain(actor, target, action, effect, crit, Boolean(o.spellCrit), o.shift ?? 0);
+        const mult = am * codeChain(actor, target, action, effect, crit, Boolean(o.spellCrit), o.shift ?? 0) * (o.boom ?? 1);
         const a0 = mult * base;
         let lo;
         let hi;
@@ -1632,7 +1638,12 @@ export function runBattle(teamA, teamB, options = {}) {
             }
             spellCrit = actor.spellCritHit;
         }
-        const w = codeWindow(actor, target, action, effect, { crit, spellCrit, spent: options.spent, n });
+        let boom = 1;
+        if (RULES.code.boomerang !== false && action.effects.some((e) => e.kind === "raw" && e.head === "ブーメラン")) {
+            const k = (actor.boomN = (actor.boomN ?? 0) + 1);
+            boom = k >= 1 && k <= 4 ? 1 - 0.2 * k : 0.2;
+        }
+        const w = codeWindow(actor, target, action, effect, { crit, spellCrit, spent: options.spent, n, boom });
         if (!w)
             return 0;
         let amount = Math.trunc(w.lo + (w.hi - w.lo) * random());
@@ -1992,6 +2003,8 @@ export function runBattle(teamA, teamB, options = {}) {
                 continue;
             csSet(f, c.name, s.count - 1 > 0 ? s.stage : 0, s.count - 1);
         }
+        if (codeTrig() && RULES.autoHealTurnEnd !== false)
+            autoRecover(f);
     }
     function codeWake(target) {
         for (const name of ["眠り", "混乱"]) {
@@ -2103,7 +2116,7 @@ export function runBattle(teamA, teamB, options = {}) {
                 target.mp = Math.min(target.maxMp, target.mp + take);
             }
         }
-        if (target.tr.spiky && res.dealt > 0 && actor.alive) {
+        if (RULES.code.spikyCounter !== false && target.tr.spiky && res.dealt > 0 && actor.alive) {
             const counter = Math.ceil(res.amount / target.tr.spiky - res.amount) * takenFactor(actor);
             if (counter > 0)
                 hurt(actor, Math.trunc(counter), target);
@@ -2310,7 +2323,7 @@ export function runBattle(teamA, teamB, options = {}) {
             if (effect.kind === "raw" && (effect.head === "ランダム状態変化付与" || effect.head === "ランダム状態変化付与効果")) {
                 const parts = effect.raw.split(",");
                 const chance = pickChance(effect.chance);
-                const gate = chance?.kind === "range" ? chance.low : chance?.rate ?? 100;
+                const gate = (chance?.kind === "range" ? chance.low : chance?.rate ?? 100) * (RULES.code.randomStatusGate ?? 1);
                 const fixed = chance?.kind === "range" ? chance.high : 100;
                 const entries = csEntries(parts[2]);
                 const targets = parts[1] === "自分" ? [actor] : dmgTargets.length ? dmgTargets : aiTargetsOf(actor, action, chosen, { ...effect, side: "enemy", target: parts[1] });
@@ -2598,7 +2611,7 @@ export function runBattle(teamA, teamB, options = {}) {
         const scored = options.explain ? [] : null;
         for (const c of cands) {
             const s = c.s;
-            scored?.push(`${c.action.english ?? c.action.id}${c.target ? `>${c.target.name}` : ""}=${s <= -10000 ? "x" : s}`);
+            scored?.push(`${c.action.english ?? c.action.id}${c.target ? `>${c.target.name}` : ""}=${s <= -10000 ? "x" : s}${undefined === "2" ? `[d${Math.round(c.ap.enemyDmg)} o${Math.round(c.ap.ownDmg)} k${c.ap.kills.length} r${c.dmgRank}]` : ""}`);
             if (s <= -10001)
                 continue;
             const rnd = random();
@@ -2644,9 +2657,9 @@ export function runBattle(teamA, teamB, options = {}) {
                     picks.push(p);
                 }
             }
-            picks.forEach((pick, i) => entries.push({ f, i, pick, bucket: codeBucket(pick.action), speed, slot: f.side * nA + f.index }));
+            picks.forEach((pick, i) => entries.push({ f, i, pick, bucket: codeBucket(pick.action), prio: RULES.code.priorityFirst !== false ? (pick.action.priority ?? 0) : 0, speed, slot: f.side * nA + f.index }));
         }
-        const order = (x, y) => x.bucket - y.bucket || y.speed - x.speed || y.slot - x.slot || x.i - y.i;
+        const order = (x, y) => (y.prio ?? 0) - (x.prio ?? 0) || x.bucket - y.bucket || y.speed - x.speed || y.slot - x.slot || x.i - y.i;
         entries.sort(order);
         while (entries.length) {
             const e = entries.shift();
@@ -3108,14 +3121,24 @@ export function runBattle(teamA, teamB, options = {}) {
         const savedHold = holdToken;
         actionHp = new Map([...A, ...B].map((f) => [f, f.hp]));
         holdToken = {};
+        const outer = RULES.code.deferDeathActions !== false && !coop && deathQueue === null;
+        if (outer)
+            deathQueue = [];
         try {
             return performAction(actor, action, chosen, options);
         }
         finally {
             actionHp = saved;
             holdToken = savedHold;
+            if (outer) {
+                const q = deathQueue;
+                deathQueue = null;
+                for (const [f, entry, extra] of q)
+                    runTraitAction(f, entry, extra);
+            }
         }
     }
+    let deathQueue = null;
     function performAction(actor, action, chosen, options = {}) {
         actionSerial += 1;
         if (onAction)
@@ -3192,8 +3215,10 @@ export function runBattle(teamA, teamB, options = {}) {
     function performEffects(actor, action, chosen, options, helped) {
         performing = action;
         const damage = action.effects.find((e) => DAMAGE_KINDS.has(e.kind));
-        if (codeOn())
+        if (codeOn()) {
             actor.landed = new Map();
+            actor.boomN = 0;
+        }
         if (codeTrig() && !options.release && action.effects.some((e) => e.kind === "raw" && e.head === "ため行動")) {
             actor.chargeArmed = action;
             note(`${actor.name} gathers its strength`);
@@ -3358,6 +3383,31 @@ export function runBattle(teamA, teamB, options = {}) {
             }
             if (effect.kind !== "raw")
                 continue;
+            if (effect.head === "MP吸収ダメージ" && RULES.mpDrain !== false) {
+                const parts = effect.raw.split(",");
+                const reps = Number(parts[2]) || 1;
+                const factor = Number(parts[5]) || 0.75;
+                const base = (options.spent ?? 0) * factor;
+                const absorb = action.effects.find((e) => e.kind === "raw" && e.head === "吸収");
+                const share = absorb ? Number(absorb.raw.split(",")[1]) || 0 : 0;
+                const chance = csBase(effect, actor, pickChance(effect.chance) ?? pickChance(action.chance));
+                for (let i = 0; i < reps; i += 1) {
+                    const pool = living(enemiesOf(actor));
+                    if (!pool.length || base <= 0)
+                        break;
+                    const t = pool[random.int(0, pool.length - 1)];
+                    if (!random.chance(Math.max(0, Math.min(1, chance * resistFactor(actor, t, "drainMp", false))))) {
+                        note(`${actor.name} misses ${t.name}`);
+                        continue;
+                    }
+                    const amount = Math.min(t.mp, Math.max(0, Math.trunc(base * (1 + 0.0303 * (2 * random() - 1)))));
+                    t.mp -= amount;
+                    if (share)
+                        actor.mp = Math.min(actor.maxMp, actor.mp + Math.floor(amount * share));
+                    note(`${t.name} loses ${amount} MP`);
+                }
+                continue;
+            }
             if (effect.head === "蘇生" || effect.head === "蘇生回復") {
                 const rate = rateFrom(pickChance(effect.chance), null, actor);
                 const dead = targetsFor(actor, { side: "ally", target: effect.raw.split(",")[1] }, chosen).filter((f) => !f.alive);
@@ -3416,7 +3466,7 @@ export function runBattle(teamA, teamB, options = {}) {
             if ((effect.head === "ランダム状態変化付与" || effect.head === "ランダム状態変化付与効果") && codeStatus()) {
                 const parts = effect.raw.split(",");
                 const chance = pickChance(effect.chance);
-                const gate = chance?.kind === "range" ? chance.low : chance?.rate ?? 100;
+                const gate = (chance?.kind === "range" ? chance.low : chance?.rate ?? 100) * (RULES.code.randomStatusGate ?? 1);
                 const fixed = chance?.kind === "range" ? chance.high : 100;
                 const entries = csEntries(parts[2]);
                 const ignore = action.effects.some((e) => e.kind === "raw" && e.head === "状態変化耐性無効");
@@ -3555,7 +3605,8 @@ export function runBattle(teamA, teamB, options = {}) {
         }
     }
     function roundEnd() {
-        if (RULES.turnOrder !== "steps")
+        const turnHeal = codeStatus() && codeTrig() && RULES.autoHealTurnEnd !== false && codeOn() && !coop;
+        if (RULES.turnOrder !== "steps" && !turnHeal)
             for (const f of [...A, ...B])
                 autoRecover(f);
         for (const f of [...A, ...B]) {
@@ -4259,14 +4310,17 @@ export function runBattle(teamA, teamB, options = {}) {
             return;
         }
         if (actor.status.sleep > 0) {
+            note(`${actor.name} is asleep`);
             if (actor.tr.sleepTwitch) {
                 for (const target of living(enemiesOf(actor)))
                     strike(actor, target, row("攻撃"), row("攻撃").effects[0]);
             }
             return;
         }
-        if (actor.status.paralysis > 0)
+        if (actor.status.paralysis > 0) {
+            note(`${actor.name} is paralysed`);
             return;
+        }
         if (actor.status.confusion > 0 && (actor.tr.agentOfChaos || random.chance(0.5))) {
             const pool = actor.tr.agentOfChaos ? living(enemiesOf(actor)) : living([...A, ...B]).filter((f) => f !== actor);
             if (pool.length)
@@ -4294,10 +4348,16 @@ export function runBattle(teamA, teamB, options = {}) {
                 if (!f.alive || !t)
                     continue;
                 const amount = Math.max(1, Math.min(t.cap, Math.round(max * t.share * (t.low + random() * (t.high - t.low)))));
-                if (pool === "hp")
+                if (pool === "hp") {
+                    if (f.hp < f.maxHp)
+                        note(`${f.name} Auto-Restora`);
                     heal(f, amount);
-                else
+                }
+                else {
+                    if (f.mp < f.maxMp)
+                        note(`${f.name} Auto-Cadabra`);
                     f.mp = Math.min(f.maxMp, f.mp + amount);
+                }
             }
             return;
         }
@@ -4401,6 +4461,29 @@ export function runBattle(teamA, teamB, options = {}) {
                 autoRecover(f);
             if (over())
                 return;
+        }
+    }
+    if (options.start) {
+        for (const [list, rows] of [[A, options.start.A], [B, options.start.B]]) {
+            (rows ?? []).forEach((s, i) => {
+                const f = list[i];
+                if (!f || !s)
+                    return;
+                for (const k of s.used ?? [])
+                    f.used.add(k);
+                if (s.deaths) {
+                    f.deaths = s.deaths;
+                    kills[1 - f.side] += s.deaths;
+                }
+                if (!f.alive)
+                    return;
+                if (options.start.battleStart)
+                    for (const entry of f.tr.battleStart)
+                        if (random.chance(entry.rate))
+                            applyToken(f, f, entry.token, 1, true);
+                for (const token of s.tokens ?? [])
+                    applyToken(f, f, token, 1, true);
+            });
         }
     }
     for (const f of [...A, ...B])

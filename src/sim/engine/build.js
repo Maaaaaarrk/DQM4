@@ -15,6 +15,7 @@ export const BOOSTERS = {
     agility: "Agility Booster IV",
 };
 const PLUS_STAT = { 最大HP: "hp", 最大MP: "mp", 攻撃力: "attack", 守備力: "defence", すばやさ: "agility", かしこさ: "wisdom" };
+const METAL_RESIST = { メタルボディ: { element: 50, status: 25 }, ハードメタルボディ: { element: 50, status: 25 }, ライトメタルボディ: { element: 25, status: 0 } };
 export const GUARD_STEP = 25;
 export const BREAK_STEP = 25;
 export const SMALL_GUARD_STEP = 10;
@@ -376,12 +377,15 @@ export function buildMonster(monster, options = {}) {
             sized = Math.max(1, Math.trunc(f(base * M) + 1e-4));
         }
         let real = rules.realBase?.[stat];
-        if (rules.codeExact && real != null && base > 0) {
+        if (rules.codeExact && real != null && base > 0 && !rules.realNoClamp) {
             const cap = sized + (personality[stat] ?? 0) * 100;
             if (real > cap * 1.08)
                 real = cap;
         }
-        const ceiling = Math.max(1, (real ?? sized + (personality[stat] ?? 0) * 100) + (plus[stat] ?? 0) + accessoryStat(stat));
+        const finalRead = rules.realMaxHp && rules.realBase && Math.abs(rules.realMaxHp - rules.realBase.hp) <= 2 && ((plus.hp ?? 0) + accessoryStat("hp")) > 0;
+        let ceiling = Math.max(1, (real ?? sized + (personality[stat] ?? 0) * 100) + (finalRead && real != null ? 0 : (plus[stat] ?? 0) + accessoryStat(stat)));
+        if (stat === "hp" && rules.realMaxHp && real != null)
+            ceiling = rules.realMaxHp;
         const fraction = options.scaleGrowth && monster.growth ? growthFraction(monster.growth[stat], level) : 1;
         const scale = stat === "hp" && rules.hpScale !== false && !rules.realBase && !rules.codeExact ? HP_SCALE[monster.id] ?? 1 : 1;
         stats[stat] = Math.max(1, Math.floor(ceiling * fraction * scale));
@@ -402,6 +406,18 @@ export function buildMonster(monster, options = {}) {
         const pool = ELEMENTS.has(key) ? resistances : statusResistances;
         const before = pool[key] ?? 0;
         pool[key] = before >= 100 ? before : Math.min(100, before + (guard[2] === "小" ? SMALL_GUARD_STEP : GUARD_STEP));
+    }
+    if (rules.codeExact && rules.metalResist !== false) {
+        for (const id of traitSet) {
+            const row = METAL_RESIST[id];
+            if (!row)
+                continue;
+            for (const key of ELEMENTS)
+                resistances[key] = Math.min(200, (resistances[key] ?? 0) + row.element);
+            for (const key of ["confusion", "paralysis", "poison", "suddenDeath"])
+                if (row.status)
+                    statusResistances[key] = Math.min(200, (statusResistances[key] ?? 0) + row.status);
+        }
     }
     const actions = actionIds
         .map((id) => catalog.get(id))

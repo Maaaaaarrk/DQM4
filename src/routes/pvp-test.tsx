@@ -34,6 +34,7 @@ import {
 } from "@/lib/pvp-build";
 import { cn } from "@/lib/utils";
 import type { Bank, BankResult, BankTeam, TeamAi } from "@/sim/pool";
+import { SIM_NOTES, SIM_VERSION } from "@/sim/version";
 
 /** The simulator, loaded when the page opens so the engine stays out of the page's own chunk. */
 type PoolModule = typeof import("@/sim/pool");
@@ -1027,6 +1028,10 @@ function PvpTest() {
                 Top teams
               </Link>
               .
+            </p>
+            <p className="mt-2 text-xs font-bold text-muted" title={SIM_NOTES}>
+              Sim v{SIM_VERSION}
+              {bank?.generated ? ` · opponents from ${bank.generated}` : ""}
             </p>
           </div>
           <div className="grid grid-cols-2 gap-2">

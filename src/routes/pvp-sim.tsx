@@ -1,5 +1,6 @@
 import { useMemo, useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
+import aiData from "@/data/dqm4/PvpAiTeams.json";
 import pvpData from "@/data/dqm4/PvpTeams.json";
 import { FamilyIcon } from "@/components/family-icon";
 import { LineageTree, type Lineage } from "@/components/lineage-tree";
@@ -40,6 +41,8 @@ type PvpMember = {
   lineageTree?: Lineage;
   actionsPerTurn: { min: number; max: number };
   traits: string[];
+  /** AI-generated teams only: the battle strategy, and the moves set to High or Never use (the rest are Normal). */
+  ai?: { strategy: number; high: string[]; never: string[] };
 };
 type PvpTeam = {
   /** Species ids, sorted, joined by "," (the PvP seen page's ?team=); null for our own team. */
@@ -81,6 +84,12 @@ type Pvp = {
 };
 const PVP = pvpData as unknown as Pvp;
 
+/** Teams the simulator search came up with. Nobody was seen running them, so they stay out of the ranking. */
+type AiTeam = Pick<PvpTeam, "simple" | "weighted" | "recent" | "members">;
+const AI = aiData as unknown as { generated: string; opponents: number; seeds: number; list: AiTeam[] };
+/** The game's battle strategies, by the simulator's index. */
+const STRATEGIES = ["Show No Mercy", "Mix It Up", "Support Me", "Focus on Healing", "Don't Use Skills"];
+
 /** Linked from the PvP landing (/pvp), like the other PvP pages. */
 export const Route = createFileRoute("/pvp-sim")({
   head: () => ({ meta: [{ title: "Top PvP teams · Synthline" }] }),
@@ -94,7 +103,7 @@ const LINK = "underline decoration-gold decoration-2 underline-offset-2 hover:de
 type Scoring = "simple" | "weighted";
 type Window = "all" | "recent";
 /** A team's win rate under the scoring and match window (the window only changes the weighted score). */
-const scoreOf = (team: PvpTeam, scoring: Scoring, window: Window) =>
+const scoreOf = (team: Pick<PvpTeam, "simple" | "weighted" | "recent">, scoring: Scoring, window: Window) =>
   scoring === "simple" ? team.simple : window === "recent" ? team.recent : team.weighted;
 const scoreLabel = (scoring: Scoring, window: Window) =>
   scoring === "simple" ? "simple" : window === "recent" ? `weighted, last ${num(PVP.recentMatches)}` : "weighted";
@@ -291,6 +300,26 @@ function MemberDetail({ member, gearSeen }: { member: PvpMember; gearSeen: boole
           {skillTraits.join(", ")}
         </p>
       ) : null}
+      {member.ai ? (
+        <p className="mt-1.5">
+          <span className="font-display font-extrabold">Strategy: </span>
+          {STRATEGIES[member.ai.strategy]}
+          {member.ai.high.length ? (
+            <>
+              <br />
+              <span className="font-display font-extrabold">High use: </span>
+              {member.ai.high.join(", ")}
+            </>
+          ) : null}
+          {member.ai.never.length ? (
+            <>
+              <br />
+              <span className="font-display font-extrabold">Never use: </span>
+              {member.ai.never.join(", ")}
+            </>
+          ) : null}
+        </p>
+      ) : null}
     </div>
   );
 }
@@ -350,6 +379,43 @@ function TeamRow({ team, place, scoring, window }: { team: PvpTeam; place: numbe
             </p>
           ) : null}
         </>
+      ) : null}
+    </li>
+  );
+}
+
+function AiTeamRow({ team, scoring, window }: { team: AiTeam; scoring: Scoring; window: Window }) {
+  const [open, setOpen] = useState(false);
+  const other = scoring === "simple" ? scoreOf(team, "weighted", window) : team.simple;
+  return (
+    <li className="rounded-2xl border-2 border-dashed border-gold bg-parchment-deep/30 p-2.5 sm:p-3">
+      <button
+        type="button"
+        aria-expanded={open}
+        onClick={() => setOpen((v) => !v)}
+        className="grid w-full items-center gap-2 text-left lg:grid-cols-[1fr_16rem]"
+      >
+        <span className="grid gap-1.5 sm:grid-cols-2 xl:grid-cols-4">
+          {team.members.map((m) => (
+            <MemberChip key={m.id} member={m} />
+          ))}
+        </span>
+        <span className="flex flex-col gap-1">
+          <span className="self-start rounded bg-red-700 px-2 py-0.5 font-display text-[11px] font-extrabold tracking-wide text-parchment">
+            AI generated · untested
+          </span>
+          <RateBar rate={scoreOf(team, scoring, window)} label={scoreLabel(scoring, window)} />
+          <span className="text-[11px] font-bold text-muted">
+            {scoring === "simple" ? "Weighted" : "Simple"} {pct(other)} · {open ? "hide" : "show"} builds
+          </span>
+        </span>
+      </button>
+      {open ? (
+        <div className="mt-2 grid gap-2 sm:grid-cols-2 xl:grid-cols-4">
+          {team.members.map((m) => (
+            <MemberDetail key={m.id} member={m} gearSeen />
+          ))}
+        </div>
       ) : null}
     </li>
   );
@@ -431,6 +497,10 @@ function PvpGuide() {
     [scoring, matchWindow],
   );
   const shown = ranked.filter(({ team }) => (filter === "all" ? true : filter === "selfless" ? hasSelfless(team) : !hasSelfless(team)));
+  const aiTeams = useMemo(
+    () => [...AI.list].sort((a, b) => scoreOf(b, scoring, matchWindow) - scoreOf(a, scoring, matchWindow)),
+    [scoring, matchWindow],
+  );
   const best = ranked[0].team;
   const ours = ranked.find(({ team }) => team.ours);
   const popular = useMemo(() => {
@@ -472,7 +542,7 @@ function PvpGuide() {
             <p className="font-display text-xs font-extrabold tracking-widest text-gold/80">Ranked · observed live PvP matches</p>
             <h1 className="mt-1 font-display text-3xl font-extrabold leading-tight text-gold md:text-5xl">Top PvP teams</h1>
             <p className="mt-3 max-w-2xl text-sm leading-relaxed">
-              {`Every team here was observed in live ranked PvP matches: ${num(PVP.matches)} matches, ${num(PVP.teams - 1)} different lineups, plus our own team. Each plays with the stats, skills, personality and plus seen in its match, and ${num(PVP.fullTeams - 1)} of them with the accessory and workshop traits seen too. Then every team played every other team in the battle simulator.`}
+              {`Every team in the ranking was observed in live ranked PvP matches: ${num(PVP.matches)} matches, ${num(PVP.teams - 1)} different lineups, plus our own team. Each plays with the stats, skills, personality and plus seen in its match, and ${num(PVP.fullTeams - 1)} of them with the accessory and workshop traits seen too. Then every team played every other team in the battle simulator. The AI-generated teams are listed apart and marked.`}
             </p>
             <p className="mt-2 max-w-2xl text-sm leading-relaxed">
               <Link to="/pvp-seen" className="underline decoration-gold decoration-2 underline-offset-2 hover:text-gold">
@@ -554,6 +624,19 @@ function PvpGuide() {
             />
           </div>
 
+          <section>
+            <h2 className="font-display text-2xl font-extrabold">AI-generated teams</h2>
+            <p className="mb-3 max-w-3xl text-sm leading-relaxed text-muted">
+              {`An AI search built these ${AI.list.length} teams in the simulator. None has been played in a ranked match, so they have no place in the ranking below. Each played ${num(AI.opponents)} teams ${AI.seeds} times. Treat a few points of win rate as a tie.`}
+            </p>
+            <ol className="flex flex-col gap-2.5">
+              {aiTeams.map((team) => (
+                <AiTeamRow key={team.members.map((m) => `${m.id}${m.size}`).join()} team={team} scoring={scoring} window={matchWindow} />
+              ))}
+            </ol>
+          </section>
+
+          <h2 className="font-display text-2xl font-extrabold">Teams seen in ranked</h2>
           <ol className="flex flex-col gap-2.5">
             {shown
               .filter(({ place }) => place <= TOP)

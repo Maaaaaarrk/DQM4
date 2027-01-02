@@ -86,7 +86,7 @@ type Pvp = {
 const PVP = pvpData as unknown as Pvp;
 
 /** Teams the simulator search came up with. Nobody was seen running them, so they stay out of the ranking. */
-type AiTeam = Pick<PvpTeam, "simple" | "weighted" | "recent" | "members">;
+type AiTeam = Pick<PvpTeam, "simple" | "weighted" | "recent" | "members"> & { control?: boolean };
 const AI = aiData as unknown as { generated: string; opponents: number; seeds: number; ours: Pick<PvpTeam, "simple" | "weighted" | "recent">; list: AiTeam[] };
 /** The game's battle strategies, by the simulator's index. */
 const STRATEGIES = ["Show No Mercy", "Mix It Up", "Support Me", "Focus on Healing", "Don't Use Skills"];
@@ -410,8 +410,15 @@ function AiTeamRow({ team, scoring, window }: { team: AiTeam; scoring: Scoring; 
           ))}
         </span>
         <span className="flex flex-col gap-1">
-          <span className="self-start rounded bg-red-700 px-2 py-0.5 font-display text-[11px] font-extrabold tracking-wide text-parchment">
-            AI generated · untested
+          <span className="flex flex-wrap gap-1">
+            <span className="rounded bg-red-700 px-2 py-0.5 font-display text-[11px] font-extrabold tracking-wide text-parchment">
+              AI generated · untested
+            </span>
+            {team.control ? (
+              <span className="rounded border border-gold px-2 py-0.5 font-display text-[11px] font-extrabold tracking-wide">
+                Control
+              </span>
+            ) : null}
           </span>
           <RateBar rate={scoreOf(team, scoring, window)} label={scoreLabel(scoring, window)} />
           <span className="text-[11px] font-bold text-muted">
@@ -640,7 +647,7 @@ function PvpGuide() {
           <section>
             <h2 className="font-display text-2xl font-extrabold">AI-generated teams</h2>
             <p className="mb-3 max-w-3xl text-sm leading-relaxed text-muted">
-              {`An AI search built these ${AI.list.length} teams in the simulator. None has been played in a ranked match, so they have no place in the ranking below. Each played ${num(AI.opponents)} teams ${AI.seeds} times. Treat a few points of win rate as a tie. These rates come from a newer version of the simulator, with corrected confusion and opponent strategies. The ranking below is still on the older version, so don't compare the two lists: our own team scores ${pct(scoreOf(AI.ours, scoring, matchWindow))} on the newer one.`}
+              {`An AI search built these ${AI.list.length} teams in the simulator. None has been played in a ranked match, so they have no place in the ranking below. Each played ${num(AI.opponents)} teams ${AI.seeds} times. Treat a few points of win rate as a tie. The rates use the same simulator as the ranking below, where our own team scores ${pct(scoreOf(AI.ours, scoring, matchWindow))}. Teams tagged Control are the best found that lean on status moves such as sleep, confusion and paralysis.`}
             </p>
             <ol className="flex flex-col gap-2.5">
               {aiTeams.map((team) => (
@@ -712,15 +719,18 @@ function PvpGuide() {
               </li>
               <li>
                 <b className="font-extrabold">The game&apos;s own move choice.</b> Every monster picks its moves the way
-                the game&apos;s AI does, with its usage settings: ours as we set them, and each opponent favoring the moves
-                it was observed using. An opponent whose settings weren&apos;t recorded plays its species&apos; usual
-                strategy where enough were recorded, such as Evil Sir Leopold set to disrupt, so it mostly stuns. A
-                monster seen only shielding casts only Selflessness.
+                the game&apos;s AI does, with its usage settings: ours as we set them, and each opponent&apos;s own where
+                they are known. Other opponents favor the moves they were observed using and play their species&apos;
+                usual strategy where enough were recorded, such as Evil Sir Leopold set to disrupt, so it mostly stuns.
               </li>
               <li>
-                <b className="font-extrabold">Selflessness takes single-target hits.</b> Single-target moves and dances go
-                to the shield, which takes each hit at ×1.25. Other team-wide moves hit everyone, as seen in game. Crag moves
-                such as Kacraggle go off at the start of the next round and still reach everyone.
+                <b className="font-extrabold">Confusion.</b> A confused monster never takes a normal turn: it cowers or
+                attacks anyone, its own side included.
+              </li>
+              <li>
+                <b className="font-extrabold">Selflessness takes the team&apos;s hits.</b> Enemy moves go to the shield,
+                team-wide ones included, and it takes each hit at ×1.25. Attackers and moves that ignore cover still reach
+                everyone. Crag moves such as Kacraggle go off at the start of the next round.
               </li>
               <li>
                 <b className="font-extrabold">Pinpoint Punch.</b> Selflessness covers it and it can be dodged. It only skips

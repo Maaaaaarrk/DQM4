@@ -5,6 +5,17 @@ import { loadCatalog, loadTraits } from "./load.js";
 import { ATTRIBUTES, FAMILIES, parseEntry } from "./parse.js";
 import { resolveAction, WORST_OF } from "./resolve.js";
 import { readFileSync } from "./files.js";
+function headsOf(effects) {
+    let h = effects.$h;
+    if (h)
+        return h;
+    h = { $family: effects.find((e) => e.kind === "family"), $special: effects.find((e) => e.kind === "raw" && e.head === "状態変化特攻") };
+    for (const e of effects)
+        if (e.kind === "raw")
+            h[e.head] = true;
+    Object.defineProperty(effects, "$h", { value: h, enumerable: false });
+    return h;
+}
 let aiTablesCache = null;
 function aiTables() {
     if (aiTablesCache)
@@ -12,6 +23,14 @@ function aiTables() {
     const t = JSON.parse(readFileSync("ai-tables.json", "utf8"));
     t.catIndex = new Map(t.categories.map((c, i) => [c.id, i]));
     t.cond = new Map(t.conditions.map((c) => [c.name, c]));
+    const RID = new Map(["発動が間に合わない", "全員行動不能であるか", "対象HPがNパーセント以下", "この行動での与ダメージが最大HPのNパーセント以下", "HPダメージ期待値が上位N以上", "HP回復量期待値が上位N以上", "最大HPに対するHP回復量の割合加点", "死亡加算", "殲滅可能", "会心発生率Nパーセント以下", "蘇生効果が有効な対象がいる", "専任回復役_HP", "専任回復役_蘇生", "専任回復役_デバフ解除", "バフの付与が有効である", "デバフの付与が有効である", "バフの解除が有効である", "デバフの解除が有効である", "ステータス変化量が最も多い", "行動者の特性効果が発動する", "対象者が特性を持っている", "即死効果が有効な対象がいる", "MPダメージが有効な対象がいる", "行動順が遅くなる行動である", "消費MPがN以下", "行動者が死亡する行動である", "味方生存者HPがN1パーセント以下がN2以上いる"].map((x, i) => [x, i + 1]));
+    for (const c of t.categories) {
+        for (const r of c.rules) {
+            r.rid = RID.get(r.rule) ?? 0;
+            r.N = Number(r.param);
+        }
+        c.byIntel = [0, 1, 2].map((k) => c.rules.filter((r) => r.levels.includes(k)));
+    }
     aiTablesCache = t;
     return t;
 }
@@ -21,6 +40,7 @@ function actionIndex(id) {
         actionIndexCache = new Map(loadCatalog().rows.map((r, i) => [r.id, i]));
     return actionIndexCache.get(id) ?? -1;
 }
+const ENTRIES = new Map();
 export const RULES = {
     maxRounds: 10,
     timeoutDraw: true,
@@ -44,6 +64,7 @@ export const RULES = {
     pinchSpellChance: 0.1,
     hitSquad: { 2: 0.75, 3: 0.6, 4: 0.5, 6: 0.4 },
     dazzleMiss: 0.5,
+    confusedAlways: true,
     evasionBuff: 0.25,
     poisonShare: 0.06,
     poisonCap: 150,
@@ -1204,7 +1225,7 @@ export function runBattle(teamA, teamB, options = {}) {
             factor *= actor.tr.impulseAttack.factor;
         if (actor.tr.insult && ailing(target))
             factor *= actor.tr.insult;
-        const special = action.effects.find((e) => e.kind === "raw" && e.head === "状態変化特攻");
+        const special = headsOf(action.effects).$special;
         if (special) {
             const parts = special.raw.split(",");
             const hit = target.status.poison > 0 || target.status.paralysis > 0;
@@ -1346,7 +1367,7 @@ export function runBattle(teamA, teamB, options = {}) {
             return 0;
         if (actor.tr.antiDodge || actor.status.focus)
             return 0;
-        if (action.effects.some((e) => e.kind === "raw" && e.head === "心眼回避無効"))
+        if (headsOf(action.effects)["心眼回避無効"] === true)
             return 0;
         const pct = ((codeStat(target, "agility") - codeStat(actor, "agility") + 50) / 50) * (1 + target.tr.dodgeAdd) * (target.status.evasion > 0 ? 2 : 1);
         return Math.max(0, Math.min(RULES.code.dodgeCap, pct)) / 100;
@@ -1400,7 +1421,7 @@ export function runBattle(teamA, teamB, options = {}) {
                 bane = Math.max(bane, killer.factor);
         if (bane > 0)
             m *= bane;
-        const family = action.effects.find((e) => e.kind === "family");
+        const family = headsOf(action.effects).$family;
         if (family)
             m *= target.family === family.family || target.family === family.token ? family.match : family.other;
         for (const killer of actor.tr.slotKiller)
@@ -1408,7 +1429,7 @@ export function runBattle(teamA, teamB, options = {}) {
                 m *= killer.factor;
         if (actor.tr.insult && ailing(target))
             m *= actor.tr.insult;
-        const special = action.effects.find((e) => e.kind === "raw" && e.head === "状態変化特攻");
+        const special = headsOf(action.effects).$special;
         if (special) {
             const parts = special.raw.split(",");
             m *= hasAnyAilment(target, parts[1]) ? Number(parts[3]) : Number(parts[2]);
@@ -1416,7 +1437,7 @@ export function runBattle(teamA, teamB, options = {}) {
         if (actor.tr.backToWall)
             m *= (actor.tr.backToWall - 1) * (1 - (hpAtAction(actor) - 1) / Math.max(1, actor.maxHp - 1)) + 1;
         if (actor.tr.rocket) {
-            const r = round - (action.effects.some((e) => e.kind === "raw" && e.head === "設置") ? 1 : 0);
+            const r = round - (headsOf(action.effects)["設置"] === true ? 1 : 0);
             m *= actor.tr.rocket[0] < r ? actor.tr.rocket[2] : actor.tr.rocket[1];
         }
         if (actor.tr.impulseAttack && hpAtAction(actor) / actor.maxHp <= actor.tr.impulseAttack.share)
@@ -1443,7 +1464,7 @@ export function runBattle(teamA, teamB, options = {}) {
             m *= target.tr.impulseDefence.factor;
         if (action.type === "ブレス")
             m *= breathMultiplier(target.breath);
-        const bypass = RULES.code.coverBypassTaken !== false && (actor.tr.trueSight || action.effects.some((e) => e.kind === "raw" && e.head === "心眼回避無効"));
+        const bypass = RULES.code.coverBypassTaken !== false && (actor.tr.trueSight || headsOf(action.effects)["心眼回避無効"] === true);
         if (target.status.cover && target.side !== actor.side && !bypass)
             m *= RULES.code.selflessTaken;
         if (coop) {
@@ -1457,7 +1478,7 @@ export function runBattle(teamA, teamB, options = {}) {
                 m *= coop.dealt();
         }
         if ((target.defend ?? 0) > 0) {
-            const sure = action.effects.some((e) => e.kind === "raw" && e.head === "心眼回避無効");
+            const sure = headsOf(action.effects)["心眼回避無効"] === true;
             const eye = actor.tr.trueSight && actor.side !== target.side && !(actor.status.confusion > 0) && !(actor.status.sleep > 0);
             if (!sure && !eye)
                 m *= target.defend;
@@ -1639,7 +1660,7 @@ export function runBattle(teamA, teamB, options = {}) {
             spellCrit = actor.spellCritHit;
         }
         let boom = 1;
-        if (RULES.code.boomerang !== false && action.effects.some((e) => e.kind === "raw" && e.head === "ブーメラン")) {
+        if (RULES.code.boomerang !== false && headsOf(action.effects)["ブーメラン"] === true) {
             const k = (actor.boomN = (actor.boomN ?? 0) + 1);
             boom = k >= 1 && k <= 4 ? 1 - 0.2 * k : 0.2;
         }
@@ -1671,7 +1692,7 @@ export function runBattle(teamA, teamB, options = {}) {
         }
         if (codeOn())
             (actor.landed ??= new Map()).set(target, (actor.landed.get(target) ?? 0) + 1);
-        const traitless = enemy && action.effects.some((e) => e.kind === "raw" && e.head === "特性無効");
+        const traitless = enemy && headsOf(action.effects)["特性無効"] === true;
         const poisoned = target.status.poison > 0;
         target.traitlessHit = traitless;
         const hpBefore = target.alive ? Math.max(0, target.hp) : 0;
@@ -1769,6 +1790,12 @@ export function runBattle(teamA, teamB, options = {}) {
         return c.bad === -1 ? stage < 0 : c.bad === 1;
     }
     function csEntries(token) {
+        let e = ENTRIES.get(token);
+        if (!e)
+            ENTRIES.set(token, (e = Object.freeze(csEntriesParse(token).map(Object.freeze))));
+        return e;
+    }
+    function csEntriesParse(token) {
         const T = aiTables();
         const inner = String(token).replace(/^\((.*)\)$/, "$1");
         const out = [];
@@ -2067,7 +2094,7 @@ export function runBattle(teamA, teamB, options = {}) {
                 if (e.kind !== "raw" || e.head !== "吸収")
                     continue;
                 const [, a, b, c] = e.raw.split(",").map(Number);
-                if (action.effects.some((x) => x.kind === "raw" && x.head === "MP吸収ダメージ"))
+                if (headsOf(action.effects)["MP吸収ダメージ"] === true)
                     continue;
                 heal(actor, codeDrain(res.amount, a, b, c));
             }
@@ -2184,7 +2211,7 @@ export function runBattle(teamA, teamB, options = {}) {
         return chosen && chosen.side === actor.side ? [chosen] : [actor];
     }
     function aiAppraise(actor, action, chosen) {
-        const scale = action.effects.some((e) => e.kind === "raw" && e.head === "ため行動") ? 0.5 : action.effects.some((e) => e.kind === "raw" && e.head === "設置") ? 0.95 : 1;
+        const scale = headsOf(action.effects)["ため行動"] === true ? 0.5 : headsOf(action.effects)["設置"] === true ? 0.95 : 1;
         const mainTarget = action.effects[0]?.target ?? "";
         const multiScope = RULES.code.aiMultiScopeAll ? /全体|ランダム/.test(mainTarget) : /ランダム/.test(mainTarget) && mainTarget !== "敵ランダム";
         const ap = { action, target: chosen, scale, multiScope, fast: (action.priority ?? 0) > 0, hp: [], mp: [], heal: [], revive: [], death: [], buffG: [], debuffG: [], buffR: [], debuffR: [], affected: new Set(), kills: [], killsAlly: false, enemyDmg: 0, ownDmg: 0, healTotal: 0, crit: 0 };
@@ -2194,7 +2221,7 @@ export function runBattle(teamA, teamB, options = {}) {
         if (dmg && dmg.side !== "ally" && dmg.side !== "self") {
             const random1 = dmg.target?.includes("ランダム");
             let pool = aiTargetsOf(actor, action, chosen, dmg);
-            if (RULES.code.aiCover && !actor.tr.trueSight && !coverSkips(action.type) && !action.effects.some((e) => e.kind === "raw" && e.head === "心眼回避無効")) {
+            if (RULES.code.aiCover && !actor.tr.trueSight && !coverSkips(action.type) && !headsOf(action.effects)["心眼回避無効"] === true) {
                 const able = (f) => f.alive && f.status.cover && !(f.status.sleep > 0) && !(f.status.paralysis > 0) && !f.status.stun;
                 pool = pool.map((t) => (t.side !== actor.side ? sides[t.side].find(able) ?? t : t));
             }
@@ -2211,7 +2238,7 @@ export function runBattle(teamA, teamB, options = {}) {
             let critSum = 0;
             let critN = 0;
             const boomOf = new Map();
-            if (RULES.code.boomerang !== false && action.effects.some((e) => e.kind === "raw" && e.head === "ブーメラン")) {
+            if (RULES.code.boomerang !== false && headsOf(action.effects)["ブーメラン"] === true) {
                 const f = (k) => (k >= 1 && k <= 4 ? 1 - 0.2 * k : 0.2);
                 pool.forEach((t, i) => { const a = boomOf.get(t) ?? []; a.push(f(i + 1)); boomOf.set(t, a); });
             }
@@ -2279,7 +2306,7 @@ export function runBattle(teamA, teamB, options = {}) {
                 ap.affected.add(t);
             }
         }
-        const ignore = action.effects.some((e) => e.kind === "raw" && e.head === "状態変化耐性無効");
+        const ignore = headsOf(action.effects)["状態変化耐性無効"] === true;
         const record = (t, entries, p, grant) => {
             for (const e of entries) {
                 const c = condOf(e.name);
@@ -2375,52 +2402,52 @@ export function runBattle(teamA, teamB, options = {}) {
         }
         return ap;
     }
+    function sideTerm(list, col, ap, actor, intel, no) {
+        let v = 0;
+        const basic = aiTables().basic;
+        const wrong = { grantPos: (u) => u.side !== actor.side, grantNeg: (u) => u.side === actor.side, removePos: (u) => u.side === actor.side, removeNeg: (u) => u.side !== actor.side }[col];
+        for (const x of list) {
+            const per = x.delta * (basic[x.name]?.[col] ?? 0);
+            let w = aiWeight(x.u) * per * Math.max(0, Math.min(100, x.p)) / 100;
+            if (wrong(x.u)) {
+                if (intel === 1)
+                    continue;
+                if (intel === 2)
+                    w = -w;
+            }
+            v += w;
+        }
+        const s = Math.trunc(v * ap.scale + 1e-4);
+        return s > 0 ? s : no;
+    }
     function aiRule(r, c, ctx) {
         const { actor, intel } = ctx;
         const ap = c.ap;
         const action = ap.action;
         const yes = r.yes;
         const no = r.no;
-        const N = Number(r.param);
-        const sideTerm = (list, col) => {
-            let v = 0;
-            const basic = aiTables().basic;
-            const wrong = { grantPos: (u) => u.side !== actor.side, grantNeg: (u) => u.side === actor.side, removePos: (u) => u.side === actor.side, removeNeg: (u) => u.side !== actor.side }[col];
-            for (const x of list) {
-                const per = x.delta * (basic[x.name]?.[col] ?? 0);
-                let w = aiWeight(x.u) * per * Math.max(0, Math.min(100, x.p)) / 100;
-                if (wrong(x.u)) {
-                    if (intel === 1)
-                        continue;
-                    if (intel === 2)
-                        w = -w;
-                }
-                v += w;
-            }
-            const s = Math.trunc(v * ap.scale + 1e-4);
-            return s > 0 ? s : no;
-        };
-        switch (r.rule) {
-            case "発動が間に合わない":
+        const N = r.N;
+        switch (r.rid) {
+            case 1:
                 return (ap.scale !== 1) && round >= roundLimit ? yes : no;
-            case "全員行動不能であるか":
+            case 2:
                 return living(enemiesOf(actor)).some(aiCanAct) ? no : yes;
-            case "対象HPがNパーセント以下":
+            case 3:
                 return [...ap.affected].some((u) => u.alive && u.hp / u.maxHp <= N / 100) ? yes : no;
-            case "この行動での与ダメージが最大HPのNパーセント以下": {
+            case 4: {
                 if (ap.kills.length)
                     return no;
                 const units = new Set(ap.hp.map((x) => x.u));
                 const max = [...units].reduce((a, u) => a + u.maxHp, 0);
                 return max !== 0 && ap.enemyDmg / max <= N / 100 ? yes : no;
             }
-            case "HPダメージ期待値が上位N以上":
+            case 5:
                 return c.dmgRank != null && c.dmgRank <= Math.max(0, N - 1) ? yes : no;
-            case "HP回復量期待値が上位N以上":
+            case 6:
                 return c.healRank != null && c.healRank <= Math.max(0, N - 1) ? yes : no;
-            case "最大HPに対するHP回復量の割合加点":
+            case 7:
                 return ap.heal.some((x) => x.healed / x.u.maxHp > N / 100) ? yes : no;
-            case "死亡加算": {
+            case 8: {
                 const base = yes + (ap.fast ? r.fast : 0);
                 let v = ap.kills.reduce((a, u) => a + aiWeight(u) * base, 0);
                 if (ap.killsAlly && intel === 2)
@@ -2428,38 +2455,38 @@ export function runBattle(teamA, teamB, options = {}) {
                 const s = Math.trunc(v * ap.scale + 1e-4);
                 return s > 0 ? s : no;
             }
-            case "殲滅可能":
+            case 9:
                 return ap.kills.length && ap.kills.length >= living(enemiesOf(actor)).length ? Math.trunc((yes + (ap.fast ? r.fast : 0)) * ap.scale) : no;
-            case "会心発生率Nパーセント以下":
+            case 10:
                 return ap.crit * 100 <= N ? yes : no;
-            case "蘇生効果が有効な対象がいる": {
+            case 11: {
                 const v = Math.trunc(ap.revive.reduce((a, x) => a + aiWeight(x.u) * yes * Math.max(0, Math.min(100, x.p)) / 100, 0) * ap.scale + 1e-4);
                 return v > 0 ? v : no;
             }
-            case "専任回復役_HP":
-            case "専任回復役_蘇生":
-            case "専任回復役_デバフ解除": {
+            case 12:
+            case 13:
+            case 14: {
                 const has = (f) => f.t.actions.some((a) => {
                     if (r.rule === "専任回復役_HP")
-                        return a.category === "回復" && a.effects.some((e) => DAMAGE_KINDS.has(e.kind) && e.side === "ally" && e.pool !== "MP") && !a.effects.some((e) => e.kind === "raw" && e.head === "自殺");
+                        return a.category === "回復" && a.effects.some((e) => DAMAGE_KINDS.has(e.kind) && e.side === "ally" && e.pool !== "MP") && !headsOf(a.effects)["自殺"] === true;
                     if (r.rule === "専任回復役_蘇生")
-                        return a.effects.some((e) => e.kind === "raw" && e.head === "蘇生");
+                        return headsOf(a.effects)["蘇生"] === true;
                     return a.category === "状態回復";
                 });
                 const able = living(alliesOf(actor)).filter((f) => aiCanAct(f) && has(f));
                 return able.length === 1 && able[0] === actor ? yes : no;
             }
-            case "バフの付与が有効である":
-                return sideTerm(ap.buffG, "grantPos");
-            case "デバフの付与が有効である":
-                return sideTerm(ap.debuffG, "grantNeg");
-            case "バフの解除が有効である":
-                return sideTerm(ap.buffR, "removePos");
-            case "デバフの解除が有効である":
-                return sideTerm(ap.debuffR, "removeNeg");
-            case "ステータス変化量が最も多い":
+            case 15:
+                return sideTerm(ap.buffG, "grantPos", ap, actor, intel, no);
+            case 16:
+                return sideTerm(ap.debuffG, "grantNeg", ap, actor, intel, no);
+            case 17:
+                return sideTerm(ap.buffR, "removePos", ap, actor, intel, no);
+            case 18:
+                return sideTerm(ap.debuffR, "removeNeg", ap, actor, intel, no);
+            case 19:
                 return c.buffBest ? yes : no;
-            case "行動者の特性効果が発動する": {
+            case 20: {
                 if (!actor.t.traits?.includes(r.param))
                     return no;
                 if (r.param === "やまびこ")
@@ -2469,9 +2496,9 @@ export function runBattle(teamA, teamB, options = {}) {
                 const recs = r.param === "いやがらせ" ? ap.debuffG : ap.buffG;
                 return recs.some((x) => list.some((e) => e.name === x.name)) ? yes : no;
             }
-            case "対象者が特性を持っている":
+            case 21:
                 return [...ap.affected].some((u) => u.t.traits?.includes(r.param)) ? yes : no;
-            case "即死効果が有効な対象がいる": {
+            case 22: {
                 let v = 0;
                 for (const x of ap.death) {
                     let w = aiWeight(x.u) * yes * Math.max(0, Math.min(100, x.p)) / 100;
@@ -2486,19 +2513,19 @@ export function runBattle(teamA, teamB, options = {}) {
                 const s = Math.trunc(v * ap.scale + 1e-4);
                 return s > 0 ? s : no;
             }
-            case "MPダメージが有効な対象がいる": {
+            case 23: {
                 const s = Math.trunc(ap.mp.reduce((a, x) => a + aiWeight(x.u) * yes * Math.max(0, Math.min(100, x.p)) / 100, 0) * ap.scale + 1e-4);
                 return s > 0 ? s : no;
             }
-            case "行動順が遅くなる行動である":
+            case 24:
                 return (action.priority ?? 0) < 0 ? yes : no;
-            case "消費MPがN以下":
+            case 25:
                 if (RULES.code.aiFreeAttack === false && (action.id === "攻撃" || action.id === "防御"))
                     return 0;
                 return mpCost(actor, action) <= N ? yes : no;
-            case "行動者が死亡する行動である":
-                return action.effects.some((e) => e.kind === "raw" && e.head === "自殺") ? yes : no;
-            case "味方生存者HPがN1パーセント以下がN2以上いる": {
+            case 26:
+                return headsOf(action.effects)["自殺"] === true ? yes : no;
+            case 27: {
                 const [n1, n2] = String(r.param).split(",").map(Number);
                 return living(alliesOf(actor)).filter((f) => f.hp / f.maxHp <= n1 / 100).length >= n2 ? yes : no;
             }
@@ -2509,9 +2536,7 @@ export function runBattle(teamA, teamB, options = {}) {
     function aiRules(catIdx, c, ctx) {
         const cat = aiTables().categories[catIdx];
         let t = 0;
-        for (const r of cat.rules) {
-            if (!r.levels.includes(ctx.intel))
-                continue;
+        for (const r of cat.byIntel[ctx.intel]) {
             const v = aiRule(r, c, ctx);
             if (ctx.trace && v)
                 (c.trace ??= []).push(`${r.rule}${r.param != null && r.param !== "" ? `(${r.param})` : ""}=${v <= -10000 ? "x" : v}`);
@@ -2799,7 +2824,7 @@ export function runBattle(teamA, teamB, options = {}) {
             return false;
         if (action.type === "ブレス" && actor.status.breathSeal > 0)
             return false;
-        if (action.effects.some((e) => e.kind === "raw" && e.head === "回数制限") && actor.used.has(action.id))
+        if (headsOf(action.effects)["回数制限"] === true && actor.used.has(action.id))
             return false;
         const cost = mpCost(actor, action);
         if (action.mpRatio > 0)
@@ -2837,7 +2862,7 @@ export function runBattle(teamA, teamB, options = {}) {
             return target;
         if (coverAll() && performing && coverSkips(performing.type))
             return target;
-        if (!coverAll() && !RULES.pinpointCovered && performing && performing.effects.some((e) => e.kind === "raw" && e.head === "特性無効"))
+        if (!coverAll() && !RULES.pinpointCovered && performing && headsOf(performing.effects)["特性無効"] === true)
             return target;
         const able = (f) => f.alive && f.status.cover && !(f.status.sleep > 0) && !(f.status.paralysis > 0) && !f.status.stun;
         const coverer = RULES.coverFirst
@@ -2895,7 +2920,7 @@ export function runBattle(teamA, teamB, options = {}) {
     function strike(actor, target, action, effect, options = {}) {
         if (codeOn() && effect.kind !== "portion")
             return strikeCode(actor, target, action, effect, options);
-        if (RULES.traitBypass && actor && target.side !== actor.side && action.effects.some((e) => e.kind === "raw" && e.head === "特性無効")) {
+        if (RULES.traitBypass && actor && target.side !== actor.side && headsOf(action.effects)["特性無効"] === true) {
             const saved = target.tr;
             target.tr = saved.metalBody ? { ...NO_TRAITS, metalBody: saved.metalBody } : NO_TRAITS;
             try {
@@ -3102,7 +3127,7 @@ export function runBattle(teamA, teamB, options = {}) {
         if (codeStatus() && performing) {
             const main = performing.effects[0];
             const blocks = performing.category === "攻撃" || main?.kind === "instant" || (main?.kind === "raw" && (main.head === "メガンテ即死" || main.head === "MP吸収ダメージ"));
-            if (!blocks || performing.effects.some((e) => e.kind === "raw" && e.head === "ダメージ無効無視"))
+            if (!blocks || headsOf(performing.effects)["ダメージ無効無視"] === true)
                 return false;
         }
         if (target.mistAction === actionSerial)
@@ -3235,17 +3260,17 @@ export function runBattle(teamA, teamB, options = {}) {
             actor.landed = new Map();
             actor.boomN = 0;
         }
-        if (codeTrig() && !options.release && action.effects.some((e) => e.kind === "raw" && e.head === "ため行動")) {
+        if (codeTrig() && !options.release && headsOf(action.effects)["ため行動"] === true) {
             actor.chargeArmed = action;
             note(`${actor.name} gathers its strength`);
             return;
         }
-        if (codeTrig() && RULES.trapsNextRound && damage && action.effects.some((e) => e.kind === "raw" && e.head === "設置")) {
+        if (codeTrig() && RULES.trapsNextRound && damage && headsOf(action.effects)["設置"] === true) {
             traps.push({ actor: trapSnapshot(actor), owner: actor, action, damage, round });
             note(`${actor.name} sets ${action.english ?? action.id}`);
             return;
         }
-        if (RULES.trapsNextRound && damage && action.effects.some((e) => e.kind === "raw" && e.head === "設置")) {
+        if (RULES.trapsNextRound && damage && headsOf(action.effects)["設置"] === true) {
             traps.push({ actor, action, damage, round });
             note(`${actor.name} sets ${action.english ?? action.id}`);
             return;
@@ -3361,7 +3386,7 @@ export function runBattle(teamA, teamB, options = {}) {
             if (effect.kind === "status") {
                 const targets = damage && effect.side === "enemy" ? hitTargets.filter((f) => f.alive) : targetsFor(actor, effect, chosen);
                 const rate = rateFrom(pickChance(effect.chance), effect, actor);
-                const ignore = action.effects.some((e) => e.kind === "raw" && e.head === "状態変化耐性無効");
+                const ignore = headsOf(action.effects)["状態変化耐性無効"] === true;
                 for (const target of targets) {
                     if (effect.mode === "解除") {
                         const token = effect.status.token;
@@ -3485,7 +3510,7 @@ export function runBattle(teamA, teamB, options = {}) {
                 const gate = (chance?.kind === "range" ? chance.low : chance?.rate ?? 100) * (RULES.code.randomStatusGate ?? 1);
                 const fixed = chance?.kind === "range" ? chance.high : 100;
                 const entries = csEntries(parts[2]);
-                const ignore = action.effects.some((e) => e.kind === "raw" && e.head === "状態変化耐性無効");
+                const ignore = headsOf(action.effects)["状態変化耐性無効"] === true;
                 const list = parts[1] === "自分" ? [[actor, 1]] : damage ? [...(actor.landed ?? new Map())] : targetsFor(actor, { side: "enemy", target: parts[1] }, chosen).map((t) => [t, 1]);
                 for (const [t, times] of list) {
                     for (let k = 0; k < times && t.alive && entries.length; k += 1) {
@@ -3517,7 +3542,7 @@ export function runBattle(teamA, teamB, options = {}) {
     }
     function statusEffectCode(actor, action, effect, damage, chosen, helped) {
         const entries = csEntries(effect.status.token);
-        const ignore = action.effects.some((e) => e.kind === "raw" && e.head === "状態変化耐性無効");
+        const ignore = headsOf(action.effects)["状態変化耐性無効"] === true;
         if (damage && effect.side === "enemy") {
             const base = pickChance(effect.chance) ? csBase(effect, actor) : 1;
             for (const [t, hits] of actor.landed ?? []) {
@@ -3989,8 +4014,8 @@ export function runBattle(teamA, teamB, options = {}) {
             if (value > best.value)
                 best = { value, target };
         };
-        if (action.effects.some((e) => e.kind === "raw" && e.head === "自殺")) {
-            if (action.effects.some((e) => e.kind === "raw" && e.head === "メガンテ即死")) {
+        if (headsOf(action.effects)["自殺"] === true) {
+            if (headsOf(action.effects)["メガンテ即死"] === true) {
                 const base = Math.min(1, mpCost(actor, action) / RULES.kamikazeeMp);
                 const gain = enemies.reduce((s, t) => s + base * resistFactor(actor, t, "suddenDeath", false) * (t.hp + t.power), 0);
                 consider(gain - actor.hp - 2 * actor.power, null);
@@ -4059,7 +4084,7 @@ export function runBattle(teamA, teamB, options = {}) {
             if (effect === damage)
                 continue;
             if (effect.kind === "status" && !damage) {
-                const ignore = action.effects.some((e) => e.kind === "raw" && e.head === "状態変化耐性無効");
+                const ignore = headsOf(action.effects)["状態変化耐性無効"] === true;
                 const rate = rateFrom(pickChance(effect.chance), effect, actor);
                 const group = effect.side === "enemy" ? enemies : effect.side === "self" ? [actor] : allies;
                 const all = (effect.target ?? "").includes("全体");
@@ -4263,7 +4288,7 @@ export function runBattle(teamA, teamB, options = {}) {
             const score = appraise(actor, action);
             const value = score.value * (1 + 0.08 * random());
             weighed?.push(`${action.english ?? action.id}=${Math.round(value)}`);
-            const isTrap = RULES.trapFocus > 0 && action.effects.some((e) => e.kind === "raw" && e.head === "設置") && action.effects.some((e) => DAMAGE_KINDS.has(e.kind));
+            const isTrap = RULES.trapFocus > 0 && headsOf(action.effects)["設置"] === true && action.effects.some((e) => DAMAGE_KINDS.has(e.kind));
             if (isTrap) {
                 if (value > 0 && (!trap || value > trap.value))
                     trap = { action, value, target: score.target };
@@ -4314,7 +4339,7 @@ export function runBattle(teamA, teamB, options = {}) {
             if (actor.status.stun || actor.status.sleep > 0 || actor.status.paralysis > 0)
                 return;
             const pick = choose(actor, true);
-            if (pick.action.effects.some((e) => e.kind === "raw" && e.head === "回数制限"))
+            if (headsOf(pick.action.effects)["回数制限"] === true)
                 actor.used.add(pick.action.id);
             perform(actor, pick.action, pick.target);
             return;
@@ -4337,6 +4362,14 @@ export function runBattle(teamA, teamB, options = {}) {
             note(`${actor.name} is paralysed`);
             return;
         }
+        if (RULES.confusedAlways && codeStatus() && actor.status.confusion > 0 && !actor.tr.agentOfChaos) {
+            if (random.chance(0.05)) {
+                note(`${actor.name} cowers`);
+                return;
+            }
+            strike(actor, random.pick(living([...A, ...B])), row("攻撃"), row("攻撃").effects[0]);
+            return;
+        }
         if (actor.status.confusion > 0 && (actor.tr.agentOfChaos || random.chance(0.5))) {
             const pool = actor.tr.agentOfChaos ? living(enemiesOf(actor)) : living([...A, ...B]).filter((f) => f !== actor);
             if (pool.length)
@@ -4354,7 +4387,7 @@ export function runBattle(teamA, teamB, options = {}) {
             actor.attackSlots = (actor.attackSlots ?? 0) + 1;
             return;
         }
-        if (pick.action.effects.some((e) => e.kind === "raw" && e.head === "回数制限"))
+        if (headsOf(pick.action.effects)["回数制限"] === true)
             actor.used.add(pick.action.id);
         perform(actor, pick.action, pick.target);
     }

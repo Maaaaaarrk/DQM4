@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import aiData from "@/data/dqm4/PvpAiTeams.json";
 import pvpData from "@/data/dqm4/PvpTeams.json";
+import styleData from "@/data/dqm4/PvpTeamStyle.json";
 import { FamilyIcon } from "@/components/family-icon";
 import { LineageTree, type Lineage } from "@/components/lineage-tree";
 import { RankBadge } from "@/components/rank-badge";
@@ -86,7 +87,7 @@ const PVP = pvpData as unknown as Pvp;
 
 /** Teams the simulator search came up with. Nobody was seen running them, so they stay out of the ranking. */
 type AiTeam = Pick<PvpTeam, "simple" | "weighted" | "recent" | "members">;
-const AI = aiData as unknown as { generated: string; opponents: number; seeds: number; ours: Pick<PvpTeam, "simple" | "weighted" | "recent">; list: AiTeam[] };
+const AI = aiData as unknown as { generated: string; opponents: number; seeds: number; list: AiTeam[] };
 /** The game's battle strategies, by the simulator's index. */
 const STRATEGIES = ["Show No Mercy", "Mix It Up", "Support Me", "Focus on Healing", "Don't Use Skills"];
 
@@ -107,7 +108,7 @@ const scoreOf = (team: Pick<PvpTeam, "simple" | "weighted" | "recent">, scoring:
   scoring === "simple" ? team.simple : window === "recent" ? team.recent : team.weighted;
 const scoreLabel = (scoring: Scoring, window: Window) =>
   scoring === "simple" ? "simple" : window === "recent" ? `weighted, last ${num(PVP.recentMatches)}` : "weighted";
-type Filter = "all" | "selfless" | "plain";
+type Filter = "all" | "selfless" | "plain" | "control";
 
 /** The family colors from styles.css, inline: a theme variable no class uses is not in the built CSS. */
 const FAMILY_COLOR: { [family: string]: string } = {
@@ -122,7 +123,15 @@ const FAMILY_COLOR: { [family: string]: string } = {
 };
 const familyColor = (family: string) => FAMILY_COLOR[family] ?? FAMILY_COLOR.boss;
 
-const hasSelfless = (team: PvpTeam) => team.members.some((m) => m.variant === "selfless");
+/** Team styles from the moves each team was seen using in its matches (Selflessness, or status moves). */
+const STYLE = styleData as { controlMoves: string[]; selflessPerMatch: number; controlPerMatch: number; teams: Record<string, string[]>; ours: Record<string, string[]> };
+const styleOf = (team: PvpTeam): string[] => {
+  if (team.ours) return STYLE.ours[team.members.map((m) => m.id).sort().join(",")] ?? [];
+  return STYLE.teams[team.key ?? ""] ?? [];
+};
+const hasSelfless = (team: PvpTeam) => styleOf(team).includes("selfless");
+const fits = (team: PvpTeam, filter: Filter) =>
+  filter === "all" ? true : filter === "selfless" ? hasSelfless(team) : filter === "plain" ? !hasSelfless(team) : styleOf(team).includes("control");
 
 /** A personality's growth changes, e.g. "Attack +2, HP −1"; empty when it changes nothing. */
 function personalityChanges(name: string) {
@@ -496,7 +505,7 @@ function PvpGuide() {
         .map((team, i) => ({ team, place: i + 1 })),
     [scoring, matchWindow],
   );
-  const shown = ranked.filter(({ team }) => (filter === "all" ? true : filter === "selfless" ? hasSelfless(team) : !hasSelfless(team)));
+  const shown = ranked.filter(({ team }) => fits(team, filter));
   const aiTeams = useMemo(
     () => [...AI.list].sort((a, b) => scoreOf(b, scoring, matchWindow) - scoreOf(a, scoring, matchWindow)),
     [scoring, matchWindow],
@@ -620,14 +629,18 @@ function PvpGuide() {
                 { key: "all", label: "All", count: PVP.list.length },
                 { key: "selfless", label: "With Selfless", count: PVP.list.filter(hasSelfless).length },
                 { key: "plain", label: "Without Selfless", count: PVP.list.filter((t) => !hasSelfless(t)).length },
+                { key: "control", label: "Control", count: PVP.list.filter((t) => fits(t, "control")).length },
               ]}
             />
+            <p className="basis-full text-xs text-muted">
+              {`With Selfless: seen casting Selflessness at least once every ${1 / STYLE.selflessPerMatch} matches. Control: seen casting sleep, confusion, paralysis, poison, stun, Dazzle, Fizzle, Black Light or Death Dance moves at least ${STYLE.controlPerMatch} times a match.`}
+            </p>
           </div>
 
           <section>
             <h2 className="font-display text-2xl font-extrabold">AI-generated teams</h2>
             <p className="mb-3 max-w-3xl text-sm leading-relaxed text-muted">
-              {`An AI search built these ${AI.list.length} teams in the simulator. None has been played in a ranked match, so they have no place in the ranking below. Each played ${num(AI.opponents)} teams ${AI.seeds} times. Treat a few points of win rate as a tie. These rates come from a newer version of the simulator, with corrected confusion and opponent strategies. The ranking below is still on the older version, so don't compare the two lists: our own team scores ${pct(scoreOf(AI.ours, scoring, matchWindow))} on the newer one.`}
+              {`An AI search built these ${AI.list.length} teams in the simulator. None has been played in a ranked match, so they have no place in the ranking below. Each played ${num(AI.opponents)} teams ${AI.seeds} times. Treat a few points of win rate as a tie.`}
             </p>
             <ol className="flex flex-col gap-2.5">
               {aiTeams.map((team) => (

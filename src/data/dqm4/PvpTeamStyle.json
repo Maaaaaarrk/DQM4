@@ -1,0 +1,2184 @@
+{
+ "controlMoves": [
+  "Sweet Breath",
+  "Kasnooze",
+  "Snooze",
+  "Fuddle",
+  "Kafuddle",
+  "Fuddle Dance",
+  "Confusing Twist",
+  "Dazzle",
+  "Dazzleflash",
+  "Sultry Dance",
+  "Burning Breath",
+  "Numb",
+  "Kanumb",
+  "Poison Breath",
+  "Tox",
+  "Katox",
+  "Katoxle",
+  "Fizzle",
+  "Black Light",
+  "Wave of Panic",
+  "Death Dance"
+ ],
+ "selflessPerMatch": 0.5,
+ "controlPerMatch": 2.0,
+ "teams": {
+  "aamon,evil-sir-leopold,sham-hatwitch": [
+   "selfless"
+  ],
+  "aamon,metal-slime-knight,sham-hatwitch": [
+   "selfless"
+  ],
+  "aamon,sham-hatwitch,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "admirer,air-duckt,chiron,hell-gladiator": [
+   "selfless",
+   "control"
+  ],
+  "admirer,air-duckt,lucifus-eagle-of-death,sagittar": [
+   "control"
+  ],
+  "admirer,bone-idol,hellspawn,stainless-scrapper": [
+   "control"
+  ],
+  "air-duckt,avian-android,bone-idol,chiron": [
+   "control"
+  ],
+  "air-duckt,avian-android,revaulting-horse,wight-prowler": [
+   "control"
+  ],
+  "air-duckt,baleen-mage,stainless-scrapper": [
+   "control"
+  ],
+  "air-duckt,bite-bulb,evil-sir-leopold,lucifus-eagle-of-death": [
+   "control"
+  ],
+  "air-duckt,bite-bulb,grandpa-slime,lucifus-eagle-of-death": [
+   "selfless",
+   "control"
+  ],
+  "air-duckt,bite-bulb,hellspawn,lucifus-the-fallen-eagle": [
+   "control"
+  ],
+  "air-duckt,bite-bulb,lucifus-eagle-of-death,sagittar": [
+   "control"
+  ],
+  "air-duckt,bodkin-fletcher,bone-idol,hell-gladiator": [
+   "control"
+  ],
+  "air-duckt,bone-idol,chiron,evil-sir-leopold": [
+   "control"
+  ],
+  "air-duckt,bone-idol,drackyma,wight-prowler": [
+   "control"
+  ],
+  "air-duckt,boreal-serpent,chiron,evil-sir-leopold": [
+   "control"
+  ],
+  "air-duckt,chiron,dracky,hell-gladiator": [
+   "control"
+  ],
+  "air-duckt,chiron,dracky,metal-king-slime": [
+   "selfless",
+   "control"
+  ],
+  "air-duckt,chiron,drackyma,revaulting-horse": [
+   "control"
+  ],
+  "air-duckt,chiron,drackyma,zoma": [
+   "control"
+  ],
+  "air-duckt,chiron,evil-sir-leopold,hellspawn": [
+   "control"
+  ],
+  "air-duckt,chiron,evil-sir-leopold,metal-slime-knight": [
+   "control"
+  ],
+  "air-duckt,chiron,evil-sir-leopold,revaulting-horse": [
+   "control"
+  ],
+  "air-duckt,chiron,hell-gladiator,wyrmhole-dragon": [
+   "control"
+  ],
+  "air-duckt,chiron,hellspawn,odd-cob": [
+   "selfless",
+   "control"
+  ],
+  "air-duckt,chiron,killing-machine,murdaw": [
+   "control"
+  ],
+  "air-duckt,dracky,lucifus-eagle-of-death,odd-cob": [
+   "control"
+  ],
+  "air-duckt,drackyma,lucifus-eagle-of-death,revaulting-horse": [
+   "control"
+  ],
+  "air-duckt,drackyma,revaulting-horse,wight-prowler": [
+   "control"
+  ],
+  "air-duckt,drakenstein,the-true-dragonlord": [
+   "selfless"
+  ],
+  "air-duckt,equinox,spiked-hare": [
+   "control"
+  ],
+  "air-duckt,evil-sir-leopold,sagittar,umbra": [
+   "control"
+  ],
+  "air-duckt,gem-slime,nokturnus": [
+   "control"
+  ],
+  "air-duckt,hell-gladiator,metal-slime-knight,wight-prowler": [
+   "control"
+  ],
+  "air-duckt,hell-gladiator,odd-cob,wight-prowler": [
+   "control"
+  ],
+  "air-duckt,killing-machine,nokturnus,revaulting-horse": [
+   "control"
+  ],
+  "air-duckt,sham-hatwitch,thespidor": [
+   "selfless",
+   "control"
+  ],
+  "alarmour,drakenstein,sham-hatwitch": [
+   "selfless"
+  ],
+  "alizarin,evil-sir-leopold,fluffy": [
+   "selfless"
+  ],
+  "alizarin,fluffy,xenlon": [
+   "selfless"
+  ],
+  "alizarin,lieutenant-goresby-purrvis,scruffy": [
+   "selfless"
+  ],
+  "alizarin,sham-hatwitch,the-archeagle-lucifus,xenlon": [
+   "selfless",
+   "control"
+  ],
+  "armoured-wartoise,jumbo-doraki,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "armoured-wartoise,meowgician,sham-hatwitch": [
+   "selfless"
+  ],
+  "atlas,golem,umbra": [
+   "selfless"
+  ],
+  "badapple,bag-o-tricks,robber-rabbit": [
+   "selfless"
+  ],
+  "bag-o-tricks,chiron,liquid-metal-slime": [
+   "selfless"
+  ],
+  "bag-o-tricks,killing-machine,nokturnus,xenlon": [
+   "selfless"
+  ],
+  "baleen-mage,fluffy,xenlon": [
+   "selfless"
+  ],
+  "baleen-mage,sham-hatwitch,xenlon": [
+   "selfless"
+  ],
+  "baleen-mage,the-true-dragonlord,xenlon": [
+   "selfless"
+  ],
+  "barbarus,dread-dragon,xenlon": [
+   "selfless"
+  ],
+  "barracuda,corvus,sham-hatwitch": [
+   "selfless"
+  ],
+  "belial,gem-slime,lieutenant-goresby-purrvis,nokturnus": [
+   "selfless"
+  ],
+  "bite-bulb,bodkin-fletcher,sagittar,sham-hatwitch": [
+   "selfless",
+   "control"
+  ],
+  "bite-bulb,evil-sir-leopold,sagittar,sham-hatwitch": [
+   "selfless",
+   "control"
+  ],
+  "bj-rn,fluffy,sagittar": [
+   "selfless"
+  ],
+  "black-dragon,drakenstein,jasper-unbound": [
+   "selfless"
+  ],
+  "black-dragon,night-knight,sagittar,scruffy": [
+   "selfless"
+  ],
+  "bludgerigar,metal-slime-knight,sham-hatwitch": [
+   "selfless",
+   "control"
+  ],
+  "bodkin-fletcher,garuda,murdaw,nokturnus": [
+   "selfless"
+  ],
+  "bodkin-fletcher,gem-slime,nokturnus,sagittar": [
+   "selfless"
+  ],
+  "bodkin-fletcher,metal-slime-knight,nokturnus,sagittar": [
+   "selfless"
+  ],
+  "bodkin-fletcher,wight-prince,xenlon": [
+   "selfless"
+  ],
+  "bone-idol,drackyma,evil-sir-leopold": [
+   "control"
+  ],
+  "bone-idol,evil-sir-leopold,rashaverak,sagittar": [
+   "control"
+  ],
+  "bone-idol,evil-sir-leopold,sham-hatwitch": [
+   "selfless",
+   "control"
+  ],
+  "bone-idol,gyldygga,lieutenant-goreham-hogg": [
+   "control"
+  ],
+  "bone-idol,killing-machine,tentacular": [
+   "control"
+  ],
+  "boreal-serpent,ethereal-serpent,smirking-serpent,xenlon": [
+   "selfless"
+  ],
+  "cactolotl,sham-hatwitch,xenlon": [
+   "selfless"
+  ],
+  "calasmos,evil-sir-leopold,professaurus": [
+   "selfless"
+  ],
+  "calasmos,fluffy,fuzzy": [
+   "selfless"
+  ],
+  "calasmos,fluffy,nokturnus": [
+   "selfless"
+  ],
+  "calasmos,fluffy,sham-hatwitch": [
+   "selfless"
+  ],
+  "calasmos,fluffy,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "calasmos,fluffy,the-trauminator": [
+   "selfless"
+  ],
+  "calasmos,fluffy,xenlon": [
+   "selfless"
+  ],
+  "calasmos,liquid-metal-slime,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "calasmos,meowgician,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "calasmos,sham-hatwitch,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "calasmos,sham-hatwitch,xenlon": [
+   "selfless"
+  ],
+  "cauldragon,gem-slime,sham-hatwitch": [
+   "selfless"
+  ],
+  "chihuawyrm,evil-sir-leopold,sham-hatwitch": [
+   "selfless"
+  ],
+  "chillanodon,evil-sir-leopold,sham-hatwitch": [
+   "selfless"
+  ],
+  "chiron,damselfly,metal-king-slime": [
+   "selfless"
+  ],
+  "chiron,damselfly,sham-hatwitch": [
+   "selfless"
+  ],
+  "chiron,damselfly,warhog": [
+   "selfless"
+  ],
+  "chiron,drackyma,evil-sir-leopold,revaulting-horse": [
+   "control"
+  ],
+  "chiron,drakenstein,metal-king-slime": [
+   "selfless"
+  ],
+  "chiron,dread-dragon,klashmi": [
+   "selfless"
+  ],
+  "chiron,evil-sir-leopold,fluffy": [
+   "selfless"
+  ],
+  "chiron,evil-sir-leopold,hellspawn,odd-cob": [
+   "selfless",
+   "control"
+  ],
+  "chiron,evil-sir-leopold,sham-hatwitch": [
+   "selfless"
+  ],
+  "chiron,fluffy,lint-varmint": [
+   "selfless"
+  ],
+  "chiron,fluffy,metal-king-slime": [
+   "selfless"
+  ],
+  "chiron,fluffy,nokturnus": [
+   "selfless"
+  ],
+  "chiron,fluffy,overkilling-machine": [
+   "selfless"
+  ],
+  "chiron,fluffy,sagittar": [
+   "selfless"
+  ],
+  "chiron,fluffy,scruffy": [
+   "selfless"
+  ],
+  "chiron,fluffy,sham-hatwitch": [
+   "selfless"
+  ],
+  "chiron,fluffy,snipevine": [
+   "selfless"
+  ],
+  "chiron,fluffy,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "chiron,fluffy,the-mono-pod": [
+   "selfless"
+  ],
+  "chiron,fluffy,xenlon": [
+   "selfless"
+  ],
+  "chiron,gem-slime,liquid-metal-slime": [
+   "selfless"
+  ],
+  "chiron,gem-slime,metal-king-slime": [
+   "selfless"
+  ],
+  "chiron,gem-slime,sham-hatwitch": [
+   "selfless"
+  ],
+  "chiron,goonache-goodie,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "chiron,grim-rider,sagittar,sham-hatwitch": [
+   "selfless",
+   "control"
+  ],
+  "chiron,grim-rider,sham-hatwitch": [
+   "selfless"
+  ],
+  "chiron,gyldygga": [
+   "control"
+  ],
+  "chiron,hellspawn,metal-slime-knight,odd-cob": [
+   "selfless",
+   "control"
+  ],
+  "chiron,jasper-unbound,lucifus-eagle-of-death": [
+   "selfless"
+  ],
+  "chiron,nokturnus,sham-hatwitch": [
+   "selfless"
+  ],
+  "chiron,nokturnus,the-true-dragonlord": [
+   "selfless"
+  ],
+  "chiron,sham-hatwitch,stainless-scrapper": [
+   "selfless"
+  ],
+  "chiron,sham-hatwitch,xenlon": [
+   "selfless"
+  ],
+  "coralossus,lieutenant-goresby-purrvis,metal-slime-knight,overkilling-machine": [
+   "selfless"
+  ],
+  "corpse-corporal,drakenstein,jasper-unbound": [
+   "selfless"
+  ],
+  "corvus,nokturnus,sham-hatwitch": [
+   "selfless"
+  ],
+  "corvus,nokturnus,sham-hatwitch,xenlon": [
+   "selfless"
+  ],
+  "cosmic-candislime,gem-slime,gripevine": [
+   "selfless"
+  ],
+  "crestedviper,evil-sir-leopold,sham-hatwitch": [
+   "selfless"
+  ],
+  "crowgre,drakenstein,evil-sir-leopold": [
+   "control"
+  ],
+  "crowgre,lieutenant-goresby-purrvis,nokturnus,sham-hatwitch": [
+   "selfless"
+  ],
+  "crowgre,lint-varmint,nokturnus": [
+   "selfless"
+  ],
+  "crowgre,meowgician,xenlon": [
+   "selfless"
+  ],
+  "crowgre,mitey-oak,xenlon": [
+   "selfless"
+  ],
+  "cyber-slime,shell-slime,the-darkling": [
+   "selfless"
+  ],
+  "damselfly,drakenstein,murdaw": [
+   "selfless"
+  ],
+  "damselfly,emperor-slime,metal-king-slime": [
+   "selfless"
+  ],
+  "damselfly,evil-sir-leopold,gem-slime,liquid-metal-slime": [
+   "control"
+  ],
+  "damselfly,evil-sir-leopold,liquid-metal-slime": [
+   "selfless"
+  ],
+  "damselfly,evil-sir-leopold,nokturnus": [
+   "selfless"
+  ],
+  "damselfly,evil-sir-leopold,nokturnus,sagittar": [
+   "selfless"
+  ],
+  "damselfly,fizzy-fuzzball": [
+   "control"
+  ],
+  "damselfly,gem-slime,liquid-metal-slime,metal-king-slime": [
+   "selfless"
+  ],
+  "damselfly,gem-slime,liquid-metal-slime,nokturnus": [
+   "control"
+  ],
+  "damselfly,jerkules,metal-slime-knight": [
+   "selfless"
+  ],
+  "damselfly,lucifus-eagle-of-death": [
+   "control"
+  ],
+  "damselfly,lucifus-eagle-of-death,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "damselfly,meowgician,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "damselfly,metal-king-slime,nokturnus": [
+   "selfless"
+  ],
+  "damselfly,mitey-oak,xenlon": [
+   "selfless"
+  ],
+  "damselfly,nokturnus,phoenix": [
+   "selfless"
+  ],
+  "damselfly,nokturnus,sagittar": [
+   "control"
+  ],
+  "damselfly,nokturnus,sham-hatwitch": [
+   "selfless"
+  ],
+  "damselfly,nokturnus,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "damselfly,sagittar": [
+   "control"
+  ],
+  "dancing-flame,metal-slime-knight,the-winter-queen": [
+   "selfless",
+   "control"
+  ],
+  "dark-sabrecat,hammerhood,sham-hatwitch": [
+   "selfless"
+  ],
+  "dark-sabrecat,killing-machine,sham-hatwitch,the-trauminator": [
+   "selfless"
+  ],
+  "dracky,drakenstein,great-sabrecat,sagittar": [
+   "selfless"
+  ],
+  "dracky,drakenstein,the-true-dragonlord": [
+   "selfless",
+   "control"
+  ],
+  "dracky,lieutenant-goreham-hogg,the-true-dragonlord": [
+   "selfless"
+  ],
+  "dracky,lieutenant-goresby-purrvis,nokturnus,sagittar": [
+   "selfless"
+  ],
+  "dracomech,killing-machine,stainless-scrapper": [
+   "selfless"
+  ],
+  "drag-goon,fluffy,spitzfire": [
+   "selfless"
+  ],
+  "drag-goon,lieutenant-goresby-purrvis,metal-king-slime,metal-slime-knight": [
+   "selfless"
+  ],
+  "drakenstein,elysian-dragling,golem": [
+   "selfless"
+  ],
+  "drakenstein,elysian-dragling,jasper-unbound": [
+   "selfless"
+  ],
+  "drakenstein,elysian-dragling,stainless-scrapper": [
+   "selfless"
+  ],
+  "drakenstein,equinox,fluffy": [
+   "selfless"
+  ],
+  "drakenstein,evil-sir-leopold,fluffy": [
+   "selfless"
+  ],
+  "drakenstein,evil-sir-leopold,gem-slime": [
+   "selfless"
+  ],
+  "drakenstein,evil-sir-leopold,golem": [
+   "selfless"
+  ],
+  "drakenstein,evil-sir-leopold,metal-slime-knight": [
+   "control"
+  ],
+  "drakenstein,evil-sir-leopold,rashaverak": [
+   "control"
+  ],
+  "drakenstein,evil-sir-leopold,sham-hatwitch": [
+   "selfless"
+  ],
+  "drakenstein,evil-sir-leopold,the-true-dragonlord": [
+   "selfless"
+  ],
+  "drakenstein,evil-sir-leopold,xenlon": [
+   "control"
+  ],
+  "drakenstein,fluffy,golem": [
+   "selfless"
+  ],
+  "drakenstein,fluffy,killing-machine": [
+   "selfless"
+  ],
+  "drakenstein,fluffy,lieutenant-goresby-purrvis": [
+   "selfless"
+  ],
+  "drakenstein,fluffy,mud-mannequin": [
+   "selfless"
+  ],
+  "drakenstein,fluffy,night-clubber": [
+   "selfless"
+  ],
+  "drakenstein,fluffy,nokturnus": [
+   "selfless"
+  ],
+  "drakenstein,fluffy,sagittar": [
+   "selfless"
+  ],
+  "drakenstein,fluffy,sham-hatwitch": [
+   "selfless"
+  ],
+  "drakenstein,fluffy,stainless-scrapper": [
+   "selfless"
+  ],
+  "drakenstein,fluffy,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "drakenstein,fluffy,xenlon": [
+   "selfless"
+  ],
+  "drakenstein,fouler-jowler,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "drakenstein,great-keeper,sham-hatwitch": [
+   "selfless"
+  ],
+  "drakenstein,greater-platypink,metal-king-slime": [
+   "selfless"
+  ],
+  "drakenstein,hammerhood-honcho,killing-machine": [
+   "selfless"
+  ],
+  "drakenstein,jasper-unbound,killing-machine": [
+   "selfless"
+  ],
+  "drakenstein,jasper-unbound,meowgician": [
+   "selfless"
+  ],
+  "drakenstein,jasper-unbound,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "drakenstein,killing-machine,lieutenant-goreham-hogg": [
+   "selfless"
+  ],
+  "drakenstein,killing-machine,sham-hatwitch": [
+   "selfless"
+  ],
+  "drakenstein,killing-machine,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "drakenstein,lieutenant-goreham-hogg,xenlon": [
+   "selfless"
+  ],
+  "drakenstein,lieutenant-goresby-purrvis,sham-hatwitch": [
+   "selfless"
+  ],
+  "drakenstein,lucifus-the-fallen-eagle,sham-hatwitch": [
+   "selfless"
+  ],
+  "drakenstein,mariella,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "drakenstein,metal-king-slime,sham-hatwitch": [
+   "selfless"
+  ],
+  "drakenstein,metal-slime-knight,sham-hatwitch": [
+   "selfless",
+   "control"
+  ],
+  "drakenstein,night-clubber,sham-hatwitch": [
+   "selfless"
+  ],
+  "drakenstein,night-clubber,the-true-dragonlord": [
+   "selfless"
+  ],
+  "drakenstein,nokturnus,sham-hatwitch": [
+   "selfless"
+  ],
+  "drakenstein,nokturnus,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "drakenstein,nokturnus,the-true-dragonlord": [
+   "selfless"
+  ],
+  "drakenstein,overkilling-machine,sham-hatwitch": [
+   "selfless"
+  ],
+  "drakenstein,psaro-the-manslayer,sham-hatwitch": [
+   "selfless"
+  ],
+  "drakenstein,psaro-the-manslayer,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "drakenstein,rashaverak,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "drakenstein,sagittar,sham-hatwitch": [
+   "selfless"
+  ],
+  "drakenstein,sham-hatwitch,stainless-scrapper": [
+   "selfless"
+  ],
+  "drakenstein,sham-hatwitch,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "drakenstein,sham-hatwitch,the-darkling": [
+   "selfless"
+  ],
+  "drakenstein,sham-hatwitch,xenlon": [
+   "selfless"
+  ],
+  "drakenstein,spitzfire,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "drakenstein,stainless-scrapper,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "drakenstein,stainless-scrapper,the-winter-queen": [
+   "selfless"
+  ],
+  "drakenstein,the-archeagle-michelos,the-darkling": [
+   "selfless"
+  ],
+  "drakenstein,the-archeagle-michelos,the-true-dragonlord": [
+   "selfless"
+  ],
+  "drakenstein,the-archeagle-michelos,warhog": [
+   "selfless"
+  ],
+  "dread-dragon,fluffy,platypunk": [
+   "selfless"
+  ],
+  "dread-dragon,gem-slime,stainless-scrapper,the-winter-queen": [
+   "selfless"
+  ],
+  "dread-dragon,jerkules,sham-hatwitch": [
+   "selfless"
+  ],
+  "elysian-dragling,fluffy,jerkules": [
+   "selfless"
+  ],
+  "emperor-slime,gem-slime,sham-hatwitch": [
+   "selfless"
+  ],
+  "emperor-slime,sham-hatwitch,xenlon": [
+   "selfless"
+  ],
+  "equinox,evil-sir-leopold,killing-machine,stainless-scrapper": [
+   "control"
+  ],
+  "equinox,evil-sir-leopold,lieutenant-goresby-purrvis,nokturnus": [
+   "control"
+  ],
+  "equinox,evil-sir-leopold,metal-heavy,murdaw": [
+   "control"
+  ],
+  "equinox,fluffy,xenlon": [
+   "selfless"
+  ],
+  "equinox,gem-slime,jasper-unbound,nokturnus": [
+   "selfless"
+  ],
+  "equinox,grandpa-slime,sham-hatwitch": [
+   "selfless"
+  ],
+  "equinox,hades-helm,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "equinox,jerkules,sham-hatwitch": [
+   "selfless"
+  ],
+  "equinox,killing-machine,nokturnus,sham-hatwitch": [
+   "selfless"
+  ],
+  "equinox,lieutenant-goreham-hogg,the-trauminator": [
+   "control"
+  ],
+  "equinox,lieutenant-goresby-purrvis,nokturnus,sham-hatwitch": [
+   "selfless"
+  ],
+  "equinox,lieutenant-goresby-purrvis,overkilling-machine,stainless-scrapper": [
+   "selfless"
+  ],
+  "equinox,lucifus-the-fallen-eagle,nokturnus,the-trauminator": [
+   "selfless",
+   "control"
+  ],
+  "equinox,mitey-oak,sham-hatwitch": [
+   "selfless",
+   "control"
+  ],
+  "equinox,nokturnus,sham-hatwitch": [
+   "selfless"
+  ],
+  "equinox,nokturnus,sham-hatwitch,the-trauminator": [
+   "selfless",
+   "control"
+  ],
+  "equinox,spiked-hare,xenlon": [
+   "selfless"
+  ],
+  "estark,fluffy,shell-slime": [
+   "selfless"
+  ],
+  "estark,fluffy,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "estark,lucifus-eagle-of-death,sham-hatwitch": [
+   "selfless",
+   "control"
+  ],
+  "estark,shell-slime,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "evil-sir-leopold,fluffy,hammerhood-honcho": [
+   "selfless"
+  ],
+  "evil-sir-leopold,fluffy,hell-gladiator": [
+   "selfless",
+   "control"
+  ],
+  "evil-sir-leopold,fluffy,jerkules": [
+   "selfless"
+  ],
+  "evil-sir-leopold,fluffy,lieutenant-goresby-purrvis": [
+   "selfless"
+  ],
+  "evil-sir-leopold,fluffy,lieutenant-goresby-purrvis,liquid-metal-slime": [
+   "selfless",
+   "control"
+  ],
+  "evil-sir-leopold,fluffy,lieutenant-goresby-purrvis,nokturnus": [
+   "selfless"
+  ],
+  "evil-sir-leopold,fluffy,lieutenant-goresby-purrvis,xenlon": [
+   "selfless"
+  ],
+  "evil-sir-leopold,fluffy,meowgician": [
+   "selfless"
+  ],
+  "evil-sir-leopold,fluffy,nokturnus": [
+   "selfless"
+  ],
+  "evil-sir-leopold,fluffy,nokturnus,sagittar": [
+   "selfless"
+  ],
+  "evil-sir-leopold,fluffy,ronin-raccoon": [
+   "selfless"
+  ],
+  "evil-sir-leopold,fluffy,the-darkling": [
+   "selfless",
+   "control"
+  ],
+  "evil-sir-leopold,fluffy,the-mono-pod": [
+   "selfless"
+  ],
+  "evil-sir-leopold,fluffy,uberkilling-machine": [
+   "selfless"
+  ],
+  "evil-sir-leopold,fluffy,wooper-trooper": [
+   "selfless",
+   "control"
+  ],
+  "evil-sir-leopold,fluffy,xenlon": [
+   "selfless"
+  ],
+  "evil-sir-leopold,fouler-jowler": [
+   "control"
+  ],
+  "evil-sir-leopold,gem-slime": [
+   "control"
+  ],
+  "evil-sir-leopold,gem-slime,lieutenant-goresby-purrvis,nokturnus": [
+   "control"
+  ],
+  "evil-sir-leopold,grandpa-slime,metal-slime-knight": [
+   "control"
+  ],
+  "evil-sir-leopold,grandpa-slime,sham-hatwitch": [
+   "selfless"
+  ],
+  "evil-sir-leopold,grandpa-slime,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "evil-sir-leopold,great-sabrecat,metal-slime-knight": [
+   "control"
+  ],
+  "evil-sir-leopold,great-sabrecat,sham-hatwitch": [
+   "selfless"
+  ],
+  "evil-sir-leopold,guaardvark,sagittar": [
+   "control"
+  ],
+  "evil-sir-leopold,gyldygga": [
+   "control"
+  ],
+  "evil-sir-leopold,gyldygga,nokturnus": [
+   "control"
+  ],
+  "evil-sir-leopold,gyldygga,xenlon": [
+   "control"
+  ],
+  "evil-sir-leopold,hades-helm,sham-hatwitch": [
+   "selfless"
+  ],
+  "evil-sir-leopold,hammerhood-honcho,sham-hatwitch": [
+   "selfless"
+  ],
+  "evil-sir-leopold,hell-gladiator,nokturnus,the-trauminator": [
+   "control"
+  ],
+  "evil-sir-leopold,hell-gladiator,sagittar,sham-hatwitch": [
+   "selfless",
+   "control"
+  ],
+  "evil-sir-leopold,hellspawn,liquid-metal-slime,wight-prowler": [
+   "control"
+  ],
+  "evil-sir-leopold,hellspawn,nokturnus": [
+   "control"
+  ],
+  "evil-sir-leopold,jasper-unbound,lieutenant-goresby-purrvis,nokturnus": [
+   "selfless"
+  ],
+  "evil-sir-leopold,jerkules,nokturnus,sagittar": [
+   "selfless",
+   "control"
+  ],
+  "evil-sir-leopold,jerkules,sham-hatwitch": [
+   "selfless"
+  ],
+  "evil-sir-leopold,jerkules,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "evil-sir-leopold,killing-machine,lieutenant-goreham-hogg,nokturnus": [
+   "selfless",
+   "control"
+  ],
+  "evil-sir-leopold,killing-machine,metal-slime-knight,nokturnus": [
+   "control"
+  ],
+  "evil-sir-leopold,killing-machine,nokturnus": [
+   "control"
+  ],
+  "evil-sir-leopold,killing-machine,nokturnus,sagittar": [
+   "control"
+  ],
+  "evil-sir-leopold,killing-machine,nokturnus,sham-hatwitch": [
+   "selfless",
+   "control"
+  ],
+  "evil-sir-leopold,killing-machine,nokturnus,the-trauminator": [
+   "control"
+  ],
+  "evil-sir-leopold,killing-machine,nokturnus,wyrmhole-dragon": [
+   "control"
+  ],
+  "evil-sir-leopold,killing-machine,thespidor": [
+   "control"
+  ],
+  "evil-sir-leopold,klashmi,lieutenant-goresby-purrvis": [
+   "control"
+  ],
+  "evil-sir-leopold,krystalinda,murdaw,the-trauminator": [
+   "control"
+  ],
+  "evil-sir-leopold,lieutenant-goreham-hogg": [
+   "control"
+  ],
+  "evil-sir-leopold,lieutenant-goreham-hogg,mud-mannequin": [
+   "selfless"
+  ],
+  "evil-sir-leopold,lieutenant-goresby-purrvis,metal-slime-knight,sham-hatwitch": [
+   "selfless"
+  ],
+  "evil-sir-leopold,lieutenant-goresby-purrvis,nokturnus,sham-hatwitch": [
+   "selfless"
+  ],
+  "evil-sir-leopold,lieutenant-goresby-purrvis,nokturnus,the-trauminator": [
+   "control"
+  ],
+  "evil-sir-leopold,lieutenant-goresby-purrvis,overkilling-machine,sham-hatwitch": [
+   "selfless"
+  ],
+  "evil-sir-leopold,lieutenant-goresby-purrvis,sagittar,the-true-dragonlord": [
+   "selfless"
+  ],
+  "evil-sir-leopold,lucifus-eagle-of-death,revaulting-horse": [
+   "control"
+  ],
+  "evil-sir-leopold,lucifus-eagle-of-death,sagittar": [
+   "control"
+  ],
+  "evil-sir-leopold,lucifus-eagle-of-death,sham-hatwitch": [
+   "selfless",
+   "control"
+  ],
+  "evil-sir-leopold,meowgician,sham-hatwitch": [
+   "selfless"
+  ],
+  "evil-sir-leopold,meowgician,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "evil-sir-leopold,metal-slime-knight,nokturnus,sham-hatwitch": [
+   "selfless",
+   "control"
+  ],
+  "evil-sir-leopold,metal-slime-knight,sagittar,stainless-scrapper": [
+   "selfless",
+   "control"
+  ],
+  "evil-sir-leopold,nokturnus,overkilling-machine": [
+   "control"
+  ],
+  "evil-sir-leopold,nokturnus,overkilling-machine,sham-hatwitch": [
+   "selfless"
+  ],
+  "evil-sir-leopold,nokturnus,rashaverak": [
+   "control"
+  ],
+  "evil-sir-leopold,nokturnus,sagittar,sham-hatwitch": [
+   "selfless"
+  ],
+  "evil-sir-leopold,nokturnus,sagittar,spitzfire": [
+   "selfless"
+  ],
+  "evil-sir-leopold,nokturnus,sagittar,teeny-sanguini": [
+   "selfless"
+  ],
+  "evil-sir-leopold,nokturnus,sham-hatwitch": [
+   "selfless",
+   "control"
+  ],
+  "evil-sir-leopold,nokturnus,sham-hatwitch,xenlon": [
+   "selfless"
+  ],
+  "evil-sir-leopold,overkilling-machine,sham-hatwitch,the-trauminator": [
+   "selfless"
+  ],
+  "evil-sir-leopold,sagittar": [
+   "control"
+  ],
+  "evil-sir-leopold,sham-hatwitch,the-lord-of-the-dragovians": [
+   "selfless"
+  ],
+  "evil-sir-leopold,sham-hatwitch,wild-slime": [
+   "selfless"
+  ],
+  "evil-sir-leopold,the-archeagle-michelos,zoma": [
+   "selfless"
+  ],
+  "fizzy-fuzzball,lieutenant-goresby-purrvis,sham-hatwitch": [
+   "selfless"
+  ],
+  "fizzy-fuzzball,nokturnus,overkilling-machine": [
+   "selfless",
+   "control"
+  ],
+  "fizzy-fuzzball,sham-hatwitch,xenlon": [
+   "selfless"
+  ],
+  "fizzy-fuzzball,the-archeagle-michelos,xenlon": [
+   "selfless"
+  ],
+  "flapdragon,fluffy,xenlon": [
+   "selfless"
+  ],
+  "flatulent-ferret,fluffy,nokturnus": [
+   "control"
+  ],
+  "fluffy,fuzzy,lieutenant-goresby-purrvis,nokturnus": [
+   "selfless"
+  ],
+  "fluffy,fuzzy,lieutenant-goresby-purrvis,sagittar": [
+   "selfless"
+  ],
+  "fluffy,fuzzy,lucifus-eagle-of-death": [
+   "selfless"
+  ],
+  "fluffy,fuzzy,meowgician": [
+   "selfless"
+  ],
+  "fluffy,fuzzy,nokturnus": [
+   "selfless"
+  ],
+  "fluffy,fuzzy,nokturnus,the-darkling": [
+   "selfless"
+  ],
+  "fluffy,fuzzy,zoma": [
+   "selfless"
+  ],
+  "fluffy,gem-slime,jasper-unbound,the-winter-queen": [
+   "selfless"
+  ],
+  "fluffy,gem-slime,jasper-unbound,uberkilling-machine": [
+   "selfless"
+  ],
+  "fluffy,gem-slime,lieutenant-goresby-purrvis,nokturnus": [
+   "selfless"
+  ],
+  "fluffy,gem-slime,metal-king-slime,nokturnus": [
+   "selfless"
+  ],
+  "fluffy,gem-slime,nokturnus": [
+   "selfless"
+  ],
+  "fluffy,gem-slime,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "fluffy,gem-slime,xenlon": [
+   "selfless"
+  ],
+  "fluffy,grandpa-slime,xenlon": [
+   "selfless"
+  ],
+  "fluffy,great-sabrecat,nokturnus": [
+   "selfless"
+  ],
+  "fluffy,great-sabrecat,professaurus": [
+   "selfless"
+  ],
+  "fluffy,great-sabrecub,killing-machine": [
+   "selfless"
+  ],
+  "fluffy,great-sabrecub,metal-king-slime": [
+   "selfless"
+  ],
+  "fluffy,greygnarl,xenlon": [
+   "selfless"
+  ],
+  "fluffy,hades-helm,xenlon": [
+   "selfless"
+  ],
+  "fluffy,hammerhood,killing-machine": [
+   "selfless"
+  ],
+  "fluffy,hammerhood,nimzo": [
+   "selfless"
+  ],
+  "fluffy,hammerhood,stainless-scrapper": [
+   "selfless"
+  ],
+  "fluffy,hammerhood,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "fluffy,hammerhood,the-trauminator": [
+   "selfless"
+  ],
+  "fluffy,hammerhood,xenlon": [
+   "selfless"
+  ],
+  "fluffy,hammerhood-honcho,overkilling-machine": [
+   "selfless"
+  ],
+  "fluffy,hammerhood-honcho,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "fluffy,hammerhood-honcho,the-trauminator": [
+   "selfless"
+  ],
+  "fluffy,jasper-unbound,klashmi,lieutenant-goresby-purrvis": [
+   "selfless"
+  ],
+  "fluffy,jasper-unbound,lieutenant-goreham-hogg": [
+   "selfless"
+  ],
+  "fluffy,jasper-unbound,lieutenant-goresby-purrvis,nokturnus": [
+   "selfless"
+  ],
+  "fluffy,jasper-unbound,lieutenant-goresby-purrvis,phoenix": [
+   "selfless"
+  ],
+  "fluffy,jerkules,lieutenant-goresby-purrvis": [
+   "selfless"
+  ],
+  "fluffy,jerkules,nokturnus": [
+   "selfless"
+  ],
+  "fluffy,jerkules,overkilling-machine": [
+   "selfless"
+  ],
+  "fluffy,jerkules,sagittar": [
+   "selfless"
+  ],
+  "fluffy,jerkules,sham-hatwitch": [
+   "selfless"
+  ],
+  "fluffy,jerkules,stainless-scrapper": [
+   "selfless"
+  ],
+  "fluffy,jerkules,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "fluffy,jerkules,xenlon": [
+   "selfless"
+  ],
+  "fluffy,jumbo-doraki,xenlon": [
+   "selfless"
+  ],
+  "fluffy,killing-machine,lieutenant-goresby-purrvis,nokturnus": [
+   "selfless"
+  ],
+  "fluffy,killing-machine,mitey-oak": [
+   "selfless"
+  ],
+  "fluffy,killing-machine,nokturnus": [
+   "selfless"
+  ],
+  "fluffy,killing-machine,nokturnus,stainless-scrapper": [
+   "selfless"
+  ],
+  "fluffy,killing-machine,tentacular": [
+   "selfless"
+  ],
+  "fluffy,king-bubble-slime,night-clubber": [
+   "selfless"
+  ],
+  "fluffy,king-guzzle-slime,krystalinda,nokturnus": [
+   "selfless"
+  ],
+  "fluffy,krystalinda,overkilling-machine": [
+   "selfless"
+  ],
+  "fluffy,krystalinda,xenlon": [
+   "selfless"
+  ],
+  "fluffy,lieutenant-goreham-hogg,lieutenant-goresby-purrvis,nokturnus": [
+   "selfless"
+  ],
+  "fluffy,lieutenant-goreham-hogg,xenlon": [
+   "selfless"
+  ],
+  "fluffy,lieutenant-goresby-purrvis,lucifus-eagle-of-death": [
+   "selfless"
+  ],
+  "fluffy,lieutenant-goresby-purrvis,meowgician": [
+   "selfless"
+  ],
+  "fluffy,lieutenant-goresby-purrvis,nokturnus": [
+   "selfless"
+  ],
+  "fluffy,lieutenant-goresby-purrvis,nokturnus,overkilling-machine": [
+   "selfless"
+  ],
+  "fluffy,lieutenant-goresby-purrvis,nokturnus,sham-hatwitch": [
+   "selfless"
+  ],
+  "fluffy,lieutenant-goresby-purrvis,nokturnus,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "fluffy,lieutenant-goresby-purrvis,nokturnus,the-darkling": [
+   "selfless"
+  ],
+  "fluffy,lieutenant-goresby-purrvis,nokturnus,warhog": [
+   "selfless"
+  ],
+  "fluffy,lieutenant-goresby-purrvis,nokturnus,xenlon": [
+   "selfless"
+  ],
+  "fluffy,lieutenant-hootingham-gore,nokturnus": [
+   "selfless"
+  ],
+  "fluffy,lint-varmint,xenlon": [
+   "selfless"
+  ],
+  "fluffy,liquid-metal-slime,nokturnus": [
+   "selfless"
+  ],
+  "fluffy,liquid-metal-slime,the-trauminator": [
+   "selfless"
+  ],
+  "fluffy,liquid-metal-slime,xenlon": [
+   "selfless"
+  ],
+  "fluffy,lucifus-eagle-of-death,nokturnus": [
+   "selfless"
+  ],
+  "fluffy,lucifus-eagle-of-death,nokturnus,zoma": [
+   "selfless"
+  ],
+  "fluffy,lucifus-eagle-of-death,sagittar": [
+   "selfless"
+  ],
+  "fluffy,lucifus-eagle-of-death,scruffy": [
+   "selfless"
+  ],
+  "fluffy,lucifus-eagle-of-death,sham-hatwitch": [
+   "selfless",
+   "control"
+  ],
+  "fluffy,lucifus-eagle-of-death,the-archeagle-lucifus": [
+   "selfless"
+  ],
+  "fluffy,lucifus-eagle-of-death,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "fluffy,lucifus-eagle-of-death,uberkilling-machine": [
+   "selfless"
+  ],
+  "fluffy,lucifus-eagle-of-death,xenlon": [
+   "selfless",
+   "control"
+  ],
+  "fluffy,malroth,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "fluffy,malroth,xenlon": [
+   "selfless"
+  ],
+  "fluffy,mandrake-marshal,xenlon": [
+   "selfless"
+  ],
+  "fluffy,meowgician,metal-slime-knight": [
+   "selfless"
+  ],
+  "fluffy,meowgician,nokturnus": [
+   "selfless"
+  ],
+  "fluffy,meowgician,stainless-scrapper": [
+   "selfless"
+  ],
+  "fluffy,meowgician,xenlon": [
+   "selfless"
+  ],
+  "fluffy,metal-king-slime,nokturnus": [
+   "selfless"
+  ],
+  "fluffy,metal-slime-knight,nokturnus,stainless-scrapper": [
+   "selfless"
+  ],
+  "fluffy,metal-slime-knight,nokturnus,xenlon": [
+   "selfless"
+  ],
+  "fluffy,metal-slime-knight,the-mono-pod": [
+   "selfless"
+  ],
+  "fluffy,mitey-oak,sham-hatwitch": [
+   "selfless"
+  ],
+  "fluffy,mitey-oak,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "fluffy,mitey-oak,xenlon": [
+   "selfless"
+  ],
+  "fluffy,nokturnus,overkilling-machine": [
+   "selfless",
+   "control"
+  ],
+  "fluffy,nokturnus,overkilling-machine,sham-hatwitch": [
+   "selfless"
+  ],
+  "fluffy,nokturnus,overkilling-machine,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "fluffy,nokturnus,overkilling-machine,xenlon": [
+   "selfless"
+  ],
+  "fluffy,nokturnus,sagittar": [
+   "selfless"
+  ],
+  "fluffy,nokturnus,scruffy": [
+   "selfless"
+  ],
+  "fluffy,nokturnus,sham-hatwitch": [
+   "selfless"
+  ],
+  "fluffy,nokturnus,shell-slime": [
+   "selfless"
+  ],
+  "fluffy,nokturnus,stainless-scrapper": [
+   "selfless"
+  ],
+  "fluffy,nokturnus,the-almighty": [
+   "selfless",
+   "control"
+  ],
+  "fluffy,nokturnus,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "fluffy,nokturnus,the-mono-pod": [
+   "selfless"
+  ],
+  "fluffy,nokturnus,the-trauminator,tyriant": [
+   "selfless"
+  ],
+  "fluffy,nokturnus,uberkilling-machine": [
+   "selfless"
+  ],
+  "fluffy,nokturnus,xenlon": [
+   "selfless"
+  ],
+  "fluffy,notso-macho,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "fluffy,odd-cob,xenlon": [
+   "selfless",
+   "control"
+  ],
+  "fluffy,professaurus,sham-hatwitch": [
+   "selfless"
+  ],
+  "fluffy,professaurus,wyrtoise": [
+   "selfless"
+  ],
+  "fluffy,professaurus,xenlon": [
+   "selfless"
+  ],
+  "fluffy,ronin-raccoon,scruffy": [
+   "selfless"
+  ],
+  "fluffy,sham-hatwitch,xenlon": [
+   "selfless"
+  ],
+  "fluffy,spitzfire,the-archeagle-lucifus": [
+   "selfless"
+  ],
+  "fluffy,spitzfire,xenlon": [
+   "selfless"
+  ],
+  "fluffy,tentacular,xenlon": [
+   "selfless"
+  ],
+  "fluffy,the-archeagle-michelos,the-darkling": [
+   "selfless"
+  ],
+  "fluffy,the-darkling,xenlon": [
+   "selfless"
+  ],
+  "fluffy,the-true-dragonlord,uberkilling-machine": [
+   "selfless"
+  ],
+  "fluffy,xenlon,zoma": [
+   "selfless"
+  ],
+  "fouler-jowler,jasper-unbound,nokturnus": [
+   "selfless"
+  ],
+  "fouler-jowler,sham-hatwitch,xenlon": [
+   "selfless"
+  ],
+  "fuzzy,gem-slime,nokturnus": [
+   "selfless"
+  ],
+  "fuzzy,lieutenant-goresby-purrvis,murdaw,nokturnus": [
+   "control"
+  ],
+  "fuzzy,lieutenant-goresby-purrvis,nokturnus,scruffy": [
+   "selfless"
+  ],
+  "fuzzy,lieutenant-goresby-purrvis,nokturnus,sham-hatwitch": [
+   "selfless"
+  ],
+  "fuzzy,mariella,scruffy": [
+   "selfless"
+  ],
+  "fuzzy,nokturnus,scruffy": [
+   "selfless"
+  ],
+  "fuzzy,nokturnus,sham-hatwitch": [
+   "selfless"
+  ],
+  "fuzzy,ronin-raccoon,sham-hatwitch": [
+   "selfless"
+  ],
+  "gem-slime,gize-the-red,xenlon": [
+   "selfless"
+  ],
+  "gem-slime,grandpa-slime": [
+   "control"
+  ],
+  "gem-slime,grandpa-slime,xenlon": [
+   "selfless"
+  ],
+  "gem-slime,hex-hellmet,metal-king-slime,overkilling-machine": [
+   "selfless"
+  ],
+  "gem-slime,jerkules,stainless-scrapper": [
+   "selfless"
+  ],
+  "gem-slime,lieutenant-goreham-hogg,night-clubber": [
+   "selfless"
+  ],
+  "gem-slime,lieutenant-goresby-purrvis,nokturnus": [
+   "selfless"
+  ],
+  "gem-slime,lieutenant-goresby-purrvis,nokturnus,sham-hatwitch": [
+   "selfless"
+  ],
+  "gem-slime,liquid-metal-slime,metal-king-slime,sham-hatwitch": [
+   "selfless"
+  ],
+  "gem-slime,liquid-metal-slime,metal-king-slime,the-true-dragonlord": [
+   "selfless"
+  ],
+  "gem-slime,liquid-metal-slime,sham-hatwitch": [
+   "selfless"
+  ],
+  "gem-slime,metal-king-slime,sham-hatwitch": [
+   "selfless"
+  ],
+  "gem-slime,metal-king-slime,skeleton-swordsman": [
+   "selfless"
+  ],
+  "gem-slime,metal-slime,metal-slime-knight,nokturnus": [
+   "selfless"
+  ],
+  "gem-slime,metal-slime-knight,nokturnus,overkilling-machine": [
+   "control"
+  ],
+  "gem-slime,nokturnus,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "gem-slime,sham-hatwitch,stainless-scrapper": [
+   "selfless"
+  ],
+  "gigantes,sham-hatwitch,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "golem,jumbo-doraki,sham-hatwitch": [
+   "selfless"
+  ],
+  "golem,sham-hatwitch,the-darkling": [
+   "selfless"
+  ],
+  "golem,sham-hatwitch,xenlon": [
+   "selfless"
+  ],
+  "goobonce,metal-slime-knight,nokturnus,tundragster": [
+   "control"
+  ],
+  "goobonce,nokturnus,sagittar,the-true-dragonlord": [
+   "selfless"
+  ],
+  "goonache-goodie,mottle-she-slime,mottle-slime,shell-slime": [
+   "selfless"
+  ],
+  "goonache-goodie,nokturnus,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "gracos,lieutenant-goresby-purrvis,nokturnus,sham-hatwitch": [
+   "selfless"
+  ],
+  "grandpa-slime,metal-king-slime,sham-hatwitch": [
+   "selfless"
+  ],
+  "grandpa-slime,metal-slime-knight,sham-hatwitch": [
+   "selfless"
+  ],
+  "grandpa-slime,sham-hatwitch,stainless-scrapper": [
+   "selfless"
+  ],
+  "grandpa-slime,sham-hatwitch,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "grandpa-slime,sham-hatwitch,xenlon": [
+   "selfless"
+  ],
+  "great-dragon,killing-machine,slime-knight": [
+   "selfless"
+  ],
+  "great-dragon,lieutenant-goresby-purrvis,nokturnus,overkilling-machine": [
+   "selfless"
+  ],
+  "great-dragon,stainless-scrapper,the-darkling": [
+   "selfless"
+  ],
+  "great-sabrecat,luminous-lampling,metal-king-slime": [
+   "selfless"
+  ],
+  "great-sabrecat,metal-king-slime,sham-hatwitch": [
+   "selfless"
+  ],
+  "great-sabrecat,metal-slime-knight,nokturnus": [
+   "selfless"
+  ],
+  "great-sabrecat,metal-slime-knight,nokturnus,sagittar": [
+   "selfless"
+  ],
+  "great-sabrecat,nokturnus,sagittar,skullrider": [
+   "selfless"
+  ],
+  "great-sabrecub,killing-machine,metal-king-slime": [
+   "selfless",
+   "control"
+  ],
+  "great-sabrecub,metal-king-slime,sham-hatwitch": [
+   "selfless"
+  ],
+  "great-sabrecub,metal-king-slime,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "great-sabrecub,metal-king-slime,xenlon": [
+   "selfless"
+  ],
+  "grim-rider,killing-machine,lucifus-eagle-of-death,murdaw": [
+   "control"
+  ],
+  "gripevine,lucifus-eagle-of-death,sham-hatwitch": [
+   "selfless",
+   "control"
+  ],
+  "gyldygga,metal-king-slime,nokturnus": [
+   "control"
+  ],
+  "gyldygga,nokturnus,sham-hatwitch": [
+   "selfless",
+   "control"
+  ],
+  "gyldygga,the-archeagle-michelos": [
+   "control"
+  ],
+  "gyldygga,the-darkling": [
+   "control"
+  ],
+  "hades-helm,sham-hatwitch,warhog": [
+   "selfless"
+  ],
+  "hammerhood,overkilling-machine,stainless-scrapper": [
+   "control"
+  ],
+  "hammerhood-honcho,killing-machine,sham-hatwitch": [
+   "selfless",
+   "control"
+  ],
+  "hammerhood-honcho,killing-machine,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "hammerhood-honcho,lint-varmint,slaughtomaton": [
+   "selfless"
+  ],
+  "hammerhood-honcho,lint-varmint,stainless-scrapper": [
+   "selfless"
+  ],
+  "hammerhood-honcho,lint-varmint,xenlon": [
+   "selfless"
+  ],
+  "hammerhood-honcho,nokturnus,sham-hatwitch": [
+   "selfless"
+  ],
+  "hammerhood-honcho,sham-hatwitch,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "hammerhood-honcho,sham-hatwitch,xenlon": [
+   "selfless"
+  ],
+  "hargon,lieutenant-goresby-purrvis,nokturnus,the-trauminator": [
+   "control"
+  ],
+  "hargon,metal-slime-knight,nokturnus,sagittar": [
+   "selfless"
+  ],
+  "hell-gladiator,metal-king-slime,uberkilling-machine": [
+   "selfless"
+  ],
+  "hell-gladiator,sagittar,sham-hatwitch,xenlon": [
+   "selfless",
+   "control"
+  ],
+  "jasper-unbound,jerkules,killing-machine,nokturnus": [
+   "control"
+  ],
+  "jasper-unbound,jerkules,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "jasper-unbound,killing-machine,nokturnus,stainless-scrapper": [
+   "control"
+  ],
+  "jasper-unbound,killing-machine,nokturnus,xenlon": [
+   "selfless"
+  ],
+  "jasper-unbound,lieutenant-goreham-hogg,lieutenant-goresby-purrvis,nokturnus": [
+   "selfless"
+  ],
+  "jasper-unbound,lieutenant-goresby-purrvis,liquid-metal-slime,the-winter-queen": [
+   "selfless"
+  ],
+  "jasper-unbound,lieutenant-goresby-purrvis,nokturnus,sagittar": [
+   "selfless"
+  ],
+  "jasper-unbound,lieutenant-goresby-purrvis,nokturnus,stainless-scrapper": [
+   "selfless"
+  ],
+  "jasper-unbound,metal-slime-knight,nokturnus,sagittar": [
+   "selfless"
+  ],
+  "jasper-unbound,night-clubber,sham-hatwitch": [
+   "selfless"
+  ],
+  "jasper-unbound,nimzo,nokturnus,sham-hatwitch": [
+   "selfless"
+  ],
+  "jasper-unbound,nokturnus,overkilling-machine,sham-hatwitch": [
+   "selfless"
+  ],
+  "jasper-unbound,nokturnus,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "jasper-unbound,professaurus,sham-hatwitch": [
+   "selfless"
+  ],
+  "jasper-unbound,she-slime,xenlon": [
+   "selfless"
+  ],
+  "jasper-unbound,thespidor,xenlon": [
+   "control"
+  ],
+  "jerkules,jumbo-doraki,sham-hatwitch": [
+   "selfless"
+  ],
+  "jerkules,lieutenant-goreham-hogg,mitey-oak": [
+   "selfless"
+  ],
+  "jerkules,lieutenant-goresby-purrvis,sham-hatwitch": [
+   "selfless"
+  ],
+  "jerkules,metal-king-slime,sagittar": [
+   "selfless"
+  ],
+  "jerkules,nokturnus,sagittar": [
+   "selfless"
+  ],
+  "jerkules,nokturnus,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "jerkules,sagittar,sham-hatwitch": [
+   "selfless"
+  ],
+  "jerkules,sagittar,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "jerkules,sham-hatwitch,stainless-scrapper": [
+   "selfless"
+  ],
+  "jerkules,sham-hatwitch,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "jerkules,sham-hatwitch,v-great-drackyma": [
+   "selfless"
+  ],
+  "jerkules,sham-hatwitch,xenlon": [
+   "selfless"
+  ],
+  "jumbo-doraki,killing-machine,sham-hatwitch": [
+   "selfless"
+  ],
+  "jumbo-doraki,psaro-the-manslayer,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "jumbo-doraki,snail-slime,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "killing-machine,lieutenant-goreham-hogg,lieutenant-goresby-purrvis,nokturnus": [
+   "selfless",
+   "control"
+  ],
+  "killing-machine,lieutenant-goreham-hogg,nokturnus,sham-hatwitch": [
+   "selfless"
+  ],
+  "killing-machine,lieutenant-goreham-hogg,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "killing-machine,lieutenant-goresby-purrvis,metal-slime-knight,nokturnus": [
+   "control"
+  ],
+  "killing-machine,lieutenant-goresby-purrvis,nokturnus,sham-hatwitch": [
+   "selfless"
+  ],
+  "killing-machine,lieutenant-goresby-purrvis,nokturnus,the-trauminator": [
+   "control"
+  ],
+  "killing-machine,lieutenant-goresby-purrvis,nokturnus,the-true-dragonlord": [
+   "selfless"
+  ],
+  "killing-machine,lieutenant-goresby-purrvis,nokturnus,xenlon": [
+   "selfless"
+  ],
+  "killing-machine,malroth,sham-hatwitch": [
+   "selfless"
+  ],
+  "killing-machine,meowgician,sham-hatwitch": [
+   "selfless"
+  ],
+  "killing-machine,metal-slime-knight,nokturnus,sagittar": [
+   "control"
+  ],
+  "killing-machine,metal-slime-knight,nokturnus,the-trauminator": [
+   "control"
+  ],
+  "killing-machine,mitey-oak,sham-hatwitch": [
+   "selfless"
+  ],
+  "killing-machine,mitey-oak,xenlon": [
+   "control"
+  ],
+  "killing-machine,nokturnus,sagittar": [
+   "control"
+  ],
+  "killing-machine,nokturnus,sagittar,sham-hatwitch": [
+   "selfless"
+  ],
+  "killing-machine,nokturnus,sham-hatwitch": [
+   "selfless"
+  ],
+  "killing-machine,nokturnus,sham-hatwitch,stainless-scrapper": [
+   "selfless"
+  ],
+  "killing-machine,nokturnus,sham-hatwitch,the-trauminator": [
+   "selfless"
+  ],
+  "killing-machine,nokturnus,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "killing-machine,nokturnus,the-trauminator": [
+   "control"
+  ],
+  "killing-machine,nokturnus,wyrmhole-dragon,xenlon": [
+   "selfless"
+  ],
+  "killing-machine,odd-cob,the-trauminator": [
+   "control"
+  ],
+  "killing-machine,overkilling-machine,stainless-scrapper,the-trauminator": [
+   "selfless",
+   "control"
+  ],
+  "killing-machine,sham-hatwitch,v-great-drackyma": [
+   "selfless"
+  ],
+  "king-bubble-slime,sham-hatwitch,xenlon": [
+   "selfless"
+  ],
+  "king-jester-slime,lieutenant-goresby-purrvis,nokturnus,overkilling-machine": [
+   "selfless"
+  ],
+  "king-jester-slime,metal-slime-knight,slime": [
+   "selfless"
+  ],
+  "klashmi,nokturnus,sham-hatwitch,the-trauminator": [
+   "selfless"
+  ],
+  "krystalinda,night-clubber,sham-hatwitch": [
+   "selfless"
+  ],
+  "krystalinda,psaro-the-manslayer,sham-hatwitch": [
+   "selfless"
+  ],
+  "krystalinda,sagittar,woebergine": [
+   "control"
+  ],
+  "krystalinda,sham-hatwitch,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "krystalinda,sham-hatwitch,xenlon": [
+   "selfless"
+  ],
+  "lieutenant-goreham-hogg,lieutenant-goresby-purrvis,metal-slime-knight,nokturnus": [
+   "selfless"
+  ],
+  "lieutenant-goreham-hogg,lieutenant-goresby-purrvis,nokturnus,sham-hatwitch": [
+   "selfless"
+  ],
+  "lieutenant-goreham-hogg,mordegon-lord-of-shadows,stainless-scrapper": [
+   "selfless"
+  ],
+  "lieutenant-goreham-hogg,sagittar,sham-hatwitch": [
+   "selfless"
+  ],
+  "lieutenant-goreham-hogg,sham-hatwitch,stainless-scrapper": [
+   "selfless"
+  ],
+  "lieutenant-goreham-hogg,sham-hatwitch,xenlon": [
+   "selfless"
+  ],
+  "lieutenant-goresby-purrvis,liquid-metal-slime,nokturnus,zoma": [
+   "selfless"
+  ],
+  "lieutenant-goresby-purrvis,lucifus-the-fallen-eagle,nokturnus,sham-hatwitch": [
+   "selfless"
+  ],
+  "lieutenant-goresby-purrvis,meowgician,sham-hatwitch": [
+   "selfless"
+  ],
+  "lieutenant-goresby-purrvis,metal-king-slime,metal-slime-knight,nokturnus": [
+   "selfless"
+  ],
+  "lieutenant-goresby-purrvis,metal-king-slime,metal-slime-knight,sagittar": [
+   "selfless",
+   "control"
+  ],
+  "lieutenant-goresby-purrvis,metal-king-slime,nokturnus,sham-hatwitch": [
+   "selfless"
+  ],
+  "lieutenant-goresby-purrvis,metal-slime-knight,nokturnus,sham-hatwitch": [
+   "selfless"
+  ],
+  "lieutenant-goresby-purrvis,metal-slime-knight,nokturnus,stainless-scrapper": [
+   "selfless"
+  ],
+  "lieutenant-goresby-purrvis,murdaw,nokturnus,sham-hatwitch": [
+   "selfless"
+  ],
+  "lieutenant-goresby-purrvis,night-knight,nokturnus,sham-hatwitch": [
+   "selfless"
+  ],
+  "lieutenant-goresby-purrvis,nokturnus,overkilling-machine,sham-hatwitch": [
+   "selfless"
+  ],
+  "lieutenant-goresby-purrvis,nokturnus,sagittar,sham-hatwitch": [
+   "selfless"
+  ],
+  "lieutenant-goresby-purrvis,nokturnus,scruffy": [
+   "selfless"
+  ],
+  "lieutenant-goresby-purrvis,nokturnus,scruffy,sham-hatwitch": [
+   "selfless"
+  ],
+  "lieutenant-goresby-purrvis,nokturnus,sham-hatwitch": [
+   "selfless"
+  ],
+  "lieutenant-goresby-purrvis,nokturnus,sham-hatwitch,stainless-scrapper": [
+   "selfless"
+  ],
+  "lieutenant-goresby-purrvis,nokturnus,sham-hatwitch,the-true-dragonlord": [
+   "selfless"
+  ],
+  "lieutenant-goresby-purrvis,nokturnus,sham-hatwitch,xenlon": [
+   "selfless"
+  ],
+  "lieutenant-goresby-purrvis,nokturnus,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "lieutenant-goresby-purrvis,overkilling-machine,scruffy,tyriant": [
+   "selfless"
+  ],
+  "lieutenant-goresby-purrvis,scruffy,tyriant,xenlon": [
+   "selfless"
+  ],
+  "lint-varmint,nokturnus,xenlon": [
+   "selfless"
+  ],
+  "lint-varmint,ronin-raccoon,xenlon": [
+   "selfless"
+  ],
+  "liquid-metal-slime,metal-king-slime,sham-hatwitch": [
+   "selfless",
+   "control"
+  ],
+  "liquid-metal-slime,nokturnus,sham-hatwitch": [
+   "selfless"
+  ],
+  "liquid-metal-slime,sagittar,sham-hatwitch": [
+   "selfless"
+  ],
+  "liquid-metal-slime,sham-hatwitch,spitzfire": [
+   "selfless"
+  ],
+  "liquid-metal-slime,sham-hatwitch,stainless-scrapper,the-winter-queen": [
+   "selfless"
+  ],
+  "lucifus-eagle-of-death,lucifus-the-fallen-eagle,tyriant": [
+   "selfless"
+  ],
+  "lucifus-eagle-of-death,mottle-king-slime,murdaw": [
+   "control"
+  ],
+  "lucifus-eagle-of-death,nokturnus,sham-hatwitch": [
+   "selfless"
+  ],
+  "lucifus-eagle-of-death,nokturnus,xenlon": [
+   "selfless"
+  ],
+  "lucifus-eagle-of-death,sham-hatwitch,tyriant": [
+   "selfless"
+  ],
+  "lucifus-eagle-of-death,the-archeagle-michelos,xenlon": [
+   "selfless",
+   "control"
+  ],
+  "lucifus-the-fallen-eagle,sham-hatwitch,the-darkling": [
+   "selfless"
+  ],
+  "luminous-lampling,nokturnus,warhog,xenlon": [
+   "selfless"
+  ],
+  "malroth,mecha-mynah,sham-hatwitch": [
+   "selfless"
+  ],
+  "malroth,metal-king-slime,sham-hatwitch": [
+   "selfless"
+  ],
+  "malroth,sham-hatwitch,xenlon": [
+   "selfless"
+  ],
+  "malroth,the-archeagle-michelos,xenlon": [
+   "selfless"
+  ],
+  "mariella,sagittar,sham-hatwitch": [
+   "selfless"
+  ],
+  "mariella,sham-hatwitch,xenlon": [
+   "selfless"
+  ],
+  "meowgician,metal-slime-knight,sham-hatwitch": [
+   "selfless"
+  ],
+  "meowgician,sham-hatwitch,stainless-scrapper": [
+   "selfless"
+  ],
+  "meowgician,sham-hatwitch,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "meowgician,sham-hatwitch,warhog": [
+   "selfless"
+  ],
+  "meowgician,sham-hatwitch,xenlon": [
+   "selfless"
+  ],
+  "meowgician,stainless-scrapper,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "metal-king-slime,metal-slime-knight,nokturnus,sagittar": [
+   "selfless"
+  ],
+  "metal-king-slime,sagittar,sham-hatwitch": [
+   "selfless"
+  ],
+  "metal-king-slime,sham-hatwitch,the-darkling": [
+   "selfless"
+  ],
+  "metal-slime-knight,mitey-oak,sham-hatwitch": [
+   "selfless",
+   "control"
+  ],
+  "metal-slime-knight,nimzo,nokturnus,sagittar": [
+   "selfless"
+  ],
+  "metal-slime-knight,nokturnus,overkilling-machine,sham-hatwitch": [
+   "selfless"
+  ],
+  "metal-slime-knight,nokturnus,sagittar,sham-hatwitch": [
+   "selfless"
+  ],
+  "metal-slime-knight,nokturnus,sagittar,the-trauminator": [
+   "control"
+  ],
+  "metal-slime-knight,nokturnus,sagittar,wyrmhole-dragon": [
+   "selfless"
+  ],
+  "metal-slime-knight,nokturnus,sham-hatwitch": [
+   "selfless"
+  ],
+  "metal-slime-knight,overkilling-machine,sham-hatwitch,wyrmhole-dragon": [
+   "selfless",
+   "control"
+  ],
+  "metal-slime-knight,sham-hatwitch,spiked-hare": [
+   "selfless",
+   "control"
+  ],
+  "metal-slime-knight,sham-hatwitch,the-darkling": [
+   "selfless",
+   "control"
+  ],
+  "metal-slime-knight,stainless-scrapper,the-darkling": [
+   "selfless",
+   "control"
+  ],
+  "mitey-oak,sham-hatwitch,xenlon": [
+   "selfless"
+  ],
+  "mitey-oak,the-archeagle-michelos,xenlon": [
+   "selfless"
+  ],
+  "mordegon-lord-of-shadows,psaro-the-manslayer,stainless-scrapper": [
+   "selfless"
+  ],
+  "night-clubber,sham-hatwitch,the-winter-queen,xenlon": [
+   "selfless"
+  ],
+  "nokturnus,overkilling-machine,sagittar,sham-hatwitch": [
+   "selfless"
+  ],
+  "nokturnus,sagittar,scruffy": [
+   "selfless"
+  ],
+  "nokturnus,sagittar,sham-hatwitch": [
+   "selfless"
+  ],
+  "nokturnus,sagittar,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "nokturnus,sham-hatwitch,stainless-scrapper,the-winter-queen": [
+   "selfless"
+  ],
+  "nokturnus,sham-hatwitch,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "nokturnus,sham-hatwitch,the-darkling": [
+   "selfless"
+  ],
+  "nokturnus,sham-hatwitch,the-mono-pod": [
+   "selfless"
+  ],
+  "nokturnus,sham-hatwitch,the-trauminator": [
+   "selfless"
+  ],
+  "nokturnus,sham-hatwitch,xenlon": [
+   "selfless"
+  ],
+  "nokturnus,stainless-scrapper,xenlon": [
+   "selfless"
+  ],
+  "nokturnus,the-archeagle-michelos,the-true-dragonlord": [
+   "selfless"
+  ],
+  "nokturnus,the-archeagle-michelos,xenlon": [
+   "selfless"
+  ],
+  "nokturnus,the-time-being,xenlon": [
+   "control"
+  ],
+  "overkilling-machine,skellyfish,wight-prowler": [
+   "control"
+  ],
+  "professaurus,sham-hatwitch,xenlon": [
+   "selfless"
+  ],
+  "pruslas,sham-hatwitch,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "pruslas,sham-hatwitch,xenlon": [
+   "selfless"
+  ],
+  "psaro-the-manslayer,sham-hatwitch,xenlon": [
+   "selfless"
+  ],
+  "quartzer-pounder,sham-hatwitch,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "ronin-raccoon,sham-hatwitch,the-archeagle-michelos": [
+   "selfless"
+  ],
+  "sagittar,sham-hatwitch,sugarstar-slime": [
+   "selfless"
+  ],
+  "sagittar,spiked-hare,warhog": [
+   "selfless"
+  ],
+  "sham-hatwitch,slick-slime,xenlon": [
+   "selfless"
+  ],
+  "sham-hatwitch,stainless-scrapper,xenlon": [
+   "selfless"
+  ],
+  "sham-hatwitch,sugarstar-slime,xenlon": [
+   "selfless"
+  ],
+  "sham-hatwitch,tentacular,xenlon": [
+   "selfless"
+  ],
+  "sham-hatwitch,the-archeagle-michelos,the-darkling": [
+   "selfless"
+  ],
+  "sham-hatwitch,the-archeagle-michelos,umbra": [
+   "selfless"
+  ],
+  "sham-hatwitch,the-archeagle-michelos,v-great-drackyma": [
+   "selfless"
+  ],
+  "sham-hatwitch,the-archeagle-michelos,wyrmhole-dragon": [
+   "selfless"
+  ],
+  "sham-hatwitch,the-archeagle-michelos,xenlon": [
+   "selfless"
+  ],
+  "sham-hatwitch,the-darkling,xenlon": [
+   "selfless"
+  ],
+  "sham-hatwitch,the-mono-pod,xenlon": [
+   "selfless"
+  ],
+  "sham-hatwitch,thespidor,xenlon": [
+   "selfless"
+  ],
+  "sham-hatwitch,wight-prince,xenlon": [
+   "selfless"
+  ],
+  "sham-hatwitch,wizened-wizard,xenlon": [
+   "selfless"
+  ],
+  "the-almighty,the-archeagle-michelos,xenlon": [
+   "selfless"
+  ],
+  "the-archeagle-michelos,the-darkling,xenlon": [
+   "selfless"
+  ],
+  "the-darkling,xenlon": [
+   "selfless"
+  ]
+ },
+ "ours": {
+  "mitey-oak,sham-hatwitch,xenlon": [
+   "selfless"
+  ],
+  "fluffy,gem-slime,stainless-scrapper,the-winter-queen": [
+   "selfless"
+  ]
+ }
+}

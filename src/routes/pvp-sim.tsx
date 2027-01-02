@@ -86,7 +86,7 @@ const PVP = pvpData as unknown as Pvp;
 
 /** Teams the simulator search came up with. Nobody was seen running them, so they stay out of the ranking. */
 type AiTeam = Pick<PvpTeam, "simple" | "weighted" | "recent" | "members">;
-const AI = aiData as unknown as { generated: string; opponents: number; seeds: number; list: AiTeam[] };
+const AI = aiData as unknown as { generated: string; opponents: number; seeds: number; ours: Pick<PvpTeam, "simple" | "weighted" | "recent">; list: AiTeam[] };
 /** The game's battle strategies, by the simulator's index. */
 const STRATEGIES = ["Show No Mercy", "Mix It Up", "Support Me", "Focus on Healing", "Don't Use Skills"];
 
@@ -627,7 +627,7 @@ function PvpGuide() {
           <section>
             <h2 className="font-display text-2xl font-extrabold">AI-generated teams</h2>
             <p className="mb-3 max-w-3xl text-sm leading-relaxed text-muted">
-              {`An AI search built these ${AI.list.length} teams in the simulator. None has been played in a ranked match, so they have no place in the ranking below. Each played ${num(AI.opponents)} teams ${AI.seeds} times. Treat a few points of win rate as a tie.`}
+              {`An AI search built these ${AI.list.length} teams in the simulator. None has been played in a ranked match, so they have no place in the ranking below. Each played ${num(AI.opponents)} teams ${AI.seeds} times. Treat a few points of win rate as a tie. These rates come from a newer version of the simulator, with corrected confusion and opponent strategies. The ranking below is still on the older version, so don't compare the two lists: our own team scores ${pct(scoreOf(AI.ours, scoring, matchWindow))} on the newer one.`}
             </p>
             <ol className="flex flex-col gap-2.5">
               {aiTeams.map((team) => (

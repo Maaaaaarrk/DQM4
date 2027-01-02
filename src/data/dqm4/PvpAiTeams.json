@@ -1,17 +1,17 @@
 {
  "generated": "2027-01-01",
  "opponents": 1128,
- "seeds": 48,
+ "seeds": 96,
  "ours": {
-  "simple": 0.7191,
-  "weighted": 0.6767,
-  "recent": 0.6415
+  "simple": 0.7201,
+  "weighted": 0.6807,
+  "recent": 0.6403
  },
  "list": [
   {
-   "simple": 0.7522,
-   "weighted": 0.7452,
-   "recent": 0.6991,
+   "simple": 0.7516,
+   "weighted": 0.7444,
+   "recent": 0.6998,
    "members": [
     {
      "id": "fluffy",
@@ -406,412 +406,9 @@
    ]
   },
   {
-   "simple": 0.7427,
-   "weighted": 0.7161,
-   "recent": 0.6723,
-   "members": [
-    {
-     "id": "gem-slime",
-     "size": "S",
-     "defaultSize": "S",
-     "variant": null,
-     "skills": [
-      "Nelgel the Netherfiend",
-      "HP Booster IV",
-      "HP Booster III"
-     ],
-     "personality": "Drudge",
-     "plus": 70,
-     "accessory": "crown-of-life",
-     "accessoryTraits": [
-      "Unhealthy Advantage",
-      "Bossesbane"
-     ],
-     "stats": {
-      "hp": 874,
-      "mp": 615,
-      "attack": 543,
-      "defence": 1300,
-      "agility": 1038,
-      "wisdom": 1105
-     },
-     "lineage": [
-      6,
-      6,
-      6,
-      6,
-      6,
-      6
-     ],
-     "lineageTree": {
-      "target": "even",
-      "values": {
-       "hp": 6,
-       "mp": 6,
-       "attack": 6,
-       "defence": 6,
-       "agility": 6,
-       "wisdom": 6
-      },
-      "family": "Slime",
-      "tree": {
-       "parents": [
-        {
-         "family": "Slime",
-         "id": "gem-slime"
-        },
-        {
-         "family": "Demon"
-        }
-       ],
-       "grandparents": [
-        {
-         "family": "Slime",
-         "id": "gem-slime"
-        },
-        {
-         "family": "???"
-        },
-        {
-         "family": "Demon"
-        },
-        {
-         "family": "Beast"
-        }
-       ]
-      },
-      "parent": "Demon",
-      "grandparents": [
-       "???",
-       "Beast"
-      ]
-     },
-     "actionsPerTurn": {
-      "min": 1,
-      "max": 1
-     },
-     "traits": [
-      "Metal Skin",
-      "Glowing Skin",
-      "Close Scraper",
-      "Auto-Restora"
-     ],
-     "ai": {
-      "strategy": 0,
-      "high": [],
-      "never": [
-       "Kazammle"
-      ]
-     }
-    },
-    {
-     "id": "fluffy",
-     "size": "S",
-     "defaultSize": "S",
-     "variant": null,
-     "skills": [
-      "Just Ruler",
-      "Cyclone Shield",
-      "Barbarus"
-     ],
-     "personality": "Optimist",
-     "plus": 85,
-     "accessory": "crown-of-life",
-     "accessoryTraits": [
-      "Detox",
-      "Tit for Tat"
-     ],
-     "stats": {
-      "hp": 1807,
-      "mp": 634,
-      "attack": 678,
-      "defence": 407,
-      "agility": 506,
-      "wisdom": 448
-     },
-     "lineage": [
-      6,
-      6,
-      6,
-      6,
-      6,
-      6
-     ],
-     "lineageTree": {
-      "target": "even",
-      "values": {
-       "hp": 6,
-       "mp": 6,
-       "attack": 6,
-       "defence": 6,
-       "agility": 6,
-       "wisdom": 6
-      },
-      "family": "???",
-      "tree": {
-       "parents": [
-        {
-         "family": "???",
-         "id": "fluffy"
-        },
-        {
-         "family": "Beast"
-        }
-       ],
-       "grandparents": [
-        {
-         "family": "???",
-         "id": "fluffy"
-        },
-        {
-         "family": "Demon"
-        },
-        {
-         "family": "Beast"
-        },
-        {
-         "family": "Slime"
-        }
-       ]
-      },
-      "parent": "Beast",
-      "grandparents": [
-       "Demon",
-       "Slime"
-      ]
-     },
-     "actionsPerTurn": {
-      "min": 1,
-      "max": 1
-     },
-     "traits": [
-      "Strangely Alluring",
-      "Zinger Zongwriter",
-      "Benefaction",
-      "Ultra Granite Chin",
-      "Ultra Clear Thinker",
-      "Ultra Bang Ward",
-      "Ultra Woosh Ward"
-     ],
-     "ai": {
-      "strategy": 2,
-      "high": [
-       "Selflessness",
-       "Rake 'n' Break"
-      ],
-      "never": [
-       "Midheal",
-       "Kabuff",
-       "Zapple",
-       "Zing",
-       "Armour Harmer",
-       "Gigaslash",
-       "Lightning Storm"
-      ]
-     }
-    },
-    {
-     "id": "liquid-metal-slime",
-     "size": "S",
-     "defaultSize": "S",
-     "variant": null,
-     "skills": [
-      "Rhapthorne",
-      "HP Booster IV",
-      "HP Booster III"
-     ],
-     "personality": "Drudge",
-     "plus": 35,
-     "accessory": "crown-of-life",
-     "accessoryTraits": [
-      "Detox",
-      "Spiky Skin"
-     ],
-     "stats": {
-      "hp": 870,
-      "mp": 546,
-      "attack": 656,
-      "defence": 1250,
-      "agility": 921,
-      "wisdom": 875
-     },
-     "lineage": [
-      6,
-      6,
-      6,
-      6,
-      6,
-      6
-     ],
-     "lineageTree": {
-      "target": "even",
-      "values": {
-       "hp": 6,
-       "mp": 6,
-       "attack": 6,
-       "defence": 6,
-       "agility": 6,
-       "wisdom": 6
-      },
-      "family": "Slime",
-      "tree": {
-       "parents": [
-        {
-         "family": "Slime",
-         "id": "liquid-metal-slime"
-        },
-        {
-         "family": "Demon"
-        }
-       ],
-       "grandparents": [
-        {
-         "family": "Slime",
-         "id": "liquid-metal-slime"
-        },
-        {
-         "family": "???"
-        },
-        {
-         "family": "Demon"
-        },
-        {
-         "family": "Beast"
-        }
-       ]
-      },
-      "parent": "Demon",
-      "grandparents": [
-       "???",
-       "Beast"
-      ]
-     },
-     "actionsPerTurn": {
-      "min": 1,
-      "max": 1
-     },
-     "traits": [
-      "Metal Skin",
-      "Rando-Accel",
-      "Ultra Crafty Banger",
-      "Auto-Restora"
-     ],
-     "ai": {
-      "strategy": 0,
-      "high": [],
-      "never": []
-     }
-    },
-    {
-     "id": "stainless-scrapper",
-     "size": "S",
-     "defaultSize": "S",
-     "variant": null,
-     "skills": [
-      "Thespidor Revival",
-      "Stun Stopper",
-      "Agility Booster IV"
-     ],
-     "personality": "Hotspur",
-     "plus": 35,
-     "accessory": "crown-of-life",
-     "accessoryTraits": [
-      "Bossesbane",
-      "Unhealthy Advantage"
-     ],
-     "stats": {
-      "hp": 1382,
-      "mp": 256,
-      "attack": 543,
-      "defence": 466,
-      "agility": 931,
-      "wisdom": 365
-     },
-     "lineage": [
-      6,
-      6,
-      6,
-      6,
-      6,
-      6
-     ],
-     "lineageTree": {
-      "target": "even",
-      "values": {
-       "hp": 6,
-       "mp": 6,
-       "attack": 6,
-       "defence": 6,
-       "agility": 6,
-       "wisdom": 6
-      },
-      "family": "Material",
-      "tree": {
-       "parents": [
-        {
-         "family": "Material",
-         "id": "stainless-scrapper"
-        },
-        {
-         "family": "Undead"
-        }
-       ],
-       "grandparents": [
-        {
-         "family": "Material",
-         "id": "stainless-scrapper"
-        },
-        {
-         "family": "???"
-        },
-        {
-         "family": "Undead"
-        },
-        {
-         "family": "Beast"
-        }
-       ]
-      },
-      "parent": "Undead",
-      "grandparents": [
-       "???",
-       "Beast"
-      ]
-     },
-     "actionsPerTurn": {
-      "min": 1,
-      "max": 2
-     },
-     "traits": [
-      "Tactical Trooper",
-      "Critical Moment",
-      "Last Legs",
-      "Ultra Granite Chin",
-      "Auto-Restora"
-     ],
-     "ai": {
-      "strategy": 0,
-      "high": [
-       "Uncharity Ball"
-      ],
-      "never": [
-       "Kafuddle",
-       "Black Breath",
-       "Thwack",
-       "Multi-Persecutter",
-       "Hellish Howl",
-       "Wave of Panic",
-       "Bad Hand",
-       "Confusing Twist"
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "simple": 0.7309,
-   "weighted": 0.7125,
-   "recent": 0.6737,
+   "simple": 0.7316,
+   "weighted": 0.7163,
+   "recent": 0.6791,
    "members": [
     {
      "id": "fluffy",
@@ -1218,9 +815,412 @@
    ]
   },
   {
-   "simple": 0.7304,
-   "weighted": 0.7099,
-   "recent": 0.6622,
+   "simple": 0.7433,
+   "weighted": 0.7162,
+   "recent": 0.6723,
+   "members": [
+    {
+     "id": "gem-slime",
+     "size": "S",
+     "defaultSize": "S",
+     "variant": null,
+     "skills": [
+      "Nelgel the Netherfiend",
+      "HP Booster IV",
+      "HP Booster III"
+     ],
+     "personality": "Drudge",
+     "plus": 70,
+     "accessory": "crown-of-life",
+     "accessoryTraits": [
+      "Unhealthy Advantage",
+      "Bossesbane"
+     ],
+     "stats": {
+      "hp": 874,
+      "mp": 615,
+      "attack": 543,
+      "defence": 1300,
+      "agility": 1038,
+      "wisdom": 1105
+     },
+     "lineage": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     "lineageTree": {
+      "target": "even",
+      "values": {
+       "hp": 6,
+       "mp": 6,
+       "attack": 6,
+       "defence": 6,
+       "agility": 6,
+       "wisdom": 6
+      },
+      "family": "Slime",
+      "tree": {
+       "parents": [
+        {
+         "family": "Slime",
+         "id": "gem-slime"
+        },
+        {
+         "family": "Demon"
+        }
+       ],
+       "grandparents": [
+        {
+         "family": "Slime",
+         "id": "gem-slime"
+        },
+        {
+         "family": "???"
+        },
+        {
+         "family": "Demon"
+        },
+        {
+         "family": "Beast"
+        }
+       ]
+      },
+      "parent": "Demon",
+      "grandparents": [
+       "???",
+       "Beast"
+      ]
+     },
+     "actionsPerTurn": {
+      "min": 1,
+      "max": 1
+     },
+     "traits": [
+      "Metal Skin",
+      "Glowing Skin",
+      "Close Scraper",
+      "Auto-Restora"
+     ],
+     "ai": {
+      "strategy": 0,
+      "high": [],
+      "never": [
+       "Kazammle"
+      ]
+     }
+    },
+    {
+     "id": "fluffy",
+     "size": "S",
+     "defaultSize": "S",
+     "variant": null,
+     "skills": [
+      "Just Ruler",
+      "Cyclone Shield",
+      "Barbarus"
+     ],
+     "personality": "Optimist",
+     "plus": 85,
+     "accessory": "crown-of-life",
+     "accessoryTraits": [
+      "Detox",
+      "Tit for Tat"
+     ],
+     "stats": {
+      "hp": 1807,
+      "mp": 634,
+      "attack": 678,
+      "defence": 407,
+      "agility": 506,
+      "wisdom": 448
+     },
+     "lineage": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     "lineageTree": {
+      "target": "even",
+      "values": {
+       "hp": 6,
+       "mp": 6,
+       "attack": 6,
+       "defence": 6,
+       "agility": 6,
+       "wisdom": 6
+      },
+      "family": "???",
+      "tree": {
+       "parents": [
+        {
+         "family": "???",
+         "id": "fluffy"
+        },
+        {
+         "family": "Beast"
+        }
+       ],
+       "grandparents": [
+        {
+         "family": "???",
+         "id": "fluffy"
+        },
+        {
+         "family": "Demon"
+        },
+        {
+         "family": "Beast"
+        },
+        {
+         "family": "Slime"
+        }
+       ]
+      },
+      "parent": "Beast",
+      "grandparents": [
+       "Demon",
+       "Slime"
+      ]
+     },
+     "actionsPerTurn": {
+      "min": 1,
+      "max": 1
+     },
+     "traits": [
+      "Strangely Alluring",
+      "Zinger Zongwriter",
+      "Benefaction",
+      "Ultra Granite Chin",
+      "Ultra Clear Thinker",
+      "Ultra Bang Ward",
+      "Ultra Woosh Ward"
+     ],
+     "ai": {
+      "strategy": 2,
+      "high": [
+       "Selflessness",
+       "Rake 'n' Break"
+      ],
+      "never": [
+       "Midheal",
+       "Kabuff",
+       "Zapple",
+       "Zing",
+       "Armour Harmer",
+       "Gigaslash",
+       "Lightning Storm"
+      ]
+     }
+    },
+    {
+     "id": "liquid-metal-slime",
+     "size": "S",
+     "defaultSize": "S",
+     "variant": null,
+     "skills": [
+      "Rhapthorne",
+      "HP Booster IV",
+      "HP Booster III"
+     ],
+     "personality": "Drudge",
+     "plus": 35,
+     "accessory": "crown-of-life",
+     "accessoryTraits": [
+      "Detox",
+      "Spiky Skin"
+     ],
+     "stats": {
+      "hp": 870,
+      "mp": 546,
+      "attack": 656,
+      "defence": 1250,
+      "agility": 921,
+      "wisdom": 875
+     },
+     "lineage": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     "lineageTree": {
+      "target": "even",
+      "values": {
+       "hp": 6,
+       "mp": 6,
+       "attack": 6,
+       "defence": 6,
+       "agility": 6,
+       "wisdom": 6
+      },
+      "family": "Slime",
+      "tree": {
+       "parents": [
+        {
+         "family": "Slime",
+         "id": "liquid-metal-slime"
+        },
+        {
+         "family": "Demon"
+        }
+       ],
+       "grandparents": [
+        {
+         "family": "Slime",
+         "id": "liquid-metal-slime"
+        },
+        {
+         "family": "???"
+        },
+        {
+         "family": "Demon"
+        },
+        {
+         "family": "Beast"
+        }
+       ]
+      },
+      "parent": "Demon",
+      "grandparents": [
+       "???",
+       "Beast"
+      ]
+     },
+     "actionsPerTurn": {
+      "min": 1,
+      "max": 1
+     },
+     "traits": [
+      "Metal Skin",
+      "Rando-Accel",
+      "Ultra Crafty Banger",
+      "Auto-Restora"
+     ],
+     "ai": {
+      "strategy": 0,
+      "high": [],
+      "never": []
+     }
+    },
+    {
+     "id": "stainless-scrapper",
+     "size": "S",
+     "defaultSize": "S",
+     "variant": null,
+     "skills": [
+      "Thespidor Revival",
+      "Stun Stopper",
+      "Agility Booster IV"
+     ],
+     "personality": "Hotspur",
+     "plus": 35,
+     "accessory": "crown-of-life",
+     "accessoryTraits": [
+      "Bossesbane",
+      "Unhealthy Advantage"
+     ],
+     "stats": {
+      "hp": 1382,
+      "mp": 256,
+      "attack": 543,
+      "defence": 466,
+      "agility": 931,
+      "wisdom": 365
+     },
+     "lineage": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     "lineageTree": {
+      "target": "even",
+      "values": {
+       "hp": 6,
+       "mp": 6,
+       "attack": 6,
+       "defence": 6,
+       "agility": 6,
+       "wisdom": 6
+      },
+      "family": "Material",
+      "tree": {
+       "parents": [
+        {
+         "family": "Material",
+         "id": "stainless-scrapper"
+        },
+        {
+         "family": "Undead"
+        }
+       ],
+       "grandparents": [
+        {
+         "family": "Material",
+         "id": "stainless-scrapper"
+        },
+        {
+         "family": "???"
+        },
+        {
+         "family": "Undead"
+        },
+        {
+         "family": "Beast"
+        }
+       ]
+      },
+      "parent": "Undead",
+      "grandparents": [
+       "???",
+       "Beast"
+      ]
+     },
+     "actionsPerTurn": {
+      "min": 1,
+      "max": 2
+     },
+     "traits": [
+      "Tactical Trooper",
+      "Critical Moment",
+      "Last Legs",
+      "Ultra Granite Chin",
+      "Auto-Restora"
+     ],
+     "ai": {
+      "strategy": 0,
+      "high": [
+       "Uncharity Ball"
+      ],
+      "never": [
+       "Kafuddle",
+       "Black Breath",
+       "Thwack",
+       "Multi-Persecutter",
+       "Hellish Howl",
+       "Wave of Panic",
+       "Bad Hand",
+       "Confusing Twist"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "simple": 0.7301,
+   "weighted": 0.712,
+   "recent": 0.6634,
    "members": [
     {
      "id": "fluffy",
@@ -1615,9 +1615,9 @@
    ]
   },
   {
-   "simple": 0.7518,
-   "weighted": 0.7013,
-   "recent": 0.6536,
+   "simple": 0.7513,
+   "weighted": 0.6984,
+   "recent": 0.6499,
    "members": [
     {
      "id": "fluffy",
@@ -1949,9 +1949,9 @@
    ]
   },
   {
-   "simple": 0.7495,
-   "weighted": 0.6926,
-   "recent": 0.6415,
+   "simple": 0.7482,
+   "weighted": 0.6941,
+   "recent": 0.6445,
    "members": [
     {
      "id": "fluffy",
@@ -2275,9 +2275,9 @@
    ]
   },
   {
-   "simple": 0.7224,
-   "weighted": 0.6891,
-   "recent": 0.6516,
+   "simple": 0.7214,
+   "weighted": 0.6874,
+   "recent": 0.6476,
    "members": [
     {
      "id": "fluffy",
@@ -2679,9 +2679,9 @@
    ]
   },
   {
-   "simple": 0.7194,
-   "weighted": 0.6861,
-   "recent": 0.6288,
+   "simple": 0.7195,
+   "weighted": 0.6852,
+   "recent": 0.6301,
    "members": [
     {
      "id": "sham-hatwitch",
@@ -3092,9 +3092,9 @@
    ]
   },
   {
-   "simple": 0.7304,
-   "weighted": 0.6756,
-   "recent": 0.6291,
+   "simple": 0.7308,
+   "weighted": 0.6763,
+   "recent": 0.6321,
    "members": [
     {
      "id": "fluffy",
@@ -3438,9 +3438,9 @@
    ]
   },
   {
-   "simple": 0.7305,
-   "weighted": 0.6636,
-   "recent": 0.6139,
+   "simple": 0.7313,
+   "weighted": 0.6663,
+   "recent": 0.6153,
    "members": [
     {
      "id": "fluffy",

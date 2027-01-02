@@ -223,9 +223,6 @@
   "bodkin-fletcher,gem-slime,nokturnus,sagittar": [
    "selfless"
   ],
-  "bodkin-fletcher,metal-slime-knight,nokturnus,sagittar": [
-   "selfless"
-  ],
   "bodkin-fletcher,wight-prince,xenlon": [
    "selfless"
   ],
@@ -255,6 +252,9 @@
    "selfless"
   ],
   "calasmos,fluffy,fuzzy": [
+   "selfless"
+  ],
+  "calasmos,fluffy,metal-slime-knight": [
    "selfless"
   ],
   "calasmos,fluffy,nokturnus": [
@@ -381,6 +381,9 @@
    "control"
   ],
   "chiron,jasper-unbound,lucifus-eagle-of-death": [
+   "selfless"
+  ],
+  "chiron,jasper-unbound,xenlon": [
    "selfless"
   ],
   "chiron,nokturnus,sham-hatwitch": [
@@ -1570,6 +1573,9 @@
   "grim-rider,killing-machine,lucifus-eagle-of-death,murdaw": [
    "control"
   ],
+  "grim-rider,metal-slime-knight,sagittar,sham-hatwitch": [
+   "control"
+  ],
   "gripevine,lucifus-eagle-of-death,sham-hatwitch": [
    "selfless",
    "control"
@@ -1691,6 +1697,9 @@
   "jerkules,metal-king-slime,sagittar": [
    "selfless"
   ],
+  "jerkules,mitey-oak,the-archeagle-michelos": [
+   "control"
+  ],
   "jerkules,nokturnus,sagittar": [
    "selfless"
   ],
@@ -1771,6 +1780,9 @@
    "control"
   ],
   "killing-machine,nokturnus,sagittar,sham-hatwitch": [
+   "selfless"
+  ],
+  "killing-machine,nokturnus,scruffy,the-darkling": [
    "selfless"
   ],
   "killing-machine,nokturnus,sham-hatwitch": [
@@ -1994,7 +2006,8 @@
    "selfless"
   ],
   "metal-king-slime,metal-slime-knight,nokturnus,sagittar": [
-   "selfless"
+   "selfless",
+   "control"
   ],
   "metal-king-slime,sagittar,sham-hatwitch": [
    "selfless"
